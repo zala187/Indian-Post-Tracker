@@ -1,0 +1,37 @@
+{
+  "backupTimestamp": "2026-11-09T18:02:38.579Z",
+  "purpose": "Task 5: Correct assetType from MUTUAL_FUND_UNIT to EQUITY for Devyani and Bata India",
+  "evidence": "Official NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls Sheet GF Rows 85 and 102 (Listed Equities)",
+  "records": [
+    {
+      "id": 350,
+      "isin": "INE872J01023",
+      "name": "Devyani International Limited",
+      "ticker": "DEVYANI",
+      "assetType": "MUTUAL_FUND_UNIT",
+      "sector": "Leisure Services",
+      "marketCapCategory": null,
+      "creditRating": null,
+      "issuer": null,
+      "couponRate": null,
+      "maturityDate": null,
+      "createdAt": "2026-11-05T12:13:35.573Z",
+      "updatedAt": "2026-11-09T17:54:24.371Z"
+    },
+    {
+      "id": 367,
+      "isin": "INE176A01028",
+      "name": "Bata India Limited",
+      "ticker": "BATAINDIA",
+      "assetType": "MUTUAL_FUND_UNIT",
+      "sector": "Consumer Durables",
+      "marketCapCategory": null,
+      "creditRating": null,
+      "issuer": null,
+      "couponRate": null,
+      "maturityDate": null,
+      "createdAt": "2026-11-05T12:13:35.596Z",
+      "updatedAt": "2026-11-09T17:54:24.456Z"
+    }
+  ]
+}

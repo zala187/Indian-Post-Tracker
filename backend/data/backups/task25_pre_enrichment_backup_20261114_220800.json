@@ -1,0 +1,21 @@
+{
+  "backupTimestamp": "2026-11-14T16:37:42.928Z",
+  "database": "mf_tracker_v2",
+  "sqlFile": "task25_pre_enrichment_backup_20261114_220800.sql",
+  "sqlSizeBytes": 13092336,
+  "baselineMetrics": {
+    "amcCount": 56,
+    "fundCount": 14430,
+    "holdingCount": 105294,
+    "securityCount": 3676,
+    "syncLogCount": 2167,
+    "verifiedFunds": 1797,
+    "fieldCoverage": {
+      "aumCount": 1783,
+      "terCount": 9547,
+      "benchCount": 1332,
+      "mgrCount": 16,
+      "exitCount": 16
+    }
+  }
+}

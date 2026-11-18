@@ -1,0 +1,2584 @@
+{
+  "totalAudited": 286,
+  "assetTypeMismatchCount": 0,
+  "assetTypeMismatches": [],
+  "exactNameMatchesCount": 203,
+  "normalizedMatchesCount": 7,
+  "variationsCount": 76,
+  "nameComparisons": [
+    {
+      "isin": "INE090A01021",
+      "id": 3,
+      "dbName": "ICICI Bank Limited",
+      "manifestName": "ICICI Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE036D01028",
+      "id": 1130,
+      "dbName": "Karur Vysya Bank Ltd.",
+      "manifestName": "Karur Vysya Bank Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE040A01034",
+      "id": 1,
+      "dbName": "HDFC Bank Limited",
+      "manifestName": "HDFC Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE457A01014",
+      "id": 1744,
+      "dbName": "Bank of Maharashtra",
+      "manifestName": "Bank of Maharashtra",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE018A01030",
+      "id": 7,
+      "dbName": "Larsen & Toubro Ltd.",
+      "manifestName": "Larsen & Toubro Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE397D01024",
+      "id": 8,
+      "dbName": "Bharti Airtel Limited",
+      "manifestName": "Bharti Airtel Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE298J01013",
+      "id": 1137,
+      "dbName": "Nippon Life India Asset Management Limited",
+      "manifestName": "Nippon Life India Asset Management Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE118A01012",
+      "id": 382,
+      "dbName": "Bajaj Holdings & Investment Limited",
+      "manifestName": "Bajaj Holdings & Investment Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE323A01026",
+      "id": 1126,
+      "dbName": "Bosch Limited",
+      "manifestName": "Bosch Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE238A01034",
+      "id": 9,
+      "dbName": "Axis Bank Limited",
+      "manifestName": "Axis Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE749A01030",
+      "id": 1123,
+      "dbName": "Jindal Steel Limited.",
+      "manifestName": "Jindal Steel Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE169A01031",
+      "id": 352,
+      "dbName": "Coromandel International Limited",
+      "manifestName": "Coromandel International Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE935A01035",
+      "id": 1105,
+      "dbName": "Glenmark Pharmaceuticals Ltd.",
+      "manifestName": "Glenmark Pharmaceuticals Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE009A01021",
+      "id": 4,
+      "dbName": "Infosys Limited",
+      "manifestName": "Infosys Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE491A01021",
+      "id": 1147,
+      "dbName": "City Union Bank Ltd.",
+      "manifestName": "City Union Bank Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE154A01025",
+      "id": 6,
+      "dbName": "ITC Limited",
+      "manifestName": "ITC Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE196A01026",
+      "id": 1110,
+      "dbName": "Marico Ltd.",
+      "manifestName": "Marico Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE591G01025",
+      "id": 1108,
+      "dbName": "Coforge Limited",
+      "manifestName": "Coforge Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE860A01027",
+      "id": 384,
+      "dbName": "HCL Technologies Limited",
+      "manifestName": "HCL Technologies Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE765G01017",
+      "id": 247,
+      "dbName": "ICICI Lombard General Insurance Co",
+      "manifestName": "ICICI Lombard General Insurance Company Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE752E01010",
+      "id": 378,
+      "dbName": "Power Grid Corporation of India Limited",
+      "manifestName": "Power Grid Corporation of India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE146L01010",
+      "id": 1788,
+      "dbName": "Kirloskar Oil Engines Limited",
+      "manifestName": "Kirloskar Oil Engines Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE570L01029",
+      "id": 1760,
+      "dbName": "Sai Life Sciences Limited",
+      "manifestName": "Sai Life Sciences Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE575P01011",
+      "id": 1134,
+      "dbName": "Star Health and Allied Insurance Company Ltd",
+      "manifestName": "Star Health And Allied Insurance Company Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE406A01037",
+      "id": 1112,
+      "dbName": "Aurobindo Pharma Ltd.",
+      "manifestName": "Aurobindo Pharma Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE437A01024",
+      "id": 1765,
+      "dbName": "Apollo Hospitals Enterprise Limited",
+      "manifestName": "Apollo Hospitals Enterprise Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE010B01027",
+      "id": 392,
+      "dbName": "Zydus Lifesciences Limited",
+      "manifestName": "Zydus Lifesciences Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE935N01020",
+      "id": 11,
+      "dbName": "Dixon Technologies (India) Ltd.",
+      "manifestName": "Dixon Technologies (India) Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "SYN-TREPS-MKT",
+      "id": 24,
+      "dbName": "TREPS - Tri-party Repo",
+      "manifestName": "TREPS - Tri-party Repo",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "CASH_EQUIVALENT"
+    },
+    {
+      "isin": "INE467B01029",
+      "id": 5,
+      "dbName": "Tata Consultancy Services Limited",
+      "manifestName": "Tata Consultancy Services Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE823G01014",
+      "id": 360,
+      "dbName": "JK Cement Limited",
+      "manifestName": "JK Cement Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE914M01019",
+      "id": 1141,
+      "dbName": "Aster DM Quality Care Limited",
+      "manifestName": "Aster DM Quality Care Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE881D01027",
+      "id": 1158,
+      "dbName": "Oracle Financial Ser Software Ltd.",
+      "manifestName": "Oracle Financial Services Software Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE343G01021",
+      "id": 1168,
+      "dbName": "Bharti Hexacom Limited",
+      "manifestName": "Bharti Hexacom Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE002S01010",
+      "id": 400,
+      "dbName": "Mahanagar Gas Limited",
+      "manifestName": "Mahanagar Gas Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE259A01022",
+      "id": 351,
+      "dbName": "Colgate-Palmolive ( I ) Ltd.",
+      "manifestName": "Colgate Palmolive (India) Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE121J01017",
+      "id": 255,
+      "dbName": "Indus Towers Limited",
+      "manifestName": "Indus Towers Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE716A01013",
+      "id": 1793,
+      "dbName": "Whirlpool of India Limited",
+      "manifestName": "Whirlpool of India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE031B01049",
+      "id": 1801,
+      "dbName": "Ajanta Pharma Limited",
+      "manifestName": "Ajanta Pharma Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE572E01012",
+      "id": 1761,
+      "dbName": "PNB Housing Finance Limited",
+      "manifestName": "PNB Housing Finance Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE974X01010",
+      "id": 12,
+      "dbName": "Tube Investments of India Limited",
+      "manifestName": "Tube Investments of India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE585B01010",
+      "id": 391,
+      "dbName": "Maruti Suzuki India Limited",
+      "manifestName": "Maruti Suzuki India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE280A01028",
+      "id": 168,
+      "dbName": "Titan Company Limited",
+      "manifestName": "Titan Company Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE257A01026",
+      "id": 293,
+      "dbName": "Bharat Heavy Electricals Limited",
+      "manifestName": "Bharat Heavy Electricals Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE048G01026",
+      "id": 1819,
+      "dbName": "Navin Fluorine International Limited",
+      "manifestName": "Navin Fluorine International Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE917I01010",
+      "id": 173,
+      "dbName": "Bajaj Auto Limited",
+      "manifestName": "Bajaj Auto Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE733E01010",
+      "id": 182,
+      "dbName": "NTPC Limited",
+      "manifestName": "NTPC Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE2J8701016",
+      "id": 258,
+      "dbName": "SKF India (Industrial) Limited",
+      "manifestName": "SKF India (Industrial) Ltd",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE398R01022",
+      "id": 1815,
+      "dbName": "Syngene International Limited",
+      "manifestName": "Syngene International Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE216A01030",
+      "id": 262,
+      "dbName": "Britannia Industries Ltd.",
+      "manifestName": "Britannia Industries Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE304W01038",
+      "id": 1823,
+      "dbName": "Bluestone Jewellery and Lifestyle Limited",
+      "manifestName": "Bluestone Jewellery and Lifestyle Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE180A01020",
+      "id": 294,
+      "dbName": "Max Financial Services Ltd.",
+      "manifestName": "Max Financial Services Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE854D01024",
+      "id": 185,
+      "dbName": "United Spirits Limited",
+      "manifestName": "United Spirits Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE326A01037",
+      "id": 176,
+      "dbName": "Lupin Limited",
+      "manifestName": "Lupin Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE571A01038",
+      "id": 302,
+      "dbName": "Ipca Laboratories Ltd.",
+      "manifestName": "IPCA Laboratories Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE042A01014",
+      "id": 1145,
+      "dbName": "ESCORTS KUBOTA LIMITED",
+      "manifestName": "Escorts Kubota Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE027H01010",
+      "id": 186,
+      "dbName": "Max Healthcare Institute Limited",
+      "manifestName": "Max Healthcare Institute Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE148O01028",
+      "id": 1129,
+      "dbName": "Delhivery Limited",
+      "manifestName": "Delhivery Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE702C01027",
+      "id": 296,
+      "dbName": "APL Apollo Tubes Limited",
+      "manifestName": "APL Apollo Tubes Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE522F01014",
+      "id": 380,
+      "dbName": "Coal India Limited",
+      "manifestName": "Coal India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE068V01023",
+      "id": 288,
+      "dbName": "Gland Pharma Ltd.",
+      "manifestName": "Gland Pharma Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE931S01010",
+      "id": 253,
+      "dbName": "Adani Energy Solutions Ltd.",
+      "manifestName": "Adani Energy Solutions Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE540L01014",
+      "id": 298,
+      "dbName": "Alkem Laboratories Ltd.",
+      "manifestName": "Alkem Laboratories Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE182A01018",
+      "id": 1822,
+      "dbName": "Pfizer Limited",
+      "manifestName": "Pfizer Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE699H01024",
+      "id": 1818,
+      "dbName": "AWL Agri Business Limited",
+      "manifestName": "AWL Agri Business Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE149A01033",
+      "id": 289,
+      "dbName": "Cholamandalam Financial Holdings Ltd.",
+      "manifestName": "Cholamandalam Financial Holdings Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE235A01022",
+      "id": 1829,
+      "dbName": "Finolex Cables Limited",
+      "manifestName": "Finolex Cables Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE758T01015",
+      "id": 174,
+      "dbName": "Eternal Limited",
+      "manifestName": "Eternal Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE388Y01029",
+      "id": 308,
+      "dbName": "FSN E-Commerce Ventures Limited",
+      "manifestName": "FSN E-Commerce Ventures Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE732I01021",
+      "id": 324,
+      "dbName": "Angel One Limited",
+      "manifestName": "Angel One Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE089A01031",
+      "id": 394,
+      "dbName": "Dr. Reddy's Laboratories Limited",
+      "manifestName": "Dr. Reddy's Laboratories Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE944F01028",
+      "id": 313,
+      "dbName": "Radico Khaitan Limited",
+      "manifestName": "Radico Khaitan Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE562A01011",
+      "id": 309,
+      "dbName": "Indian Bank",
+      "manifestName": "Indian Bank",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE634S01028",
+      "id": 183,
+      "dbName": "Mankind Pharma Limited",
+      "manifestName": "Mankind Pharma Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE647A01010",
+      "id": 196,
+      "dbName": "SRF Ltd.",
+      "manifestName": "SRF Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE795G01014",
+      "id": 225,
+      "dbName": "HDFC Life Insurance Company Ltd.",
+      "manifestName": "HDFC Life Insurance Company Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE849A01020",
+      "id": 321,
+      "dbName": "Trent Limited",
+      "manifestName": "Trent Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE404A01024",
+      "id": 1834,
+      "dbName": "Aditya Birla Sun Life AMC Limited",
+      "manifestName": "Aditya Birla Sun Life AMC Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE669C01036",
+      "id": 234,
+      "dbName": "Tech Mahindra Ltd.",
+      "manifestName": "Tech Mahindra Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE073K01018",
+      "id": 237,
+      "dbName": "Sona Blw Precision Forgings",
+      "manifestName": "Sona BLW Precision Forgings Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE1TAE01010",
+      "id": 181,
+      "dbName": "Tata Motors Ltd.",
+      "manifestName": "Tata Motors Ltd",
+      "isExactMatch": false,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE589A01014",
+      "id": 314,
+      "dbName": "NLC India Limited",
+      "manifestName": "NLC India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE660A01013",
+      "id": 320,
+      "dbName": "Sundaram Finance Limited",
+      "manifestName": "Sundaram Finance Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE756I01012",
+      "id": 318,
+      "dbName": "HDB Financial Services Limited",
+      "manifestName": "HDB Financial Services Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE423A01024",
+      "id": 236,
+      "dbName": "Adani Enterprises Ltd.",
+      "manifestName": "Adani Enterprises Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE811K01011",
+      "id": 307,
+      "dbName": "Prestige Estates Projects Limited",
+      "manifestName": "Prestige Estates Projects Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INF0RQ622028",
+      "id": 1221,
+      "dbName": "Corporate Debt Market Development Fund - Class A2 Units",
+      "manifestName": "Corporate Debt Market Development Fund Class A2",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "INE192R01011",
+      "id": 226,
+      "dbName": "Avenue Supermarts Ltd.",
+      "manifestName": "Avenue Supermarts Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE787D01026",
+      "id": 322,
+      "dbName": "Balkrishna Industries Ltd.",
+      "manifestName": "Balkrishna Industries Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE022Q01020",
+      "id": 397,
+      "dbName": "Indian Energy Exchange Limited",
+      "manifestName": "Indian Energy Exchange Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE059A01026",
+      "id": 261,
+      "dbName": "Cipla Limited",
+      "manifestName": "Cipla Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE195A01028",
+      "id": 311,
+      "dbName": "Supreme Industries Ltd.",
+      "manifestName": "Supreme Industries Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE296A01032",
+      "id": 411,
+      "dbName": "Bajaj Finance Limited",
+      "manifestName": "Bajaj Finance Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE118H01025",
+      "id": 278,
+      "dbName": "BSE Limited",
+      "manifestName": "BSE Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE361B01024",
+      "id": 218,
+      "dbName": "Divi's Laboratories Limited",
+      "manifestName": "Divi's Laboratories Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE745G01043",
+      "id": 272,
+      "dbName": "Multi Commodity Exchange of India Limited",
+      "manifestName": "Multi Commodity Exchange of India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE982J01020",
+      "id": 281,
+      "dbName": "One 97 Communications Limited",
+      "manifestName": "One 97 Communications Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE171A01029",
+      "id": 274,
+      "dbName": "The Federal Bank Ltd.",
+      "manifestName": "The Federal Bank Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE481G01011",
+      "id": 249,
+      "dbName": "UltraTech Cement Limited",
+      "manifestName": "UltraTech Cement Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE976G01028",
+      "id": 327,
+      "dbName": "RBL Bank Limited",
+      "manifestName": "RBL Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE213A01029",
+      "id": 421,
+      "dbName": "Oil & Natural Gas Corporation Limited",
+      "manifestName": "Oil & Natural Gas Corporation Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE138Y01010",
+      "id": 1861,
+      "dbName": "KFin Technologies Limited",
+      "manifestName": "KFin Technologies Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE476A01022",
+      "id": 413,
+      "dbName": "Canara Bank",
+      "manifestName": "Canara Bank",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE775A01035",
+      "id": 217,
+      "dbName": "Samvardhana Motherson International Limited",
+      "manifestName": "Samvardhana Motherson International Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE976I07DF6",
+      "id": 1289,
+      "dbName": "8.15% Tata Capital Ltd NCD (MD 11/06/2029)",
+      "manifestName": "8.15% Tata Capital Limited**",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "IN2220220122",
+      "id": 1290,
+      "dbName": "7.76% Maharashtra SDL (MD 04/10/2030)",
+      "manifestName": "7.76% State Government Securities",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "INE556F08KX8",
+      "id": 1292,
+      "dbName": "7.49% SIDBI NCD Ser VIII (MD 11/06/2029)",
+      "manifestName": "7.49% Small Industries Dev Bank of India**",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "INE299U01018",
+      "id": 366,
+      "dbName": "Crompton Greaves Consumer Elec. Ltd.",
+      "manifestName": "Crompton Greaves Consumer Electricals Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE047A01021",
+      "id": 426,
+      "dbName": "Grasim Industries Limited",
+      "manifestName": "Grasim Industries Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE262H01021",
+      "id": 286,
+      "dbName": "Persistent Systems Limited",
+      "manifestName": "Persistent Systems Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE136B01020",
+      "id": 1869,
+      "dbName": "Cyient Limited",
+      "manifestName": "Cyient Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE062A01020",
+      "id": 184,
+      "dbName": "State Bank of India",
+      "manifestName": "State Bank of India",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "IN0020240076",
+      "id": 1311,
+      "dbName": "7.02% GOI (MD 18/06/2031)",
+      "manifestName": "7.02% Government of India (18/06/2031)",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "INE002A01018",
+      "id": 2,
+      "dbName": "Reliance Industries Limited",
+      "manifestName": "Reliance Industries Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE095A01012",
+      "id": 188,
+      "dbName": "Indusind Bank Ltd.",
+      "manifestName": "IndusInd Bank Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE101A01026",
+      "id": 201,
+      "dbName": "Mahindra & Mahindra Limited",
+      "manifestName": "Mahindra & Mahindra Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE112L01020",
+      "id": 1892,
+      "dbName": "Metropolis Healthcare Limited",
+      "manifestName": "Metropolis Healthcare Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE356A01018",
+      "id": 346,
+      "dbName": "MphasiS Limited.",
+      "manifestName": "Mphasis Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE643A01035",
+      "id": 1896,
+      "dbName": "Jtekt India Limited",
+      "manifestName": "Jtekt India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE134E01011",
+      "id": 301,
+      "dbName": "Power Finance Corporation Limited",
+      "manifestName": "Power Finance Corporation Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE079A01024",
+      "id": 178,
+      "dbName": "Ambuja Cements Ltd.",
+      "manifestName": "Ambuja Cements Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE067A01029",
+      "id": 200,
+      "dbName": "CG Power and Industrial Solutions Limited",
+      "manifestName": "CG Power and Industrial Solutions Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE685A01028",
+      "id": 170,
+      "dbName": "Torrent Pharmaceuticals Ltd.",
+      "manifestName": "Torrent Pharmaceuticals Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE263A01024",
+      "id": 202,
+      "dbName": "Bharat Electronics Limited",
+      "manifestName": "Bharat Electronics Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE245A01021",
+      "id": 1883,
+      "dbName": "Tata Power Company Limited",
+      "manifestName": "Tata Power Company Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE226A01021",
+      "id": 290,
+      "dbName": "Voltas Limited",
+      "manifestName": "Voltas Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE15B701018",
+      "id": 1881,
+      "dbName": "Pine Labs Limited",
+      "manifestName": "Pine Labs Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE976I01016",
+      "id": 197,
+      "dbName": "Tata Capital Ltd.",
+      "manifestName": "Tata Capital Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE718I01012",
+      "id": 1906,
+      "dbName": "JSW Cement Limited",
+      "manifestName": "JSW Cement Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE155A01022",
+      "id": 204,
+      "dbName": "Tata Motors Passenger Vehicles Limited",
+      "manifestName": "Tata Motors Passenger Vehicles Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE387A01021",
+      "id": 348,
+      "dbName": "Sundram Fasteners Ltd.",
+      "manifestName": "Sundram Fasteners Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE094A01015",
+      "id": 347,
+      "dbName": "Hindustan Petroleum Corp. Ltd.",
+      "manifestName": "Hindustan Petroleum Corporation Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE159A01016",
+      "id": 362,
+      "dbName": "GlaxoSmithKline Pharmaceuticals Limited",
+      "manifestName": "GlaxoSmithKline Pharmaceuticals Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE742F01042",
+      "id": 194,
+      "dbName": "Adani Ports and Special Economic Zone Ltd.",
+      "manifestName": "Adani Ports and Special Economic Zone Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE646L01027",
+      "id": 179,
+      "dbName": "InterGlobe Aviation Limited",
+      "manifestName": "InterGlobe Aviation Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE686F01025",
+      "id": 336,
+      "dbName": "United Breweries Limited",
+      "manifestName": "United Breweries Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE465A01025",
+      "id": 283,
+      "dbName": "Bharat Forge Ltd.",
+      "manifestName": "Bharat Forge Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE692A01016",
+      "id": 337,
+      "dbName": "Union Bank of India",
+      "manifestName": "Union Bank of India",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE208A01029",
+      "id": 304,
+      "dbName": "Ashok Leyland Limited",
+      "manifestName": "Ashok Leyland Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE00F201020",
+      "id": 342,
+      "dbName": "Prudent Corporate Advisory Services Limited",
+      "manifestName": "Prudent Corporate Advisory Services Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE084A01016",
+      "id": 354,
+      "dbName": "Bank of India",
+      "manifestName": "Bank of India",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE584A01023",
+      "id": 358,
+      "dbName": "NMDC Limited",
+      "manifestName": "NMDC Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE298A01020",
+      "id": 206,
+      "dbName": "Cummins India Ltd.",
+      "manifestName": "Cummins India Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE019A01038",
+      "id": 248,
+      "dbName": "JSW Steel Limited",
+      "manifestName": "JSW Steel Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE200M01039",
+      "id": 231,
+      "dbName": "Varun Beverages Limited",
+      "manifestName": "Varun Beverages Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE066F01020",
+      "id": 344,
+      "dbName": "Hindustan Aeronautics Limited",
+      "manifestName": "Hindustan Aeronautics Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE038A01020",
+      "id": 209,
+      "dbName": "Hindalco Industries Limited",
+      "manifestName": "Hindalco Industries Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE092T01019",
+      "id": 430,
+      "dbName": "IDFC First Bank Limited",
+      "manifestName": "IDFC First Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE470A01017",
+      "id": 355,
+      "dbName": "3M India Limited",
+      "manifestName": "3M India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "IN0020250042",
+      "id": 210,
+      "dbName": "6.68% GOI MAT 070740",
+      "manifestName": "6.68% Government of India (07/07/2040)",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "INE1JAR25012",
+      "id": 434,
+      "dbName": "Knowledge Realty Trust",
+      "manifestName": "Knowledge Realty Trust",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE151A01013",
+      "id": 369,
+      "dbName": "Tata Communications Limited",
+      "manifestName": "Tata Communications Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE872J01023",
+      "id": 350,
+      "dbName": "Devyani International Limited",
+      "manifestName": "Devyani International Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE0FDU25010",
+      "id": 435,
+      "dbName": "Brookfield India Real Estate Trust",
+      "manifestName": "Brookfield India Real Estate Trust",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE379A01028",
+      "id": 341,
+      "dbName": "ITC Hotels Limited",
+      "manifestName": "ITC Hotels Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE721I01024",
+      "id": 208,
+      "dbName": "National Stock Exchange of India Limited",
+      "manifestName": "National Stock Exchange Of India Ltd",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE472A01039",
+      "id": 338,
+      "dbName": "Blue Star Limited",
+      "manifestName": "Blue Star Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE0J1Y01017",
+      "id": 203,
+      "dbName": "Life Insurance Corporation of India",
+      "manifestName": "Life Insurance Corporation Of India",
+      "isExactMatch": false,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE111A01025",
+      "id": 349,
+      "dbName": "Container Corporation of India Limited",
+      "manifestName": "Container Corporation of India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE115A01026",
+      "id": 1912,
+      "dbName": "LIC Housing Finance Limited",
+      "manifestName": "LIC Housing Finance Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE261F16AE9",
+      "id": 444,
+      "dbName": "National Bank For Agriculture and Rural Development (19/01/2027)",
+      "manifestName": "National Bank For Agriculture and Rural Development**",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE160A16UE2",
+      "id": 458,
+      "dbName": "Punjab National Bank (05/02/2027)",
+      "manifestName": "Punjab National Bank**",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE556F16CE8",
+      "id": 459,
+      "dbName": "Small Industries Dev Bank of India (11/06/2027) #",
+      "manifestName": "Small Industries Dev Bank of India",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "SYN-NET-RECEIVABLES",
+      "id": 25,
+      "dbName": "Net Current Assets",
+      "manifestName": "Net Current Assets",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "CASH_EQUIVALENT"
+    },
+    {
+      "isin": "INE0AQ201015",
+      "id": 1914,
+      "dbName": "Leela Palaces Hotels & Resorts Limited",
+      "manifestName": "Leela Palaces Hotels & Resorts Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE376G01013",
+      "id": 1386,
+      "dbName": "Biocon Ltd.",
+      "manifestName": "Biocon Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE205A01025",
+      "id": 256,
+      "dbName": "Vedanta Ltd.",
+      "manifestName": "Vedanta Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE343H01029",
+      "id": 1355,
+      "dbName": "Solar Industries India Ltd.",
+      "manifestName": "Solar Industries India Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE274F01020",
+      "id": 1409,
+      "dbName": "Westlife Foodworld Ltd.",
+      "manifestName": "Westlife Foodworld Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE414G01012",
+      "id": 1352,
+      "dbName": "Muthoot Finance Ltd.",
+      "manifestName": "Muthoot Finance Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE237A01036",
+      "id": 167,
+      "dbName": "Kotak Mahindra Bank Limited",
+      "manifestName": "Kotak Mahindra Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE814H01029",
+      "id": 1354,
+      "dbName": "Adani Power Ltd.",
+      "manifestName": "Adani Power Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE121E01018",
+      "id": 1415,
+      "dbName": "JSW Energy Ltd.",
+      "manifestName": "JSW Energy Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE457L01029",
+      "id": 1929,
+      "dbName": "PG Electroplast Limited",
+      "manifestName": "PG Electroplast Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE214T01019",
+      "id": 1401,
+      "dbName": "LTM Ltd.",
+      "manifestName": "LTM Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE006I01046",
+      "id": 339,
+      "dbName": "Astral Limited",
+      "manifestName": "Astral Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE513A01022",
+      "id": 244,
+      "dbName": "Schaeffler India Limited",
+      "manifestName": "Schaeffler India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE158A01026",
+      "id": 1424,
+      "dbName": "Hero MotoCorp Ltd.",
+      "manifestName": "Hero MotoCorp Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE761H01022",
+      "id": 227,
+      "dbName": "Page Industries Limited",
+      "manifestName": "Page Industries Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE358A01014",
+      "id": 1388,
+      "dbName": "Abbott India Ltd.",
+      "manifestName": "Abbott India Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE261F08EJ7",
+      "id": 1299,
+      "dbName": "7.64% NABARD Sr 25B NCD (MD 06/12/2029)",
+      "manifestName": "7.64% National Bank For Agriculture and Rural Development**",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "INE556F08KY6",
+      "id": 1313,
+      "dbName": "7.39% SIDBI NCD Ser IX (MD 21/03/2030)",
+      "manifestName": "7.39% Small Industries Dev Bank of India (21/03/2030) **",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "INE066A01021",
+      "id": 195,
+      "dbName": "Eicher Motors Limited",
+      "manifestName": "Eicher Motors Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE01EA01019",
+      "id": 189,
+      "dbName": "Vishal Mega Mart Limited",
+      "manifestName": "Vishal Mega Mart Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE671A01010",
+      "id": 1435,
+      "dbName": "Honeywell Automation India Ltd.",
+      "manifestName": "Honeywell Automation India Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE797F01020",
+      "id": 310,
+      "dbName": "Jubilant Foodworks Limited",
+      "manifestName": "Jubilant Foodworks Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE179A01014",
+      "id": 1370,
+      "dbName": "Procter & Gamble Hygiene and Health Care Ltd.",
+      "manifestName": "Procter & Gamble Hygiene and Health Care Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE600L01024",
+      "id": 1425,
+      "dbName": "Dr. Lal Path labs Ltd.",
+      "manifestName": "Dr. Lal Path Labs Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE956O01016",
+      "id": 1361,
+      "dbName": "Lenskart Solutions Ltd.",
+      "manifestName": "Lenskart Solutions Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE19RI01016",
+      "id": 1428,
+      "dbName": "Tenneco Clean Air India Ltd.",
+      "manifestName": "Tenneco Clean Air India Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE918I01026",
+      "id": 172,
+      "dbName": "Bajaj Finserv Limited",
+      "manifestName": "Bajaj Finserv Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE622W01025",
+      "id": 1434,
+      "dbName": "Acme Solar Holdings Ltd.",
+      "manifestName": "Acme Solar Holdings Ltd",
+      "isExactMatch": false,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE1CDF01017",
+      "id": 241,
+      "dbName": "Vedanta Aluminium Metal Ltd.",
+      "manifestName": "Vedanta Aluminium Metal Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE271C01023",
+      "id": 205,
+      "dbName": "DLF Limited",
+      "manifestName": "DLF Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE741K01010",
+      "id": 1969,
+      "dbName": "CreditAccess Grameen Limited",
+      "manifestName": "CreditAccess Grameen Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE081A01020",
+      "id": 252,
+      "dbName": "Tata Steel Limited",
+      "manifestName": "Tata Steel Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE324D01010",
+      "id": 334,
+      "dbName": "LG Electronics India Limited",
+      "manifestName": "LG Electronics India Ltd",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE486A01021",
+      "id": 1946,
+      "dbName": "CESC Limited",
+      "manifestName": "CESC Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE758E01017",
+      "id": 1941,
+      "dbName": "Jio Financial Services Limited",
+      "manifestName": "Jio Financial Services Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE127D01025",
+      "id": 357,
+      "dbName": "HDFC Asset Management Company Limited",
+      "manifestName": "HDFC Asset Management Company Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE044A01036",
+      "id": 233,
+      "dbName": "Sun Pharmaceutical Industries Limited",
+      "manifestName": "Sun Pharmaceutical Industries Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE018E01016",
+      "id": 1444,
+      "dbName": "SBI Cards & Payment Services Ltd.",
+      "manifestName": "SBI Cards and Payment Services Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE596I01020",
+      "id": 1966,
+      "dbName": "Computer Age Management Services Limited",
+      "manifestName": "Computer Age Management Services Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE791I01019",
+      "id": 1962,
+      "dbName": "Brigade Enterprises Limited",
+      "manifestName": "Brigade Enterprises Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE342J01019",
+      "id": 312,
+      "dbName": "ZF Commercial Vehicle Control Systems India Limited",
+      "manifestName": "ZF Commercial Vehicle Control Systems India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE04I401011",
+      "id": 1960,
+      "dbName": "KPIT Technologies Limited",
+      "manifestName": "KPIT Technologies Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE961O01016",
+      "id": 1979,
+      "dbName": "Rainbow Childrens Medicare Limited",
+      "manifestName": "Rainbow Childrens Medicare Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE520A01027",
+      "id": 1980,
+      "dbName": "Zensar Technologies Limited",
+      "manifestName": "Zensar Technologies Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE066P01011",
+      "id": 1991,
+      "dbName": "Inox Wind Limited",
+      "manifestName": "Inox Wind Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE195J01029",
+      "id": 2019,
+      "dbName": "PNC Infratech Limited",
+      "manifestName": "PNC Infratech Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE0FOO01011",
+      "id": 2003,
+      "dbName": "Shiprocket Limited",
+      "manifestName": "Shiprocket Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE003A01024",
+      "id": 2074,
+      "dbName": "Siemens Limited",
+      "manifestName": "Siemens Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE192A01025",
+      "id": 190,
+      "dbName": "Tata Consumer Products Limited",
+      "manifestName": "Tata Consumer Products Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE021A01026",
+      "id": 221,
+      "dbName": "Asian Paints Ltd.",
+      "manifestName": "Asian Paints Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE473A01011",
+      "id": 1890,
+      "dbName": "Linde India Limited",
+      "manifestName": "Linde India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE17IR01028",
+      "id": 2016,
+      "dbName": "Laser Power And Infra Limited",
+      "manifestName": "Laser Power And Infra Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE016A01026",
+      "id": 198,
+      "dbName": "Dabur India Ltd.",
+      "manifestName": "Dabur India Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE121A01024",
+      "id": 177,
+      "dbName": "Cholamandalam Investment & Finance Co. Ltd.",
+      "manifestName": "Cholamandalam Investment and Finance Company Ltd",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE00H001014",
+      "id": 191,
+      "dbName": "Swiggy Limited",
+      "manifestName": "Swiggy Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE063P01018",
+      "id": 1983,
+      "dbName": "Equitas Small Finance Bank Limited",
+      "manifestName": "Equitas Small Finance Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE995S01015",
+      "id": 2150,
+      "dbName": "Niva Bupa Health Insurance Company Limited",
+      "manifestName": "Niva Bupa Health Insurance Company Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE322A01010",
+      "id": 2083,
+      "dbName": "Gillette India Limited",
+      "manifestName": "Gillette India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE0VDM01015",
+      "id": 1360,
+      "dbName": "Meesho Ltd.",
+      "manifestName": "Meesho Ltd",
+      "isExactMatch": false,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE117A01022",
+      "id": 2058,
+      "dbName": "ABB India Limited",
+      "manifestName": "ABB India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE325A01013",
+      "id": 353,
+      "dbName": "Timken India Ltd.",
+      "manifestName": "Timken India Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE094J01016",
+      "id": 1965,
+      "dbName": "UTI Asset Management Company Limited",
+      "manifestName": "UTI Asset Management Company Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE494B01023",
+      "id": 424,
+      "dbName": "TVS Motor Company Limited",
+      "manifestName": "TVS Motor Company Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE07Y701011",
+      "id": 2191,
+      "dbName": "Hitachi Energy India Limited",
+      "manifestName": "Hitachi Energy India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE852O01025",
+      "id": 2246,
+      "dbName": "Aptus Value Housing Finance India Limited",
+      "manifestName": "Aptus Value Housing Finance India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE663F01032",
+      "id": 275,
+      "dbName": "Info Edge (India) Limited",
+      "manifestName": "Info Edge (India) Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE139A01034",
+      "id": 2310,
+      "dbName": "National Aluminium Company Limited",
+      "manifestName": "National Aluminium Company Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE551W01018",
+      "id": 2302,
+      "dbName": "Ujjivan Small Finance Bank Limited",
+      "manifestName": "Ujjivan Small Finance Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE528G01035",
+      "id": 2327,
+      "dbName": "Yes Bank Limited",
+      "manifestName": "Yes Bank Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE721A01047",
+      "id": 2262,
+      "dbName": "Shriram Finance Limited",
+      "manifestName": "Shriram Finance Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE405E01023",
+      "id": 2346,
+      "dbName": "UNO Minda Limited",
+      "manifestName": "UNO Minda Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE498L01015",
+      "id": 2244,
+      "dbName": "L&T Finance Limited",
+      "manifestName": "L&T Finance Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE684F01012",
+      "id": 2358,
+      "dbName": "Firstsource Solutions Limited",
+      "manifestName": "Firstsource Solutions Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE481N01025",
+      "id": 2359,
+      "dbName": "Home First Finance Company India Limited",
+      "manifestName": "Home First Finance Company India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE115Q01022",
+      "id": 2362,
+      "dbName": "Inventurus Knowledge Solutions Limited",
+      "manifestName": "Inventurus Knowledge Solutions Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE918Z01012",
+      "id": 1933,
+      "dbName": "Kaynes Technology India Limited",
+      "manifestName": "Kaynes Technology India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE0ONG01011",
+      "id": 292,
+      "dbName": "NTPC Green Energy Limited",
+      "manifestName": "NTPC Green Energy Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE726G01019",
+      "id": 246,
+      "dbName": "ICICI Prudential Life Insurance Company Ltd.",
+      "manifestName": "ICICI Prudential Life Insurance Company Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE804L01022",
+      "id": 2196,
+      "dbName": "MedPlus Health Services Limited",
+      "manifestName": "MedPlus Health Services Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE674K01013",
+      "id": 2350,
+      "dbName": "Aditya Birla Capital Limited",
+      "manifestName": "Aditya Birla Capital Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE211B01039",
+      "id": 2303,
+      "dbName": "The Phoenix Mills Limited",
+      "manifestName": "The Phoenix Mills Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE00FF01025",
+      "id": 2300,
+      "dbName": "Acutaas Chemicals Limited",
+      "manifestName": "Acutaas Chemicals Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE108V01019",
+      "id": 2214,
+      "dbName": "Awfis Space Solutions Limited",
+      "manifestName": "Awfis Space Solutions Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE123W01016",
+      "id": 2052,
+      "dbName": "SBI Life Insurance Company Limited",
+      "manifestName": "SBI Life Insurance Company Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE704P01025",
+      "id": 2364,
+      "dbName": "Cochin Shipyard Limited",
+      "manifestName": "Cochin Shipyard Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE383A01012",
+      "id": 2372,
+      "dbName": "The India Cements Limited",
+      "manifestName": "The India Cements Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE371P01015",
+      "id": 2438,
+      "dbName": "Amber Enterprises India Limited",
+      "manifestName": "Amber Enterprises India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE947N01017",
+      "id": 2313,
+      "dbName": "Aequs Limited",
+      "manifestName": "Aequs Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE0J1N01028",
+      "id": 2493,
+      "dbName": "Orient Cables (India) Limited",
+      "manifestName": "Orient Cables (India) Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE474Q01031",
+      "id": 2538,
+      "dbName": "Global Health Limited",
+      "manifestName": "Global Health Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE1NPP01017",
+      "id": 2079,
+      "dbName": "Siemens Energy India Limited",
+      "manifestName": "Siemens Energy India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE949L01017",
+      "id": 273,
+      "dbName": "Au Small Finance Bank Ltd.",
+      "manifestName": "AU Small Finance Bank Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE355A01028",
+      "id": 2644,
+      "dbName": "Somany Ceramics Limited",
+      "manifestName": "Somany Ceramics Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE202B01038",
+      "id": 345,
+      "dbName": "Piramal Finance Limited",
+      "manifestName": "Piramal Finance Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE212S01015",
+      "id": 2901,
+      "dbName": "Fractal Analytics Ltd",
+      "manifestName": "Fractal Analytics Ltd",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE129A01019",
+      "id": 2463,
+      "dbName": "GAIL (India) Limited",
+      "manifestName": "GAIL (India) Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE102D01028",
+      "id": 1139,
+      "dbName": "Godrej Consumer Products Ltd.",
+      "manifestName": "Godrej Consumer Products Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE947Q01028",
+      "id": 1742,
+      "dbName": "Laurus Labs Limited",
+      "manifestName": "Laurus Labs Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE053A01029",
+      "id": 297,
+      "dbName": "Indian Hotels Company Ltd.",
+      "manifestName": "The Indian Hotels Company Limited",
+      "isExactMatch": false,
+      "isNormalizedMatch": false,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE239A01024",
+      "id": 2792,
+      "dbName": "Nestle India Limited",
+      "manifestName": "Nestle India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE670K01029",
+      "id": 2801,
+      "dbName": "Lodha Developers Limited",
+      "manifestName": "Lodha Developers Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE061F01013",
+      "id": 276,
+      "dbName": "Fortis Healthcare Limited",
+      "manifestName": "Fortis Healthcare Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE200A01026",
+      "id": 282,
+      "dbName": "GE Vernova T&D India Limited",
+      "manifestName": "GE Vernova T&D India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE364U01010",
+      "id": 2825,
+      "dbName": "Adani Green Energy Limited",
+      "manifestName": "Adani Green Energy Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE267A01025",
+      "id": 2826,
+      "dbName": "Hindustan Zinc Limited",
+      "manifestName": "Hindustan Zinc Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE040H01021",
+      "id": 2833,
+      "dbName": "Suzlon Energy Limited",
+      "manifestName": "Suzlon Energy Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE0W2G01015",
+      "id": 2865,
+      "dbName": "Sagility Limited",
+      "manifestName": "Sagility Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE318A01026",
+      "id": 2527,
+      "dbName": "Pidilite Industries Limited",
+      "manifestName": "Pidilite Industries Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE121R01077",
+      "id": 2874,
+      "dbName": "Amagi Media Labs Limited",
+      "manifestName": "Amagi Media Labs Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE103V01028",
+      "id": 2880,
+      "dbName": "Travel Food Services Limited",
+      "manifestName": "Travel Food Services Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE878B01027",
+      "id": 2671,
+      "dbName": "KEI Industries Limited",
+      "manifestName": "KEI Industries Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE848E01016",
+      "id": 2330,
+      "dbName": "NHPC Limited",
+      "manifestName": "NHPC Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE417T01026",
+      "id": 1135,
+      "dbName": "PB Fintech Limited",
+      "manifestName": "PB Fintech Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE160A01022",
+      "id": 2896,
+      "dbName": "Punjab National Bank",
+      "manifestName": "Punjab National Bank",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE274J01014",
+      "id": 2897,
+      "dbName": "Oil India Limited",
+      "manifestName": "Oil India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE455K01017",
+      "id": 2899,
+      "dbName": "Polycab India Limited",
+      "manifestName": "Polycab India Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE899I01028",
+      "id": 2900,
+      "dbName": "Symbiotec Pharmalab Limited",
+      "manifestName": "Symbiotec Pharmalab Limited",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "INE241U01028",
+      "id": 2903,
+      "dbName": "Manipal Payment and Identity Solutions Ltd",
+      "manifestName": "Manipal Payment and Identity Solutions Ltd",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "EQUITY"
+    },
+    {
+      "isin": "IN002025Z377",
+      "id": 2373,
+      "dbName": "364 Days Tbill (MD 10/12/2026)",
+      "manifestName": "364 Days Tbill (MD 10/12/2026)",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "IN002025Z468",
+      "id": 2902,
+      "dbName": "364 Days Tbill (MD 19/02/2027)",
+      "manifestName": "364 Days Tbill (MD 19/02/2027)",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "IN002025Z443",
+      "id": 2898,
+      "dbName": "364 Days Tbill (MD 04/02/2027)",
+      "manifestName": "364 Days Tbill (MD 04/02/2027)",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "DEBT"
+    },
+    {
+      "isin": "IN002026Y204",
+      "id": 2904,
+      "dbName": "182 Days Tbill (MD 18/02/2027)",
+      "manifestName": "182 Days Tbill (MD 18/02/2027)",
+      "isExactMatch": true,
+      "isNormalizedMatch": true,
+      "assetType": "DEBT"
+    }
+  ]
+}

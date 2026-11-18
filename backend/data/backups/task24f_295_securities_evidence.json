@@ -1,0 +1,5752 @@
+{
+  "timestamp": "2026-11-07T17:01:38.177Z",
+  "totalAudited": 295,
+  "assetBreakdown": {
+    "EQUITY": 64,
+    "DEBT": 227,
+    "MUTUAL_FUND_UNIT": 3,
+    "CASH_EQUIVALENT": 1
+  },
+  "securities": [
+    {
+      "isin": "INE466L01038",
+      "originalSecurityName": "360 One WAM Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME38",
+      "sourceRowNumber": 29,
+      "originalIndustryRating": "Capital Markets",
+      "mappedSector": "Capital Markets",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME38",
+          "excelRow": 29
+        },
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR54",
+          "excelRow": 37
+        },
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 38
+        }
+      ]
+    },
+    {
+      "isin": "INE286A01017",
+      "originalSecurityName": "DSQ SOFTWARE #",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME05",
+      "sourceRowNumber": 63,
+      "originalIndustryRating": "Software",
+      "mappedSector": "Software",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME05",
+          "excelRow": 63
+        },
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR04",
+          "excelRow": 91
+        }
+      ]
+    },
+    {
+      "isin": "INE981A01013",
+      "originalSecurityName": "TRANSTREAM INDIA COM LTD #",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME05",
+      "sourceRowNumber": 64,
+      "originalIndustryRating": "Miscellaneous",
+      "mappedSector": "Miscellaneous",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME05",
+          "excelRow": 64
+        }
+      ]
+    },
+    {
+      "isin": "INE0NAZ01010",
+      "originalSecurityName": "Smartworks Coworking Spaces Ltd",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "YR54",
+      "sourceRowNumber": 45,
+      "originalIndustryRating": "Commercial Services & Supplies",
+      "mappedSector": "Commercial Services & Supplies",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR54",
+          "excelRow": 45
+        }
+      ]
+    },
+    {
+      "isin": "INE089C01029",
+      "originalSecurityName": "Sterlite Technologies Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "YR04",
+      "sourceRowNumber": 29,
+      "originalIndustryRating": "Telecom - Equipment & Accessories",
+      "mappedSector": "Telecom - Equipment & Accessories",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR04",
+          "excelRow": 29
+        }
+      ]
+    },
+    {
+      "isin": "INE258A01024",
+      "originalSecurityName": "BEML Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "YR04",
+      "sourceRowNumber": 32,
+      "originalIndustryRating": "Agricultural, Commercial & Construction Vehicles",
+      "mappedSector": "Agricultural, Commercial & Construction Vehicles",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR04",
+          "excelRow": 32
+        }
+      ]
+    },
+    {
+      "isin": "INE545U01014",
+      "originalSecurityName": "Bandhan Bank Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "YR04",
+      "sourceRowNumber": 54,
+      "originalIndustryRating": "Banks",
+      "mappedSector": "Banks",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR04",
+          "excelRow": 54
+        },
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 44
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 76
+        }
+      ]
+    },
+    {
+      "isin": "INE301O01023",
+      "originalSecurityName": "National Securities Depository Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "YR04",
+      "sourceRowNumber": 56,
+      "originalIndustryRating": "Capital Markets",
+      "mappedSector": "Capital Markets",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR04",
+          "excelRow": 56
+        }
+      ]
+    },
+    {
+      "isin": "INE168A01041",
+      "originalSecurityName": "The Jammu & Kashmir Bank Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "YR04",
+      "sourceRowNumber": 73,
+      "originalIndustryRating": "Banks",
+      "mappedSector": "Banks",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR04",
+          "excelRow": 73
+        }
+      ]
+    },
+    {
+      "isin": "INE776C01039",
+      "originalSecurityName": "GMR Airports Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "YR04",
+      "sourceRowNumber": 81,
+      "originalIndustryRating": "Transport Infrastructure",
+      "mappedSector": "Transport Infrastructure",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR04",
+          "excelRow": 81
+        },
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 54
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 168
+        }
+      ]
+    },
+    {
+      "isin": "INE639A01017",
+      "originalSecurityName": "SIV Industries Limited #",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "YR04",
+      "sourceRowNumber": 89,
+      "originalIndustryRating": "Textiles - Synthetic",
+      "mappedSector": "Textiles - Synthetic",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "YR04",
+          "excelRow": 89
+        }
+      ]
+    },
+    {
+      "isin": "INE00VM01036",
+      "originalSecurityName": "Manorama Industries Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 31,
+      "originalIndustryRating": "Food Products",
+      "mappedSector": "Food Products",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 31
+        }
+      ]
+    },
+    {
+      "isin": "INE0NHL23019",
+      "originalSecurityName": "Indus Infra Trust",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 66,
+      "originalIndustryRating": "Transport Infrastructure",
+      "mappedSector": "Transport Infrastructure",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 66
+        }
+      ]
+    },
+    {
+      "isin": "INE2PB023011",
+      "originalSecurityName": "Raajmarg Infra Investment Trust",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 67,
+      "originalIndustryRating": "Transport Infrastructure",
+      "mappedSector": "Transport Infrastructure",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 67
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 98
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 95
+        }
+      ]
+    },
+    {
+      "isin": "INE516Y07444",
+      "originalSecurityName": "6.75% Piramal Finance Limited (26/09/2031)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 74,
+      "originalIndustryRating": "ICRA AA+",
+      "mappedSector": "ICRA AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 74
+        }
+      ]
+    },
+    {
+      "isin": "INE033L07IW4",
+      "originalSecurityName": "8.2% Tata Capital Housing Finance Limited (25/09/2029)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 75,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 75
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 39
+        }
+      ]
+    },
+    {
+      "isin": "INE514E08GE8",
+      "originalSecurityName": "7.35% Export Import Bank of India (27/07/2028) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 76,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 76
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 66
+        }
+      ]
+    },
+    {
+      "isin": "INE634S07033",
+      "originalSecurityName": "7.97% Mankind Pharma Limited (16/11/2027) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 77,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 77
+        }
+      ]
+    },
+    {
+      "isin": "INE403D08306",
+      "originalSecurityName": "7.3% Bharti Telecom Limited (01/12/2027) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 78,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 78
+        }
+      ]
+    },
+    {
+      "isin": "INE537P07901",
+      "originalSecurityName": "7.92% India Infradebt Limited (23/12/2031) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 79,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 79
+        }
+      ]
+    },
+    {
+      "isin": "IN0020220037",
+      "originalSecurityName": "7.38% Government of India (20/06/2027)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 80,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 80
+        }
+      ]
+    },
+    {
+      "isin": "IN2220200017",
+      "originalSecurityName": "7.83% State Government Securities (08/04/2030)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 82,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 82
+        }
+      ]
+    },
+    {
+      "isin": "IN0020210186",
+      "originalSecurityName": "5.74% Government of India (15/11/2026)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 83,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 83
+        }
+      ]
+    },
+    {
+      "isin": "INE414G07JA0",
+      "originalSecurityName": "8.85% Muthoot Finance Limited (30/01/2029) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 84,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 84
+        }
+      ]
+    },
+    {
+      "isin": "INE377Y07300",
+      "originalSecurityName": "7.7% Bajaj Housing Finance Limited (21/05/2027)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 85,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 85
+        }
+      ]
+    },
+    {
+      "isin": "INE118D08078",
+      "originalSecurityName": "7.70% Nuvoco Vistas Corporation Limited (18/09/2028)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 86,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 86
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08FW6",
+      "originalSecurityName": "6.52% REC Limited (31/01/2028) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 87,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 87
+        }
+      ]
+    },
+    {
+      "isin": "IN0020240118",
+      "originalSecurityName": "7.09% Government of India (05/08/2054)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 88,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 88
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 107
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 113
+        }
+      ]
+    },
+    {
+      "isin": "INE414G07IR6",
+      "originalSecurityName": "8.78% Muthoot Finance Limited (20/05/2027) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 89,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 89
+        }
+      ]
+    },
+    {
+      "isin": "INE403D08272",
+      "originalSecurityName": "7.35% Bharti Telecom Limited (15/10/2027) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 90,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 90
+        }
+      ]
+    },
+    {
+      "isin": "INE094A08150",
+      "originalSecurityName": "7.74% Hindustan Petroleum Corporation Limited (02/03/2028) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 91,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 91
+        }
+      ]
+    },
+    {
+      "isin": "INE002A08542",
+      "originalSecurityName": "8.95% Reliance Industries Limited (09/11/2028) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 93,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 93
+        }
+      ]
+    },
+    {
+      "isin": "IN2220220148",
+      "originalSecurityName": "7.78% State Government Securities (27/10/2030)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 94,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 94
+        }
+      ]
+    },
+    {
+      "isin": "INE018A08BE9",
+      "originalSecurityName": "7.725% Larsen & Toubro Limited (28/04/2028) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 96,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 96
+        }
+      ]
+    },
+    {
+      "isin": "INE685A07132",
+      "originalSecurityName": "7.45% Torrent Pharmaceuticals Limited (19/01/2028) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 97,
+      "originalIndustryRating": "ICRA AA+",
+      "mappedSector": "ICRA AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 97
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08NO0",
+      "originalSecurityName": "7.44% Power Finance Corporation Limited (15/01/2030) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 98,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 98
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 49
+        }
+      ]
+    },
+    {
+      "isin": "INE572E07183",
+      "originalSecurityName": "8.15% PNB Housing Finance Limited (29/07/2027) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 99,
+      "originalIndustryRating": "CARE AAA",
+      "mappedSector": "CARE AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 99
+        }
+      ]
+    },
+    {
+      "isin": "IN0020240126",
+      "originalSecurityName": "6.79% Government of India (07/10/2034)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 100,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 100
+        }
+      ]
+    },
+    {
+      "isin": "IN0020250075",
+      "originalSecurityName": "7.24% Government of India (18/08/2055)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 101,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 101
+        }
+      ]
+    },
+    {
+      "isin": "INE1CBK15037",
+      "originalSecurityName": "India Universal Trust (21/11/2030) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 106,
+      "originalIndustryRating": "CRISIL AAA(SO)",
+      "mappedSector": "CRISIL AAA(SO)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 106
+        }
+      ]
+    },
+    {
+      "isin": "INE17O215012",
+      "originalSecurityName": "Sansar Trust (25/09/2029) **",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 107,
+      "originalIndustryRating": "CRISIL AAA(SO)",
+      "mappedSector": "CRISIL AAA(SO)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 107
+        }
+      ]
+    },
+    {
+      "isin": "INE692A16LM6",
+      "originalSecurityName": "Union Bank of India (02/03/2027) ** #",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME19",
+      "sourceRowNumber": 114,
+      "originalIndustryRating": "ICRA A1+",
+      "mappedSector": "ICRA A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME19",
+          "excelRow": 114
+        }
+      ]
+    },
+    {
+      "isin": "INE669E01016",
+      "originalSecurityName": "Vodafone Idea Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 7,
+      "originalIndustryRating": "Telecom - Services",
+      "mappedSector": "Telecom - Services",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 7
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 23
+        }
+      ]
+    },
+    {
+      "isin": "INE522D01027",
+      "originalSecurityName": "Manappuram Finance Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 15,
+      "originalIndustryRating": "Finance",
+      "mappedSector": "Finance",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 15
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 35
+        }
+      ]
+    },
+    {
+      "isin": "INE114A01011",
+      "originalSecurityName": "Steel Authority of India Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 21,
+      "originalIndustryRating": "Ferrous Metals",
+      "mappedSector": "Ferrous Metals",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 21
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 27
+        }
+      ]
+    },
+    {
+      "isin": "INE484J01027",
+      "originalSecurityName": "Godrej Properties Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 50,
+      "originalIndustryRating": "Realty",
+      "mappedSector": "Realty",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 50
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 64
+        }
+      ]
+    },
+    {
+      "isin": "INE670A01012",
+      "originalSecurityName": "Tata Elxsi Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 74,
+      "originalIndustryRating": "IT - Software",
+      "mappedSector": "IT - Software",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 74
+        }
+      ]
+    },
+    {
+      "isin": "INE095N01031",
+      "originalSecurityName": "NBCC (India) Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 80,
+      "originalIndustryRating": "Construction",
+      "mappedSector": "Construction",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 80
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 127
+        }
+      ]
+    },
+    {
+      "isin": "INE619A01035",
+      "originalSecurityName": "Patanjali Foods Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 83,
+      "originalIndustryRating": "Agricultural Food & other Products",
+      "mappedSector": "Agricultural Food & other Products",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 83
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 62
+        }
+      ]
+    },
+    {
+      "isin": "INE303R01014",
+      "originalSecurityName": "Kalyan Jewellers India Limited",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 85,
+      "originalIndustryRating": "Consumer Durables",
+      "mappedSector": "Consumer Durables",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 85
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 84
+        }
+      ]
+    },
+    {
+      "isin": "INE028A01039",
+      "originalSecurityName": "Bank of Baroda",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 91,
+      "originalIndustryRating": "Banks",
+      "mappedSector": "Banks",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 91
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 56
+        }
+      ]
+    },
+    {
+      "isin": "IN002025Z492",
+      "originalSecurityName": "364 Days Tbill (MD 11/03/2027)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 189,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 189
+        }
+      ]
+    },
+    {
+      "isin": "IN002026Y071",
+      "originalSecurityName": "182 Days Tbill (MD 19/11/2026)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 190,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 190
+        }
+      ]
+    },
+    {
+      "isin": "IN002025Z351",
+      "originalSecurityName": "364 Days Tbill (MD 26/11/2026)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 191,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 191
+        }
+      ]
+    },
+    {
+      "isin": "IN002025Z500",
+      "originalSecurityName": "364 Days Tbill (MD 19/03/2027)",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 192,
+      "originalIndustryRating": "Sovereign",
+      "mappedSector": "Sovereign",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 192
+        }
+      ]
+    },
+    {
+      "isin": "INF955L01AL0",
+      "originalSecurityName": "Baroda BNP Paribas Liquid Fund - Direct Growth",
+      "sourceWorkbook": "69_baroda_bnpparibas_2024_09.xls",
+      "worksheetName": "T0ME18",
+      "sourceRowNumber": 197,
+      "originalIndustryRating": "",
+      "mappedSector": "",
+      "mappedAssetType": "MUTUAL_FUND_UNIT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "69_baroda_bnpparibas_2024_09.xls",
+          "sheet": "T0ME18",
+          "excelRow": 197
+        }
+      ]
+    },
+    {
+      "isin": "INE556F08LE6",
+      "originalSecurityName": "Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 8,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 8
+        }
+      ]
+    },
+    {
+      "isin": "INE774D07VP7",
+      "originalSecurityName": "Mahindra & Mahindra Financial Services Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 9,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 9
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 105
+        }
+      ]
+    },
+    {
+      "isin": "INE976I07DE9",
+      "originalSecurityName": "Tata Capital Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 10,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 10
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 106
+        }
+      ]
+    },
+    {
+      "isin": "IN0020020106",
+      "originalSecurityName": "7.95% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 12,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 12
+        }
+      ]
+    },
+    {
+      "isin": "IN2120180095",
+      "originalSecurityName": "8.37% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 13,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 13
+        }
+      ]
+    },
+    {
+      "isin": "IN0020160019",
+      "originalSecurityName": "7.61% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 14,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 14
+        }
+      ]
+    },
+    {
+      "isin": "IN0020250059",
+      "originalSecurityName": "6.28% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 16,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 16
+        }
+      ]
+    },
+    {
+      "isin": "IN2220220080",
+      "originalSecurityName": "7.86% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 17,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 17
+        }
+      ]
+    },
+    {
+      "isin": "IN0020180454",
+      "originalSecurityName": "7.26% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 18,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 18
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 115
+        }
+      ]
+    },
+    {
+      "isin": "IN1520200156",
+      "originalSecurityName": "6.7% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 19,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 19
+        }
+      ]
+    },
+    {
+      "isin": "IN3320200121",
+      "originalSecurityName": "6.91% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 20,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 20
+        }
+      ]
+    },
+    {
+      "isin": "IN3320200105",
+      "originalSecurityName": "6.74% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 21,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 21
+        }
+      ]
+    },
+    {
+      "isin": "IN2920190336",
+      "originalSecurityName": "7.17% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 22,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 22
+        }
+      ]
+    },
+    {
+      "isin": "IN1020260015",
+      "originalSecurityName": "7.96% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 23,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 23
+        }
+      ]
+    },
+    {
+      "isin": "IN0020250091",
+      "originalSecurityName": "6.48% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 24,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 24
+        }
+      ]
+    },
+    {
+      "isin": "INE261F08EO7",
+      "originalSecurityName": "7.48% National Bank For Agriculture and Rural Development",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 26,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 26
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 124
+        }
+      ]
+    },
+    {
+      "isin": "INE053F07AY7",
+      "originalSecurityName": "8.45% Indian Railway Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 27,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 27
+        }
+      ]
+    },
+    {
+      "isin": "INE296A07UC7",
+      "originalSecurityName": "7.79% Bajaj Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 28,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 28
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 130
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 127
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08FZ9",
+      "originalSecurityName": "6.6% REC Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 29,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 29
+        }
+      ]
+    },
+    {
+      "isin": "INE1JAR07028",
+      "originalSecurityName": "7.54% Knowledge Realty Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 31,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 31
+        }
+      ]
+    },
+    {
+      "isin": "INE377Y07656",
+      "originalSecurityName": "8.25% Bajaj Housing Finance Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 32,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 32
+        }
+      ]
+    },
+    {
+      "isin": "INE460K08079",
+      "originalSecurityName": "8.2% RJ Corp Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 33,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 33
+        }
+      ]
+    },
+    {
+      "isin": "INE756I07FR2",
+      "originalSecurityName": "7.9% HDB Financial Services Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 34,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 34
+        }
+      ]
+    },
+    {
+      "isin": "INE0NR607074",
+      "originalSecurityName": "6.93% Cube Highways Trust-InvIT Fund**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 35,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 35
+        }
+      ]
+    },
+    {
+      "isin": "INE261F08EH1",
+      "originalSecurityName": "7.62% National Bank For Agriculture and Rural Development**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 36,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 36
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 42
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 154
+        }
+      ]
+    },
+    {
+      "isin": "INE556F08KS8",
+      "originalSecurityName": "7.34% Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 38,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 38
+        }
+      ]
+    },
+    {
+      "isin": "INE033L07IU8",
+      "originalSecurityName": "7.79% Tata Capital Housing Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 40,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 40
+        }
+      ]
+    },
+    {
+      "isin": "INE0FDU07018",
+      "originalSecurityName": "7.06% Brookfield India Real Estate Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 41,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 41
+        }
+      ]
+    },
+    {
+      "isin": "INE507T07138",
+      "originalSecurityName": "7.89% Summit Digitel Infrastructure Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 42,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 42
+        }
+      ]
+    },
+    {
+      "isin": "INE976I07DH2",
+      "originalSecurityName": "8.05% Tata Capital Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 43,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 43
+        }
+      ]
+    },
+    {
+      "isin": "INE0NDH07035",
+      "originalSecurityName": "7.72% Nexus Select Trust - REIT**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 44,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 44
+        }
+      ]
+    },
+    {
+      "isin": "INE556F08LD8",
+      "originalSecurityName": "7.61% Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 45,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 45
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 125
+        }
+      ]
+    },
+    {
+      "isin": "INE041007159",
+      "originalSecurityName": "7.73% Embassy Office Parks REIT**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 46,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 46
+        }
+      ]
+    },
+    {
+      "isin": "INE128M08086",
+      "originalSecurityName": "6.68% L&T Metro Rail (Hyderabad) Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 47,
+      "originalIndustryRating": "CRISIL AAA(CE)",
+      "mappedSector": "CRISIL AAA(CE)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 47
+        }
+      ]
+    },
+    {
+      "isin": "INE556F08KR0",
+      "originalSecurityName": "7.47% Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 48,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 48
+        }
+      ]
+    },
+    {
+      "isin": "INE403D08322",
+      "originalSecurityName": "7.85% Bharti Telecom Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 50,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 50
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08GI3",
+      "originalSecurityName": "7.28% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 51,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 51
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 130
+        }
+      ]
+    },
+    {
+      "isin": "INE377Y07680",
+      "originalSecurityName": "7.87% Bajaj Housing Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 52,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 52
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 134
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08NR3",
+      "originalSecurityName": "6.64% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 53,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 53
+        }
+      ]
+    },
+    {
+      "isin": "INE831R07573",
+      "originalSecurityName": "7.86% Aditya Birla Housing Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 54,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 54
+        }
+      ]
+    },
+    {
+      "isin": "INE507T07070",
+      "originalSecurityName": "7.4% Summit Digitel Infrastructure Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 55,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 55
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08LX5",
+      "originalSecurityName": "7.59% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 56,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 56
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08JI0",
+      "originalSecurityName": "7.74% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 57,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 57
+        }
+      ]
+    },
+    {
+      "isin": "INE0KXY07034",
+      "originalSecurityName": "8.34% Vertis Infrastructure Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 58,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 58
+        }
+      ]
+    },
+    {
+      "isin": "INE774D07VM4",
+      "originalSecurityName": "8.25% Mahindra & Mahindra Financial Services Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 59,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 59
+        }
+      ]
+    },
+    {
+      "isin": "INE033L07IH5",
+      "originalSecurityName": "8.05% Tata Capital Housing Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 60,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 60
+        }
+      ]
+    },
+    {
+      "isin": "INE674K07143",
+      "originalSecurityName": "8.26% Aditya Birla Capital Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 61,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 61
+        }
+      ]
+    },
+    {
+      "isin": "INE403D08314",
+      "originalSecurityName": "7.75% Bharti Telecom Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 62,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 62
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 126
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 142
+        }
+      ]
+    },
+    {
+      "isin": "INE377Y07649",
+      "originalSecurityName": "7.83% Bajaj Housing Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 63,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 63
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08GG7",
+      "originalSecurityName": "7.3% REC Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 64,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 64
+        }
+      ]
+    },
+    {
+      "isin": "INE0NDH07068",
+      "originalSecurityName": "6.98% Nexus Select Trust - REIT**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 65,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 65
+        }
+      ]
+    },
+    {
+      "isin": "INE296A07TX5",
+      "originalSecurityName": "8% Bajaj Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 67,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 67
+        }
+      ]
+    },
+    {
+      "isin": "INE282H07026",
+      "originalSecurityName": "7.08% JIO Credit Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 68,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 68
+        }
+      ]
+    },
+    {
+      "isin": "INE033L07IJ1",
+      "originalSecurityName": "7.86% Tata Capital Housing Finance Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 69,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 69
+        }
+      ]
+    },
+    {
+      "isin": "INE726G08030",
+      "originalSecurityName": "7.69% ICICI Prudential Life Insurance Company Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 70,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 70
+        }
+      ]
+    },
+    {
+      "isin": "INE128M08094",
+      "originalSecurityName": "7.55% L&T Metro Rail (Hyderabad) Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 71,
+      "originalIndustryRating": "CRISIL AAA(CE)",
+      "mappedSector": "CRISIL AAA(CE)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 71
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 119
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 135
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08BU9",
+      "originalSecurityName": "8.3% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 72,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 72
+        }
+      ]
+    },
+    {
+      "isin": "INE053F07AA7",
+      "originalSecurityName": "7.49% Indian Railway Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 73,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 73
+        }
+      ]
+    },
+    {
+      "isin": "INE556F08KL3",
+      "originalSecurityName": "7.83% Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 74,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 74
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08FF1",
+      "originalSecurityName": "7.56% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 75,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 75
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08FA2",
+      "originalSecurityName": "7.59% REC Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 76,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 76
+        }
+      ]
+    },
+    {
+      "isin": "INE071G07736",
+      "originalSecurityName": "7.94% ICICI Home Finance Company Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 77,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 77
+        }
+      ]
+    },
+    {
+      "isin": "INE674K07036",
+      "originalSecurityName": "7.38% Aditya Birla Capital Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 78,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 78
+        }
+      ]
+    },
+    {
+      "isin": "INE282H07067",
+      "originalSecurityName": "8.15% JIO Credit Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 79,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 79
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 132
+        }
+      ]
+    },
+    {
+      "isin": "INE282H07018",
+      "originalSecurityName": "7.19% JIO Credit Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 80,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 80
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08BG8",
+      "originalSecurityName": "8.56% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 81,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 81
+        }
+      ]
+    },
+    {
+      "isin": "INE0CCU07116",
+      "originalSecurityName": "7.96% Mindspace Business Parks REIT**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 82,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 82
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 40
+        }
+      ]
+    },
+    {
+      "isin": "INE511C07AA1",
+      "originalSecurityName": "8.25% Poonawalla Fincorp Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 83,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 83
+        }
+      ]
+    },
+    {
+      "isin": "INE053F07BD9",
+      "originalSecurityName": "8.3% Indian Railway Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 84,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 84
+        }
+      ]
+    },
+    {
+      "isin": "INE377Y07664",
+      "originalSecurityName": "7.64% Bajaj Housing Finance Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 85,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 85
+        }
+      ]
+    },
+    {
+      "isin": "INE403D08280",
+      "originalSecurityName": "7.45% Bharti Telecom Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 86,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 86
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08GH8",
+      "originalSecurityName": "9.39% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 87,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 87
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08BH6",
+      "originalSecurityName": "8.37% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 88,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 88
+        }
+      ]
+    },
+    {
+      "isin": "INE053F07BE7",
+      "originalSecurityName": "8.23% Indian Railway Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 89,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 89
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08JP5",
+      "originalSecurityName": "7.85% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 90,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 90
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 157
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08KV1",
+      "originalSecurityName": "7.75% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 91,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 91
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08LM8",
+      "originalSecurityName": "6.95% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 92,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 92
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08BC7",
+      "originalSecurityName": "8.7% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 93,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 93
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08FQ1",
+      "originalSecurityName": "8.94% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 94,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 94
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08BO2",
+      "originalSecurityName": "8.3% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 95,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 95
+        }
+      ]
+    },
+    {
+      "isin": "INE018A08BF6",
+      "originalSecurityName": "8% Larsen & Toubro Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 96,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 96
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08AY3",
+      "originalSecurityName": "8.01% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 97,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 97
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08JG4",
+      "originalSecurityName": "7.65% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 98,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 98
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08KK4",
+      "originalSecurityName": "7.86% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 99,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 99
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08EX7",
+      "originalSecurityName": "7.64% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 100,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 100
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08FD6",
+      "originalSecurityName": "7.58% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 101,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 101
+        }
+      ]
+    },
+    {
+      "isin": "INE746L07022",
+      "originalSecurityName": "8.07% Goldman Sachs India Finance Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 102,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 102
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08NS1",
+      "originalSecurityName": "6.61% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 103,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 103
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08GF9",
+      "originalSecurityName": "7.17% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 104,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 104
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08BS3",
+      "originalSecurityName": "8.8% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 105,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 105
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 36
+        }
+      ]
+    },
+    {
+      "isin": "INE053F07AZ4",
+      "originalSecurityName": "8.4% Indian Railway Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 106,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 106
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08AC9",
+      "originalSecurityName": "7.54% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 107,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 107
+        }
+      ]
+    },
+    {
+      "isin": "INE020B08EK4",
+      "originalSecurityName": "7.46% REC Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 109,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 109
+        }
+      ]
+    },
+    {
+      "isin": "INE033L07IK9",
+      "originalSecurityName": "7.71% Tata Capital Housing Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 110,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 110
+        }
+      ]
+    },
+    {
+      "isin": "INE511C07946",
+      "originalSecurityName": "7.55% Poonawalla Fincorp Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 111,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 111
+        }
+      ]
+    },
+    {
+      "isin": "INE053F07BC1",
+      "originalSecurityName": "8.35% Indian Railway Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 112,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 112
+        }
+      ]
+    },
+    {
+      "isin": "INE756I07FH3",
+      "originalSecurityName": "7.18% HDB Financial Services Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 113,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 113
+        }
+      ]
+    },
+    {
+      "isin": "INE261F08DV4",
+      "originalSecurityName": "7.62% National Bank For Agriculture and Rural Development**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 114,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 114
+        }
+      ]
+    },
+    {
+      "isin": "INE0H7R07066",
+      "originalSecurityName": "National Highways Infra Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 116,
+      "originalIndustryRating": "CARE AAA",
+      "mappedSector": "CARE AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 116
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 145
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 161
+        }
+      ]
+    },
+    {
+      "isin": "INE667F07II0",
+      "originalSecurityName": "Sundaram Home Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 117,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 117
+        }
+      ]
+    },
+    {
+      "isin": "INE053F08536",
+      "originalSecurityName": "Indian Railway Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 118,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 118
+        }
+      ]
+    },
+    {
+      "isin": "INE0H7R07058",
+      "originalSecurityName": "National Highways Infra Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 119,
+      "originalIndustryRating": "CARE AAA",
+      "mappedSector": "CARE AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 119
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 144
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 162
+        }
+      ]
+    },
+    {
+      "isin": "INE2I7G15010",
+      "originalSecurityName": "Shivshakti Securitisation Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 124,
+      "originalIndustryRating": "CRISIL AAA(SO)",
+      "mappedSector": "CRISIL AAA(SO)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 124
+        }
+      ]
+    },
+    {
+      "isin": "INE2I7F15012",
+      "originalSecurityName": "Siddhivinayak Securitisation Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 125,
+      "originalIndustryRating": "CRISIL AAA(SO)",
+      "mappedSector": "CRISIL AAA(SO)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 125
+        }
+      ]
+    },
+    {
+      "isin": "INE028A16KY0",
+      "originalSecurityName": "Bank of Baroda",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 137,
+      "originalIndustryRating": "CARE A1+",
+      "mappedSector": "CARE A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 137
+        }
+      ]
+    },
+    {
+      "isin": "INE556F16BT8",
+      "originalSecurityName": "Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 138,
+      "originalIndustryRating": "CARE A1+",
+      "mappedSector": "CARE A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 138
+        }
+      ]
+    },
+    {
+      "isin": "INE476A16F94",
+      "originalSecurityName": "Canara Bank",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 139,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 139
+        }
+      ]
+    },
+    {
+      "isin": "INE040A16IJ0",
+      "originalSecurityName": "HDFC Bank Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 140,
+      "originalIndustryRating": "CARE A1+",
+      "mappedSector": "CARE A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 140
+        }
+      ]
+    },
+    {
+      "isin": "INE476A16G10",
+      "originalSecurityName": "Canara Bank**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 141,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 141
+        }
+      ]
+    },
+    {
+      "isin": "SYN-CCIL-MARGIN",
+      "originalSecurityName": "Cash Margin - CCIL",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "IP",
+      "sourceRowNumber": 150,
+      "originalIndustryRating": "Cash & Cash Equivalent",
+      "mappedSector": "Cash & Cash Equivalent",
+      "mappedAssetType": "CASH_EQUIVALENT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "IP",
+          "excelRow": 150
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 88
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 159
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 180
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 181
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "LC",
+          "excelRow": 102
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 195
+        }
+      ]
+    },
+    {
+      "isin": "INE605Y07239",
+      "originalSecurityName": "Auxilo Finserve Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 8,
+      "originalIndustryRating": "CRISIL A+",
+      "mappedSector": "CRISIL A+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 8
+        }
+      ]
+    },
+    {
+      "isin": "IN0020250141",
+      "originalSecurityName": "6.36% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 10,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 10
+        }
+      ]
+    },
+    {
+      "isin": "IN2920190443",
+      "originalSecurityName": "6.84% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 11,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 11
+        }
+      ]
+    },
+    {
+      "isin": "IN0020220060",
+      "originalSecurityName": "7.26% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 12,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 12
+        }
+      ]
+    },
+    {
+      "isin": "IN3120200347",
+      "originalSecurityName": "6.57% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 14,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 14
+        }
+      ]
+    },
+    {
+      "isin": "IN0020230135",
+      "originalSecurityName": "7.32% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 15,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 15
+        }
+      ]
+    },
+    {
+      "isin": "IN4520160149",
+      "originalSecurityName": "7.65% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 16,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 16
+        }
+      ]
+    },
+    {
+      "isin": "IN1920180156",
+      "originalSecurityName": "8.22% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 17,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 17
+        }
+      ]
+    },
+    {
+      "isin": "IN2120180053",
+      "originalSecurityName": "8.42% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 18,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 18
+        }
+      ]
+    },
+    {
+      "isin": "IN0020230036",
+      "originalSecurityName": "7.17% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 19,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 19
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 109
+        }
+      ]
+    },
+    {
+      "isin": "INE2I4607011",
+      "originalSecurityName": "10.5% Triumph Composites Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 21,
+      "originalIndustryRating": "FITCH AA-",
+      "mappedSector": "FITCH AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 21
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 135
+        }
+      ]
+    },
+    {
+      "isin": "INE2TXL07012",
+      "originalSecurityName": "11.81% Prospera Healthcorp Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 22,
+      "originalIndustryRating": "FITCH A-",
+      "mappedSector": "FITCH A-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 22
+        }
+      ]
+    },
+    {
+      "isin": "INE261F08EU4",
+      "originalSecurityName": "7.44% National Bank For Agriculture and Rural Development",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 23,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 23
+        }
+      ]
+    },
+    {
+      "isin": "INE0GCN07054",
+      "originalSecurityName": "8.45% Adani Airport Holdings Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 24,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 24
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 118
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 136
+        }
+      ]
+    },
+    {
+      "isin": "INE657H08035",
+      "originalSecurityName": "9.75% Delhi International Airport Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 25,
+      "originalIndustryRating": "ICRA AA",
+      "mappedSector": "ICRA AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 25
+        }
+      ]
+    },
+    {
+      "isin": "INE261F08EP4",
+      "originalSecurityName": "6.66% National Bank For Agriculture and Rural Development**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 26,
+      "originalIndustryRating": "ICRA AAA",
+      "mappedSector": "ICRA AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 26
+        }
+      ]
+    },
+    {
+      "isin": "INE549K08590",
+      "originalSecurityName": "10.4% Muthoot Fincorp Ltd**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 27,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 27
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 146
+        }
+      ]
+    },
+    {
+      "isin": "INE342T07627",
+      "originalSecurityName": "10.2% Navi Finserv Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 28,
+      "originalIndustryRating": "FITCH A",
+      "mappedSector": "FITCH A",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 28
+        }
+      ]
+    },
+    {
+      "isin": "INE1BEC07011",
+      "originalSecurityName": "10.96% Gaursons India Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 29,
+      "originalIndustryRating": "ICRA A-",
+      "mappedSector": "ICRA A-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 29
+        }
+      ]
+    },
+    {
+      "isin": "INE055A08060",
+      "originalSecurityName": "8.55% Aditya Birla Real Estate Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 30,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 30
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 155
+        }
+      ]
+    },
+    {
+      "isin": "INE205A08020",
+      "originalSecurityName": "9.5% Vedanta Aluminium Metal Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 31,
+      "originalIndustryRating": "ICRA AA+",
+      "mappedSector": "ICRA AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 31
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 122
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 129
+        }
+      ]
+    },
+    {
+      "isin": "INE07UF07026",
+      "originalSecurityName": "9.95% Hiranandani Financial Services Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 32,
+      "originalIndustryRating": "CARE A+",
+      "mappedSector": "CARE A+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 32
+        }
+      ]
+    },
+    {
+      "isin": "INE776C08083",
+      "originalSecurityName": "5% GMR Airports Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 33,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 33
+        }
+      ]
+    },
+    {
+      "isin": "INE432R07414",
+      "originalSecurityName": "9.25% Truhome Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 34,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 34
+        }
+      ]
+    },
+    {
+      "isin": "INE08BT07017",
+      "originalSecurityName": "8.28% Mancherial Repallewada Road Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 35,
+      "originalIndustryRating": "CARE AAA",
+      "mappedSector": "CARE AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 35
+        }
+      ]
+    },
+    {
+      "isin": "INE0M2307321",
+      "originalSecurityName": "9.15% Andhra Pradesh State Beverages Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 37,
+      "originalIndustryRating": "FITCH AA(CE)",
+      "mappedSector": "FITCH AA(CE)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 37
+        }
+      ]
+    },
+    {
+      "isin": "INE205A08095",
+      "originalSecurityName": "8.95% Vedanta Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 38,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 38
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 139
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 156
+        }
+      ]
+    },
+    {
+      "isin": "INE556F08KK5",
+      "originalSecurityName": "7.79% Small Industries Dev Bank of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 39,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 39
+        }
+      ]
+    },
+    {
+      "isin": "INE814H07190",
+      "originalSecurityName": "8% Adani Power Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 41,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 41
+        }
+      ]
+    },
+    {
+      "isin": "INE776C08091",
+      "originalSecurityName": "5% GMR Airports Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 43,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 43
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 117
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 126
+        }
+      ]
+    },
+    {
+      "isin": "INE321N07665",
+      "originalSecurityName": "8.9% Incred Financial Services Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 44,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 44
+        }
+      ]
+    },
+    {
+      "isin": "INE882Z08098",
+      "originalSecurityName": "10.1% Muthoot Housing Finance Co ltd**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 45,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 45
+        }
+      ]
+    },
+    {
+      "isin": "INE755L07015",
+      "originalSecurityName": "10.81% Bamboo Hotel And Global Centre (Delhi) Private limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 46,
+      "originalIndustryRating": "ICRA A+(CE)",
+      "mappedSector": "ICRA A+(CE)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 46
+        }
+      ]
+    },
+    {
+      "isin": "INE118D08045",
+      "originalSecurityName": "10.15% Nuvoco Vistas Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 47,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 47
+        }
+      ]
+    },
+    {
+      "isin": "INE776C08075",
+      "originalSecurityName": "5% GMR Airports Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 48,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 48
+        }
+      ]
+    },
+    {
+      "isin": "INE813H07440",
+      "originalSecurityName": "8.15% Torrent Power Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 49,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 49
+        }
+      ]
+    },
+    {
+      "isin": "INE101Q07BY9",
+      "originalSecurityName": "9.25% Muthoot Mcred Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 50,
+      "originalIndustryRating": "ICRA A",
+      "mappedSector": "ICRA A",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 50
+        }
+      ]
+    },
+    {
+      "isin": "INE448U07349",
+      "originalSecurityName": "8.9% Veritas Finance Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 51,
+      "originalIndustryRating": "CARE AA-",
+      "mappedSector": "CARE AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 51
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 141
+        }
+      ]
+    },
+    {
+      "isin": "INE046W07362",
+      "originalSecurityName": "9.7% Muthoot Microfin Ltd**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 52,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 52
+        }
+      ]
+    },
+    {
+      "isin": "INE403Q07GF7",
+      "originalSecurityName": "10% Kosamattam Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 53,
+      "originalIndustryRating": "FITCH A",
+      "mappedSector": "FITCH A",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 53
+        }
+      ]
+    },
+    {
+      "isin": "INE134E08IT9",
+      "originalSecurityName": "7.6% Power Finance Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 54,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 54
+        }
+      ]
+    },
+    {
+      "isin": "INE0YRB07050",
+      "originalSecurityName": "7.7% Adani Transmission Step-Two Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 55,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 55
+        }
+      ]
+    },
+    {
+      "isin": "INE08BR07029",
+      "originalSecurityName": "8.08% Suryapet Khammam Road Ltd**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 56,
+      "originalIndustryRating": "CARE AAA",
+      "mappedSector": "CARE AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 56
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 128
+        }
+      ]
+    },
+    {
+      "isin": "INE205A08053",
+      "originalSecurityName": "9.45% Vedanta Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 57,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 57
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 150
+        }
+      ]
+    },
+    {
+      "isin": "INE205A08046",
+      "originalSecurityName": "9.31% Vedanta Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 58,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 58
+        }
+      ]
+    },
+    {
+      "isin": "INE101Q07BV5",
+      "originalSecurityName": "9.25% Muthoot Mcred Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 59,
+      "originalIndustryRating": "ICRA A",
+      "mappedSector": "ICRA A",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 59
+        }
+      ]
+    },
+    {
+      "isin": "INE08Z607174",
+      "originalSecurityName": "8.95% Vastu Finserve India Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 60,
+      "originalIndustryRating": "CARE AA",
+      "mappedSector": "CARE AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 60
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 152
+        }
+      ]
+    },
+    {
+      "isin": "INE01AI07033",
+      "originalSecurityName": "9.4% Indostar Home Finance Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 61,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 61
+        }
+      ]
+    },
+    {
+      "isin": "INE484J08071",
+      "originalSecurityName": "8.55% Godrej Properties Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 62,
+      "originalIndustryRating": "ICRA AA+",
+      "mappedSector": "ICRA AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 62
+        }
+      ]
+    },
+    {
+      "isin": "INE1C3207081",
+      "originalSecurityName": "9.35% Telangana State Industrial Infrastructure Corporation Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 63,
+      "originalIndustryRating": "FITCH AA(CE)",
+      "mappedSector": "FITCH AA(CE)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 63
+        }
+      ]
+    },
+    {
+      "isin": "INE2QI808033",
+      "originalSecurityName": "JSW Kalinga Steel Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 65,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 65
+        }
+      ]
+    },
+    {
+      "isin": "INE1D4O08012",
+      "originalSecurityName": "Jubilant Beverages Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 66,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 66
+        }
+      ]
+    },
+    {
+      "isin": "INE1D4P08019",
+      "originalSecurityName": "Jubilant Bevco Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 67,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 67
+        }
+      ]
+    },
+    {
+      "isin": "INE303715010",
+      "originalSecurityName": "Samriddhi Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 72,
+      "originalIndustryRating": "FITCH A+(SO)",
+      "mappedSector": "FITCH A+(SO)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 72
+        }
+      ]
+    },
+    {
+      "isin": "INE028A16LC4",
+      "originalSecurityName": "Bank of Baroda**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 77,
+      "originalIndustryRating": "CARE A1+",
+      "mappedSector": "CARE A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 77
+        }
+      ]
+    },
+    {
+      "isin": "INE040A16JC3",
+      "originalSecurityName": "HDFC Bank Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SD",
+      "sourceRowNumber": 78,
+      "originalIndustryRating": "CARE A1+",
+      "mappedSector": "CARE A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SD",
+          "excelRow": 78
+        }
+      ]
+    },
+    {
+      "isin": "INE00U401027",
+      "originalSecurityName": "Unicommerce Esolutions Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 74,
+      "originalIndustryRating": "IT - Services",
+      "mappedSector": "IT - Services",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 74
+        }
+      ]
+    },
+    {
+      "isin": "INE029A01011",
+      "originalSecurityName": "Bharat Petroleum Corporation Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 80,
+      "originalIndustryRating": "Petroleum Products",
+      "mappedSector": "Petroleum Products",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 80
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 111
+        }
+      ]
+    },
+    {
+      "isin": "INE0I7C01011",
+      "originalSecurityName": "Latent View Analytics Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 84,
+      "originalIndustryRating": "IT - Software",
+      "mappedSector": "IT - Software",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 84
+        }
+      ]
+    },
+    {
+      "isin": "INE010V01017",
+      "originalSecurityName": "L&T Technology Services Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 85,
+      "originalIndustryRating": "IT - Services",
+      "mappedSector": "IT - Services",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 85
+        }
+      ]
+    },
+    {
+      "isin": "INE0CCU25019",
+      "originalSecurityName": "Mindspace Business Parks REIT",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 88,
+      "originalIndustryRating": "Realty",
+      "mappedSector": "Realty",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 88
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 83
+        }
+      ]
+    },
+    {
+      "isin": "INE0NDH25011",
+      "originalSecurityName": "Nexus Select Trust - REIT",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 89,
+      "originalIndustryRating": "Realty",
+      "mappedSector": "Realty",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 89
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 84
+        }
+      ]
+    },
+    {
+      "isin": "INE219X23014",
+      "originalSecurityName": "IndiGrid Infrastructure Trust",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 96,
+      "originalIndustryRating": "Power",
+      "mappedSector": "Power",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 96
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 93
+        }
+      ]
+    },
+    {
+      "isin": "INE0NR623014",
+      "originalSecurityName": "Cube Highways Trust-InvIT Fund",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 97,
+      "originalIndustryRating": "Transport Infrastructure",
+      "mappedSector": "Transport Infrastructure",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 97
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 94
+        }
+      ]
+    },
+    {
+      "isin": "INE414G07JZ7",
+      "originalSecurityName": "Muthoot Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 104,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 104
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 102
+        }
+      ]
+    },
+    {
+      "isin": "INE957N07906",
+      "originalSecurityName": "Hero Fincorp Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 105,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 105
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 103
+        }
+      ]
+    },
+    {
+      "isin": "IN1520180317",
+      "originalSecurityName": "8.35% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 108,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 108
+        }
+      ]
+    },
+    {
+      "isin": "IN4520250684",
+      "originalSecurityName": "7.76% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 109,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 109
+        }
+      ]
+    },
+    {
+      "isin": "IN0020230077",
+      "originalSecurityName": "7.18% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 110,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 110
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 116
+        }
+      ]
+    },
+    {
+      "isin": "IN3120240012",
+      "originalSecurityName": "7.42% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 111,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 111
+        }
+      ]
+    },
+    {
+      "isin": "IN0020170042",
+      "originalSecurityName": "6.68% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 112,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 112
+        }
+      ]
+    },
+    {
+      "isin": "IN0020190065",
+      "originalSecurityName": "7.57% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 113,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 113
+        }
+      ]
+    },
+    {
+      "isin": "IN0020210160",
+      "originalSecurityName": "6.17% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 114,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 114
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 119
+        }
+      ]
+    },
+    {
+      "isin": "INE08BR07011",
+      "originalSecurityName": "8.28% Suryapet Khammam Road Ltd**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 120,
+      "originalIndustryRating": "CARE AAA",
+      "mappedSector": "CARE AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 120
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 144
+        }
+      ]
+    },
+    {
+      "isin": "INE813H07259",
+      "originalSecurityName": "8.65% Torrent Power Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 121,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 121
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 145
+        }
+      ]
+    },
+    {
+      "isin": "INE647U07114",
+      "originalSecurityName": "8.49% Clean Max Enviro Energy Solutions Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 123,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 123
+        }
+      ]
+    },
+    {
+      "isin": "INE814H07208",
+      "originalSecurityName": "8.2% Adani Power Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 124,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 124
+        }
+      ]
+    },
+    {
+      "isin": "INE124N07820",
+      "originalSecurityName": "9.1% SK Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 127,
+      "originalIndustryRating": "FITCH AA-",
+      "mappedSector": "FITCH AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 127
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 143
+        }
+      ]
+    },
+    {
+      "isin": "INE604O07225",
+      "originalSecurityName": "9.5% DMI Finance Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 128,
+      "originalIndustryRating": "ICRA AA",
+      "mappedSector": "ICRA AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 128
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 133
+        }
+      ]
+    },
+    {
+      "isin": "INE171A08032",
+      "originalSecurityName": "8.2% The Federal Bank Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 129,
+      "originalIndustryRating": "CARE AA+",
+      "mappedSector": "CARE AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 129
+        }
+      ]
+    },
+    {
+      "isin": "INE08BT07025",
+      "originalSecurityName": "8.08% Mancherial Repallewada Road Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 131,
+      "originalIndustryRating": "CARE AAA",
+      "mappedSector": "CARE AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 131
+        }
+      ]
+    },
+    {
+      "isin": "INE321N07533",
+      "originalSecurityName": "9.5% Incred Financial Services Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 132,
+      "originalIndustryRating": "CRISIL AA-",
+      "mappedSector": "CRISIL AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 132
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 147
+        }
+      ]
+    },
+    {
+      "isin": "INE896L07975",
+      "originalSecurityName": "9.95% IndoStar Capital Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 133,
+      "originalIndustryRating": "CARE AA-",
+      "mappedSector": "CARE AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 133
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 149
+        }
+      ]
+    },
+    {
+      "isin": "INE08Z607091",
+      "originalSecurityName": "9.25% Vastu Finserve India Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 134,
+      "originalIndustryRating": "ICRA AA-",
+      "mappedSector": "ICRA AA-",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 134
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 140
+        }
+      ]
+    },
+    {
+      "isin": "INE556F08LG1",
+      "originalSecurityName": "7.29% Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 136,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 136
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 131
+        }
+      ]
+    },
+    {
+      "isin": "INE04MH07034",
+      "originalSecurityName": "9% Aptus Finance India Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 137,
+      "originalIndustryRating": "CARE AA",
+      "mappedSector": "CARE AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 137
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 138
+        }
+      ]
+    },
+    {
+      "isin": "INE205A08038",
+      "originalSecurityName": "9.4% Vedanta Aluminium Metal Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 138,
+      "originalIndustryRating": "ICRA AA+",
+      "mappedSector": "ICRA AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 138
+        },
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 148
+        }
+      ]
+    },
+    {
+      "isin": "INE949L08442",
+      "originalSecurityName": "9.3% AU Small Finance Bank Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 140,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 140
+        }
+      ]
+    },
+    {
+      "isin": "INE975F07JB0",
+      "originalSecurityName": "7.61% Kotak Mahindra Investments Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 141,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 141
+        }
+      ]
+    },
+    {
+      "isin": "INE02PE08036",
+      "originalSecurityName": "JTPM Metal Traders Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "SH",
+      "sourceRowNumber": 143,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "SH",
+          "excelRow": 143
+        }
+      ]
+    },
+    {
+      "isin": "INE2OVN25015",
+      "originalSecurityName": "Bagmane Prime Office REIT",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 87,
+      "originalIndustryRating": "Realty",
+      "mappedSector": "Realty",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 87
+        }
+      ]
+    },
+    {
+      "isin": "INE0H7R23014",
+      "originalSecurityName": "National Highways Infra Trust",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 96,
+      "originalIndustryRating": "Transport Infrastructure",
+      "mappedSector": "Transport Infrastructure",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 96
+        }
+      ]
+    },
+    {
+      "isin": "INE414G07KC4",
+      "originalSecurityName": "Muthoot Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 104,
+      "originalIndustryRating": "CRISIL AA+",
+      "mappedSector": "CRISIL AA+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 104
+        }
+      ]
+    },
+    {
+      "isin": "IN1020220126",
+      "originalSecurityName": "7.67% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 108,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 108
+        }
+      ]
+    },
+    {
+      "isin": "IN0020230085",
+      "originalSecurityName": "7.18% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 110,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 110
+        }
+      ]
+    },
+    {
+      "isin": "IN0020220102",
+      "originalSecurityName": "7.41% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 111,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 111
+        }
+      ]
+    },
+    {
+      "isin": "IN0020240019",
+      "originalSecurityName": "7.1% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 112,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 112
+        }
+      ]
+    },
+    {
+      "isin": "IN0020250018",
+      "originalSecurityName": "6.9% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 114,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 114
+        }
+      ]
+    },
+    {
+      "isin": "IN0020220144",
+      "originalSecurityName": "7.29% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 115,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 115
+        }
+      ]
+    },
+    {
+      "isin": "IN3120210361",
+      "originalSecurityName": "7.03% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 117,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 117
+        }
+      ]
+    },
+    {
+      "isin": "IN2220260029",
+      "originalSecurityName": "7.91% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 118,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 118
+        }
+      ]
+    },
+    {
+      "isin": "IN0020120062",
+      "originalSecurityName": "8.3% Government of India",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 120,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 120
+        }
+      ]
+    },
+    {
+      "isin": "IN2920220356",
+      "originalSecurityName": "7.84% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 121,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 121
+        }
+      ]
+    },
+    {
+      "isin": "IN3120210296",
+      "originalSecurityName": "7.04% State Government Securities",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 122,
+      "originalIndustryRating": "SOVEREIGN",
+      "mappedSector": "SOVEREIGN",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 122
+        }
+      ]
+    },
+    {
+      "isin": "INE08Z607125",
+      "originalSecurityName": "8.75% Vastu Finserve India Private Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 137,
+      "originalIndustryRating": "CARE AA",
+      "mappedSector": "CARE AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 137
+        }
+      ]
+    },
+    {
+      "isin": "INE205A08103",
+      "originalSecurityName": "8.75% Vedanta Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 139,
+      "originalIndustryRating": "ICRA AA+",
+      "mappedSector": "ICRA AA+",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 139
+        }
+      ]
+    },
+    {
+      "isin": "INE787H08154",
+      "originalSecurityName": "7.47% India Infrastructure Fin Co Ltd**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 151,
+      "originalIndustryRating": "CARE AAA",
+      "mappedSector": "CARE AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 151
+        }
+      ]
+    },
+    {
+      "isin": "INE091A07208",
+      "originalSecurityName": "8.5% Nirma Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 153,
+      "originalIndustryRating": "CRISIL AA",
+      "mappedSector": "CRISIL AA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 153
+        }
+      ]
+    },
+    {
+      "isin": "INE377Y07359",
+      "originalSecurityName": "7.89% Bajaj Housing Finance Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 158,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 158
+        }
+      ]
+    },
+    {
+      "isin": "INE774D08MY6",
+      "originalSecurityName": "8.3% Mahindra & Mahindra Financial Services Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 159,
+      "originalIndustryRating": "CRISIL AAA",
+      "mappedSector": "CRISIL AAA",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 159
+        }
+      ]
+    },
+    {
+      "isin": "INE2QEZ15011",
+      "originalSecurityName": "Samriddhi Trust**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "NE",
+      "sourceRowNumber": 167,
+      "originalIndustryRating": "CRISIL AAA(SO)",
+      "mappedSector": "CRISIL AAA(SO)",
+      "mappedAssetType": "DEBT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "NE",
+          "excelRow": 167
+        }
+      ]
+    },
+    {
+      "isin": "INE330T01021",
+      "originalSecurityName": "Happy Forgings Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "LC",
+      "sourceRowNumber": 47,
+      "originalIndustryRating": "Industrial Products",
+      "mappedSector": "Industrial Products",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "LC",
+          "excelRow": 47
+        }
+      ]
+    },
+    {
+      "isin": "INE242A01010",
+      "originalSecurityName": "Indian Oil Corporation Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 74,
+      "originalIndustryRating": "Petroleum Products",
+      "mappedSector": "Petroleum Products",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 74
+        }
+      ]
+    },
+    {
+      "isin": "INE0LEZ01016",
+      "originalSecurityName": "Ather Energy Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 150,
+      "originalIndustryRating": "Automobiles",
+      "mappedSector": "Automobiles",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 150
+        }
+      ]
+    },
+    {
+      "isin": "INE628A01036",
+      "originalSecurityName": "UPL Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 165,
+      "originalIndustryRating": "Fertilizers & Agrochemicals",
+      "mappedSector": "Fertilizers & Agrochemicals",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 165
+        }
+      ]
+    },
+    {
+      "isin": "INE093I01010",
+      "originalSecurityName": "Oberoi Realty Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 167,
+      "originalIndustryRating": "Realty",
+      "mappedSector": "Realty",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 167
+        }
+      ]
+    },
+    {
+      "isin": "INE556F16BV4",
+      "originalSecurityName": "Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 175,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 175
+        }
+      ]
+    },
+    {
+      "isin": "INE261F16AQ3",
+      "originalSecurityName": "National Bank For Agriculture and Rural Development",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 176,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 176
+        }
+      ]
+    },
+    {
+      "isin": "INE040A16II2",
+      "originalSecurityName": "HDFC Bank Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 177,
+      "originalIndustryRating": "CARE A1+",
+      "mappedSector": "CARE A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 177
+        }
+      ]
+    },
+    {
+      "isin": "INE556F16CB4",
+      "originalSecurityName": "Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 178,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 178
+        }
+      ]
+    },
+    {
+      "isin": "INE040A16KD9",
+      "originalSecurityName": "HDFC Bank Limited",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 179,
+      "originalIndustryRating": "ICRA A1+",
+      "mappedSector": "ICRA A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 179
+        }
+      ]
+    },
+    {
+      "isin": "INE238AD6CO4",
+      "originalSecurityName": "Axis Bank Limited**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 180,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 180
+        }
+      ]
+    },
+    {
+      "isin": "INE556F16CC2",
+      "originalSecurityName": "Small Industries Dev Bank of India**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 181,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 181
+        }
+      ]
+    },
+    {
+      "isin": "INE028A16LE0",
+      "originalSecurityName": "Bank of Baroda**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 182,
+      "originalIndustryRating": "CARE A1+",
+      "mappedSector": "CARE A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 182
+        }
+      ]
+    },
+    {
+      "isin": "INE261F16AN0",
+      "originalSecurityName": "National Bank For Agriculture and Rural Development**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 183,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 183
+        }
+      ]
+    },
+    {
+      "isin": "INE261F16AP5",
+      "originalSecurityName": "National Bank For Agriculture and Rural Development**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 184,
+      "originalIndustryRating": "CRISIL A1+",
+      "mappedSector": "CRISIL A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 184
+        }
+      ]
+    },
+    {
+      "isin": "INE028A16KT0",
+      "originalSecurityName": "Bank of Baroda**",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 185,
+      "originalIndustryRating": "FITCH A1+",
+      "mappedSector": "FITCH A1+",
+      "mappedAssetType": "EQUITY",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 185
+        }
+      ]
+    },
+    {
+      "isin": "INF204K01ZP3",
+      "originalSecurityName": "Nippon India Money Market Fund Dir Pl-Growth-Gr Op",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 191,
+      "originalIndustryRating": "Other",
+      "mappedSector": "Other",
+      "mappedAssetType": "MUTUAL_FUND_UNIT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 191
+        }
+      ]
+    },
+    {
+      "isin": "INF204K01YH3",
+      "originalSecurityName": "Nippon India Ultra Short Term Fund- Dr Gr Op",
+      "sourceWorkbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+      "worksheetName": "AF",
+      "sourceRowNumber": 192,
+      "originalIndustryRating": "Other",
+      "mappedSector": "Other",
+      "mappedAssetType": "MUTUAL_FUND_UNIT",
+      "verificationStatus": "VERIFIED",
+      "allOccurrences": [
+        {
+          "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+          "sheet": "AF",
+          "excelRow": 192
+        }
+      ]
+    }
+  ]
+}

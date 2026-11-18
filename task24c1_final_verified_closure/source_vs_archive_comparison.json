@@ -1,0 +1,113 @@
+{
+  "timestamp": "2026-11-16T16:57:58.192Z",
+  "sourceDir": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1e_final_handover",
+  "zipPath": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1e_final_handover.zip",
+  "totalEntries": 13,
+  "allIdentical": true,
+  "comparison": [
+    {
+      "filename": "duplicate_positions_audit.json",
+      "extractedSha256": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+      "sourceSha256": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+      "extractedSize": 20083,
+      "sourceSize": 20083,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "eight_category_unrounded_reconciliation.json",
+      "extractedSha256": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+      "sourceSha256": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+      "extractedSize": 3536,
+      "sourceSize": 3536,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "HANDOVER_INDEX.md",
+      "extractedSha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "sourceSha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "extractedSize": 8942,
+      "sourceSize": 8942,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "ICICI Prudential Balanced Advantage Fund.xlsx",
+      "extractedSha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "sourceSha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "extractedSize": 216671,
+      "sourceSize": 216671,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "micro_holdings_footnote341_evidence.json",
+      "extractedSha256": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+      "sourceSha256": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+      "extractedSize": 3217,
+      "sourceSize": 3217,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "position_level_extraction_217.csv",
+      "extractedSha256": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+      "sourceSha256": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+      "extractedSize": 63299,
+      "sourceSize": 63299,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "position_level_extraction_217.json",
+      "extractedSha256": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+      "sourceSha256": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+      "extractedSize": 130896,
+      "sourceSize": 130896,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "run_task24c1d_audit.cjs",
+      "extractedSha256": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+      "sourceSha256": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+      "extractedSize": 19859,
+      "sourceSize": 19859,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "run_task24c1d_audit_output.txt",
+      "extractedSha256": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+      "sourceSha256": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+      "extractedSize": 1297,
+      "sourceSize": 1297,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "SHA256_CHECKSUMS.md",
+      "extractedSha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "sourceSha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "extractedSize": 2067,
+      "sourceSize": 2067,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "SHA256_CHECKSUMS.txt",
+      "extractedSha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "sourceSha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "extractedSize": 1059,
+      "sourceSize": 1059,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "task24c1c_independent_classification_reconciliation.json",
+      "extractedSha256": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+      "sourceSha256": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+      "extractedSize": 148415,
+      "sourceSize": 148415,
+      "status": "IDENTICAL"
+    },
+    {
+      "filename": "task24c1c_independent_classification_reconciliation.md",
+      "extractedSha256": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+      "sourceSha256": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+      "extractedSize": 61299,
+      "sourceSize": 61299,
+      "status": "IDENTICAL"
+    }
+  ]
+}

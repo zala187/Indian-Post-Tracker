@@ -1,0 +1,492 @@
+{
+  "startedAt": "2026-11-16T10:56:48.619Z",
+  "totalTests": 29,
+  "passCount": 20,
+  "failCount": 9,
+  "blockedCount": 0,
+  "tests": [
+    {
+      "id": "T28-S1-01",
+      "req": "REQ-10",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Top Navigation Bar, Branding, & Statutory Freshness Banner",
+      "testData": "http://127.0.0.1:5173/funds",
+      "expected": "Renders \"Mutual Fund Directory\" title, global brand navigation, and statutory freshness banner with verified dates",
+      "actual": "Title: \"Mutual Fund Directory\", Portfolio: \"31 Oct 2026\", NAV: \"05 Nov 2026\", AppDate: \"07 Nov 2026\"",
+      "status": "PASS",
+      "evidence": "t28_s1_01_branding_freshness.png"
+    },
+    {
+      "id": "T28-S1-02",
+      "req": "REQ-14",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Category Tabs with Live Scheme Counters (CLICK #2)",
+      "testData": "Click \"Equity Funds\" Tab",
+      "expected": "5 Category tabs displayed with live database counts; clicking Equity filters table to equity schemes",
+      "actual": "Tabs detected: All Funds 14,430 | Equity Funds 2,860 | Debt Funds 3,441 | Hybrid Funds 1,049 | Fund of Funds 779. Equity click returned 25 schemes.",
+      "status": "PASS",
+      "evidence": "t28_s1_02_category_tabs.png"
+    },
+    {
+      "id": "T28-S1-03",
+      "req": "REQ-12",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Search Bar for Fund Name, AMFI Code, and ISIN (CLICK #1)",
+      "testData": "Queries: \"Parag Parikh Flexi\", \"118989\", \"INF179K01BB8\"",
+      "expected": "Returns exact matching mutual funds for name query, AMFI code query, and ISIN query",
+      "actual": "Name: \"Parag Parikh Flexi Cap Fund Direct Growth PPFAS Asset Management Pvt. Ltd. AMFI:\", Code: \"HDFC Mid Cap Fund Direct Growth HDFC Asset Management Company Limited AMFI: 1189\", ISIN: \"HDFC ELSS - Tax Saver Fund Regular Growth HDFC Asset Management Company Limited \"",
+      "status": "FAIL",
+      "evidence": "t28_s1_03_search_name_code_isin.png"
+    },
+    {
+      "id": "T28-S1-04",
+      "req": "REQ-13",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Fund House (AMC) Dropdown Filter",
+      "testData": "Filter by AMC \"sbi-mf\"",
+      "expected": "Displays registered AMCs (56 total in DB); selecting AMC restricts table to schemes of that fund house",
+      "actual": "Detected 57 AMC options. Filtering by \"sbi-mf\" returned 25 schemes (all SBI: true)",
+      "status": "PASS",
+      "evidence": "t28_s1_04_amc_dropdown.png"
+    },
+    {
+      "id": "T28-S1-05",
+      "req": "REQ-15",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Min/Max AUM & Expense Ratio Filters (CLICK #3)",
+      "testData": "Filter: min_aum = 50,000 Cr",
+      "expected": "Restricts table to mega-cap schemes with corpus >= ₹50,000 Cr and updates aggregated family AUM card",
+      "actual": "Returned 25 mega funds. Aggregated AUM card: \"India MF Tracker PRO  Portfolio & Holdings Analytics  CORE MODULES Mutual Funds 14430 Cross-Holdings Stocks Sync History Audit SYSTEM COVERAGE Securities 3676 Tracked Holdings 1255 Verified Backend Engine Fastify:5001 Current App Date: 07 Nov 2026 AMFI Daily NAV: 05 Nov 2026 Statutory Portfolios: 31 Oct 2026 Last Sync Run: 14 Nov 2026, 21:11 IST AUTHENTIC FINANCIAL DISCLOSURES: Latest verified portfolio disclosure: 31 Oct 2026 (1797 verified schemes • newer October 2026 disclosures pending AMC release under SEBI Regulations 2026 & Master Circular dated March 20, 2026). Daily AMFI NAV valuation: 05 Nov 2026. Zero demo data. mf_tracker_v2 • 07 Nov 2026 Live Mutual Funds NAV: 05 Nov 2026 Portfolio: 31 Oct 2026 ✓ Verified Schema PORTFOLIO INTELLIGENCE • INDIAN AMCS Mutual Fund Directory  Official AMFI scheme master directory with verified AMC portfolio disclosures and holdings  Filters 1 Current Statutory Status: Latest verified AMC portfolio disclosures reflect official filings as of 31 Oct 2026 (1797 verified schemes). Subsequent October 2026 statutory portfolio disclosures are pending AMC portal releases under SEBI (Mutual Funds) Regulations, 2026 and SEBI Master Circular dated March 20, 2026 (Paragraph 6.1.1: 10 calendar days from month-end). Daily NAV valuations reflect AMFI filings through 05 Nov 2026. Application Date: 07 Nov 2026 TOTAL SCHEMES 56 Schemes  Official AMFI Master Registry  FILTERED FAMILY AUM ₹12,16,649 Cr  Deduplicated scheme corpus (14 families)  AVG. EXPENSE RATIO 0.84%  Disclosed direct TER average  PORTFOLIO AS-OF 31 Oct 2026  Latest verified disclosure • Oct 2026 pending  All Funds 14,430 Equity Funds 2,860 Debt Funds 3,441 Hybrid Funds 1,049 Fund of Funds 779 Search Reset Sort By: AUM (Assets Under Management) Expense Ratio (TER) Latest NAV Scheme Name High to Low (Desc) Low to High (Asc) Showing page 1 of 3 (56 total schemes) Asset Management Company (AMC) All AMCs (56) 360 ONE Mutual Fund (45) Abakkus Mutual Fund (19) Aditya Birla Sun Life Mutual Fund (421) AlphaGrep Mutual Fund (12) Angel One Mutual Fund (16) ASK Mutual Fund (8) Axis Mutual Fund (397) Bajaj Finserv Mutual Fund (108) Bandhan Mutual Fund (435) Bank of India Mutual Fund (144) Baroda BNP Paribas Mutual Fund (255) Canara Robeco Mutual Fund (130) Capitalmind Mutual Fund (12) Carnelian Mutual Fund (5) Choice Mutual Fund (10) DSP Mutual Fund (361) Edelweiss Mutual Fund (312) Franklin Templeton Mutual Fund (321) Groww Mutual Fund (217) HDFC Asset Management Company Limited (579) Helios Mutual Fund (34) HSBC Mutual Fund (282) ICICI Prudential Mutual Fund (2511) IL&FS Mutual Fund (12) Invesco Mutual Fund (249) ITI Mutual Fund (114) Jio BlackRock Mutual Fund (35) JM Financial Mutual Fund (178) Kotak Mahindra Asset Management Company Limited (943) Lakshya Mutual Fund (2) LIC Mutual Fund (220) Mahindra Manulife Mutual Fund (122) Mirae Asset Investment Managers (India) Pvt. Ltd. (284) Monarch Mutual Fund (4) Motilal Oswal Mutual Fund (220) Navi Mutual Fund (76) Nippon Life India Asset Management Limited (1870) NJ Mutual Fund (25) Old Bridge Mutual Fund (12) PGIM India Mutual Fund (199) PPFAS Asset Management Pvt. Ltd. (28) quant Mutual Fund (145) Quantum Mutual Fund (44) Samco Mutual Fund (29) SBI Funds Management Limited (494) Shriram Mutual Fund (39) Sundaram Mutual Fund (277) Tata Mutual Fund (407) Taurus Mutual Fund (36) The Wealth Company Mutual Fund (49) Trust Mutual Fund (48) Unifi Mutual Fund (6) Union Mutual Fund (151) UTI Mutual Fund (1373) WhiteOak Capital Mutual Fund (80) Zerodha CASE Mutual Fund (25) Portfolio Status All Portfolio Statuses Portfolio Verified Only (Has Holdings) Portfolio Unavailable (Master Only) Min AUM (₹ Cr) Max AUM (₹ Cr) Min TER (%) Max TER (%) Clear Advanced Filters SCHEME & AMC\tCATEGORY\tLATEST NAV\tEXPENSE RATIO\tAUM (₹ CR)\tRISKOMETER\tACTION  SBI Nifty 50 ETF Regular IDCW SBI Funds Management Limited AMFI: 135106 ISIN: INF200KA1FS1 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Other Scheme - Other ETFs \t₹258.36\t0.05%\t ₹2,12,885.7573 Cr Scheme Corpus \t Very High \t View Portfolio   Parag Parikh Flexi Cap Fund Direct Growth PPFAS Asset Management Pvt. Ltd. AMFI: 122639 ISIN: INF879O01027 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Flexi Cap Fund \t₹91.40\t0.68%\t ₹1,45,070.4975 Cr Scheme Corpus \t Very High \t View Portfolio   Parag Parikh Flexi Cap Fund Regular Growth PPFAS Asset Management Pvt. Ltd. AMFI: 122640 ISIN: INF879O01019 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Flexi Cap Fund \t₹83.19\t1.29%\t ₹1,45,070.4975 Cr Scheme Corpus \t Very High \t View Portfolio   Parag Parikh Flexi Cap Fund Direct IDCW PPFAS Asset Management Pvt. Ltd. AMFI: 153964 ISIN: INF879O01308 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Flexi Cap Fund \t₹91.40\t0.68%\t ₹1,45,070.4975 Cr Scheme Corpus \t Very High \t View Portfolio   Parag Parikh Flexi Cap Fund Regular IDCW PPFAS Asset Management Pvt. Ltd. AMFI: 153965 ISIN: INF879O01324 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Flexi Cap Fund \t₹83.19\t1.29%\t ₹1,45,070.4975 Cr Scheme Corpus \t Very High \t View Portfolio   SBI BSE SENSEX ETF Regular IDCW SBI Funds Management Limited AMFI: 121109 ISIN: INF200K01VT2 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Other Scheme - Other ETFs \t₹862.76\t0.05%\t ₹1,28,669.9743 Cr Scheme Corpus \t Very High \t View Portfolio   HDFC Large & Mid Cap Fund Regular Growth HDFC Asset Management Company Limited AMFI: 130496 ISIN: INF179KA1RT1 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Schemes - Large & Mid Cap Fund \t₹335.97\t1.60%\t ₹1,01,856.0604 Cr Scheme Corpus \t Very High \t View Portfolio   HDFC Large & Mid Cap Fund Regular IDCW HDFC Asset Management Company Limited AMFI: 130497 ISIN: INF179KA1RU9 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Schemes - Large & Mid Cap Fund \t₹34.53\t1.60%\t ₹1,01,856.0604 Cr Scheme Corpus \t Very High \t View Portfolio   HDFC Large & Mid Cap Fund Direct Growth HDFC Asset Management Company Limited AMFI: 130498 ISIN: INF179KA1RQ7 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Schemes - Large & Mid Cap Fund \t₹356.76\t0.91%\t ₹1,01,856.0604 Cr Scheme Corpus \t Very High \t View Portfolio   HDFC Large & Mid Cap Fund Direct IDCW HDFC Asset Management Company Limited AMFI: 130499 ISIN: INF179KA1RR5 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Schemes - Large & Mid Cap Fund \t₹46.33\t0.91%\t ₹1,01,856.0604 Cr Scheme Corpus \t Very High \t View Portfolio   HDFC Mid Cap Fund Regular IDCW HDFC Asset Management Company Limited AMFI: 105757 ISIN: INF179K01CS0 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Mid Cap Fund \t₹50.44\t1.31%\t ₹1,01,856.0604 Cr Scheme Corpus \t Very High \t View Portfolio   HDFC Mid Cap Fund Regular Growth HDFC Asset Management Company Limited AMFI: 105758 ISIN: INF179K01CR2 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Mid Cap Fund \t₹201.05\t1.31%\t ₹1,01,856.0604 Cr Scheme Corpus \t Very High \t View Portfolio   HDFC Mid Cap Fund Direct IDCW HDFC Asset Management Company Limited AMFI: 118988 ISIN: INF179K01XO5 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Mid Cap Fund \t₹79.23\t0.74%\t ₹1,01,856.0604 Cr Scheme Corpus \t Very High \t View Portfolio   HDFC Mid Cap Fund Direct Growth HDFC Asset Management Company Limited AMFI: 118989 ISIN: INF179K01XQ0 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Mid Cap Fund \t₹223.14\t0.74%\t ₹1,01,856.0604 Cr Scheme Corpus \t Very High \t View Portfolio   Nippon India Small Cap Fund Regular Growth Nippon Life India Asset Management Limited AMFI: 113177 ISIN: INF204K01HY3 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Small Cap Fund \t₹176.33\t1.41%\t ₹80,905.5508 Cr Scheme Corpus \t Very High \t View Portfolio   Nippon India Small Cap Fund Regular Growth Nippon Life India Asset Management Limited AMFI: 113178 ISIN: INF204K01HZ0 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Small Cap Fund \t₹176.33\t1.41%\t ₹80,905.5508 Cr Scheme Corpus \t Very High \t View Portfolio   Nippon India Small Cap Fund Regular IDCW Nippon Life India Asset Management Limited AMFI: 113179 ISIN: INF204K01IA1 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Small Cap Fund \t₹90.64\t1.41%\t ₹80,905.5508 Cr Scheme Corpus \t Very High \t View Portfolio   Nippon India Small Cap Fund Direct IDCW Nippon Life India Asset Management Limited AMFI: 118775 ISIN: INF204K01J91 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Small Cap Fund \t₹106.09\t0.69%\t ₹80,905.5508 Cr Scheme Corpus \t Very High \t View Portfolio   Nippon India Small Cap Fund Direct Growth Nippon Life India Asset Management Limited AMFI: 118777 ISIN: INF204K01J83 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Small Cap Fund \t₹199.48\t0.69%\t ₹80,905.5508 Cr Scheme Corpus \t Very High \t View Portfolio   Nippon India Small Cap Fund Direct Growth Nippon Life India Asset Management Limited AMFI: 118778 ISIN: INF204K01K15 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Small Cap Fund \t₹199.48\t0.69%\t ₹80,905.5508 Cr Scheme Corpus \t Very High \t View Portfolio   SBI LIQUID FUND Regular Growth SBI Funds Management Limited AMFI: 105274 ISIN: INF200K01LU1 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Debt Scheme - Liquid Fund \t₹4,468.10\t0.29%\t ₹65,452.9082 Cr Scheme Corpus \t Very High \t View Portfolio   SBI LIQUID FUND Regular IDCW SBI Funds Management Limited AMFI: 105275 ISIN: INF200K01LR7 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Debt Scheme - Liquid Fund \t₹1,435.44\t0.29%\t ₹65,452.9082 Cr Scheme Corpus \t Very High \t View Portfolio   SBI LIQUID FUND Regular Growth SBI Funds Management Limited AMFI: 105280 ISIN: INF200K01MA1 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Debt Scheme - Liquid Fund \t₹4,426.25\t0.29%\t ₹65,452.9082 Cr Scheme Corpus \t Very High \t View Portfolio   SBI LIQUID FUND Regular IDCW SBI Funds Management Limited AMFI: 105281 ISIN: INF200K01LX5 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Debt Scheme - Liquid Fund \t₹1,140.74\t0.29%\t ₹65,452.9082 Cr Scheme Corpus \t Very High \t View Portfolio   SBI LIQUID FUND Regular IDCW SBI Funds Management Limited AMFI: 105282 ISIN: INF200K01MB9 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Debt Scheme - Liquid Fund \t₹1,379.98\t0.29%\t ₹65,452.9082 Cr Scheme Corpus \t Very High \t View Portfolio Showing 1 to 25 of 56 schemes Previous Page 1 of 3 Next India Mutual Fund Portfolio & Reverse Holdings Tracker • mf_tracker_v2 Fastify 5 • Prisma ORM • PostgreSQL 18 • React 18 + Tailwind\"",
+      "status": "PASS",
+      "evidence": "t28_s1_05_aum_ter_filter.png"
+    },
+    {
+      "id": "T28-S1-06",
+      "req": "REQ-16",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Sortable Columns for AUM & TER (CLICK #4)",
+      "testData": "sort_by=family_aum&sort_order=desc and sort_by=expense_ratio&sort_order=asc",
+      "expected": "Correctly orders schemes by family AUM descending and expense ratio ascending",
+      "actual": "AUM Top: \"...\". TER Top: \"360 ONE Gold ETF Direct Growth 360 ONE Mutual Fund AMFI: 153357 ISIN: ...\"",
+      "status": "FAIL",
+      "evidence": "t28_s1_06_sortable_columns.png"
+    },
+    {
+      "id": "T28-S1-07",
+      "req": "REQ-18",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Screen 1 Pagination Controls",
+      "testData": "Navigate to Page 2 (?page=2)",
+      "expected": "Renders 25 schemes per page; Page 2 displays distinct schemes 26–50 with working Prev/Next buttons",
+      "actual": "Page 1 first: \"SBI Nifty 50 ETF\nRegular\nIDCW\nSBI Funds \". Page 2 first: \"SBI LIQUID FUND\nRegular\nIDCW\nSBI Funds M\". Distinct items: true",
+      "status": "PASS",
+      "evidence": "t28_s1_07_pagination.png"
+    },
+    {
+      "id": "T28-S1-08",
+      "req": "REQ-17",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Click Fund Name or \"View Scheme\" (CLICK #6)",
+      "testData": "Click \"View Scheme\" on Parag Parikh Flexi Cap Fund row",
+      "expected": "Seamless client-side navigation to Screen 2 (/funds/:id) for the target mutual fund scheme",
+      "actual": "Navigated to URL: \"/funds/1\". Detail page header: \"undefined\"",
+      "status": "FAIL",
+      "evidence": "t28_s1_08_click_fund_navigate_screen2.png"
+    },
+    {
+      "id": "T28-S1-09",
+      "req": "REQ-11",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "Monthly Sync Button in Header (CLICK #5)",
+      "testData": "Click Sync History / Monthly Sync link in global navigation",
+      "expected": "Routes directly to Screen 4 (/admin/sync-logs) with live audit status",
+      "actual": "Navigated to: \"/admin/sync-logs\". Header: \"Sync Disclosures & Logs\"",
+      "status": "PASS",
+      "evidence": "t28_s1_09_header_sync_button.png"
+    },
+    {
+      "id": "T28-S1-10",
+      "req": "REQ-47 / Task 29",
+      "screen": "Screen 1 (/funds)",
+      "workflow": "AMFI Shared ISIN Disambiguation in Explorer",
+      "testData": "Query: INF204KB1XN0",
+      "expected": "Renders amber alert banner and exactly 2 distinct schemes with Series XXXVI and XXXVII and Shared ISIN badges",
+      "actual": "Banner found: true, Rows: 2, Series XXXVI: true, Series XXXVII: true",
+      "status": "PASS",
+      "evidence": "t28_s1_10_isin_disambiguation.png"
+    },
+    {
+      "id": "T28-S2-01",
+      "req": "REQ-20",
+      "screen": "Screen 2 (/funds/:id)",
+      "workflow": "Fund Metadata Cards & Header Valuation Strips",
+      "testData": "http://127.0.0.1:5173/funds/122639 (Parag Parikh Flexi Cap)",
+      "expected": "Displays NAV, AUM, TER, Benchmark (NIFTY 500 TRI), Fund Manager (Rajeev Thakkar), and Exit Load terms",
+      "actual": "Scheme: \"Parag Parikh Flexi Cap Fund\". NAV: true, TER: true, Benchmark: true, Manager: true, ExitLoad: false, AUM: true",
+      "status": "FAIL",
+      "evidence": "t28_s2_01_metadata_cards.png"
+    },
+    {
+      "id": "T28-S2-02",
+      "req": "REQ-21",
+      "screen": "Screen 2 (/funds/:id)",
+      "workflow": "Portfolio Breakdown Summary Line & Asset Stacked Bar",
+      "testData": "Parag Parikh Flexi Cap Fund Holdings Ingestion",
+      "expected": "Displays multi-asset breakdown (Equity, Debt, Cash, FoF) summing to 100% statutory portfolio weight",
+      "actual": "Allocation panel found: true. Details: \"India MF Tracker PRO  Portfolio & Holdings Analytics  CORE MODULES Mutual Funds 14430 Cross-Holdings Stocks Sync History Audit SYSTEM COVERAGE Securities 3676 Tracked Holdings 1255 Verified Backend En\"",
+      "status": "PASS",
+      "evidence": "t28_s2_02_portfolio_allocation_line.png"
+    },
+    {
+      "id": "T28-S2-03",
+      "req": "REQ-22",
+      "screen": "Screen 2 (/funds/:id)",
+      "workflow": "Search Stock Inside Fund (CLICK #2)",
+      "testData": "Search query: \"HDFC Bank\"",
+      "expected": "Instantly filters holdings table to instruments matching name, ticker, or ISIN",
+      "actual": "Returned 3 holdings rows. All match \"HDFC Bank\": true",
+      "status": "PASS",
+      "evidence": "t28_s2_03_search_stock_inside_fund.png"
+    },
+    {
+      "id": "T28-S2-04",
+      "req": "REQ-23",
+      "screen": "Screen 2 (/funds/:id)",
+      "workflow": "Filter Type Tabs: All, Stocks, FoF, Debt & Cash (CLICK #3)",
+      "testData": "Click \"Stocks\" Tab inside Parag Parikh Flexi Cap Fund",
+      "expected": "Displays asset tabs with live item counters; clicking \"Stocks\" isolates equity holdings",
+      "actual": "Tabs detected: All Holdings 102 | Stocks 73 | Underlying Mutual Funds 1 | Debt & Cash 28. Stock tab isolated 102 equities.",
+      "status": "PASS",
+      "evidence": "t28_s2_04_asset_filter_tabs.png"
+    },
+    {
+      "id": "T28-S2-05",
+      "req": "REQ-24",
+      "screen": "Screen 2 (/funds/:id)",
+      "workflow": "Click Stock Name to Open Screen 3 (CLICK #4)",
+      "testData": "Click stock link: \"/securities/INE040A01034\"",
+      "expected": "Navigates from holdings table to Screen 3 (/securities/:isin) for that company stock",
+      "actual": "Navigated to: \"/securities/INE040A01034\". Security Header: \"undefined\"",
+      "status": "FAIL",
+      "evidence": "t28_s2_05_click_stock_open_screen3.png"
+    },
+    {
+      "id": "T28-S2-06",
+      "req": "REQ-25",
+      "screen": "Screen 2 (/funds/:id)",
+      "workflow": "Click Underlying Mutual Fund for FoF (CLICK #5)",
+      "testData": "FoF Instrument: Parag Parikh Liquid Fund units (/funds/INF879O01068)",
+      "expected": "Clicking underlying FoF unit navigates to Screen 2 (/funds/:id) for the constituent mutual fund",
+      "actual": "Target link: \"Parag Parikh Liquid Fund- Direct Plan- Growth\". Navigated to URL: \"/funds/INF879O01068\". Opened Scheme: \"undefined\"",
+      "status": "FAIL",
+      "evidence": "t28_s2_06_click_fof_underlying.png"
+    },
+    {
+      "id": "T28-S2-07",
+      "req": "REQ-19",
+      "screen": "Screen 2 (/funds/:id)",
+      "workflow": "Back to All Funds Button (CLICK #1)",
+      "testData": "Click \"← Back to All Funds\"",
+      "expected": "Navigates back to Screen 1 (/funds) preserving user context",
+      "actual": "Navigated back to: \"/funds\"",
+      "status": "PASS",
+      "evidence": "t28_s2_07_back_button.png"
+    },
+    {
+      "id": "T28-S2-08",
+      "req": "REQ-47 / Task 29",
+      "screen": "Screen 2 (/funds/:id)",
+      "workflow": "Shared ISIN Notice Card & Sibling Scheme Navigation",
+      "testData": "http://127.0.0.1:5173/funds/142916 -> Click \"View Sibling Scheme\"",
+      "expected": "Renders Shared ISIN badge, source alert notice, and navigates reciprocally to sibling scheme (143451)",
+      "actual": "142916 Alert: true. Navigated to: \"/funds/143451\" (Series XXXVII: true, Backlink: true)",
+      "status": "PASS",
+      "evidence": "t28_s2_08_shared_isin_sibling_nav.png"
+    },
+    {
+      "id": "T28-S3-01",
+      "req": "REQ-26",
+      "screen": "Screen 3 (/securities/:isin)",
+      "workflow": "Stock Metadata Header (Name, Ticker, ISIN, Sector, Cap)",
+      "testData": "http://127.0.0.1:5173/securities/INE040A01034 (HDFC Bank Ltd)",
+      "expected": "Renders stock name (\"HDFC Bank Ltd\"), NSE Ticker (\"HDFCBANK\"), ISIN (\"INE040A01034\"), and Sector",
+      "actual": "Title: \"HDFC Bank Limited\". ISIN: true, Ticker: true, Sector: true",
+      "status": "PASS",
+      "evidence": "t28_s3_01_stock_metadata.png"
+    },
+    {
+      "id": "T28-S3-02",
+      "req": "REQ-27",
+      "screen": "Screen 3 (/securities/:isin)",
+      "workflow": "Total Mutual Funds Holding Stock (Count & ₹ Cr)",
+      "testData": "Cross-Holding aggregation for HDFC Bank Ltd",
+      "expected": "Renders summary KPI cards displaying aggregated holding schemes count and total market value in ₹ Cr",
+      "actual": "Aggregated Schemes: \"559\nSchemes\", Total Market Value: \"₹3,03,856.82 Cr\"",
+      "status": "PASS",
+      "evidence": "t28_s3_02_total_funds_holding_kpi.png"
+    },
+    {
+      "id": "T28-S3-03",
+      "req": "REQ-28",
+      "screen": "Screen 3 (/securities/:isin)",
+      "workflow": "Table of All Holding Funds (Value, Weight, Date)",
+      "testData": "Table rendering for INE040A01034",
+      "expected": "Renders table of mutual funds holding the stock sorted by market value descending with % weight and date",
+      "actual": "Rendered 559 holding funds. Headers: [MUTUAL FUND SCHEME, FUND HOUSE (AMC), CATEGORY, SHARES HELD, MARKET VALUE, PORTFOLIO WEIGHT, REPORTING DATE]. Sample row: \"SBI Nifty 50 ETF AMFI Code: 135106 \tSBI Funds Management Limited\tOther Scheme - ...\"",
+      "status": "PASS",
+      "evidence": "t28_s3_03_holding_funds_table.png"
+    },
+    {
+      "id": "T28-S3-04",
+      "req": "REQ-29",
+      "screen": "Screen 3 (/securities/:isin)",
+      "workflow": "Click Holding Fund to Navigate Back to Screen 2",
+      "testData": "Click holding scheme link: \"SBI Nifty 50 ETF\" (/funds/135106)",
+      "expected": "Navigates from reverse holdings table directly to that mutual fund scheme on Screen 2 (/funds/:id)",
+      "actual": "Target link: \"SBI Nifty 50 ETF\". Navigated to: \"/funds/135106\". Opened scheme: \"undefined\"",
+      "status": "FAIL",
+      "evidence": "t28_s3_04_click_holding_fund_navigate_screen2.png"
+    },
+    {
+      "id": "T28-S4-01",
+      "req": "REQ-30",
+      "screen": "Screen 4 (/admin/sync-logs)",
+      "workflow": "Screen 4 Header & KPI Summary Cards",
+      "testData": "http://127.0.0.1:5173/admin/sync-logs",
+      "expected": "Renders monthly batch update audit dashboard with KPI summary cards for total runs, successful ingestions, and failures",
+      "actual": "Header: \"Sync Disclosures & Logs\". KPIs detected: Total (false), Success (true), Failed (true)",
+      "status": "FAIL",
+      "evidence": "t28_s4_01_sync_kpi_cards.png"
+    },
+    {
+      "id": "T28-S4-02",
+      "req": "REQ-31",
+      "screen": "Screen 4 (/admin/sync-logs)",
+      "workflow": "Batch Audit Table Columns & Status Badges",
+      "testData": "Table rendering on /admin/sync-logs",
+      "expected": "Renders tabular audit logs with Run ID, Month, AMC/Scheme, Status badge (SUCCESS/FAILED), Holdings Count, and Timestamp",
+      "actual": "Rendered 100 audit log rows. Headers: [BATCH ID, PORTFOLIO MONTH, TARGET SCOPE / SCHEME, INGESTION STATUS, HOLDINGS INSERTED, SOURCE ARTIFACT, COMPLETED TIMESTAMP]. Sample log: \"#2171\t2026-10-31\t DSP FMP Series - 270 - 1172 Days AMFI: 151448 \t SUCCESS\t5\t12_d...\"",
+      "status": "PASS",
+      "evidence": "t28_s4_02_batch_audit_table.png"
+    },
+    {
+      "id": "T28-S4-03",
+      "req": "REQ-31",
+      "screen": "Screen 4 (/admin/sync-logs)",
+      "workflow": "Status Filter Tabs on Screen 4",
+      "testData": "Click Status Filter Tabs (All, Success, Failed)",
+      "expected": "Filters batch audit logs by statutory ingestion status",
+      "actual": "Detected tabs: Retry Failed Funds | Successful Ingestions | Failed Candidates Audit (7). Failed tab showed 100 logs.",
+      "status": "PASS",
+      "evidence": "t28_s4_03_status_filter_tabs.png"
+    },
+    {
+      "id": "T28-S4-04",
+      "req": "REQ-32",
+      "screen": "Screen 4 (/admin/sync-logs)",
+      "workflow": "\"Retry Failed Funds Now\" Button (CLICK #2 on Screen 4)",
+      "testData": "Click \"Retry Failed Funds\" button",
+      "expected": "Triggers retry ingestion handler (POST /api/sync-logs/retry) and renders evaluation summary dialog",
+      "actual": "Button: \"Retry Failed Funds\". Response dialog: \"Action acknowledged\"",
+      "status": "PASS",
+      "evidence": "t28_s4_04_retry_failed_funds_modal.png"
+    },
+    {
+      "id": "T28-CC-01",
+      "req": "REQ-47",
+      "screen": "Cross-Cutting",
+      "workflow": "Console Error & Exception Audit Across All 4 Screens",
+      "testData": "All page visits and user click flows",
+      "expected": "Zero uncaught JavaScript exceptions, zero runtime crashes, zero React hydration errors",
+      "actual": "Logged console errors: 0 (None)",
+      "status": "PASS",
+      "evidence": "CDP Console Event Stream"
+    },
+    {
+      "id": "T28-CC-02",
+      "req": "REQ-47",
+      "screen": "Cross-Cutting",
+      "workflow": "Network Request Status Code Audit (Zero 404/500 Errors)",
+      "testData": "All XHR/fetch calls to Fastify /api endpoints",
+      "expected": "Zero failed API calls (HTTP status < 400 for all valid application routes)",
+      "actual": "Failed network requests: 5 ([{\"url\":\"http://127.0.0.1:5173/api/funds?sort_by=family_aum&sort_order=desc&page=1&limit=25\",\"status\":400},{\"url\":\"http://127.0.0.1:5173/api/funds?sort_by=family_aum&sort_order=desc&page=1&limit=25\",\"status\":400},{\"url\":\"http://127.0.0.1:5173/api/funds/INF879O01068\",\"status\":404},{\"url\":\"http://127.0.0.1:5173/api/sync-logs/retry\",\"status\":400},{\"url\":\"http://127.0.0.1:5173/api/sync-logs/retry\",\"status\":400}])",
+      "status": "FAIL",
+      "evidence": "CDP Network Event Stream"
+    },
+    {
+      "id": "T28-CC-03",
+      "req": "REQ-47 / Anti-Fabrication",
+      "screen": "Cross-Cutting",
+      "workflow": "Live Data Authenticity Verification (Strict Null Fidelity)",
+      "testData": "Live database: mf_tracker_v2 on PostgreSQL 18.6",
+      "expected": "Database connected, zero mock/demo records active (isDemoData === false for all displayed schemes)",
+      "actual": "DB Status: \"connected\". Schemes verified authentic: true (0 demo records)",
+      "status": "PASS",
+      "evidence": "GET /api/health and GET /api/funds"
+    }
+  ],
+  "screenshots": [
+    {
+      "filename": "t28_s1_01_branding_freshness.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_01_branding_freshness.png",
+      "size": 213200
+    },
+    {
+      "filename": "t28_s1_02_category_tabs.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_02_category_tabs.png",
+      "size": 210753
+    },
+    {
+      "filename": "t28_s1_03_search_name_code_isin.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_03_search_name_code_isin.png",
+      "size": 199428
+    },
+    {
+      "filename": "t28_s1_04_amc_dropdown.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_04_amc_dropdown.png",
+      "size": 203184
+    },
+    {
+      "filename": "t28_s1_05_aum_ter_filter.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_05_aum_ter_filter.png",
+      "size": 202608
+    },
+    {
+      "filename": "t28_s1_06_sortable_columns.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_06_sortable_columns.png",
+      "size": 212011
+    },
+    {
+      "filename": "t28_s1_07_pagination.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_07_pagination.png",
+      "size": 213012
+    },
+    {
+      "filename": "t28_s1_08_click_fund_navigate_screen2.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_08_click_fund_navigate_screen2.png",
+      "size": 93387
+    },
+    {
+      "filename": "t28_s1_09_header_sync_button.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_09_header_sync_button.png",
+      "size": 213471
+    },
+    {
+      "filename": "t28_s1_10_isin_disambiguation.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s1_10_isin_disambiguation.png",
+      "size": 212959
+    },
+    {
+      "filename": "t28_s2_01_metadata_cards.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s2_01_metadata_cards.png",
+      "size": 201974
+    },
+    {
+      "filename": "t28_s2_02_portfolio_allocation_line.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s2_02_portfolio_allocation_line.png",
+      "size": 201974
+    },
+    {
+      "filename": "t28_s2_03_search_stock_inside_fund.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s2_03_search_stock_inside_fund.png",
+      "size": 202052
+    },
+    {
+      "filename": "t28_s2_04_asset_filter_tabs.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s2_04_asset_filter_tabs.png",
+      "size": 201974
+    },
+    {
+      "filename": "t28_s2_05_click_stock_open_screen3.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s2_05_click_stock_open_screen3.png",
+      "size": 91773
+    },
+    {
+      "filename": "t28_s2_06_click_fof_underlying.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s2_06_click_fof_underlying.png",
+      "size": 102512
+    },
+    {
+      "filename": "t28_s2_07_back_button.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s2_07_back_button.png",
+      "size": 213101
+    },
+    {
+      "filename": "t28_s2_08_shared_isin_sibling_nav.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s2_08_shared_isin_sibling_nav.png",
+      "size": 208573
+    },
+    {
+      "filename": "t28_s3_01_stock_metadata.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s3_01_stock_metadata.png",
+      "size": 206228
+    },
+    {
+      "filename": "t28_s3_02_total_funds_holding_kpi.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s3_02_total_funds_holding_kpi.png",
+      "size": 206229
+    },
+    {
+      "filename": "t28_s3_03_holding_funds_table.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s3_03_holding_funds_table.png",
+      "size": 206228
+    },
+    {
+      "filename": "t28_s3_04_click_holding_fund_navigate_screen2.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s3_04_click_holding_fund_navigate_screen2.png",
+      "size": 94485
+    },
+    {
+      "filename": "t28_s4_01_sync_kpi_cards.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s4_01_sync_kpi_cards.png",
+      "size": 213092
+    },
+    {
+      "filename": "t28_s4_02_batch_audit_table.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s4_02_batch_audit_table.png",
+      "size": 213090
+    },
+    {
+      "filename": "t28_s4_03_status_filter_tabs.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s4_03_status_filter_tabs.png",
+      "size": 227131
+    },
+    {
+      "filename": "t28_s4_04_retry_failed_funds_modal.png",
+      "filePath": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\61d43424-50f4-4620-bf80-a1073532b2ad\\task28_evidence\\t28_s4_04_retry_failed_funds_modal.png",
+      "size": 227122
+    }
+  ],
+  "consoleErrors": [],
+  "networkFailures": [
+    {
+      "url": "http://127.0.0.1:5173/api/funds?sort_by=family_aum&sort_order=desc&page=1&limit=25",
+      "status": 400
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/funds?sort_by=family_aum&sort_order=desc&page=1&limit=25",
+      "status": 400
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/funds/INF879O01068",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/sync-logs/retry",
+      "status": 400
+    },
+    {
+      "url": "http://127.0.0.1:5173/api/sync-logs/retry",
+      "status": 400
+    }
+  ],
+  "screenCoverage": {
+    "screen1_funds": 10,
+    "screen2_fund_detail": 8,
+    "screen3_security_detail": 4,
+    "screen4_sync_logs": 4,
+    "cross_cutting": 3
+  },
+  "req47Verdict": "FAIL",
+  "finalVerdict": "FAIL"
+}

@@ -1,0 +1,27 @@
+{
+  "backupTimestamp": "2026-11-18T04:24:50.598Z",
+  "database": "mf_tracker",
+  "host": "localhost:5432",
+  "sqlFile": "batch1_pre_import_backup_20261118_095500.sql",
+  "sqlSizeBytes": 13135172,
+  "sqlSizeMB": 12.53,
+  "sha256": "e0529a227faac11c641202667f7fd6a0acfe0a2f9388bb46370ca29ee3f21eee",
+  "format": "PostgreSQL Plaintext SQL dump (pg_dump -F p)",
+  "dumpCompleteMarker": true,
+  "baselineMetrics": {
+    "amcCount": 56,
+    "fundCount": 14430,
+    "verifiedFunds": 1797,
+    "securityCount": 3676,
+    "holdingCount": 105294,
+    "syncLogCount": 2230,
+    "fundsWithAum": 1783,
+    "fundsWithTer": 9547,
+    "fundsWithBenchmark": 1763,
+    "fundsWithManager": 81,
+    "fundsWithExitLoad": 81
+  },
+  "restoreTested": false,
+  "restoreTestNote": "Dump verified offline (headers, trailer, row counts). Live restore test requires separate authorized test environment.",
+  "verificationStatus": "VERIFIED_OK"
+}

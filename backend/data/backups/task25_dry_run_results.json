@@ -1,0 +1,5615 @@
+{
+  "updates": [
+    {
+      "id": 1303,
+      "schemeCode": "146074",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1355,
+      "schemeCode": "148952",
+      "schemeName": "Tata Dividend Yield Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1573,
+      "schemeCode": "144545",
+      "schemeName": "Tata Flexi Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1757,
+      "schemeCode": "119201",
+      "schemeName": "Tata Large & Mid Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY LargeMidcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2646,
+      "schemeCode": "135790",
+      "schemeName": "Tata Banking & Financial Services Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2653,
+      "schemeCode": "149068",
+      "schemeName": "Tata Business Cycle Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2692,
+      "schemeCode": "119244",
+      "schemeName": "Tata Infrastructure Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE India Infrastructure Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 6922,
+      "schemeCode": "101548",
+      "schemeName": "Tata Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8090,
+      "schemeCode": "150342",
+      "schemeName": "Tata Nifty India Digital ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Digital",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8245,
+      "schemeCode": "152284",
+      "schemeName": "Tata Gold Exchange Traded Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9186,
+      "schemeCode": "101746",
+      "schemeName": "Tata BSE Sensex Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE Sensex",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9209,
+      "schemeCode": "152578",
+      "schemeName": "Tata Nifty Financial Services Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9246,
+      "schemeCode": "152567",
+      "schemeName": "Tata Nifty MidSmall Healthcare Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty MidSmall Healthcare",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 683,
+      "schemeCode": "153689",
+      "schemeName": "Tata Liquid Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 922,
+      "schemeCode": "119421",
+      "schemeName": "Tata Money Market Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 924,
+      "schemeCode": "101986",
+      "schemeName": "Tata Money Market Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 925,
+      "schemeCode": "101847",
+      "schemeName": "Tata Money Market Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1302,
+      "schemeCode": "146073",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1307,
+      "schemeCode": "146072",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1354,
+      "schemeCode": "148947",
+      "schemeName": "Tata Dividend Yield Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1570,
+      "schemeCode": "144548",
+      "schemeName": "Tata Flexi Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1572,
+      "schemeCode": "144544",
+      "schemeName": "Tata Flexi Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1865,
+      "schemeCode": "100475",
+      "schemeName": "Tata Large Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 100",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1942,
+      "schemeCode": "119177",
+      "schemeName": "Tata Mid Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap 150",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1943,
+      "schemeCode": "102328",
+      "schemeName": "Tata Mid Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap 150",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2649,
+      "schemeCode": "135794",
+      "schemeName": "Tata Banking & Financial Services Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2685,
+      "schemeCode": "135809",
+      "schemeName": "Tata India Pharma & Healthcare Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Pharma",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2695,
+      "schemeCode": "147868",
+      "schemeName": "Tata Quant Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 200",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2697,
+      "schemeCode": "147866",
+      "schemeName": "Tata Quant Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 200",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2699,
+      "schemeCode": "147867",
+      "schemeName": "Tata Quant Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 200",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2694,
+      "schemeCode": "147869",
+      "schemeName": "Tata Quant Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 200",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2696,
+      "schemeCode": "147865",
+      "schemeName": "Tata Quant Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 200",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2698,
+      "schemeCode": "147864",
+      "schemeName": "Tata Quant Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 200",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8086,
+      "schemeCode": "150345",
+      "schemeName": "Tata Nifty India Digital ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Digital",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8087,
+      "schemeCode": "150341",
+      "schemeName": "Tata Nifty India Digital ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Digital",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8074,
+      "schemeCode": "152287",
+      "schemeName": "Tata Gold ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8088,
+      "schemeCode": "150344",
+      "schemeName": "Tata Nifty India Digital ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Digital",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8089,
+      "schemeCode": "150340",
+      "schemeName": "Tata Nifty India Digital ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Digital",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9188,
+      "schemeCode": "150693",
+      "schemeName": "TATA CRISIL-IBX GILT INDEX - APRIL 2026 INDEX FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL IBX Gilt Index - April 2026",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9189,
+      "schemeCode": "150697",
+      "schemeName": "TATA CRISIL-IBX GILT INDEX - APRIL 2026 INDEX FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL IBX Gilt Index - April 2026",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9190,
+      "schemeCode": "150694",
+      "schemeName": "TATA CRISIL-IBX GILT INDEX - APRIL 2026 INDEX FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL IBX Gilt Index - April 2026",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9191,
+      "schemeCode": "150695",
+      "schemeName": "TATA CRISIL-IBX GILT INDEX - APRIL 2026 INDEX FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL IBX Gilt Index - April 2026",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9192,
+      "schemeCode": "150696",
+      "schemeName": "TATA CRISIL-IBX GILT INDEX - APRIL 2026 INDEX FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL IBX Gilt Index - April 2026",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9187,
+      "schemeCode": "150692",
+      "schemeName": "TATA CRISIL-IBX GILT INDEX - APRIL 2026 INDEX FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL IBX Gilt Index - April 2026",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9196,
+      "schemeCode": "152559",
+      "schemeName": "Tata Nifty Auto Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Auto",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9267,
+      "schemeCode": "152837",
+      "schemeName": "Tata Nifty200 Alpha 30 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty200 Alpha 30 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9677,
+      "schemeCode": "115944",
+      "schemeName": "Tata Retirement Savings Fund-Conservative Plan",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Term Debt Hybrid 75+25 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 684,
+      "schemeCode": "153688",
+      "schemeName": "Tata Liquid Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 685,
+      "schemeCode": "102672",
+      "schemeName": "Tata Liquid Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 686,
+      "schemeCode": "119862",
+      "schemeName": "Tata Liquid Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 688,
+      "schemeCode": "101714",
+      "schemeName": "Tata Liquid Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1301,
+      "schemeCode": "146068",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1304,
+      "schemeCode": "146069",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1308,
+      "schemeCode": "146071",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1309,
+      "schemeCode": "146070",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1305,
+      "schemeCode": "146067",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1306,
+      "schemeCode": "146075",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1356,
+      "schemeCode": "148951",
+      "schemeName": "Tata Dividend Yield Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1357,
+      "schemeCode": "148948",
+      "schemeName": "Tata Dividend Yield Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1358,
+      "schemeCode": "148950",
+      "schemeName": "Tata Dividend Yield Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1359,
+      "schemeCode": "148949",
+      "schemeName": "Tata Dividend Yield Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1571,
+      "schemeCode": "144543",
+      "schemeName": "Tata Flexi Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1574,
+      "schemeCode": "144546",
+      "schemeName": "Tata Flexi Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1758,
+      "schemeCode": "101823",
+      "schemeName": "Tata Large & Mid Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY LargeMidcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1759,
+      "schemeCode": "101824",
+      "schemeName": "Tata Large & Mid Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY LargeMidcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1866,
+      "schemeCode": "119159",
+      "schemeName": "Tata Large Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 100",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1867,
+      "schemeCode": "102036",
+      "schemeName": "Tata Large Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 100",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1944,
+      "schemeCode": "102326",
+      "schemeName": "Tata Mid Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap 150",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1941,
+      "schemeCode": "119178",
+      "schemeName": "Tata Mid Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap 150",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2019,
+      "schemeCode": "151232",
+      "schemeName": "TATA MULTICAP FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Multicap 50:25:25",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2020,
+      "schemeCode": "151234",
+      "schemeName": "TATA MULTICAP FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Multicap 50:25:25",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2021,
+      "schemeCode": "151233",
+      "schemeName": "TATA MULTICAP FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Multicap 50:25:25",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2022,
+      "schemeCode": "151235",
+      "schemeName": "TATA MULTICAP FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Multicap 50:25:25",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2023,
+      "schemeCode": "151237",
+      "schemeName": "TATA MULTICAP FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Multicap 50:25:25",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2024,
+      "schemeCode": "151236",
+      "schemeName": "TATA MULTICAP FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Multicap 50:25:25",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2645,
+      "schemeCode": "135792",
+      "schemeName": "Tata Banking & Financial Services Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2648,
+      "schemeCode": "135793",
+      "schemeName": "Tata Banking & Financial Services Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2647,
+      "schemeCode": "135791",
+      "schemeName": "Tata Banking & Financial Services Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2651,
+      "schemeCode": "149066",
+      "schemeName": "Tata Business Cycle Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2652,
+      "schemeCode": "149067",
+      "schemeName": "Tata Business Cycle Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2656,
+      "schemeCode": "135795",
+      "schemeName": "Tata Digital India Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty IT",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2657,
+      "schemeCode": "135798",
+      "schemeName": "Tata Digital India Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty IT",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2660,
+      "schemeCode": "135800",
+      "schemeName": "Tata Digital India Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty IT",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2662,
+      "schemeCode": "119172",
+      "schemeName": "Tata Ethical Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Shariah",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2666,
+      "schemeCode": "150532",
+      "schemeName": "TATA HOUSING OPPORTUNITIES FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Housing",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2672,
+      "schemeCode": "135806",
+      "schemeName": "Tata India Consumer Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Consumption",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2673,
+      "schemeCode": "135801",
+      "schemeName": "Tata India Consumer Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Consumption",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2676,
+      "schemeCode": "135805",
+      "schemeName": "Tata India Consumer Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Consumption",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2684,
+      "schemeCode": "135807",
+      "schemeName": "Tata India Pharma & Healthcare Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Pharma",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2654,
+      "schemeCode": "149070",
+      "schemeName": "Tata Business Cycle Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2655,
+      "schemeCode": "149069",
+      "schemeName": "Tata Business Cycle Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2658,
+      "schemeCode": "135796",
+      "schemeName": "Tata Digital India Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty IT",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2659,
+      "schemeCode": "135799",
+      "schemeName": "Tata Digital India Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty IT",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2661,
+      "schemeCode": "135797",
+      "schemeName": "Tata Digital India Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty IT",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2663,
+      "schemeCode": "119171",
+      "schemeName": "Tata Ethical Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Shariah",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2664,
+      "schemeCode": "101833",
+      "schemeName": "Tata Ethical Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Shariah",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2665,
+      "schemeCode": "100415",
+      "schemeName": "Tata Ethical Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty500 Shariah",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2667,
+      "schemeCode": "150534",
+      "schemeName": "TATA HOUSING OPPORTUNITIES FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Housing",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2668,
+      "schemeCode": "150533",
+      "schemeName": "TATA HOUSING OPPORTUNITIES FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Housing",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2669,
+      "schemeCode": "150537",
+      "schemeName": "TATA HOUSING OPPORTUNITIES FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Housing",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2670,
+      "schemeCode": "150535",
+      "schemeName": "TATA HOUSING OPPORTUNITIES FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Housing",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2671,
+      "schemeCode": "150536",
+      "schemeName": "TATA HOUSING OPPORTUNITIES FUND",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Housing",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2674,
+      "schemeCode": "135802",
+      "schemeName": "Tata India Consumer Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Consumption",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2675,
+      "schemeCode": "135803",
+      "schemeName": "Tata India Consumer Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Consumption",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2677,
+      "schemeCode": "135804",
+      "schemeName": "Tata India Consumer Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Consumption",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2687,
+      "schemeCode": "135811",
+      "schemeName": "Tata India Pharma & Healthcare Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Pharma",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2689,
+      "schemeCode": "135812",
+      "schemeName": "Tata India Pharma & Healthcare Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Pharma",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2691,
+      "schemeCode": "101852",
+      "schemeName": "Tata Infrastructure Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE India Infrastructure Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2688,
+      "schemeCode": "135810",
+      "schemeName": "Tata India Pharma & Healthcare Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Pharma",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2690,
+      "schemeCode": "119243",
+      "schemeName": "Tata Infrastructure Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE India Infrastructure Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2700,
+      "schemeCode": "135817",
+      "schemeName": "Tata Resources & Energy Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Commodities",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2701,
+      "schemeCode": "135816",
+      "schemeName": "Tata Resources & Energy Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Commodities",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2704,
+      "schemeCode": "135813",
+      "schemeName": "Tata Resources & Energy Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Commodities",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2693,
+      "schemeCode": "101766",
+      "schemeName": "Tata Infrastructure Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE India Infrastructure Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2702,
+      "schemeCode": "135814",
+      "schemeName": "Tata Resources & Energy Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Commodities",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2703,
+      "schemeCode": "135818",
+      "schemeName": "Tata Resources & Energy Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Commodities",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2705,
+      "schemeCode": "135815",
+      "schemeName": "Tata Resources & Energy Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Commodities",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2835,
+      "schemeCode": "145210",
+      "schemeName": "Tata Small Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Smallcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2837,
+      "schemeCode": "145208",
+      "schemeName": "Tata Small Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Smallcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2839,
+      "schemeCode": "145205",
+      "schemeName": "Tata Small Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Smallcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2834,
+      "schemeCode": "145209",
+      "schemeName": "Tata Small Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Smallcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2836,
+      "schemeCode": "145206",
+      "schemeName": "Tata Small Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Smallcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2838,
+      "schemeCode": "145207",
+      "schemeName": "Tata Small Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Smallcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 6923,
+      "schemeCode": "119950",
+      "schemeName": "Tata Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 6924,
+      "schemeCode": "133974",
+      "schemeName": "Tata Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 6925,
+      "schemeCode": "101547",
+      "schemeName": "Tata Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 6926,
+      "schemeCode": "133975",
+      "schemeName": "Tata Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8075,
+      "schemeCode": "152288",
+      "schemeName": "Tata Gold ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8076,
+      "schemeCode": "152289",
+      "schemeName": "Tata Gold ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8077,
+      "schemeCode": "152290",
+      "schemeName": "Tata Gold ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8078,
+      "schemeCode": "152286",
+      "schemeName": "Tata Gold ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8079,
+      "schemeCode": "152291",
+      "schemeName": "Tata Gold ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8091,
+      "schemeCode": "150343",
+      "schemeName": "Tata Nifty India Digital ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Digital",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8093,
+      "schemeCode": "152294",
+      "schemeName": "Tata Silver ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of silver",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8094,
+      "schemeCode": "152295",
+      "schemeName": "Tata Silver ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of silver",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8095,
+      "schemeCode": "152297",
+      "schemeName": "Tata Silver ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of silver",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8096,
+      "schemeCode": "152296",
+      "schemeName": "Tata Silver ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of silver",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8097,
+      "schemeCode": "152292",
+      "schemeName": "Tata Silver ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of silver",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9208,
+      "schemeCode": "152579",
+      "schemeName": "Tata Nifty Financial Services Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9193,
+      "schemeCode": "119288",
+      "schemeName": "Tata Nifty 50 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9194,
+      "schemeCode": "101659",
+      "schemeName": "Tata Nifty 50 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9197,
+      "schemeCode": "152558",
+      "schemeName": "Tata Nifty Auto Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Auto",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9198,
+      "schemeCode": "152560",
+      "schemeName": "Tata Nifty Auto Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Auto",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9199,
+      "schemeCode": "152561",
+      "schemeName": "Tata Nifty Auto Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Auto",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9200,
+      "schemeCode": "152556",
+      "schemeName": "Tata Nifty Auto Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Auto",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9207,
+      "schemeCode": "152577",
+      "schemeName": "Tata Nifty Financial Services Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9213,
+      "schemeCode": "151301",
+      "schemeName": "Tata Nifty G-Sec Dec 2026 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2026 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9219,
+      "schemeCode": "151273",
+      "schemeName": "Tata Nifty G-Sec Dec 2029 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2029 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9225,
+      "schemeCode": "152742",
+      "schemeName": "Tata Nifty India Tourism Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Tourism Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9210,
+      "schemeCode": "152574",
+      "schemeName": "Tata Nifty Financial Services Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9211,
+      "schemeCode": "152575",
+      "schemeName": "Tata Nifty Financial Services Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9212,
+      "schemeCode": "152576",
+      "schemeName": "Tata Nifty Financial Services Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9214,
+      "schemeCode": "151302",
+      "schemeName": "Tata Nifty G-Sec Dec 2026 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2026 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9215,
+      "schemeCode": "151305",
+      "schemeName": "Tata Nifty G-Sec Dec 2026 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2026 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9216,
+      "schemeCode": "151306",
+      "schemeName": "Tata Nifty G-Sec Dec 2026 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2026 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9217,
+      "schemeCode": "151304",
+      "schemeName": "Tata Nifty G-Sec Dec 2026 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2026 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9218,
+      "schemeCode": "151303",
+      "schemeName": "Tata Nifty G-Sec Dec 2026 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2026 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9220,
+      "schemeCode": "151274",
+      "schemeName": "Tata Nifty G-Sec Dec 2029 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2029 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9221,
+      "schemeCode": "151278",
+      "schemeName": "Tata Nifty G-Sec Dec 2029 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2029 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9222,
+      "schemeCode": "151275",
+      "schemeName": "Tata Nifty G-Sec Dec 2029 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2029 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9223,
+      "schemeCode": "151277",
+      "schemeName": "Tata Nifty G-Sec Dec 2029 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2029 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9224,
+      "schemeCode": "151276",
+      "schemeName": "Tata Nifty G-Sec Dec 2029 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty G-Sec Dec 2029 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9226,
+      "schemeCode": "152744",
+      "schemeName": "Tata Nifty India Tourism Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Tourism Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9227,
+      "schemeCode": "152743",
+      "schemeName": "Tata Nifty India Tourism Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Tourism Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9228,
+      "schemeCode": "152746",
+      "schemeName": "Tata Nifty India Tourism Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Tourism Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9229,
+      "schemeCode": "152745",
+      "schemeName": "Tata Nifty India Tourism Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Tourism Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9230,
+      "schemeCode": "152747",
+      "schemeName": "Tata Nifty India Tourism Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Tourism Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9238,
+      "schemeCode": "150741",
+      "schemeName": "Tata Nifty Midcap 150 Momentum 50 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap150 Momentum 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9239,
+      "schemeCode": "150740",
+      "schemeName": "Tata Nifty Midcap 150 Momentum 50 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap150 Momentum 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9240,
+      "schemeCode": "150742",
+      "schemeName": "Tata Nifty Midcap 150 Momentum 50 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap150 Momentum 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9241,
+      "schemeCode": "150739",
+      "schemeName": "Tata Nifty Midcap 150 Momentum 50 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap150 Momentum 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9242,
+      "schemeCode": "150743",
+      "schemeName": "Tata Nifty Midcap 150 Momentum 50 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap150 Momentum 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9244,
+      "schemeCode": "152565",
+      "schemeName": "Tata Nifty MidSmall Healthcare Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty MidSmall Healthcare",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9245,
+      "schemeCode": "152566",
+      "schemeName": "Tata Nifty MidSmall Healthcare Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty MidSmall Healthcare",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9243,
+      "schemeCode": "152564",
+      "schemeName": "Tata Nifty MidSmall Healthcare Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty MidSmall Healthcare",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9255,
+      "schemeCode": "152570",
+      "schemeName": "Tata Nifty Realty Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Realty",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9262,
+      "schemeCode": "150326",
+      "schemeName": "Tata Nifty SDL Plus AAA PSU Bond Dec 2027 60 40 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus AAA PSU Bond Dec 2027 60:40 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9247,
+      "schemeCode": "152562",
+      "schemeName": "Tata Nifty MidSmall Healthcare Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty MidSmall Healthcare",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9248,
+      "schemeCode": "152563",
+      "schemeName": "Tata Nifty MidSmall Healthcare Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty MidSmall Healthcare",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9256,
+      "schemeCode": "152571",
+      "schemeName": "Tata Nifty Realty Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Realty",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9257,
+      "schemeCode": "152572",
+      "schemeName": "Tata Nifty Realty Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Realty",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9258,
+      "schemeCode": "152573",
+      "schemeName": "Tata Nifty Realty Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Realty",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9259,
+      "schemeCode": "152568",
+      "schemeName": "Tata Nifty Realty Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Realty",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9260,
+      "schemeCode": "152569",
+      "schemeName": "Tata Nifty Realty Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Realty",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9261,
+      "schemeCode": "150331",
+      "schemeName": "Tata Nifty SDL Plus AAA PSU Bond Dec 2027 60 40 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus AAA PSU Bond Dec 2027 60:40 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9263,
+      "schemeCode": "150328",
+      "schemeName": "Tata Nifty SDL Plus AAA PSU Bond Dec 2027 60 40 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus AAA PSU Bond Dec 2027 60:40 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9264,
+      "schemeCode": "150327",
+      "schemeName": "Tata Nifty SDL Plus AAA PSU Bond Dec 2027 60 40 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus AAA PSU Bond Dec 2027 60:40 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9265,
+      "schemeCode": "150330",
+      "schemeName": "Tata Nifty SDL Plus AAA PSU Bond Dec 2027 60 40 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus AAA PSU Bond Dec 2027 60:40 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9266,
+      "schemeCode": "150329",
+      "schemeName": "Tata Nifty SDL Plus AAA PSU Bond Dec 2027 60 40 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus AAA PSU Bond Dec 2027 60:40 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9268,
+      "schemeCode": "152833",
+      "schemeName": "Tata Nifty200 Alpha 30 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty200 Alpha 30 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9270,
+      "schemeCode": "152835",
+      "schemeName": "Tata Nifty200 Alpha 30 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty200 Alpha 30 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9271,
+      "schemeCode": "152838",
+      "schemeName": "Tata Nifty200 Alpha 30 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty200 Alpha 30 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9272,
+      "schemeCode": "152834",
+      "schemeName": "Tata Nifty200 Alpha 30 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty200 Alpha 30 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9499,
+      "schemeCode": "145801",
+      "schemeName": "Tata Nifty 50 Exchange Traded Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9500,
+      "schemeCode": "149959",
+      "schemeName": "Tata Nifty India Digital Exchange Traded Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty India Digital",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9501,
+      "schemeCode": "147614",
+      "schemeName": "Tata Nifty Private Bank Exchange Traded Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Private Bank",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9502,
+      "schemeCode": "152285",
+      "schemeName": "Tata Silver Exchange Traded Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of silver",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9676,
+      "schemeCode": "119256",
+      "schemeName": "Tata Retirement Savings Fund-Conservative Plan",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Term Debt Hybrid 75+25 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9679,
+      "schemeCode": "115943",
+      "schemeName": "Tata Retirement Savings Fund-Moderate Plan",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Hybrid 25+75 - Aggressive Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9680,
+      "schemeCode": "115942",
+      "schemeName": "Tata Retirement Savings Fund-Progressive Plan",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9681,
+      "schemeCode": "119251",
+      "schemeName": "Tata Retirement Savings Fund-Progressive Plan",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 687,
+      "schemeCode": "119861",
+      "schemeName": "Tata Liquid Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 923,
+      "schemeCode": "119424",
+      "schemeName": "Tata Money Market Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1300,
+      "schemeCode": "146076",
+      "schemeName": "Tata Ultra Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1569,
+      "schemeCode": "144547",
+      "schemeName": "Tata Flexi Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1756,
+      "schemeCode": "119202",
+      "schemeName": "Tata Large & Mid Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY LargeMidcap 250",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 1864,
+      "schemeCode": "119160",
+      "schemeName": "Tata Large Cap Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 100",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2644,
+      "schemeCode": "135789",
+      "schemeName": "Tata Banking & Financial Services Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Financial Services",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2650,
+      "schemeCode": "149071",
+      "schemeName": "Tata Business Cycle Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 2686,
+      "schemeCode": "135808",
+      "schemeName": "Tata India Pharma & Healthcare Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Pharma",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 6921,
+      "schemeCode": "119949",
+      "schemeName": "Tata Short Term Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 8092,
+      "schemeCode": "152293",
+      "schemeName": "Tata Silver ETF Fund of Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of silver",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9185,
+      "schemeCode": "119287",
+      "schemeName": "Tata BSE Sensex Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE Sensex",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9195,
+      "schemeCode": "152557",
+      "schemeName": "Tata Nifty Auto Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Auto",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9237,
+      "schemeCode": "150738",
+      "schemeName": "Tata Nifty Midcap 150 Momentum 50 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Midcap150 Momentum 50",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9269,
+      "schemeCode": "152836",
+      "schemeName": "Tata Nifty200 Alpha 30 Index Fund",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty200 Alpha 30 Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 9678,
+      "schemeCode": "119255",
+      "schemeName": "Tata Retirement Savings Fund-Moderate Plan",
+      "amc": "tata-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Hybrid 25+75 - Aggressive Index",
+      "source": "71_tata_all_schemes_2024_09.xlsx [Tata Scheme Risk o Meter]"
+    },
+    {
+      "id": 353,
+      "schemeCode": "119100",
+      "schemeName": "DSP Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 53,
+      "schemeCode": "144646",
+      "schemeName": "DSP Corporate Bond Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Corporate Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CORP BOND]"
+    },
+    {
+      "id": 351,
+      "schemeCode": "119099",
+      "schemeName": "DSP Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 1001,
+      "schemeCode": "146062",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1165,
+      "schemeCode": "119226",
+      "schemeName": "DSP Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 5044,
+      "schemeCode": "118994",
+      "schemeName": "DSP Conservative Hybrid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Hybrid 85+15 - Conservative Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CONSERVATIVE HYBRID]"
+    },
+    {
+      "id": 5378,
+      "schemeCode": "131301",
+      "schemeName": "DSP 10 year Constant Maturity Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 5452,
+      "schemeCode": "124175",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5458,
+      "schemeCode": "124172",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5895,
+      "schemeCode": "148771",
+      "schemeName": "DSP Floating Interest Rates Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FRF]"
+    },
+    {
+      "id": 6353,
+      "schemeCode": "118924",
+      "schemeName": "DSP Medium Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MEDIUM TERM]"
+    },
+    {
+      "id": 6745,
+      "schemeCode": "154655",
+      "schemeName": "DSP Financial Services Sectoral Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Crisil Financial Services Short Term Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FINSERV SECT DEBT]"
+    },
+    {
+      "id": 7000,
+      "schemeCode": "119205",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7008,
+      "schemeCode": "117995",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7234,
+      "schemeCode": "133923",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7849,
+      "schemeCode": "130493",
+      "schemeName": "DSP Income Plus Arbitrage Omni FoF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "40% NIFTY 50 Arbitrage Index + 60% NIFTY Composite Debt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [IPAF]"
+    },
+    {
+      "id": 8469,
+      "schemeCode": "149970",
+      "schemeName": "DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus G-Sec Jun 2028 30:70 Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2028]"
+    },
+    {
+      "id": 10099,
+      "schemeCode": "150842",
+      "schemeName": "DSP FMP Series - 267 - 1172 Days",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FMP SR 267 1172D]"
+    },
+    {
+      "id": 6134,
+      "schemeCode": "103348",
+      "schemeName": "DSP Liquid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [LIQUID]"
+    },
+    {
+      "id": 6572,
+      "schemeCode": "123288",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 54,
+      "schemeCode": "144647",
+      "schemeName": "DSP Corporate Bond Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Corporate Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CORP BOND]"
+    },
+    {
+      "id": 55,
+      "schemeCode": "144651",
+      "schemeName": "DSP Corporate Bond Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Corporate Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CORP BOND]"
+    },
+    {
+      "id": 56,
+      "schemeCode": "144648",
+      "schemeName": "DSP Corporate Bond Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Corporate Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CORP BOND]"
+    },
+    {
+      "id": 57,
+      "schemeCode": "144644",
+      "schemeName": "DSP Corporate Bond Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Corporate Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CORP BOND]"
+    },
+    {
+      "id": 58,
+      "schemeCode": "144650",
+      "schemeName": "DSP Corporate Bond Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Corporate Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CORP BOND]"
+    },
+    {
+      "id": 59,
+      "schemeCode": "144645",
+      "schemeName": "DSP Corporate Bond Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Corporate Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CORP BOND]"
+    },
+    {
+      "id": 60,
+      "schemeCode": "144649",
+      "schemeName": "DSP Corporate Bond Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Corporate Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CORP BOND]"
+    },
+    {
+      "id": 184,
+      "schemeCode": "119084",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 185,
+      "schemeCode": "119082",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 186,
+      "schemeCode": "119083",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 187,
+      "schemeCode": "119087",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 188,
+      "schemeCode": "119085",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 189,
+      "schemeCode": "119086",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 190,
+      "schemeCode": "101839",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 191,
+      "schemeCode": "101840",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 192,
+      "schemeCode": "117061",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 193,
+      "schemeCode": "117062",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 194,
+      "schemeCode": "101838",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 195,
+      "schemeCode": "101837",
+      "schemeName": "DSP Credit Risk Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Credit Risk Debt B-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CREDIT RISK]"
+    },
+    {
+      "id": 352,
+      "schemeCode": "119101",
+      "schemeName": "DSP Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 354,
+      "schemeCode": "100084",
+      "schemeName": "DSP Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 355,
+      "schemeCode": "100085",
+      "schemeName": "DSP Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 356,
+      "schemeCode": "100086",
+      "schemeName": "DSP Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 1002,
+      "schemeCode": "146065",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1003,
+      "schemeCode": "146064",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1004,
+      "schemeCode": "146061",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1005,
+      "schemeCode": "146066",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1006,
+      "schemeCode": "146063",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1007,
+      "schemeCode": "149313",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1008,
+      "schemeCode": "149312",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1009,
+      "schemeCode": "149311",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1010,
+      "schemeCode": "149310",
+      "schemeName": "DSP Overnight Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Overnight Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [OVERNIGHT]"
+    },
+    {
+      "id": 1166,
+      "schemeCode": "119222",
+      "schemeName": "DSP Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 1167,
+      "schemeCode": "119224",
+      "schemeName": "DSP Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 1168,
+      "schemeCode": "119223",
+      "schemeName": "DSP Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 1169,
+      "schemeCode": "101306",
+      "schemeName": "DSP Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 1170,
+      "schemeCode": "101304",
+      "schemeName": "DSP Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 1171,
+      "schemeCode": "101305",
+      "schemeName": "DSP Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 1172,
+      "schemeCode": "101303",
+      "schemeName": "DSP Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 3740,
+      "schemeCode": "154593",
+      "schemeName": "DSP NIFTY 10 YR BENCHMARK G-SEC ETF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 10 yr Benchmark G-Sec Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [10YR GSEC ETF]"
+    },
+    {
+      "id": 5045,
+      "schemeCode": "118992",
+      "schemeName": "DSP Conservative Hybrid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Hybrid 85+15 - Conservative Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CONSERVATIVE HYBRID]"
+    },
+    {
+      "id": 5046,
+      "schemeCode": "118993",
+      "schemeName": "DSP Conservative Hybrid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Hybrid 85+15 - Conservative Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CONSERVATIVE HYBRID]"
+    },
+    {
+      "id": 5047,
+      "schemeCode": "102450",
+      "schemeName": "DSP Conservative Hybrid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Hybrid 85+15 - Conservative Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CONSERVATIVE HYBRID]"
+    },
+    {
+      "id": 5048,
+      "schemeCode": "102451",
+      "schemeName": "DSP Conservative Hybrid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Hybrid 85+15 - Conservative Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CONSERVATIVE HYBRID]"
+    },
+    {
+      "id": 5049,
+      "schemeCode": "102448",
+      "schemeName": "DSP Conservative Hybrid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Hybrid 85+15 - Conservative Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [CONSERVATIVE HYBRID]"
+    },
+    {
+      "id": 5379,
+      "schemeCode": "131304",
+      "schemeName": "DSP 10 year Constant Maturity Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 5380,
+      "schemeCode": "131303",
+      "schemeName": "DSP 10 year Constant Maturity Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 5381,
+      "schemeCode": "131302",
+      "schemeName": "DSP 10 year Constant Maturity Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 5382,
+      "schemeCode": "131297",
+      "schemeName": "DSP 10 year Constant Maturity Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 5383,
+      "schemeCode": "131298",
+      "schemeName": "DSP 10 year Constant Maturity Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 5384,
+      "schemeCode": "131299",
+      "schemeName": "DSP 10 year Constant Maturity Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 5385,
+      "schemeCode": "131300",
+      "schemeName": "DSP 10 year Constant Maturity Gilt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Gilt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [GILT]"
+    },
+    {
+      "id": 5453,
+      "schemeCode": "124178",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5454,
+      "schemeCode": "124182",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5455,
+      "schemeCode": "124176",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5456,
+      "schemeCode": "124177",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5457,
+      "schemeCode": "124183",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5459,
+      "schemeCode": "124174",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5460,
+      "schemeCode": "124173",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5461,
+      "schemeCode": "124180",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5462,
+      "schemeCode": "124181",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5463,
+      "schemeCode": "124179",
+      "schemeName": "DSP Banking and PSU Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty Banking & PSU Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BANKING PSU]"
+    },
+    {
+      "id": 5741,
+      "schemeCode": "119239",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5742,
+      "schemeCode": "119238",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5743,
+      "schemeCode": "119240",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5744,
+      "schemeCode": "119236",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5745,
+      "schemeCode": "119237",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5746,
+      "schemeCode": "105669",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5747,
+      "schemeCode": "105668",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5748,
+      "schemeCode": "111786",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5749,
+      "schemeCode": "105667",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5750,
+      "schemeCode": "105878",
+      "schemeName": "DSP Dynamic Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [DYNAMICTERM]"
+    },
+    {
+      "id": 5896,
+      "schemeCode": "148769",
+      "schemeName": "DSP Floating Interest Rates Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FRF]"
+    },
+    {
+      "id": 5897,
+      "schemeCode": "148768",
+      "schemeName": "DSP Floating Interest Rates Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FRF]"
+    },
+    {
+      "id": 5898,
+      "schemeCode": "148770",
+      "schemeName": "DSP Floating Interest Rates Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Short Duration Debt A-II Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FRF]"
+    },
+    {
+      "id": 6130,
+      "schemeCode": "119125",
+      "schemeName": "DSP Liquid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [LIQUID]"
+    },
+    {
+      "id": 6131,
+      "schemeCode": "119124",
+      "schemeName": "DSP Liquid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [LIQUID]"
+    },
+    {
+      "id": 6132,
+      "schemeCode": "119123",
+      "schemeName": "DSP Liquid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [LIQUID]"
+    },
+    {
+      "id": 6133,
+      "schemeCode": "103347",
+      "schemeName": "DSP Liquid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [LIQUID]"
+    },
+    {
+      "id": 6135,
+      "schemeCode": "103349",
+      "schemeName": "DSP Liquid Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [LIQUID]"
+    },
+    {
+      "id": 6354,
+      "schemeCode": "118922",
+      "schemeName": "DSP Medium Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MEDIUM TERM]"
+    },
+    {
+      "id": 6355,
+      "schemeCode": "118921",
+      "schemeName": "DSP Medium Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MEDIUM TERM]"
+    },
+    {
+      "id": 6356,
+      "schemeCode": "100078",
+      "schemeName": "DSP Medium Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MEDIUM TERM]"
+    },
+    {
+      "id": 6357,
+      "schemeCode": "100077",
+      "schemeName": "DSP Medium Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MEDIUM TERM]"
+    },
+    {
+      "id": 6358,
+      "schemeCode": "100079",
+      "schemeName": "DSP Medium Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MEDIUM TERM]"
+    },
+    {
+      "id": 6571,
+      "schemeCode": "154425",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6573,
+      "schemeCode": "119106",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6574,
+      "schemeCode": "119108",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6575,
+      "schemeCode": "119107",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6576,
+      "schemeCode": "154426",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6577,
+      "schemeCode": "100087",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6578,
+      "schemeCode": "100088",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6579,
+      "schemeCode": "123287",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6580,
+      "schemeCode": "100089",
+      "schemeName": "DSP Money Market Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Money Market A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [MONEYMARKET]"
+    },
+    {
+      "id": 6743,
+      "schemeCode": "154654",
+      "schemeName": "DSP Financial Services Sectoral Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Crisil Financial Services Short Term Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FINSERV SECT DEBT]"
+    },
+    {
+      "id": 6744,
+      "schemeCode": "154653",
+      "schemeName": "DSP Financial Services Sectoral Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Crisil Financial Services Short Term Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FINSERV SECT DEBT]"
+    },
+    {
+      "id": 6746,
+      "schemeCode": "154652",
+      "schemeName": "DSP Financial Services Sectoral Debt Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Crisil Financial Services Short Term Debt Index A-II",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FINSERV SECT DEBT]"
+    },
+    {
+      "id": 7001,
+      "schemeCode": "119206",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7002,
+      "schemeCode": "119203",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7003,
+      "schemeCode": "119204",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7004,
+      "schemeCode": "119207",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7005,
+      "schemeCode": "104138",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7006,
+      "schemeCode": "104140",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7007,
+      "schemeCode": "117063",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7009,
+      "schemeCode": "104139",
+      "schemeName": "DSP Ultra Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Ultra Short Duration Debt A-I Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [ULTRA]"
+    },
+    {
+      "id": 7230,
+      "schemeCode": "133925",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7231,
+      "schemeCode": "133922",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7232,
+      "schemeCode": "133928",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7233,
+      "schemeCode": "133924",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7235,
+      "schemeCode": "133926",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7236,
+      "schemeCode": "133919",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7237,
+      "schemeCode": "133920",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7238,
+      "schemeCode": "133921",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7239,
+      "schemeCode": "133927",
+      "schemeName": "DSP Ultra Short to Short Term Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY Low Duration Debt Index A-I",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [USTST]"
+    },
+    {
+      "id": 7850,
+      "schemeCode": "130491",
+      "schemeName": "DSP Income Plus Arbitrage Omni FoF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "40% NIFTY 50 Arbitrage Index + 60% NIFTY Composite Debt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [IPAF]"
+    },
+    {
+      "id": 7851,
+      "schemeCode": "130492",
+      "schemeName": "DSP Income Plus Arbitrage Omni FoF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "40% NIFTY 50 Arbitrage Index + 60% NIFTY Composite Debt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [IPAF]"
+    },
+    {
+      "id": 7852,
+      "schemeCode": "130490",
+      "schemeName": "DSP Income Plus Arbitrage Omni FoF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "40% NIFTY 50 Arbitrage Index + 60% NIFTY Composite Debt Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [IPAF]"
+    },
+    {
+      "id": 8150,
+      "schemeCode": "152528",
+      "schemeName": "DSP US Specific Debt Passive FoF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "MSCI U.S. Government Bond Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [US DEBT FOF]"
+    },
+    {
+      "id": 8151,
+      "schemeCode": "152529",
+      "schemeName": "DSP US Specific Debt Passive FoF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "MSCI U.S. Government Bond Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [US DEBT FOF]"
+    },
+    {
+      "id": 8152,
+      "schemeCode": "152527",
+      "schemeName": "DSP US Specific Debt Passive FoF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "MSCI U.S. Government Bond Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [US DEBT FOF]"
+    },
+    {
+      "id": 8153,
+      "schemeCode": "152530",
+      "schemeName": "DSP US Specific Debt Passive FoF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "MSCI U.S. Government Bond Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [US DEBT FOF]"
+    },
+    {
+      "id": 8427,
+      "schemeCode": "151329",
+      "schemeName": "DSP CRISIL-IBX 50:50 Gilt Plus SDL - April 2033 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL-IBX 50:50 Gilt Plus SDL Index – April 2033",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2033]"
+    },
+    {
+      "id": 8428,
+      "schemeCode": "151328",
+      "schemeName": "DSP CRISIL-IBX 50:50 Gilt Plus SDL - April 2033 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL-IBX 50:50 Gilt Plus SDL Index – April 2033",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2033]"
+    },
+    {
+      "id": 8429,
+      "schemeCode": "151327",
+      "schemeName": "DSP CRISIL-IBX 50:50 Gilt Plus SDL - April 2033 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL-IBX 50:50 Gilt Plus SDL Index – April 2033",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2033]"
+    },
+    {
+      "id": 8430,
+      "schemeCode": "151330",
+      "schemeName": "DSP CRISIL-IBX 50:50 Gilt Plus SDL - April 2033 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL-IBX 50:50 Gilt Plus SDL Index – April 2033",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2033]"
+    },
+    {
+      "id": 8470,
+      "schemeCode": "149971",
+      "schemeName": "DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus G-Sec Jun 2028 30:70 Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2028]"
+    },
+    {
+      "id": 8471,
+      "schemeCode": "149968",
+      "schemeName": "DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus G-Sec Jun 2028 30:70 Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2028]"
+    },
+    {
+      "id": 8472,
+      "schemeCode": "149969",
+      "schemeName": "DSP Nifty SDL Plus G-Sec Jun 2028 30:70 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus G-Sec Jun 2028 30:70 Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2028]"
+    },
+    {
+      "id": 8473,
+      "schemeCode": "151373",
+      "schemeName": "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus G-Sec Sep 2027 50:50 Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2027]"
+    },
+    {
+      "id": 8474,
+      "schemeCode": "151371",
+      "schemeName": "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus G-Sec Sep 2027 50:50 Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2027]"
+    },
+    {
+      "id": 8475,
+      "schemeCode": "151370",
+      "schemeName": "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus G-Sec Sep 2027 50:50 Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2027]"
+    },
+    {
+      "id": 8476,
+      "schemeCode": "151372",
+      "schemeName": "DSP Nifty SDL Plus G-Sec Sep 2027 50:50 Index Fund",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty SDL Plus G-Sec Sep 2027 50:50 Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [SDLGSEC2027]"
+    },
+    {
+      "id": 9310,
+      "schemeCode": "152555",
+      "schemeName": "DSP BSE Liquid Rate ETF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE Liquid Rate Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [BSE LIQUID ETF]"
+    },
+    {
+      "id": 9315,
+      "schemeCode": "142589",
+      "schemeName": "DSP NIFTY 1D Rate Liquid ETF",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 1D Rate Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [LIQUIDETF]"
+    },
+    {
+      "id": 10100,
+      "schemeCode": "150840",
+      "schemeName": "DSP FMP Series - 267 - 1172 Days",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FMP SR 267 1172D]"
+    },
+    {
+      "id": 10101,
+      "schemeCode": "150843",
+      "schemeName": "DSP FMP Series - 267 - 1172 Days",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FMP SR 267 1172D]"
+    },
+    {
+      "id": 10102,
+      "schemeCode": "150841",
+      "schemeName": "DSP FMP Series - 267 - 1172 Days",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FMP SR 267 1172D]"
+    },
+    {
+      "id": 10103,
+      "schemeCode": "151449",
+      "schemeName": "DSP FMP Series - 270 - 1172 Days",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FMP SR 270 1172D]"
+    },
+    {
+      "id": 10104,
+      "schemeCode": "151450",
+      "schemeName": "DSP FMP Series - 270 - 1172 Days",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FMP SR 270 1172D]"
+    },
+    {
+      "id": 10105,
+      "schemeCode": "151447",
+      "schemeName": "DSP FMP Series - 270 - 1172 Days",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FMP SR 270 1172D]"
+    },
+    {
+      "id": 10106,
+      "schemeCode": "151448",
+      "schemeName": "DSP FMP Series - 270 - 1172 Days",
+      "amc": "dsp-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Medium Duration Debt A-III Index",
+      "source": "12_dsp_statutory_debt_2026_10.xlsx [FMP SR 270 1172D]"
+    },
+    {
+      "id": 317,
+      "schemeCode": "134494",
+      "schemeName": "Quantum Dynamic Term Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QDBF]"
+    },
+    {
+      "id": 1444,
+      "schemeCode": "141070",
+      "schemeName": "Quantum ELSS Tax Saver Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QTSF]"
+    },
+    {
+      "id": 3079,
+      "schemeCode": "154516",
+      "schemeName": "Quantum Flexi Cap Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QFLEXI]"
+    },
+    {
+      "id": 8052,
+      "schemeCode": "150390",
+      "schemeName": "Quantum Nifty 50 ETF FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 50 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QNFOF]"
+    },
+    {
+      "id": 318,
+      "schemeCode": "134493",
+      "schemeName": "Quantum Dynamic Term Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QDBF]"
+    },
+    {
+      "id": 319,
+      "schemeCode": "141061",
+      "schemeName": "Quantum Dynamic Term Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QDBF]"
+    },
+    {
+      "id": 320,
+      "schemeCode": "141060",
+      "schemeName": "Quantum Dynamic Term Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QDBF]"
+    },
+    {
+      "id": 648,
+      "schemeCode": "103736",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 649,
+      "schemeCode": "103734",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 650,
+      "schemeCode": "103735",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 651,
+      "schemeCode": "141065",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 652,
+      "schemeCode": "141066",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 653,
+      "schemeCode": "141067",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 654,
+      "schemeCode": "152299",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 655,
+      "schemeCode": "152298",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 656,
+      "schemeCode": "152301",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 657,
+      "schemeCode": "152300",
+      "schemeName": "Quantum Liquid Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Liquid Debt A-I Index",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLF]"
+    },
+    {
+      "id": 1442,
+      "schemeCode": "111549",
+      "schemeName": "Quantum ELSS Tax Saver Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QTSF]"
+    },
+    {
+      "id": 1443,
+      "schemeCode": "111550",
+      "schemeName": "Quantum ELSS Tax Saver Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QTSF]"
+    },
+    {
+      "id": 1445,
+      "schemeCode": "141071",
+      "schemeName": "Quantum ELSS Tax Saver Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QTSF]"
+    },
+    {
+      "id": 2545,
+      "schemeCode": "147372",
+      "schemeName": "QUANTUM ESG BEST IN CLASS STRATEGY FUND",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY100 ESG TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QESG]"
+    },
+    {
+      "id": 2546,
+      "schemeCode": "147371",
+      "schemeName": "QUANTUM ESG BEST IN CLASS STRATEGY FUND",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY100 ESG TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QESG]"
+    },
+    {
+      "id": 2547,
+      "schemeCode": "153094",
+      "schemeName": "Quantum Ethical Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500 Shariah TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QETHICAL]"
+    },
+    {
+      "id": 2548,
+      "schemeCode": "153095",
+      "schemeName": "Quantum Ethical Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 500 Shariah TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QETHICAL]"
+    },
+    {
+      "id": 2824,
+      "schemeCode": "152107",
+      "schemeName": "QUANTUM SMALL CAP FUND",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 250 SmallCap TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QSCAPF]"
+    },
+    {
+      "id": 2825,
+      "schemeCode": "152108",
+      "schemeName": "QUANTUM SMALL CAP FUND",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 250 SmallCap TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QSCAPF]"
+    },
+    {
+      "id": 2896,
+      "schemeCode": "103490",
+      "schemeName": "Quantum Value Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLTEVF]"
+    },
+    {
+      "id": 2897,
+      "schemeCode": "103491",
+      "schemeName": "Quantum Value Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLTEVF]"
+    },
+    {
+      "id": 2898,
+      "schemeCode": "141068",
+      "schemeName": "Quantum Value Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLTEVF]"
+    },
+    {
+      "id": 2899,
+      "schemeCode": "141069",
+      "schemeName": "Quantum Value Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QLTEVF]"
+    },
+    {
+      "id": 3078,
+      "schemeCode": "154515",
+      "schemeName": "Quantum Flexi Cap Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QFLEXI]"
+    },
+    {
+      "id": 4699,
+      "schemeCode": "152474",
+      "schemeName": "Quantum Multi Asset Allocation Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY 50 TRI (40%)+ Nifty Composite Debt Index A – III(45%) + Domestic Price of Gold (15%)",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QMULTI]"
+    },
+    {
+      "id": 4700,
+      "schemeCode": "152475",
+      "schemeName": "Quantum Multi Asset Allocation Fund",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY 50 TRI (40%)+ Nifty Composite Debt Index A – III(45%) + Domestic Price of Gold (15%)",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QMULTI]"
+    },
+    {
+      "id": 8044,
+      "schemeCode": "112039",
+      "schemeName": "Quantum Diversified Equity All Cap Active FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QEFOF]"
+    },
+    {
+      "id": 8045,
+      "schemeCode": "112038",
+      "schemeName": "Quantum Diversified Equity All Cap Active FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QEFOF]"
+    },
+    {
+      "id": 8046,
+      "schemeCode": "141063",
+      "schemeName": "Quantum Diversified Equity All Cap Active FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QEFOF]"
+    },
+    {
+      "id": 8047,
+      "schemeCode": "141062",
+      "schemeName": "Quantum Diversified Equity All Cap Active FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QEFOF]"
+    },
+    {
+      "id": 8048,
+      "schemeCode": "115132",
+      "schemeName": "Quantum Gold ETF FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QGSF]"
+    },
+    {
+      "id": 8049,
+      "schemeCode": "141064",
+      "schemeName": "Quantum Gold ETF FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QGSF]"
+    },
+    {
+      "id": 8050,
+      "schemeCode": "117608",
+      "schemeName": "Quantum Multi Asset Active FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index (20%) + CRISIL Liquid Debt A-I Index (25%) + Nifty 50 TRI (40%) + Domestic price of Gold (15%)",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QMAFOF]"
+    },
+    {
+      "id": 8051,
+      "schemeCode": "141072",
+      "schemeName": "Quantum Multi Asset Active FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "CRISIL Dynamic Bond A-III Index (20%) + CRISIL Liquid Debt A-I Index (25%) + Nifty 50 TRI (40%) + Domestic price of Gold (15%)",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QMAFOF]"
+    },
+    {
+      "id": 8053,
+      "schemeCode": "150389",
+      "schemeName": "Quantum Nifty 50 ETF FOF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 50 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QNFOF]"
+    },
+    {
+      "id": 8243,
+      "schemeCode": "107693",
+      "schemeName": "Quantum Gold ETF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Domestic Price of Gold",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QGF]"
+    },
+    {
+      "id": 9478,
+      "schemeCode": "108479",
+      "schemeName": "Quantum Nifty 50 ETF",
+      "amc": "quantum-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "Nifty 50 TRI",
+      "source": "21_quantum_all_schemes_2026_10.xlsx [QNF]"
+    },
+    {
+      "id": 2970,
+      "schemeCode": "141810",
+      "schemeName": "Groww ELSS Tax Saver Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [141808]"
+    },
+    {
+      "id": 2970,
+      "schemeCode": "141810",
+      "schemeName": "Groww ELSS Tax Saver Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Nil. Units are subject to a statutory lock-in period of 3 years from the date of allotment.",
+      "source": "Verified Umbrella Family Primary [141808]"
+    },
+    {
+      "id": 2971,
+      "schemeCode": "141862",
+      "schemeName": "Groww ELSS Tax Saver Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [141808]"
+    },
+    {
+      "id": 2971,
+      "schemeCode": "141862",
+      "schemeName": "Groww ELSS Tax Saver Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Nil. Units are subject to a statutory lock-in period of 3 years from the date of allotment.",
+      "source": "Verified Umbrella Family Primary [141808]"
+    },
+    {
+      "id": 2968,
+      "schemeCode": "141807",
+      "schemeName": "Groww ELSS Tax Saver Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [141808]"
+    },
+    {
+      "id": 2968,
+      "schemeCode": "141807",
+      "schemeName": "Groww ELSS Tax Saver Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Nil. Units are subject to a statutory lock-in period of 3 years from the date of allotment.",
+      "source": "Verified Umbrella Family Primary [141808]"
+    },
+    {
+      "id": 3183,
+      "schemeCode": "116547",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3183,
+      "schemeCode": "116547",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3191,
+      "schemeCode": "140812",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3191,
+      "schemeCode": "140812",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3188,
+      "schemeCode": "116548",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3188,
+      "schemeCode": "116548",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3189,
+      "schemeCode": "140813",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3189,
+      "schemeCode": "140813",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3190,
+      "schemeCode": "140810",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3190,
+      "schemeCode": "140810",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3185,
+      "schemeCode": "140814",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3185,
+      "schemeCode": "140814",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3186,
+      "schemeCode": "140809",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3186,
+      "schemeCode": "140809",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3184,
+      "schemeCode": "119134",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3184,
+      "schemeCode": "119134",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3187,
+      "schemeCode": "140811",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Anupam Tiwari",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 3187,
+      "schemeCode": "140811",
+      "schemeName": "Groww Large Cap Fund",
+      "amc": "groww-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 30 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119133]"
+    },
+    {
+      "id": 8019,
+      "schemeCode": "145551",
+      "schemeName": "Motilal Oswal Nasdaq 100 Fund of Fund",
+      "amc": "motilal-oswal-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Swapnil Mayekar, Rakesh Shetty",
+      "source": "Verified Umbrella Family Primary [145552]"
+    },
+    {
+      "id": 8019,
+      "schemeCode": "145551",
+      "schemeName": "Motilal Oswal Nasdaq 100 Fund of Fund",
+      "amc": "motilal-oswal-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 15 days; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [145552]"
+    },
+    {
+      "id": 1904,
+      "schemeCode": "105758",
+      "schemeName": "HDFC Mid Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Chirag Setalvad",
+      "source": "Verified Umbrella Family Primary [118989]"
+    },
+    {
+      "id": 1904,
+      "schemeCode": "105758",
+      "schemeName": "HDFC Mid Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118989]"
+    },
+    {
+      "id": 1905,
+      "schemeCode": "118988",
+      "schemeName": "HDFC Mid Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Chirag Setalvad",
+      "source": "Verified Umbrella Family Primary [118989]"
+    },
+    {
+      "id": 1905,
+      "schemeCode": "118988",
+      "schemeName": "HDFC Mid Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118989]"
+    },
+    {
+      "id": 1906,
+      "schemeCode": "105757",
+      "schemeName": "HDFC Mid Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Chirag Setalvad",
+      "source": "Verified Umbrella Family Primary [118989]"
+    },
+    {
+      "id": 1906,
+      "schemeCode": "105757",
+      "schemeName": "HDFC Mid Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118989]"
+    },
+    {
+      "id": 1855,
+      "schemeCode": "119585",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Dinesh Balachandran",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1855,
+      "schemeCode": "119585",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "0.25% within 30 days; 0.10% between 31 and 90 days; Nil after 90 days",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1855,
+      "schemeCode": "119585",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 100 TRI",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1856,
+      "schemeCode": "103616",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Dinesh Balachandran",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1856,
+      "schemeCode": "103616",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "0.25% within 30 days; 0.10% between 31 and 90 days; Nil after 90 days",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1856,
+      "schemeCode": "103616",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 100 TRI",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1857,
+      "schemeCode": "103504",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Dinesh Balachandran",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1857,
+      "schemeCode": "103504",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "0.25% within 30 days; 0.10% between 31 and 90 days; Nil after 90 days",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1857,
+      "schemeCode": "103504",
+      "schemeName": "SBI Large Cap Fund",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 100 TRI",
+      "source": "Verified Umbrella Family Primary [119598]"
+    },
+    {
+      "id": 1919,
+      "schemeCode": "118666",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Manish Gunwani, Dhrumil Shah",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1919,
+      "schemeCode": "118666",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1923,
+      "schemeCode": "100376",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Manish Gunwani, Dhrumil Shah",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1923,
+      "schemeCode": "100376",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1921,
+      "schemeCode": "100375",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Manish Gunwani, Dhrumil Shah",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1921,
+      "schemeCode": "100375",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1922,
+      "schemeCode": "106260",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Manish Gunwani, Dhrumil Shah",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1922,
+      "schemeCode": "106260",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1924,
+      "schemeCode": "100377",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Manish Gunwani, Dhrumil Shah",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1924,
+      "schemeCode": "100377",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1920,
+      "schemeCode": "118665",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Manish Gunwani, Dhrumil Shah",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1920,
+      "schemeCode": "118665",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118668]"
+    },
+    {
+      "id": 1808,
+      "schemeCode": "102000",
+      "schemeName": "HDFC Large Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rahul Baijal",
+      "source": "Verified Umbrella Family Primary [119018]"
+    },
+    {
+      "id": 1808,
+      "schemeCode": "102000",
+      "schemeName": "HDFC Large Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119018]"
+    },
+    {
+      "id": 1809,
+      "schemeCode": "119017",
+      "schemeName": "HDFC Large Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rahul Baijal",
+      "source": "Verified Umbrella Family Primary [119018]"
+    },
+    {
+      "id": 1809,
+      "schemeCode": "119017",
+      "schemeName": "HDFC Large Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119018]"
+    },
+    {
+      "id": 1810,
+      "schemeCode": "102001",
+      "schemeName": "HDFC Large Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rahul Baijal",
+      "source": "Verified Umbrella Family Primary [119018]"
+    },
+    {
+      "id": 1810,
+      "schemeCode": "102001",
+      "schemeName": "HDFC Large Cap Fund",
+      "amc": "hdfc-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% if redeemed within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119018]"
+    },
+    {
+      "id": 1437,
+      "schemeCode": "147482",
+      "schemeName": "Parag Parikh ELSS Tax Saver Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rajeev Thakkar, Raunak Onkar, Raj Mehta, Rukun Tarachandani",
+      "source": "Verified Umbrella Family Primary [147481]"
+    },
+    {
+      "id": 1437,
+      "schemeCode": "147482",
+      "schemeName": "Parag Parikh ELSS Tax Saver Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Nil. Units are subject to a statutory lock-in period of 3 years from the date of allotment.",
+      "source": "Verified Umbrella Family Primary [147481]"
+    },
+    {
+      "id": 628,
+      "schemeCode": "143263",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Raj Mehta",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 628,
+      "schemeCode": "143263",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Graded exit load within 7 days: Day 1: 0.0070%, Day 2: 0.0065%, Day 3: 0.0060%, Day 4: 0.0055%, Day 5: 0.0050%, Day 6: 0.0045%, Day 7 onwards: Nil",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 631,
+      "schemeCode": "143265",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Raj Mehta",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 631,
+      "schemeCode": "143265",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Graded exit load within 7 days: Day 1: 0.0070%, Day 2: 0.0065%, Day 3: 0.0060%, Day 4: 0.0055%, Day 5: 0.0050%, Day 6: 0.0045%, Day 7 onwards: Nil",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 630,
+      "schemeCode": "143262",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Raj Mehta",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 630,
+      "schemeCode": "143262",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Graded exit load within 7 days: Day 1: 0.0070%, Day 2: 0.0065%, Day 3: 0.0060%, Day 4: 0.0055%, Day 5: 0.0050%, Day 6: 0.0045%, Day 7 onwards: Nil",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 632,
+      "schemeCode": "143264",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Raj Mehta",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 632,
+      "schemeCode": "143264",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Graded exit load within 7 days: Day 1: 0.0070%, Day 2: 0.0065%, Day 3: 0.0060%, Day 4: 0.0055%, Day 5: 0.0050%, Day 6: 0.0045%, Day 7 onwards: Nil",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 633,
+      "schemeCode": "143260",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Raj Mehta",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 633,
+      "schemeCode": "143260",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Graded exit load within 7 days: Day 1: 0.0070%, Day 2: 0.0065%, Day 3: 0.0060%, Day 4: 0.0055%, Day 5: 0.0050%, Day 6: 0.0045%, Day 7 onwards: Nil",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 634,
+      "schemeCode": "143261",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Raj Mehta",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 634,
+      "schemeCode": "143261",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Graded exit load within 7 days: Day 1: 0.0070%, Day 2: 0.0065%, Day 3: 0.0060%, Day 4: 0.0055%, Day 5: 0.0050%, Day 6: 0.0045%, Day 7 onwards: Nil",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 635,
+      "schemeCode": "143266",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Raj Mehta",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 635,
+      "schemeCode": "143266",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "Graded exit load within 7 days: Day 1: 0.0070%, Day 2: 0.0065%, Day 3: 0.0060%, Day 4: 0.0055%, Day 5: 0.0050%, Day 6: 0.0045%, Day 7 onwards: Nil",
+      "source": "Verified Umbrella Family Primary [143269]"
+    },
+    {
+      "id": 1748,
+      "schemeCode": "119720",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Saurabh Pant",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 1748,
+      "schemeCode": "119720",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "0.10% within 30 days; Nil after 30 days",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 1748,
+      "schemeCode": "119720",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY LARGE MIDCAP 250 TRI",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 1749,
+      "schemeCode": "101530",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Saurabh Pant",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 1749,
+      "schemeCode": "101530",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "0.10% within 30 days; Nil after 30 days",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 1749,
+      "schemeCode": "101530",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY LARGE MIDCAP 250 TRI",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 1751,
+      "schemeCode": "103024",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Saurabh Pant",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 1751,
+      "schemeCode": "103024",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "0.10% within 30 days; Nil after 30 days",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 1751,
+      "schemeCode": "103024",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "NIFTY LARGE MIDCAP 250 TRI",
+      "source": "Verified Umbrella Family Primary [119721]"
+    },
+    {
+      "id": 2810,
+      "schemeCode": "118775",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Samir Rachh",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2810,
+      "schemeCode": "118775",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2814,
+      "schemeCode": "113177",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Samir Rachh",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2814,
+      "schemeCode": "113177",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2813,
+      "schemeCode": "113178",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Samir Rachh",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2813,
+      "schemeCode": "113178",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2815,
+      "schemeCode": "113179",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Samir Rachh",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2815,
+      "schemeCode": "113179",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2811,
+      "schemeCode": "118777",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Samir Rachh",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 2811,
+      "schemeCode": "118777",
+      "schemeName": "Nippon India Small Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118778]"
+    },
+    {
+      "id": 1548,
+      "schemeCode": "153964",
+      "schemeName": "Parag Parikh Flexi Cap Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rajeev Thakkar, Raunak Onkar, Raj Mehta, Rukun Tarachandani",
+      "source": "Verified Umbrella Family Primary [122639]"
+    },
+    {
+      "id": 1548,
+      "schemeCode": "153964",
+      "schemeName": "Parag Parikh Flexi Cap Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "2% if redeemed within 365 days; 1% between 366 and 730 days; Nil after 730 days (10% exempt)",
+      "source": "Verified Umbrella Family Primary [122639]"
+    },
+    {
+      "id": 1549,
+      "schemeCode": "122640",
+      "schemeName": "Parag Parikh Flexi Cap Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rajeev Thakkar, Raunak Onkar, Raj Mehta, Rukun Tarachandani",
+      "source": "Verified Umbrella Family Primary [122639]"
+    },
+    {
+      "id": 1549,
+      "schemeCode": "122640",
+      "schemeName": "Parag Parikh Flexi Cap Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "2% if redeemed within 365 days; 1% between 366 and 730 days; Nil after 730 days (10% exempt)",
+      "source": "Verified Umbrella Family Primary [122639]"
+    },
+    {
+      "id": 1550,
+      "schemeCode": "153965",
+      "schemeName": "Parag Parikh Flexi Cap Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rajeev Thakkar, Raunak Onkar, Raj Mehta, Rukun Tarachandani",
+      "source": "Verified Umbrella Family Primary [122639]"
+    },
+    {
+      "id": 1550,
+      "schemeCode": "153965",
+      "schemeName": "Parag Parikh Flexi Cap Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "2% if redeemed within 365 days; 1% between 366 and 730 days; Nil after 730 days (10% exempt)",
+      "source": "Verified Umbrella Family Primary [122639]"
+    },
+    {
+      "id": 4395,
+      "schemeCode": "148961",
+      "schemeName": "Parag Parikh Conservative Hybrid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rajeev Thakkar, Raunak Onkar, Raj Mehta, Rukun Tarachandani",
+      "source": "Verified Umbrella Family Primary [148958]"
+    },
+    {
+      "id": 4395,
+      "schemeCode": "148961",
+      "schemeName": "Parag Parikh Conservative Hybrid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "10% of units free from exit load; 1.00% if redeemed within 1 year; Nil after 1 year",
+      "source": "Verified Umbrella Family Primary [148958]"
+    },
+    {
+      "id": 4397,
+      "schemeCode": "148960",
+      "schemeName": "Parag Parikh Conservative Hybrid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rajeev Thakkar, Raunak Onkar, Raj Mehta, Rukun Tarachandani",
+      "source": "Verified Umbrella Family Primary [148958]"
+    },
+    {
+      "id": 4397,
+      "schemeCode": "148960",
+      "schemeName": "Parag Parikh Conservative Hybrid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "10% of units free from exit load; 1.00% if redeemed within 1 year; Nil after 1 year",
+      "source": "Verified Umbrella Family Primary [148958]"
+    },
+    {
+      "id": 4396,
+      "schemeCode": "148959",
+      "schemeName": "Parag Parikh Conservative Hybrid Fund",
+      "amc": "ppfas-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rajeev Thakkar, Raunak Onkar, Raj Mehta, Rukun Tarachandani",
+      "source": "Verified Umbrella Family Primary [148958]"
+    },
+    {
+      "id": 4396,
+      "schemeCode": "148959",
+      "schemeName": "Parag Parikh Conservative Hybrid Fund",
+      "amc": "ppfas-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "10% of units free from exit load; 1.00% if redeemed within 1 year; Nil after 1 year",
+      "source": "Verified Umbrella Family Primary [148958]"
+    },
+    {
+      "id": 1653,
+      "schemeCode": "119834",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rama Iyer Srinivasan",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 1653,
+      "schemeCode": "119834",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 1653,
+      "schemeCode": "119834",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 1655,
+      "schemeCode": "102765",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rama Iyer Srinivasan",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 1655,
+      "schemeCode": "102765",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 1655,
+      "schemeCode": "102765",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 1656,
+      "schemeCode": "102756",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Rama Iyer Srinivasan",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 1656,
+      "schemeCode": "102756",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1.00% within 1 year; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 1656,
+      "schemeCode": "102756",
+      "schemeName": "SBI FOCUSED FUND",
+      "amc": "sbi-mf",
+      "field": "benchmark",
+      "oldVal": null,
+      "newVal": "BSE 500 TRI",
+      "source": "Verified Umbrella Family Primary [119727]"
+    },
+    {
+      "id": 3322,
+      "schemeCode": "118652",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan, Ashutosh Bhargava",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3322,
+      "schemeCode": "118652",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3325,
+      "schemeCode": "101163",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan, Ashutosh Bhargava",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3325,
+      "schemeCode": "101163",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3326,
+      "schemeCode": "106252",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan, Ashutosh Bhargava",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3326,
+      "schemeCode": "106252",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3327,
+      "schemeCode": "106253",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan, Ashutosh Bhargava",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3327,
+      "schemeCode": "106253",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3328,
+      "schemeCode": "101162",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan, Ashutosh Bhargava",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3328,
+      "schemeCode": "101162",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3329,
+      "schemeCode": "101161",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan, Ashutosh Bhargava",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3329,
+      "schemeCode": "101161",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3323,
+      "schemeCode": "118651",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan, Ashutosh Bhargava",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3323,
+      "schemeCode": "118651",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118650]"
+    },
+    {
+      "id": 3403,
+      "schemeCode": "118758",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3403,
+      "schemeCode": "118758",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3402,
+      "schemeCode": "118756",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3402,
+      "schemeCode": "118756",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3405,
+      "schemeCode": "102433",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3405,
+      "schemeCode": "102433",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3406,
+      "schemeCode": "102432",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3406,
+      "schemeCode": "102432",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3407,
+      "schemeCode": "102431",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "fundManager",
+      "oldVal": null,
+      "newVal": "Sailesh Raj Bhan",
+      "source": "Verified Umbrella Family Primary [118759]"
+    },
+    {
+      "id": 3407,
+      "schemeCode": "102431",
+      "schemeName": "Nippon India Pharma Fund",
+      "amc": "nippon-mf",
+      "field": "exitLoad",
+      "oldVal": null,
+      "newVal": "1% if redeemed within 1 month; Nil thereafter",
+      "source": "Verified Umbrella Family Primary [118759]"
+    }
+  ],
+  "skipped": []
+}

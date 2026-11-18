@@ -1,0 +1,3219 @@
+{
+  "totalAudited": 285,
+  "assetTypeMismatchCount": 1,
+  "assetTypeMismatches": [
+    {
+      "isin": "INF0RQ622028",
+      "dbId": 1221,
+      "dbName": "Corporate Debt Market Development Fund - Class A2 Units",
+      "dbAssetType": "DEBT",
+      "manifestName": "Corporate Debt Market Development Fund Class A2",
+      "expectedAssetType": "MUTUAL_FUND_UNIT",
+      "amcs": [
+        "nippon-mf"
+      ]
+    }
+  ],
+  "nameVariationCount": 70,
+  "nameVariations": [
+    {
+      "isin": "INE018A01030",
+      "dbId": 7,
+      "dbName": "Larsen & Toubro Ltd.",
+      "manifestNames": [
+        "Larsen & Toubro Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE685A01028",
+      "dbId": 170,
+      "dbName": "Torrent Pharmaceuticals Ltd.",
+      "manifestNames": [
+        "Torrent Pharmaceuticals Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE158A01026",
+      "dbId": 1424,
+      "dbName": "Hero MotoCorp Ltd.",
+      "manifestNames": [
+        "Hero MotoCorp Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE465A01025",
+      "dbId": 283,
+      "dbName": "Bharat Forge Ltd.",
+      "manifestNames": [
+        "Bharat Forge Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE1CDF01017",
+      "dbId": 241,
+      "dbName": "Vedanta Aluminium Metal Ltd.",
+      "manifestNames": [
+        "Vedanta Aluminium Metal Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE669C01036",
+      "dbId": 234,
+      "dbName": "Tech Mahindra Ltd.",
+      "manifestNames": [
+        "Tech Mahindra Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE881D01027",
+      "dbId": 1158,
+      "dbName": "Oracle Financial Ser Software Ltd.",
+      "manifestNames": [
+        "Oracle Financial Services Software Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE19RI01016",
+      "dbId": 1428,
+      "dbName": "Tenneco Clean Air India Ltd.",
+      "manifestNames": [
+        "Tenneco Clean Air India Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE121A01024",
+      "dbId": 177,
+      "dbName": "Cholamandalam Investment & Finance Co. Ltd.",
+      "manifestNames": [
+        "Cholamandalam Investment and Finance Company Ltd"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE358A01014",
+      "dbId": 1388,
+      "dbName": "Abbott India Ltd.",
+      "manifestNames": [
+        "Abbott India Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE216A01030",
+      "dbId": 262,
+      "dbName": "Britannia Industries Ltd.",
+      "manifestNames": [
+        "Britannia Industries Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE387A01021",
+      "dbId": 348,
+      "dbName": "Sundram Fasteners Ltd.",
+      "manifestNames": [
+        "Sundram Fasteners Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE298A01020",
+      "dbId": 206,
+      "dbName": "Cummins India Ltd.",
+      "manifestNames": [
+        "Cummins India Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE171A01029",
+      "dbId": 274,
+      "dbName": "The Federal Bank Ltd.",
+      "manifestNames": [
+        "The Federal Bank Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE976I01016",
+      "dbId": 197,
+      "dbName": "Tata Capital Ltd.",
+      "manifestNames": [
+        "Tata Capital Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE935A01035",
+      "dbId": 1105,
+      "dbName": "Glenmark Pharmaceuticals Ltd.",
+      "manifestNames": [
+        "Glenmark Pharmaceuticals Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE180A01020",
+      "dbId": 294,
+      "dbName": "Max Financial Services Ltd.",
+      "manifestNames": [
+        "Max Financial Services Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE094A01015",
+      "dbId": 347,
+      "dbName": "Hindustan Petroleum Corp. Ltd.",
+      "manifestNames": [
+        "Hindustan Petroleum Corporation Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE949L01017",
+      "dbId": 273,
+      "dbName": "Au Small Finance Bank Ltd.",
+      "manifestNames": [
+        "AU Small Finance Bank Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE956O01016",
+      "dbId": 1361,
+      "dbName": "Lenskart Solutions Ltd.",
+      "manifestNames": [
+        "Lenskart Solutions Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE036D01028",
+      "dbId": 1130,
+      "dbName": "Karur Vysya Bank Ltd.",
+      "manifestNames": [
+        "Karur Vysya Bank Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE095A01012",
+      "dbId": 188,
+      "dbName": "Indusind Bank Ltd.",
+      "manifestNames": [
+        "IndusInd Bank Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE406A01037",
+      "dbId": 1112,
+      "dbName": "Aurobindo Pharma Ltd.",
+      "manifestNames": [
+        "Aurobindo Pharma Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE491A01021",
+      "dbId": 1147,
+      "dbName": "City Union Bank Ltd.",
+      "manifestNames": [
+        "City Union Bank Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE343H01029",
+      "dbId": 1355,
+      "dbName": "Solar Industries India Ltd.",
+      "manifestNames": [
+        "Solar Industries India Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE721I01024",
+      "dbId": 208,
+      "dbName": "National Stock Exchange of India Limited",
+      "manifestNames": [
+        "National Stock Exchange Of India Ltd"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE2J8701016",
+      "dbId": 258,
+      "dbName": "SKF India (Industrial) Limited",
+      "manifestNames": [
+        "SKF India (Industrial) Ltd"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE053A01029",
+      "dbId": 297,
+      "dbName": "Indian Hotels Company Ltd.",
+      "manifestNames": [
+        "The Indian Hotels Company Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE324D01010",
+      "dbId": 334,
+      "dbName": "LG Electronics India Limited",
+      "manifestNames": [
+        "LG Electronics India Ltd"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE571A01038",
+      "dbId": 302,
+      "dbName": "Ipca Laboratories Ltd.",
+      "manifestNames": [
+        "IPCA Laboratories Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE196A01026",
+      "dbId": 1110,
+      "dbName": "Marico Ltd.",
+      "manifestNames": [
+        "Marico Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE540L01014",
+      "dbId": 298,
+      "dbName": "Alkem Laboratories Ltd.",
+      "manifestNames": [
+        "Alkem Laboratories Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE121E01018",
+      "dbId": 1415,
+      "dbName": "JSW Energy Ltd.",
+      "manifestNames": [
+        "JSW Energy Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE179A01014",
+      "dbId": 1370,
+      "dbName": "Procter & Gamble Hygiene and Health Care Ltd.",
+      "manifestNames": [
+        "Procter & Gamble Hygiene and Health Care Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE600L01024",
+      "dbId": 1425,
+      "dbName": "Dr. Lal Path labs Ltd.",
+      "manifestNames": [
+        "Dr. Lal Path Labs Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE325A01013",
+      "dbId": 353,
+      "dbName": "Timken India Ltd.",
+      "manifestNames": [
+        "Timken India Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE556F08KY6",
+      "dbId": 1313,
+      "dbName": "7.39% SIDBI NCD Ser IX (MD 21/03/2030)",
+      "manifestNames": [
+        "7.39% Small Industries Dev Bank of India (21/03/2030) **"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "IN0020250042",
+      "dbId": 210,
+      "dbName": "6.68% GOI MAT 070740",
+      "manifestNames": [
+        "6.68% Government of India (07/07/2040)"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "IN0020240076",
+      "dbId": 1311,
+      "dbName": "7.02% GOI (MD 18/06/2031)",
+      "manifestNames": [
+        "7.02% Government of India (18/06/2031)",
+        "7.02% Government of India"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE931S01010",
+      "dbId": 253,
+      "dbName": "Adani Energy Solutions Ltd.",
+      "manifestNames": [
+        "Adani Energy Solutions Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE814H01029",
+      "dbId": 1354,
+      "dbName": "Adani Power Ltd.",
+      "manifestNames": [
+        "Adani Power Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE299U01018",
+      "dbId": 366,
+      "dbName": "Crompton Greaves Consumer Elec. Ltd.",
+      "manifestNames": [
+        "Crompton Greaves Consumer Electricals Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE423A01024",
+      "dbId": 236,
+      "dbName": "Adani Enterprises Ltd.",
+      "manifestNames": [
+        "Adani Enterprises Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE079A01024",
+      "dbId": 178,
+      "dbName": "Ambuja Cements Ltd.",
+      "manifestNames": [
+        "Ambuja Cements Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE376G01013",
+      "dbId": 1386,
+      "dbName": "Biocon Ltd.",
+      "manifestNames": [
+        "Biocon Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE259A01022",
+      "dbId": 351,
+      "dbName": "Colgate-Palmolive ( I ) Ltd.",
+      "manifestNames": [
+        "Colgate Palmolive (India) Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE795G01014",
+      "dbId": 225,
+      "dbName": "HDFC Life Insurance Company Ltd.",
+      "manifestNames": [
+        "HDFC Life Insurance Company Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE021A01026",
+      "dbId": 221,
+      "dbName": "Asian Paints Ltd.",
+      "manifestNames": [
+        "Asian Paints Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "IN2220220122",
+      "dbId": 1290,
+      "dbName": "7.76% Maharashtra SDL (MD 04/10/2030)",
+      "manifestNames": [
+        "7.76% State Government Securities"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE556F08KX8",
+      "dbId": 1292,
+      "dbName": "7.49% SIDBI NCD Ser VIII (MD 11/06/2029)",
+      "manifestNames": [
+        "7.49% Small Industries Dev Bank of India**"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE261F08EJ7",
+      "dbId": 1299,
+      "dbName": "7.64% NABARD Sr 25B NCD (MD 06/12/2029)",
+      "manifestNames": [
+        "7.64% National Bank For Agriculture and Rural Development**"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE976I07DF6",
+      "dbId": 1289,
+      "dbName": "8.15% Tata Capital Ltd NCD (MD 11/06/2029)",
+      "manifestNames": [
+        "8.15% Tata Capital Limited**"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE935N01020",
+      "dbId": 11,
+      "dbName": "Dixon Technologies (India) Ltd.",
+      "manifestNames": [
+        "Dixon Technologies (India) Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE192R01011",
+      "dbId": 226,
+      "dbName": "Avenue Supermarts Ltd.",
+      "manifestNames": [
+        "Avenue Supermarts Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE149A01033",
+      "dbId": 289,
+      "dbName": "Cholamandalam Financial Holdings Ltd.",
+      "manifestNames": [
+        "Cholamandalam Financial Holdings Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE068V01023",
+      "dbId": 288,
+      "dbName": "Gland Pharma Ltd.",
+      "manifestNames": [
+        "Gland Pharma Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE274F01020",
+      "dbId": 1409,
+      "dbName": "Westlife Foodworld Ltd.",
+      "manifestNames": [
+        "Westlife Foodworld Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE575P01011",
+      "dbId": 1134,
+      "dbName": "Star Health and Allied Insurance Company Ltd",
+      "manifestNames": [
+        "Star Health And Allied Insurance Company Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE102D01028",
+      "dbId": 1139,
+      "dbName": "Godrej Consumer Products Ltd.",
+      "manifestNames": [
+        "Godrej Consumer Products Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE787D01026",
+      "dbId": 322,
+      "dbName": "Balkrishna Industries Ltd.",
+      "manifestNames": [
+        "Balkrishna Industries Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE214T01019",
+      "dbId": 1401,
+      "dbName": "LTM Ltd.",
+      "manifestNames": [
+        "LTM Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE205A01025",
+      "dbId": 256,
+      "dbName": "Vedanta Ltd.",
+      "manifestNames": [
+        "Vedanta Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE671A01010",
+      "dbId": 1435,
+      "dbName": "Honeywell Automation India Ltd.",
+      "manifestNames": [
+        "Honeywell Automation India Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE414G01012",
+      "dbId": 1352,
+      "dbName": "Muthoot Finance Ltd.",
+      "manifestNames": [
+        "Muthoot Finance Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE195A01028",
+      "dbId": 311,
+      "dbName": "Supreme Industries Ltd.",
+      "manifestNames": [
+        "Supreme Industries Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE726G01019",
+      "dbId": 246,
+      "dbName": "ICICI Prudential Life Insurance Company Ltd.",
+      "manifestNames": [
+        "ICICI Prudential Life Insurance Company Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE018E01016",
+      "dbId": 1444,
+      "dbName": "SBI Cards & Payment Services Ltd.",
+      "manifestNames": [
+        "SBI Cards and Payment Services Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE016A01026",
+      "dbId": 198,
+      "dbName": "Dabur India Ltd.",
+      "manifestNames": [
+        "Dabur India Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE647A01010",
+      "dbId": 196,
+      "dbName": "SRF Ltd.",
+      "manifestNames": [
+        "SRF Limited"
+      ],
+      "similarity": "Significant Difference"
+    },
+    {
+      "isin": "INE742F01042",
+      "dbId": 194,
+      "dbName": "Adani Ports and Special Economic Zone Ltd.",
+      "manifestNames": [
+        "Adani Ports and Special Economic Zone Limited"
+      ],
+      "similarity": "Significant Difference"
+    }
+  ],
+  "matches": [
+    {
+      "isin": "INE002A01018",
+      "dbId": 2,
+      "dbName": "Reliance Industries Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Reliance Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE090A01021",
+      "dbId": 3,
+      "dbName": "ICICI Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "ICICI Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE040A01034",
+      "dbId": 1,
+      "dbName": "HDFC Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "HDFC Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE018A01030",
+      "dbId": 7,
+      "dbName": "Larsen & Toubro Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Larsen & Toubro Limited"
+      ]
+    },
+    {
+      "isin": "INE685A01028",
+      "dbId": 170,
+      "dbName": "Torrent Pharmaceuticals Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Torrent Pharmaceuticals Limited"
+      ]
+    },
+    {
+      "isin": "INE361B01024",
+      "dbId": 218,
+      "dbName": "Divi's Laboratories Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Divi's Laboratories Limited"
+      ]
+    },
+    {
+      "isin": "INE159A01016",
+      "dbId": 362,
+      "dbName": "GlaxoSmithKline Pharmaceuticals Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "GlaxoSmithKline Pharmaceuticals Limited"
+      ]
+    },
+    {
+      "isin": "INE944F01028",
+      "dbId": 313,
+      "dbName": "Radico Khaitan Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Radico Khaitan Limited"
+      ]
+    },
+    {
+      "isin": "INE158A01026",
+      "dbId": 1424,
+      "dbName": "Hero MotoCorp Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Hero MotoCorp Limited"
+      ]
+    },
+    {
+      "isin": "INE237A01036",
+      "dbId": 167,
+      "dbName": "Kotak Mahindra Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Kotak Mahindra Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE465A01025",
+      "dbId": 283,
+      "dbName": "Bharat Forge Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bharat Forge Limited"
+      ]
+    },
+    {
+      "isin": "INE200A01026",
+      "dbId": 282,
+      "dbName": "GE Vernova T&D India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "GE Vernova T&D India Limited"
+      ]
+    },
+    {
+      "isin": "INE239A01024",
+      "dbId": 2792,
+      "dbName": "Nestle India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Nestle India Limited"
+      ]
+    },
+    {
+      "isin": "INE1CDF01017",
+      "dbId": 241,
+      "dbName": "Vedanta Aluminium Metal Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Vedanta Aluminium Metal Limited"
+      ]
+    },
+    {
+      "isin": "INE296A01032",
+      "dbId": 411,
+      "dbName": "Bajaj Finance Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bajaj Finance Limited"
+      ]
+    },
+    {
+      "isin": "INE481G01011",
+      "dbId": 249,
+      "dbName": "UltraTech Cement Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "UltraTech Cement Limited"
+      ]
+    },
+    {
+      "isin": "INE669C01036",
+      "dbId": 234,
+      "dbName": "Tech Mahindra Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tech Mahindra Limited"
+      ]
+    },
+    {
+      "isin": "INE062A01020",
+      "dbId": 184,
+      "dbName": "State Bank of India",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "State Bank of India"
+      ]
+    },
+    {
+      "isin": "INE881D01027",
+      "dbId": 1158,
+      "dbName": "Oracle Financial Ser Software Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Oracle Financial Services Software Limited"
+      ]
+    },
+    {
+      "isin": "INE066A01021",
+      "dbId": 195,
+      "dbName": "Eicher Motors Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Eicher Motors Limited"
+      ]
+    },
+    {
+      "isin": "INE323A01026",
+      "dbId": 1126,
+      "dbName": "Bosch Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bosch Limited"
+      ]
+    },
+    {
+      "isin": "INE19RI01016",
+      "dbId": 1428,
+      "dbName": "Tenneco Clean Air India Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tenneco Clean Air India Limited"
+      ]
+    },
+    {
+      "isin": "INE274J01014",
+      "dbId": 2897,
+      "dbName": "Oil India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Oil India Limited"
+      ]
+    },
+    {
+      "isin": "INE267A01025",
+      "dbId": 2826,
+      "dbName": "Hindustan Zinc Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Hindustan Zinc Limited"
+      ]
+    },
+    {
+      "isin": "INE848E01016",
+      "dbId": 2330,
+      "dbName": "NHPC Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "NHPC Limited"
+      ]
+    },
+    {
+      "isin": "INE154A01025",
+      "dbId": 6,
+      "dbName": "ITC Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "ITC Limited"
+      ]
+    },
+    {
+      "isin": "INE213A01029",
+      "dbId": 421,
+      "dbName": "Oil & Natural Gas Corporation Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Oil & Natural Gas Corporation Limited"
+      ]
+    },
+    {
+      "isin": "INE121A01024",
+      "dbId": 177,
+      "dbName": "Cholamandalam Investment & Finance Co. Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Cholamandalam Investment and Finance Company Ltd"
+      ]
+    },
+    {
+      "isin": "INE139A01034",
+      "dbId": 2310,
+      "dbName": "National Aluminium Company Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "National Aluminium Company Limited"
+      ]
+    },
+    {
+      "isin": "INE476A01022",
+      "dbId": 413,
+      "dbName": "Canara Bank",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Canara Bank"
+      ]
+    },
+    {
+      "isin": "INE860A01027",
+      "dbId": 384,
+      "dbName": "HCL Technologies Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "HCL Technologies Limited"
+      ]
+    },
+    {
+      "isin": "INE522F01014",
+      "dbId": 380,
+      "dbName": "Coal India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Coal India Limited"
+      ]
+    },
+    {
+      "isin": "INE358A01014",
+      "dbId": 1388,
+      "dbName": "Abbott India Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Abbott India Limited"
+      ]
+    },
+    {
+      "isin": "INE042A01014",
+      "dbId": 1145,
+      "dbName": "ESCORTS KUBOTA LIMITED",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Escorts Kubota Limited"
+      ]
+    },
+    {
+      "isin": "INE467B01029",
+      "dbId": 5,
+      "dbName": "Tata Consultancy Services Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tata Consultancy Services Limited"
+      ]
+    },
+    {
+      "isin": "INE216A01030",
+      "dbId": 262,
+      "dbName": "Britannia Industries Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Britannia Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE397D01024",
+      "dbId": 8,
+      "dbName": "Bharti Airtel Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bharti Airtel Limited"
+      ]
+    },
+    {
+      "isin": "INE009A01021",
+      "dbId": 4,
+      "dbName": "Infosys Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Infosys Limited"
+      ]
+    },
+    {
+      "isin": "INE027H01010",
+      "dbId": 186,
+      "dbName": "Max Healthcare Institute Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Max Healthcare Institute Limited"
+      ]
+    },
+    {
+      "isin": "INE044A01036",
+      "dbId": 233,
+      "dbName": "Sun Pharmaceutical Industries Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Sun Pharmaceutical Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE387A01021",
+      "dbId": 348,
+      "dbName": "Sundram Fasteners Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Sundram Fasteners Limited"
+      ]
+    },
+    {
+      "isin": "INE200M01039",
+      "dbId": 231,
+      "dbName": "Varun Beverages Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Varun Beverages Limited"
+      ]
+    },
+    {
+      "isin": "INE235A01022",
+      "dbId": 1829,
+      "dbName": "Finolex Cables Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Finolex Cables Limited"
+      ]
+    },
+    {
+      "isin": "INE280A01028",
+      "dbId": 168,
+      "dbName": "Titan Company Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Titan Company Limited"
+      ]
+    },
+    {
+      "isin": "INE494B01023",
+      "dbId": 424,
+      "dbName": "TVS Motor Company Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "TVS Motor Company Limited"
+      ]
+    },
+    {
+      "isin": "INE257A01026",
+      "dbId": 293,
+      "dbName": "Bharat Heavy Electricals Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bharat Heavy Electricals Limited"
+      ]
+    },
+    {
+      "isin": "INE07Y701011",
+      "dbId": 2191,
+      "dbName": "Hitachi Energy India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Hitachi Energy India Limited"
+      ]
+    },
+    {
+      "isin": "INE048G01026",
+      "dbId": 1819,
+      "dbName": "Navin Fluorine International Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Navin Fluorine International Limited"
+      ]
+    },
+    {
+      "isin": "INE982J01020",
+      "dbId": 281,
+      "dbName": "One 97 Communications Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "One 97 Communications Limited"
+      ]
+    },
+    {
+      "isin": "INE473A01011",
+      "dbId": 1890,
+      "dbName": "Linde India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Linde India Limited"
+      ]
+    },
+    {
+      "isin": "INE101A01026",
+      "dbId": 201,
+      "dbName": "Mahindra & Mahindra Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Mahindra & Mahindra Limited"
+      ]
+    },
+    {
+      "isin": "INE298J01013",
+      "dbId": 1137,
+      "dbName": "Nippon Life India Asset Management Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Nippon Life India Asset Management Limited"
+      ]
+    },
+    {
+      "isin": "INE551W01018",
+      "dbId": 2302,
+      "dbName": "Ujjivan Small Finance Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Ujjivan Small Finance Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE298A01020",
+      "dbId": 206,
+      "dbName": "Cummins India Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Cummins India Limited"
+      ]
+    },
+    {
+      "isin": "INE733E01010",
+      "dbId": 182,
+      "dbName": "NTPC Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "NTPC Limited"
+      ]
+    },
+    {
+      "isin": "INE238A01034",
+      "dbId": 9,
+      "dbName": "Axis Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Axis Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE0W2G01015",
+      "dbId": 2865,
+      "dbName": "Sagility Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Sagility Limited"
+      ]
+    },
+    {
+      "isin": "INE171A01029",
+      "dbId": 274,
+      "dbName": "The Federal Bank Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "The Federal Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE318A01026",
+      "dbId": 2527,
+      "dbName": "Pidilite Industries Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Pidilite Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE263A01024",
+      "dbId": 202,
+      "dbName": "Bharat Electronics Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bharat Electronics Limited"
+      ]
+    },
+    {
+      "isin": "INE038A01020",
+      "dbId": 209,
+      "dbName": "Hindalco Industries Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Hindalco Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE1TAE01010",
+      "dbId": 181,
+      "dbName": "Tata Motors Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tata Motors Ltd"
+      ]
+    },
+    {
+      "isin": "INE585B01010",
+      "dbId": 391,
+      "dbName": "Maruti Suzuki India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Maruti Suzuki India Limited"
+      ]
+    },
+    {
+      "isin": "INE976I01016",
+      "dbId": 197,
+      "dbName": "Tata Capital Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tata Capital Limited"
+      ]
+    },
+    {
+      "isin": "INE121R01077",
+      "dbId": 2874,
+      "dbName": "Amagi Media Labs Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Amagi Media Labs Limited"
+      ]
+    },
+    {
+      "isin": "INE674K01013",
+      "dbId": 2350,
+      "dbName": "Aditya Birla Capital Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Aditya Birla Capital Limited"
+      ]
+    },
+    {
+      "isin": "INE935A01035",
+      "dbId": 1105,
+      "dbName": "Glenmark Pharmaceuticals Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Glenmark Pharmaceuticals Limited"
+      ]
+    },
+    {
+      "isin": "INE180A01020",
+      "dbId": 294,
+      "dbName": "Max Financial Services Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Max Financial Services Limited"
+      ]
+    },
+    {
+      "isin": "INE103V01028",
+      "dbId": 2880,
+      "dbName": "Travel Food Services Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Travel Food Services Limited"
+      ]
+    },
+    {
+      "isin": "INE094A01015",
+      "dbId": 347,
+      "dbName": "Hindustan Petroleum Corp. Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Hindustan Petroleum Corporation Limited"
+      ]
+    },
+    {
+      "isin": "INE01EA01019",
+      "dbId": 189,
+      "dbName": "Vishal Mega Mart Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Vishal Mega Mart Limited"
+      ]
+    },
+    {
+      "isin": "INE949L01017",
+      "dbId": 273,
+      "dbName": "Au Small Finance Bank Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "AU Small Finance Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE956O01016",
+      "dbId": 1361,
+      "dbName": "Lenskart Solutions Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Lenskart Solutions Limited"
+      ]
+    },
+    {
+      "isin": "INE878B01027",
+      "dbId": 2671,
+      "dbName": "KEI Industries Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "KEI Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE123W01016",
+      "dbId": 2052,
+      "dbName": "SBI Life Insurance Company Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "SBI Life Insurance Company Limited"
+      ]
+    },
+    {
+      "isin": "INE596I01020",
+      "dbId": 1966,
+      "dbName": "Computer Age Management Services Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Computer Age Management Services Limited"
+      ]
+    },
+    {
+      "isin": "INE0FOO01011",
+      "dbId": 2003,
+      "dbName": "Shiprocket Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Shiprocket Limited"
+      ]
+    },
+    {
+      "isin": "INE417T01026",
+      "dbId": 1135,
+      "dbName": "PB Fintech Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "PB Fintech Limited"
+      ]
+    },
+    {
+      "isin": "INE811K01011",
+      "dbId": 307,
+      "dbName": "Prestige Estates Projects Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Prestige Estates Projects Limited"
+      ]
+    },
+    {
+      "isin": "INE721A01047",
+      "dbId": 2262,
+      "dbName": "Shriram Finance Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Shriram Finance Limited"
+      ]
+    },
+    {
+      "isin": "INE036D01028",
+      "dbId": 1130,
+      "dbName": "Karur Vysya Bank Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Karur Vysya Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE326A01037",
+      "dbId": 176,
+      "dbName": "Lupin Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Lupin Limited"
+      ]
+    },
+    {
+      "isin": "INE589A01014",
+      "dbId": 314,
+      "dbName": "NLC India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "NLC India Limited"
+      ]
+    },
+    {
+      "isin": "INE095A01012",
+      "dbId": 188,
+      "dbName": "Indusind Bank Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "IndusInd Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE262H01021",
+      "dbId": 286,
+      "dbName": "Persistent Systems Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Persistent Systems Limited"
+      ]
+    },
+    {
+      "isin": "INE455K01017",
+      "dbId": 2899,
+      "dbName": "Polycab India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Polycab India Limited"
+      ]
+    },
+    {
+      "isin": "INE406A01037",
+      "dbId": 1112,
+      "dbName": "Aurobindo Pharma Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Aurobindo Pharma Limited"
+      ]
+    },
+    {
+      "isin": "INE241U01028",
+      "dbId": 2903,
+      "dbName": "Manipal Payment and Identity Solutions Ltd",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Manipal Payment and Identity Solutions Ltd"
+      ]
+    },
+    {
+      "isin": "INE031B01049",
+      "dbId": 1801,
+      "dbName": "Ajanta Pharma Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Ajanta Pharma Limited"
+      ]
+    },
+    {
+      "isin": "INE112L01020",
+      "dbId": 1892,
+      "dbName": "Metropolis Healthcare Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Metropolis Healthcare Limited"
+      ]
+    },
+    {
+      "isin": "INE192A01025",
+      "dbId": 190,
+      "dbName": "Tata Consumer Products Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tata Consumer Products Limited"
+      ]
+    },
+    {
+      "isin": "INE491A01021",
+      "dbId": 1147,
+      "dbName": "City Union Bank Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "City Union Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE343H01029",
+      "dbId": 1355,
+      "dbName": "Solar Industries India Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Solar Industries India Limited"
+      ]
+    },
+    {
+      "isin": "INE721I01024",
+      "dbId": 208,
+      "dbName": "National Stock Exchange of India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "National Stock Exchange Of India Ltd"
+      ]
+    },
+    {
+      "isin": "INE472A01039",
+      "dbId": 338,
+      "dbName": "Blue Star Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Blue Star Limited"
+      ]
+    },
+    {
+      "isin": "INE212S01015",
+      "dbId": 2901,
+      "dbName": "Fractal Analytics Ltd",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Fractal Analytics Ltd"
+      ]
+    },
+    {
+      "isin": "INE111A01025",
+      "dbId": 349,
+      "dbName": "Container Corporation of India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Container Corporation of India Limited"
+      ]
+    },
+    {
+      "isin": "INE704P01025",
+      "dbId": 2364,
+      "dbName": "Cochin Shipyard Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Cochin Shipyard Limited"
+      ]
+    },
+    {
+      "isin": "INE2J8701016",
+      "dbId": 258,
+      "dbName": "SKF India (Industrial) Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "SKF India (Industrial) Ltd"
+      ]
+    },
+    {
+      "isin": "IN002026Y204",
+      "dbId": 2904,
+      "dbName": "182 Days Tbill (MD 18/02/2027)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "182 Days Tbill (MD 18/02/2027)"
+      ]
+    },
+    {
+      "isin": "INE0J1Y01017",
+      "dbId": 203,
+      "dbName": "Life Insurance Corporation of India",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Life Insurance Corporation Of India"
+      ]
+    },
+    {
+      "isin": "INE752E01010",
+      "dbId": 378,
+      "dbName": "Power Grid Corporation of India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Power Grid Corporation of India Limited"
+      ]
+    },
+    {
+      "isin": "INE899I01028",
+      "dbId": 2900,
+      "dbName": "Symbiotec Pharmalab Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Symbiotec Pharmalab Limited"
+      ]
+    },
+    {
+      "isin": "IN002025Z468",
+      "dbId": 2902,
+      "dbName": "364 Days Tbill (MD 19/02/2027)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "364 Days Tbill (MD 19/02/2027)"
+      ]
+    },
+    {
+      "isin": "INE745G01043",
+      "dbId": 272,
+      "dbName": "Multi Commodity Exchange of India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Multi Commodity Exchange of India Limited"
+      ]
+    },
+    {
+      "isin": "INE053A01029",
+      "dbId": 297,
+      "dbName": "Indian Hotels Company Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "The Indian Hotels Company Limited"
+      ]
+    },
+    {
+      "isin": "INE775A01035",
+      "dbId": 217,
+      "dbName": "Samvardhana Motherson International Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Samvardhana Motherson International Limited"
+      ]
+    },
+    {
+      "isin": "INE405E01023",
+      "dbId": 2346,
+      "dbName": "UNO Minda Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "UNO Minda Limited"
+      ]
+    },
+    {
+      "isin": "INE823G01014",
+      "dbId": 360,
+      "dbName": "JK Cement Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "JK Cement Limited"
+      ]
+    },
+    {
+      "isin": "INE758T01015",
+      "dbId": 174,
+      "dbName": "Eternal Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Eternal Limited"
+      ]
+    },
+    {
+      "isin": "INE160A01022",
+      "dbId": 2896,
+      "dbName": "Punjab National Bank",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Punjab National Bank"
+      ]
+    },
+    {
+      "isin": "INE030A01027",
+      "dbId": 240,
+      "dbName": "Hindustan Unilever Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Hindustan Unilever Limited"
+      ]
+    },
+    {
+      "isin": "INE324D01010",
+      "dbId": 334,
+      "dbName": "LG Electronics India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "LG Electronics India Ltd"
+      ]
+    },
+    {
+      "isin": "INE019A01038",
+      "dbId": 248,
+      "dbName": "JSW Steel Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "JSW Steel Limited"
+      ]
+    },
+    {
+      "isin": "INE854D01024",
+      "dbId": 185,
+      "dbName": "United Spirits Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "United Spirits Limited"
+      ]
+    },
+    {
+      "isin": "INE918I01026",
+      "dbId": 172,
+      "dbName": "Bajaj Finserv Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bajaj Finserv Limited"
+      ]
+    },
+    {
+      "isin": "INE245A01021",
+      "dbId": 1883,
+      "dbName": "Tata Power Company Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tata Power Company Limited"
+      ]
+    },
+    {
+      "isin": "IN002025Z377",
+      "dbId": 2373,
+      "dbName": "364 Days Tbill (MD 10/12/2026)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "364 Days Tbill (MD 10/12/2026)"
+      ]
+    },
+    {
+      "isin": "IN002025Z443",
+      "dbId": 2898,
+      "dbName": "364 Days Tbill (MD 04/02/2027)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "364 Days Tbill (MD 04/02/2027)"
+      ]
+    },
+    {
+      "isin": "INE562A01011",
+      "dbId": 309,
+      "dbName": "Indian Bank",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Indian Bank"
+      ]
+    },
+    {
+      "isin": "INE571A01038",
+      "dbId": 302,
+      "dbName": "Ipca Laboratories Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "IPCA Laboratories Limited"
+      ]
+    },
+    {
+      "isin": "INE00FF01025",
+      "dbId": 2300,
+      "dbName": "Acutaas Chemicals Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Acutaas Chemicals Limited"
+      ]
+    },
+    {
+      "isin": "INE211B01039",
+      "dbId": 2303,
+      "dbName": "The Phoenix Mills Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "The Phoenix Mills Limited"
+      ]
+    },
+    {
+      "isin": "INE118H01025",
+      "dbId": 278,
+      "dbName": "BSE Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "BSE Limited"
+      ]
+    },
+    {
+      "isin": "INE947N01017",
+      "dbId": 2313,
+      "dbName": "Aequs Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Aequs Limited"
+      ]
+    },
+    {
+      "isin": "INE388Y01029",
+      "dbId": 308,
+      "dbName": "FSN E-Commerce Ventures Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "FSN E-Commerce Ventures Limited"
+      ]
+    },
+    {
+      "isin": "INE208A01029",
+      "dbId": 304,
+      "dbName": "Ashok Leyland Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Ashok Leyland Limited"
+      ]
+    },
+    {
+      "isin": "INE660A01013",
+      "dbId": 320,
+      "dbName": "Sundaram Finance Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Sundaram Finance Limited"
+      ]
+    },
+    {
+      "isin": "INE457A01014",
+      "dbId": 1744,
+      "dbName": "Bank of Maharashtra",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bank of Maharashtra"
+      ]
+    },
+    {
+      "isin": "INE061F01013",
+      "dbId": 276,
+      "dbName": "Fortis Healthcare Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Fortis Healthcare Limited"
+      ]
+    },
+    {
+      "isin": "INE342J01019",
+      "dbId": 312,
+      "dbName": "ZF Commercial Vehicle Control Systems India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "ZF Commercial Vehicle Control Systems India Limited"
+      ]
+    },
+    {
+      "isin": "INE528G01035",
+      "dbId": 2327,
+      "dbName": "Yes Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Yes Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE513A01022",
+      "dbId": 244,
+      "dbName": "Schaeffler India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Schaeffler India Limited"
+      ]
+    },
+    {
+      "isin": "INE169A01031",
+      "dbId": 352,
+      "dbName": "Coromandel International Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Coromandel International Limited"
+      ]
+    },
+    {
+      "isin": "INE196A01026",
+      "dbId": 1110,
+      "dbName": "Marico Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Marico Limited"
+      ]
+    },
+    {
+      "isin": "INE634S01028",
+      "dbId": 183,
+      "dbName": "Mankind Pharma Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Mankind Pharma Limited"
+      ]
+    },
+    {
+      "isin": "INE765G01017",
+      "dbId": 247,
+      "dbName": "ICICI Lombard General Insurance Co",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "ICICI Lombard General Insurance Company Limited"
+      ]
+    },
+    {
+      "isin": "INE470A01017",
+      "dbId": 355,
+      "dbName": "3M India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "3M India Limited"
+      ]
+    },
+    {
+      "isin": "INE343G01021",
+      "dbId": 1168,
+      "dbName": "Bharti Hexacom Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bharti Hexacom Limited"
+      ]
+    },
+    {
+      "isin": "INE914M01019",
+      "dbId": 1141,
+      "dbName": "Aster DM Quality Care Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Aster DM Quality Care Limited"
+      ]
+    },
+    {
+      "isin": "INE540L01014",
+      "dbId": 298,
+      "dbName": "Alkem Laboratories Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Alkem Laboratories Limited"
+      ]
+    },
+    {
+      "isin": "INE356A01018",
+      "dbId": 346,
+      "dbName": "MphasiS Limited.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Mphasis Limited"
+      ]
+    },
+    {
+      "isin": "INE121E01018",
+      "dbId": 1415,
+      "dbName": "JSW Energy Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "JSW Energy Limited"
+      ]
+    },
+    {
+      "isin": "INE591G01025",
+      "dbId": 1108,
+      "dbName": "Coforge Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Coforge Limited"
+      ]
+    },
+    {
+      "isin": "INE498L01015",
+      "dbId": 2244,
+      "dbName": "L&T Finance Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "L&T Finance Limited"
+      ]
+    },
+    {
+      "isin": "INE006I01046",
+      "dbId": 339,
+      "dbName": "Astral Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Astral Limited"
+      ]
+    },
+    {
+      "isin": "INE684F01012",
+      "dbId": 2358,
+      "dbName": "Firstsource Solutions Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Firstsource Solutions Limited"
+      ]
+    },
+    {
+      "isin": "INE481N01025",
+      "dbId": 2359,
+      "dbName": "Home First Finance Company India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Home First Finance Company India Limited"
+      ]
+    },
+    {
+      "isin": "INE073K01018",
+      "dbId": 237,
+      "dbName": "Sona Blw Precision Forgings",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Sona BLW Precision Forgings Limited"
+      ]
+    },
+    {
+      "isin": "INE155A01022",
+      "dbId": 204,
+      "dbName": "Tata Motors Passenger Vehicles Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tata Motors Passenger Vehicles Limited"
+      ]
+    },
+    {
+      "isin": "INE115Q01022",
+      "dbId": 2362,
+      "dbName": "Inventurus Knowledge Solutions Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Inventurus Knowledge Solutions Limited"
+      ]
+    },
+    {
+      "isin": "INE202B01038",
+      "dbId": 345,
+      "dbName": "Piramal Finance Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Piramal Finance Limited"
+      ]
+    },
+    {
+      "isin": "INE643A01035",
+      "dbId": 1896,
+      "dbName": "Jtekt India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Jtekt India Limited"
+      ]
+    },
+    {
+      "isin": "INE379A01028",
+      "dbId": 341,
+      "dbName": "ITC Hotels Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "ITC Hotels Limited"
+      ]
+    },
+    {
+      "isin": "INE179A01014",
+      "dbId": 1370,
+      "dbName": "Procter & Gamble Hygiene and Health Care Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Procter & Gamble Hygiene and Health Care Limited"
+      ]
+    },
+    {
+      "isin": "INE15B701018",
+      "dbId": 1881,
+      "dbName": "Pine Labs Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Pine Labs Limited"
+      ]
+    },
+    {
+      "isin": "INE383A01012",
+      "dbId": 2372,
+      "dbName": "The India Cements Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "The India Cements Limited"
+      ]
+    },
+    {
+      "isin": "INE600L01024",
+      "dbId": 1425,
+      "dbName": "Dr. Lal Path labs Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Dr. Lal Path Labs Limited"
+      ]
+    },
+    {
+      "isin": "INE148O01028",
+      "dbId": 1129,
+      "dbName": "Delhivery Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Delhivery Limited"
+      ]
+    },
+    {
+      "isin": "INE663F01032",
+      "dbId": 275,
+      "dbName": "Info Edge (India) Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Info Edge (India) Limited"
+      ]
+    },
+    {
+      "isin": "INE325A01013",
+      "dbId": 353,
+      "dbName": "Timken India Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Timken India Limited"
+      ]
+    },
+    {
+      "isin": "INE976G01028",
+      "dbId": 327,
+      "dbName": "RBL Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "RBL Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE404A01024",
+      "dbId": 1834,
+      "dbName": "Aditya Birla Sun Life AMC Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Aditya Birla Sun Life AMC Limited"
+      ]
+    },
+    {
+      "isin": "INE1NPP01017",
+      "dbId": 2079,
+      "dbName": "Siemens Energy India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Siemens Energy India Limited"
+      ]
+    },
+    {
+      "isin": "INE741K01010",
+      "dbId": 1969,
+      "dbName": "CreditAccess Grameen Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "CreditAccess Grameen Limited"
+      ]
+    },
+    {
+      "isin": "INE371P01015",
+      "dbId": 2438,
+      "dbName": "Amber Enterprises India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Amber Enterprises India Limited"
+      ]
+    },
+    {
+      "isin": "INE584A01023",
+      "dbId": 358,
+      "dbName": "NMDC Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "NMDC Limited"
+      ]
+    },
+    {
+      "isin": "INE00F201020",
+      "dbId": 342,
+      "dbName": "Prudent Corporate Advisory Services Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Prudent Corporate Advisory Services Limited"
+      ]
+    },
+    {
+      "isin": "INE756I01012",
+      "dbId": 318,
+      "dbName": "HDB Financial Services Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "HDB Financial Services Limited"
+      ]
+    },
+    {
+      "isin": "INE572E01012",
+      "dbId": 1761,
+      "dbName": "PNB Housing Finance Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "PNB Housing Finance Limited"
+      ]
+    },
+    {
+      "isin": "INE0AQ201015",
+      "dbId": 1914,
+      "dbName": "Leela Palaces Hotels & Resorts Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Leela Palaces Hotels & Resorts Limited"
+      ]
+    },
+    {
+      "isin": "INE322A01010",
+      "dbId": 2083,
+      "dbName": "Gillette India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Gillette India Limited"
+      ]
+    },
+    {
+      "isin": "INE718I01012",
+      "dbId": 1906,
+      "dbName": "JSW Cement Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "JSW Cement Limited"
+      ]
+    },
+    {
+      "isin": "INE002S01010",
+      "dbId": 400,
+      "dbName": "Mahanagar Gas Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Mahanagar Gas Limited"
+      ]
+    },
+    {
+      "isin": "INE182A01018",
+      "dbId": 1822,
+      "dbName": "Pfizer Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Pfizer Limited"
+      ]
+    },
+    {
+      "isin": "INE556F08KY6",
+      "dbId": 1313,
+      "dbName": "7.39% SIDBI NCD Ser IX (MD 21/03/2030)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "7.39% Small Industries Dev Bank of India (21/03/2030) **"
+      ]
+    },
+    {
+      "isin": "IN0020250042",
+      "dbId": 210,
+      "dbName": "6.68% GOI MAT 070740",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "6.68% Government of India (07/07/2040)"
+      ]
+    },
+    {
+      "isin": "IN0020240076",
+      "dbId": 1311,
+      "dbName": "7.02% GOI (MD 18/06/2031)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "7.02% Government of India (18/06/2031)",
+        "7.02% Government of India"
+      ]
+    },
+    {
+      "isin": "INE931S01010",
+      "dbId": 253,
+      "dbName": "Adani Energy Solutions Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Adani Energy Solutions Limited"
+      ]
+    },
+    {
+      "isin": "INE814H01029",
+      "dbId": 1354,
+      "dbName": "Adani Power Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Adani Power Limited"
+      ]
+    },
+    {
+      "isin": "INE364U01010",
+      "dbId": 2825,
+      "dbName": "Adani Green Energy Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Adani Green Energy Limited"
+      ]
+    },
+    {
+      "isin": "INE121J01017",
+      "dbId": 255,
+      "dbName": "Indus Towers Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Indus Towers Limited"
+      ]
+    },
+    {
+      "isin": "INE299U01018",
+      "dbId": 366,
+      "dbName": "Crompton Greaves Consumer Elec. Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Crompton Greaves Consumer Electricals Limited"
+      ]
+    },
+    {
+      "isin": "INE066P01011",
+      "dbId": 1991,
+      "dbName": "Inox Wind Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Inox Wind Limited"
+      ]
+    },
+    {
+      "isin": "INE758E01017",
+      "dbId": 1941,
+      "dbName": "Jio Financial Services Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Jio Financial Services Limited"
+      ]
+    },
+    {
+      "isin": "INE081A01020",
+      "dbId": 252,
+      "dbName": "Tata Steel Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tata Steel Limited"
+      ]
+    },
+    {
+      "isin": "INE059A01026",
+      "dbId": 261,
+      "dbName": "Cipla Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Cipla Limited"
+      ]
+    },
+    {
+      "isin": "INE423A01024",
+      "dbId": 236,
+      "dbName": "Adani Enterprises Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Adani Enterprises Limited"
+      ]
+    },
+    {
+      "isin": "INE047A01021",
+      "dbId": 426,
+      "dbName": "Grasim Industries Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Grasim Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE022Q01020",
+      "dbId": 397,
+      "dbName": "Indian Energy Exchange Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Indian Energy Exchange Limited"
+      ]
+    },
+    {
+      "isin": "INE079A01024",
+      "dbId": 178,
+      "dbName": "Ambuja Cements Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Ambuja Cements Limited"
+      ]
+    },
+    {
+      "isin": "INE692A01016",
+      "dbId": 337,
+      "dbName": "Union Bank of India",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Union Bank of India"
+      ]
+    },
+    {
+      "isin": "INE376G01013",
+      "dbId": 1386,
+      "dbName": "Biocon Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Biocon Limited"
+      ]
+    },
+    {
+      "isin": "INE457L01029",
+      "dbId": 1929,
+      "dbName": "PG Electroplast Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "PG Electroplast Limited"
+      ]
+    },
+    {
+      "isin": "INE115A01026",
+      "dbId": 1912,
+      "dbName": "LIC Housing Finance Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "LIC Housing Finance Limited"
+      ]
+    },
+    {
+      "isin": "INE066F01020",
+      "dbId": 344,
+      "dbName": "Hindustan Aeronautics Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Hindustan Aeronautics Limited"
+      ]
+    },
+    {
+      "isin": "INE259A01022",
+      "dbId": 351,
+      "dbName": "Colgate-Palmolive ( I ) Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Colgate Palmolive (India) Limited"
+      ]
+    },
+    {
+      "isin": "INE795G01014",
+      "dbId": 225,
+      "dbName": "HDFC Life Insurance Company Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "HDFC Life Insurance Company Limited"
+      ]
+    },
+    {
+      "isin": "INE084A01016",
+      "dbId": 354,
+      "dbName": "Bank of India",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bank of India"
+      ]
+    },
+    {
+      "isin": "INE749A01030",
+      "dbId": 1123,
+      "dbName": "Jindal Steel Limited.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Jindal Steel Limited"
+      ]
+    },
+    {
+      "isin": "INE702C01027",
+      "dbId": 296,
+      "dbName": "APL Apollo Tubes Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "APL Apollo Tubes Limited"
+      ]
+    },
+    {
+      "isin": "INE646L01027",
+      "dbId": 179,
+      "dbName": "InterGlobe Aviation Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "InterGlobe Aviation Limited"
+      ]
+    },
+    {
+      "isin": "INE010B01027",
+      "dbId": 392,
+      "dbName": "Zydus Lifesciences Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Zydus Lifesciences Limited"
+      ]
+    },
+    {
+      "isin": "INE021A01026",
+      "dbId": 221,
+      "dbName": "Asian Paints Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Asian Paints Limited"
+      ]
+    },
+    {
+      "isin": "IN2220220122",
+      "dbId": 1290,
+      "dbName": "7.76% Maharashtra SDL (MD 04/10/2030)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "7.76% State Government Securities"
+      ]
+    },
+    {
+      "isin": "INE556F08KX8",
+      "dbId": 1292,
+      "dbName": "7.49% SIDBI NCD Ser VIII (MD 11/06/2029)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "7.49% Small Industries Dev Bank of India**"
+      ]
+    },
+    {
+      "isin": "INE261F08EJ7",
+      "dbId": 1299,
+      "dbName": "7.64% NABARD Sr 25B NCD (MD 06/12/2029)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "7.64% National Bank For Agriculture and Rural Development**"
+      ]
+    },
+    {
+      "isin": "INE976I07DF6",
+      "dbId": 1289,
+      "dbName": "8.15% Tata Capital Ltd NCD (MD 11/06/2029)",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "8.15% Tata Capital Limited**"
+      ]
+    },
+    {
+      "isin": "INF0RQ622028",
+      "dbId": 1221,
+      "dbName": "Corporate Debt Market Development Fund - Class A2 Units",
+      "dbAssetType": "DEBT",
+      "manifestNames": [
+        "Corporate Debt Market Development Fund Class A2"
+      ]
+    },
+    {
+      "isin": "INE556F16CE8",
+      "dbId": 459,
+      "dbName": "Small Industries Dev Bank of India (11/06/2027) #",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Small Industries Dev Bank of India"
+      ]
+    },
+    {
+      "isin": "INE094J01016",
+      "dbId": 1965,
+      "dbName": "UTI Asset Management Company Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "UTI Asset Management Company Limited"
+      ]
+    },
+    {
+      "isin": "INE146L01010",
+      "dbId": 1788,
+      "dbName": "Kirloskar Oil Engines Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Kirloskar Oil Engines Limited"
+      ]
+    },
+    {
+      "isin": "INE437A01024",
+      "dbId": 1765,
+      "dbName": "Apollo Hospitals Enterprise Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Apollo Hospitals Enterprise Limited"
+      ]
+    },
+    {
+      "isin": "INE00H001014",
+      "dbId": 191,
+      "dbName": "Swiggy Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Swiggy Limited"
+      ]
+    },
+    {
+      "isin": "INE961O01016",
+      "dbId": 1979,
+      "dbName": "Rainbow Childrens Medicare Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Rainbow Childrens Medicare Limited"
+      ]
+    },
+    {
+      "isin": "INE935N01020",
+      "dbId": 11,
+      "dbName": "Dixon Technologies (India) Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Dixon Technologies (India) Limited"
+      ]
+    },
+    {
+      "isin": "INE063P01018",
+      "dbId": 1983,
+      "dbName": "Equitas Small Finance Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Equitas Small Finance Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE918Z01012",
+      "dbId": 1933,
+      "dbName": "Kaynes Technology India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Kaynes Technology India Limited"
+      ]
+    },
+    {
+      "isin": "INE0ONG01011",
+      "dbId": 292,
+      "dbName": "NTPC Green Energy Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "NTPC Green Energy Limited"
+      ]
+    },
+    {
+      "isin": "INE0VDM01015",
+      "dbId": 1360,
+      "dbName": "Meesho Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Meesho Ltd"
+      ]
+    },
+    {
+      "isin": "INE17IR01028",
+      "dbId": 2016,
+      "dbName": "Laser Power And Infra Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Laser Power And Infra Limited"
+      ]
+    },
+    {
+      "isin": "INE797F01020",
+      "dbId": 310,
+      "dbName": "Jubilant Foodworks Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Jubilant Foodworks Limited"
+      ]
+    },
+    {
+      "isin": "INE226A01021",
+      "dbId": 290,
+      "dbName": "Voltas Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Voltas Limited"
+      ]
+    },
+    {
+      "isin": "INE732I01021",
+      "dbId": 324,
+      "dbName": "Angel One Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Angel One Limited"
+      ]
+    },
+    {
+      "isin": "INE003A01024",
+      "dbId": 2074,
+      "dbName": "Siemens Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Siemens Limited"
+      ]
+    },
+    {
+      "isin": "INE622W01025",
+      "dbId": 1434,
+      "dbName": "Acme Solar Holdings Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Acme Solar Holdings Ltd"
+      ]
+    },
+    {
+      "isin": "INE192R01011",
+      "dbId": 226,
+      "dbName": "Avenue Supermarts Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Avenue Supermarts Limited"
+      ]
+    },
+    {
+      "isin": "INE149A01033",
+      "dbId": 289,
+      "dbName": "Cholamandalam Financial Holdings Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Cholamandalam Financial Holdings Limited"
+      ]
+    },
+    {
+      "isin": "INE068V01023",
+      "dbId": 288,
+      "dbName": "Gland Pharma Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Gland Pharma Limited"
+      ]
+    },
+    {
+      "isin": "INE716A01013",
+      "dbId": 1793,
+      "dbName": "Whirlpool of India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Whirlpool of India Limited"
+      ]
+    },
+    {
+      "isin": "INE849A01020",
+      "dbId": 321,
+      "dbName": "Trent Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Trent Limited"
+      ]
+    },
+    {
+      "isin": "INE804L01022",
+      "dbId": 2196,
+      "dbName": "MedPlus Health Services Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "MedPlus Health Services Limited"
+      ]
+    },
+    {
+      "isin": "INE138Y01010",
+      "dbId": 1861,
+      "dbName": "KFin Technologies Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "KFin Technologies Limited"
+      ]
+    },
+    {
+      "isin": "INE974X01010",
+      "dbId": 12,
+      "dbName": "Tube Investments of India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tube Investments of India Limited"
+      ]
+    },
+    {
+      "isin": "INE486A01021",
+      "dbId": 1946,
+      "dbName": "CESC Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "CESC Limited"
+      ]
+    },
+    {
+      "isin": "INE274F01020",
+      "dbId": 1409,
+      "dbName": "Westlife Foodworld Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Westlife Foodworld Limited"
+      ]
+    },
+    {
+      "isin": "INE0FDU25010",
+      "dbId": 435,
+      "dbName": "Brookfield India Real Estate Trust",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Brookfield India Real Estate Trust"
+      ]
+    },
+    {
+      "isin": "INE1JAR25012",
+      "dbId": 434,
+      "dbName": "Knowledge Realty Trust",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Knowledge Realty Trust"
+      ]
+    },
+    {
+      "isin": "INE261F16AE9",
+      "dbId": 444,
+      "dbName": "National Bank For Agriculture and Rural Development (19/01/2027)",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "National Bank For Agriculture and Rural Development**"
+      ]
+    },
+    {
+      "isin": "INE067A01029",
+      "dbId": 200,
+      "dbName": "CG Power and Industrial Solutions Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "CG Power and Industrial Solutions Limited"
+      ]
+    },
+    {
+      "isin": "INE570L01029",
+      "dbId": 1760,
+      "dbName": "Sai Life Sciences Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Sai Life Sciences Limited"
+      ]
+    },
+    {
+      "isin": "INE575P01011",
+      "dbId": 1134,
+      "dbName": "Star Health and Allied Insurance Company Ltd",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Star Health And Allied Insurance Company Limited"
+      ]
+    },
+    {
+      "isin": "INE102D01028",
+      "dbId": 1139,
+      "dbName": "Godrej Consumer Products Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Godrej Consumer Products Limited"
+      ]
+    },
+    {
+      "isin": "INE699H01024",
+      "dbId": 1818,
+      "dbName": "AWL Agri Business Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "AWL Agri Business Limited"
+      ]
+    },
+    {
+      "isin": "INE872J01023",
+      "dbId": 350,
+      "dbName": "Devyani International Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Devyani International Limited"
+      ]
+    },
+    {
+      "isin": "INE686F01025",
+      "dbId": 336,
+      "dbName": "United Breweries Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "United Breweries Limited"
+      ]
+    },
+    {
+      "isin": "INE787D01026",
+      "dbId": 322,
+      "dbName": "Balkrishna Industries Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Balkrishna Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE761H01022",
+      "dbId": 227,
+      "dbName": "Page Industries Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Page Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE117A01022",
+      "dbId": 2058,
+      "dbName": "ABB India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "ABB India Limited"
+      ]
+    },
+    {
+      "isin": "INE791I01019",
+      "dbId": 1962,
+      "dbName": "Brigade Enterprises Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Brigade Enterprises Limited"
+      ]
+    },
+    {
+      "isin": "INE214T01019",
+      "dbId": 1401,
+      "dbName": "LTM Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "LTM Limited"
+      ]
+    },
+    {
+      "isin": "INE089A01031",
+      "dbId": 394,
+      "dbName": "Dr. Reddy's Laboratories Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Dr. Reddy's Laboratories Limited"
+      ]
+    },
+    {
+      "isin": "INE474Q01031",
+      "dbId": 2538,
+      "dbName": "Global Health Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Global Health Limited"
+      ]
+    },
+    {
+      "isin": "INE127D01025",
+      "dbId": 357,
+      "dbName": "HDFC Asset Management Company Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "HDFC Asset Management Company Limited"
+      ]
+    },
+    {
+      "isin": "INE195J01029",
+      "dbId": 2019,
+      "dbName": "PNC Infratech Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "PNC Infratech Limited"
+      ]
+    },
+    {
+      "isin": "INE205A01025",
+      "dbId": 256,
+      "dbName": "Vedanta Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Vedanta Limited"
+      ]
+    },
+    {
+      "isin": "INE151A01013",
+      "dbId": 369,
+      "dbName": "Tata Communications Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Tata Communications Limited"
+      ]
+    },
+    {
+      "isin": "INE852O01025",
+      "dbId": 2246,
+      "dbName": "Aptus Value Housing Finance India Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Aptus Value Housing Finance India Limited"
+      ]
+    },
+    {
+      "isin": "INE520A01027",
+      "dbId": 1980,
+      "dbName": "Zensar Technologies Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Zensar Technologies Limited"
+      ]
+    },
+    {
+      "isin": "INE355A01028",
+      "dbId": 2644,
+      "dbName": "Somany Ceramics Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Somany Ceramics Limited"
+      ]
+    },
+    {
+      "isin": "INE136B01020",
+      "dbId": 1869,
+      "dbName": "Cyient Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Cyient Limited"
+      ]
+    },
+    {
+      "isin": "INE398R01022",
+      "dbId": 1815,
+      "dbName": "Syngene International Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Syngene International Limited"
+      ]
+    },
+    {
+      "isin": "INE304W01038",
+      "dbId": 1823,
+      "dbName": "Bluestone Jewellery and Lifestyle Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bluestone Jewellery and Lifestyle Limited"
+      ]
+    },
+    {
+      "isin": "INE671A01010",
+      "dbId": 1435,
+      "dbName": "Honeywell Automation India Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Honeywell Automation India Limited"
+      ]
+    },
+    {
+      "isin": "INE995S01015",
+      "dbId": 2150,
+      "dbName": "Niva Bupa Health Insurance Company Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Niva Bupa Health Insurance Company Limited"
+      ]
+    },
+    {
+      "isin": "INE108V01019",
+      "dbId": 2214,
+      "dbName": "Awfis Space Solutions Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Awfis Space Solutions Limited"
+      ]
+    },
+    {
+      "isin": "INE0J1N01028",
+      "dbId": 2493,
+      "dbName": "Orient Cables (India) Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Orient Cables (India) Limited"
+      ]
+    },
+    {
+      "isin": "INE271C01023",
+      "dbId": 205,
+      "dbName": "DLF Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "DLF Limited"
+      ]
+    },
+    {
+      "isin": "INE092T01019",
+      "dbId": 430,
+      "dbName": "IDFC First Bank Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "IDFC First Bank Limited"
+      ]
+    },
+    {
+      "isin": "INE414G01012",
+      "dbId": 1352,
+      "dbName": "Muthoot Finance Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Muthoot Finance Limited"
+      ]
+    },
+    {
+      "isin": "INE134E01011",
+      "dbId": 301,
+      "dbName": "Power Finance Corporation Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Power Finance Corporation Limited"
+      ]
+    },
+    {
+      "isin": "INE195A01028",
+      "dbId": 311,
+      "dbName": "Supreme Industries Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Supreme Industries Limited"
+      ]
+    },
+    {
+      "isin": "INE947Q01028",
+      "dbId": 1742,
+      "dbName": "Laurus Labs Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Laurus Labs Limited"
+      ]
+    },
+    {
+      "isin": "INE726G01019",
+      "dbId": 246,
+      "dbName": "ICICI Prudential Life Insurance Company Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "ICICI Prudential Life Insurance Company Limited"
+      ]
+    },
+    {
+      "isin": "INE917I01010",
+      "dbId": 173,
+      "dbName": "Bajaj Auto Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bajaj Auto Limited"
+      ]
+    },
+    {
+      "isin": "INE018E01016",
+      "dbId": 1444,
+      "dbName": "SBI Cards & Payment Services Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "SBI Cards and Payment Services Limited"
+      ]
+    },
+    {
+      "isin": "INE016A01026",
+      "dbId": 198,
+      "dbName": "Dabur India Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Dabur India Limited"
+      ]
+    },
+    {
+      "isin": "INE647A01010",
+      "dbId": 196,
+      "dbName": "SRF Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "SRF Limited"
+      ]
+    },
+    {
+      "isin": "INE742F01042",
+      "dbId": 194,
+      "dbName": "Adani Ports and Special Economic Zone Ltd.",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Adani Ports and Special Economic Zone Limited"
+      ]
+    },
+    {
+      "isin": "INE118A01012",
+      "dbId": 382,
+      "dbName": "Bajaj Holdings & Investment Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Bajaj Holdings & Investment Limited"
+      ]
+    },
+    {
+      "isin": "INE129A01019",
+      "dbId": 2463,
+      "dbName": "GAIL (India) Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "GAIL (India) Limited"
+      ]
+    },
+    {
+      "isin": "INE040H01021",
+      "dbId": 2833,
+      "dbName": "Suzlon Energy Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Suzlon Energy Limited"
+      ]
+    },
+    {
+      "isin": "INE04I401011",
+      "dbId": 1960,
+      "dbName": "KPIT Technologies Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "KPIT Technologies Limited"
+      ]
+    },
+    {
+      "isin": "INE670K01029",
+      "dbId": 2801,
+      "dbName": "Lodha Developers Limited",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Lodha Developers Limited"
+      ]
+    },
+    {
+      "isin": "INE160A16UE2",
+      "dbId": 458,
+      "dbName": "Punjab National Bank (05/02/2027)",
+      "dbAssetType": "EQUITY",
+      "manifestNames": [
+        "Punjab National Bank**"
+      ]
+    }
+  ]
+}

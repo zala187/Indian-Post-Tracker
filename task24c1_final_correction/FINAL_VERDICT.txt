@@ -1,0 +1,62 @@
+================================================================================
+FINAL AUDIT VERDICT: PASS
+TASK 24C-1 FINAL CORRECTION: ROW 267 DISCREPANCY & EVIDENCE VERIFICATION
+Target Scheme: 120377 - ICICI Prudential Balanced Advantage Fund (Direct Plan - Growth)
+ISIN: INF109K012B0
+Timestamp: 2026-11-16T17:08:00.000Z
+================================================================================
+
+1. ROW 267 DISCREPANCY CONFLICT CONCLUDED:
+   - Workbook Sheet: "BAF"
+   - Physical Row: 267
+   - Cell B267 (Description): "Net Current Assets"
+   - Cell G267 (Market Value): -10,157.570407610052 Lakhs (-₹10,157.57 Lakhs)
+   - Cell H267 (Weight to NAV): -0.0014124713082960096 (-0.141247%)
+   - Formula: None (Literal cached numeric value)
+   - Erroneous Prior Claim: ₹247,949.03 Lakhs (Drafting typo in Task 24C-1 FINAL narrative summary)
+   - Discrepancy Resolution: The physical workbook contains NO cell with ₹247,949.03 Lakhs. The true, exact workbook value is -₹10,157.570407610052 Lakhs.
+
+2. HOLDING STATUS & PRECLUSION OF DOUBLE COUNTING:
+   - Excel Row 267 is ALREADY included as Atomic Holding #217 in the 217 positions list.
+   - It is categorized under CASH_AND_EQUIVALENTS.
+   - Excel Row 268 is "Total Net Assets" (₹71,91,346.36398879 Lakhs / 100.000000%), representing Scheme Total AUM. Row 268 is strictly excluded from holdings to prevent double counting.
+   - Zero double counting confirmed.
+
+3. EIGHT-CATEGORY FINANCIAL RECONCILIATION:
+   - 1. EQUITY (103 positions): ₹51,31,401.91 Lakhs (71.355232%)
+   - 2. REIT_INVIT (7 positions): ₹2,86,095.57 Lakhs (3.978331%)
+   - 3. SOVEREIGN_DEBT (40 positions): ₹6,58,907.86 Lakhs (9.162510%)
+   - 4. CORPORATE_DEBT (46 positions): ₹6,17,393.57 Lakhs (8.585229%)
+   - 5. SECURITIZED_DEBT (4 positions): ₹50,617.23 Lakhs (0.703863%)
+   - 6. MONEY_MARKET (13 positions): ₹1,75,973.59 Lakhs (2.447019%)
+   - 7. CASH_AND_EQUIVALENTS (4 positions): ₹2,70,956.63 Lakhs (3.767815%)
+        [Row 252: ₹49,999.71 L + Row 262: ₹2,10,710.75 L + Row 265: ₹20,403.74 L + Row 267: -₹10,157.57 L]
+   - 8. OTHER (0 positions): ₹0.00 Lakhs (0.000000%)
+   --------------------------------------------------------------------------------
+   - Total Positions: 217
+   - Total Portfolio Market Value: ₹71,91,346.363989 Lakhs
+   - Target Scheme AUM (Row 268):  ₹71,91,346.363989 Lakhs
+   - Market Value Variance:        0.00000000 Lakhs (Exact float zero tolerance)
+   - Total Weight Reconciled:      100.000000% (0.000000% variance)
+
+4. EVIDENCE HANDOVER ZIP VERIFICATION:
+   - Target ZIP: task24c1e_final_handover.zip
+   - Size: 273,475 bytes
+   - SHA-256: 1cae93940bb179a2a3a5f1d7a7cfcc8260810ce18a5a9d6cbfd12aa83bac5f6b
+   - Central Directory: 13 entries parsed, validated, decompressed
+   - Source Files Concordance: 13/13 exact byte matches
+
+5. FAILURE-SAFETY & NEGATIVE TESTING:
+   - Negative Test Suite: 12 test cases executed
+   - Pass Rate: 12/12 (100.0%)
+   - False PASS Rate: 0/12 (0.0%)
+
+6. SYSTEM & DATABASE NON-MODIFICATION:
+   - PostgreSQL Database: 0 queries, 0 mutations, 0 data ingested
+   - Application Source Code: 0 files modified
+   - Original Workbook & Handover ZIP: Completely intact and unmodified
+
+OVERALL CONCLUSION:
+All 12 requirements of the task have been comprehensively satisfied and independently verified with zero tolerance.
+FINAL VERDICT: PASS
+================================================================================

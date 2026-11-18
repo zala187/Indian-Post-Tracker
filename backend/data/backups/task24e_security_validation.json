@@ -1,0 +1,230 @@
+{
+  "timestamp": "2026-11-07T16:45:37.913Z",
+  "totalUniqueIsins": 581,
+  "existingCount": 286,
+  "newCount": 295,
+  "newByAsset": {
+    "EQUITY": 262,
+    "DEBT": 31,
+    "MUTUAL_FUND_UNIT": 1,
+    "CASH_EQUIVALENT": 1
+  },
+  "topSectors": [
+    [
+      "Sovereign",
+      11
+    ],
+    [
+      "CRISIL AAA",
+      10
+    ],
+    [
+      "Small Industries Dev Bank of India**",
+      5
+    ],
+    [
+      "Banks",
+      3
+    ],
+    [
+      "Transport Infrastructure",
+      3
+    ],
+    [
+      "CRISIL AA+",
+      3
+    ],
+    [
+      "HDFC Bank Limited**",
+      3
+    ],
+    [
+      "5% GMR Airports Limited**",
+      3
+    ],
+    [
+      "Bank of Baroda**",
+      3
+    ],
+    [
+      "Capital Markets",
+      2
+    ]
+  ],
+  "sampleExisting": [
+    {
+      "id": 3,
+      "isin": "INE090A01021",
+      "name": "ICICI Bank Limited",
+      "ticker": "ICICIBANK",
+      "assetType": "EQUITY",
+      "sector": "Banks",
+      "marketCapCategory": "Large Cap",
+      "creditRating": null,
+      "issuer": "ICICI Bank Limited",
+      "couponRate": null,
+      "maturityDate": null,
+      "createdAt": "2026-11-05T11:39:38.936Z",
+      "updatedAt": "2026-11-05T18:03:41.317Z"
+    },
+    {
+      "id": 1130,
+      "isin": "INE036D01028",
+      "name": "Karur Vysya Bank Ltd.",
+      "ticker": null,
+      "assetType": "EQUITY",
+      "sector": "Banks",
+      "marketCapCategory": null,
+      "creditRating": null,
+      "issuer": null,
+      "couponRate": null,
+      "maturityDate": null,
+      "createdAt": "2026-11-05T14:27:18.640Z",
+      "updatedAt": "2026-11-05T17:52:29.423Z"
+    },
+    {
+      "id": 1,
+      "isin": "INE040A01034",
+      "name": "HDFC Bank Limited",
+      "ticker": "HDFCBANK",
+      "assetType": "EQUITY",
+      "sector": "Banks",
+      "marketCapCategory": "Large Cap",
+      "creditRating": null,
+      "issuer": "HDFC Bank Limited",
+      "couponRate": null,
+      "maturityDate": null,
+      "createdAt": "2026-11-05T11:39:38.929Z",
+      "updatedAt": "2026-11-05T18:03:41.365Z"
+    },
+    {
+      "id": 1744,
+      "isin": "INE457A01014",
+      "name": "Bank of Maharashtra",
+      "ticker": null,
+      "assetType": "EQUITY",
+      "sector": "Banks",
+      "marketCapCategory": null,
+      "creditRating": null,
+      "issuer": null,
+      "couponRate": null,
+      "maturityDate": null,
+      "createdAt": "2026-11-05T17:20:41.159Z",
+      "updatedAt": "2026-11-05T17:52:29.430Z"
+    },
+    {
+      "id": 7,
+      "isin": "INE018A01030",
+      "name": "Larsen & Toubro Ltd.",
+      "ticker": "LT",
+      "assetType": "EQUITY",
+      "sector": "Construction",
+      "marketCapCategory": "Large Cap",
+      "creditRating": null,
+      "issuer": "Larsen & Toubro Limited",
+      "couponRate": null,
+      "maturityDate": null,
+      "createdAt": "2026-11-05T11:39:38.943Z",
+      "updatedAt": "2026-11-05T18:03:41.372Z"
+    }
+  ],
+  "sampleNew": [
+    {
+      "isin": "INE466L01038",
+      "securityName": "360 One WAM Limited",
+      "sector": "Capital Markets",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:T0ME38",
+        "baroda:YR54",
+        "baroda:T0ME19"
+      ]
+    },
+    {
+      "isin": "INE286A01017",
+      "securityName": "DSQ SOFTWARE #",
+      "sector": "Software",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:T0ME05",
+        "baroda:YR04"
+      ]
+    },
+    {
+      "isin": "INE981A01013",
+      "securityName": "TRANSTREAM INDIA COM LTD #",
+      "sector": "Miscellaneous",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:T0ME05"
+      ]
+    },
+    {
+      "isin": "INE0NAZ01010",
+      "securityName": "Smartworks Coworking Spaces Ltd",
+      "sector": "Commercial Services & Supplies",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:YR54"
+      ]
+    },
+    {
+      "isin": "INE089C01029",
+      "securityName": "Sterlite Technologies Limited",
+      "sector": "Telecom - Equipment & Accessories",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:YR04"
+      ]
+    },
+    {
+      "isin": "INE258A01024",
+      "securityName": "BEML Limited",
+      "sector": "Agricultural, Commercial & Construction Vehicles",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:YR04"
+      ]
+    },
+    {
+      "isin": "INE545U01014",
+      "securityName": "Bandhan Bank Limited",
+      "sector": "Banks",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:YR04",
+        "baroda:T0ME18",
+        "nippon:AF"
+      ]
+    },
+    {
+      "isin": "INE301O01023",
+      "securityName": "National Securities Depository Limited",
+      "sector": "Capital Markets",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:YR04"
+      ]
+    },
+    {
+      "isin": "INE168A01041",
+      "securityName": "The Jammu & Kashmir Bank Limited",
+      "sector": "Banks",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:YR04"
+      ]
+    },
+    {
+      "isin": "INE776C01039",
+      "securityName": "GMR Airports Limited",
+      "sector": "Transport Infrastructure",
+      "assetType": "EQUITY",
+      "sources": [
+        "baroda:YR04",
+        "baroda:T0ME18",
+        "nippon:AF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+[
+  {
+    "id": 2896,
+    "schemeCode": "103490",
+    "schemeName": "Quantum Value Fund",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01036"
+  },
+  {
+    "id": 2897,
+    "schemeCode": "103491",
+    "schemeName": "Quantum Value Fund",
+    "planType": "Direct",
+    "optionType": "IDCW",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01044"
+  },
+  {
+    "id": 649,
+    "schemeCode": "103734",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01127"
+  },
+  {
+    "id": 650,
+    "schemeCode": "103735",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Direct",
+    "optionType": "IDCW",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01143"
+  },
+  {
+    "id": 648,
+    "schemeCode": "103736",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Direct",
+    "optionType": "IDCW",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01135"
+  },
+  {
+    "id": 8243,
+    "schemeCode": "107693",
+    "schemeName": "Quantum Gold ETF",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "Domestic Price of Gold",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01408"
+  },
+  {
+    "id": 9478,
+    "schemeCode": "108479",
+    "schemeName": "Quantum Nifty 50 ETF",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "Nifty 50 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01499"
+  },
+  {
+    "id": 1442,
+    "schemeCode": "111549",
+    "schemeName": "Quantum ELSS Tax Saver Fund",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01069"
+  },
+  {
+    "id": 1443,
+    "schemeCode": "111550",
+    "schemeName": "Quantum ELSS Tax Saver Fund",
+    "planType": "Direct",
+    "optionType": "IDCW",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01077"
+  },
+  {
+    "id": 8045,
+    "schemeCode": "112038",
+    "schemeName": "Quantum Diversified Equity All Cap Active FOF",
+    "planType": "Direct",
+    "optionType": "IDCW",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01101"
+  },
+  {
+    "id": 8044,
+    "schemeCode": "112039",
+    "schemeName": "Quantum Diversified Equity All Cap Active FOF",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01093"
+  },
+  {
+    "id": 8048,
+    "schemeCode": "115132",
+    "schemeName": "Quantum Gold ETF FOF",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "Domestic Price of Gold",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01150"
+  },
+  {
+    "id": 8050,
+    "schemeCode": "117608",
+    "schemeName": "Quantum Multi Asset Active FOF",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Dynamic Bond A-III Index (20%) + CRISIL Liquid Debt A-I Index (25%) + Nifty 50 TRI (40%) + Domestic price of Gold (15%)",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01168"
+  },
+  {
+    "id": 318,
+    "schemeCode": "134493",
+    "schemeName": "Quantum Dynamic Term Fund",
+    "planType": "Direct",
+    "optionType": "IDCW",
+    "benchmark": "CRISIL Dynamic Bond A-III Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01184"
+  },
+  {
+    "id": 317,
+    "schemeCode": "134494",
+    "schemeName": "Quantum Dynamic Term Fund",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Dynamic Bond A-III Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01176"
+  },
+  {
+    "id": 320,
+    "schemeCode": "141060",
+    "schemeName": "Quantum Dynamic Term Fund",
+    "planType": "Regular",
+    "optionType": "IDCW",
+    "benchmark": "CRISIL Dynamic Bond A-III Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01226"
+  },
+  {
+    "id": 319,
+    "schemeCode": "141061",
+    "schemeName": "Quantum Dynamic Term Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Dynamic Bond A-III Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01218"
+  },
+  {
+    "id": 8047,
+    "schemeCode": "141062",
+    "schemeName": "Quantum Diversified Equity All Cap Active FOF",
+    "planType": "Regular",
+    "optionType": "IDCW",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01283"
+  },
+  {
+    "id": 8046,
+    "schemeCode": "141063",
+    "schemeName": "Quantum Diversified Equity All Cap Active FOF",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01275"
+  },
+  {
+    "id": 8049,
+    "schemeCode": "141064",
+    "schemeName": "Quantum Gold ETF FOF",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "Domestic Price of Gold",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01358"
+  },
+  {
+    "id": 651,
+    "schemeCode": "141065",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Regular",
+    "optionType": "IDCW",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01317"
+  },
+  {
+    "id": 652,
+    "schemeCode": "141066",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01309"
+  },
+  {
+    "id": 653,
+    "schemeCode": "141067",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Regular",
+    "optionType": "IDCW",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01325"
+  },
+  {
+    "id": 2898,
+    "schemeCode": "141068",
+    "schemeName": "Quantum Value Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01242"
+  },
+  {
+    "id": 2899,
+    "schemeCode": "141069",
+    "schemeName": "Quantum Value Fund",
+    "planType": "Regular",
+    "optionType": "IDCW",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01259"
+  },
+  {
+    "id": 1444,
+    "schemeCode": "141070",
+    "schemeName": "Quantum ELSS Tax Saver Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01366"
+  },
+  {
+    "id": 1445,
+    "schemeCode": "141071",
+    "schemeName": "Quantum ELSS Tax Saver Fund",
+    "planType": "Regular",
+    "optionType": "IDCW",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01374"
+  },
+  {
+    "id": 8051,
+    "schemeCode": "141072",
+    "schemeName": "Quantum Multi Asset Active FOF",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Dynamic Bond A-III Index (20%) + CRISIL Liquid Debt A-I Index (25%) + Nifty 50 TRI (40%) + Domestic price of Gold (15%)",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01341"
+  },
+  {
+    "id": 2546,
+    "schemeCode": "147371",
+    "schemeName": "QUANTUM ESG BEST IN CLASS STRATEGY FUND",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "NIFTY100 ESG TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01390"
+  },
+  {
+    "id": 2545,
+    "schemeCode": "147372",
+    "schemeName": "QUANTUM ESG BEST IN CLASS STRATEGY FUND",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "NIFTY100 ESG TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01382"
+  },
+  {
+    "id": 8053,
+    "schemeCode": "150389",
+    "schemeName": "Quantum Nifty 50 ETF FOF",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "Nifty 50 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01424"
+  },
+  {
+    "id": 8052,
+    "schemeCode": "150390",
+    "schemeName": "Quantum Nifty 50 ETF FOF",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "Nifty 50 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01416"
+  },
+  {
+    "id": 2824,
+    "schemeCode": "152107",
+    "schemeName": "QUANTUM SMALL CAP FUND",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "BSE 250 SmallCap TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01432"
+  },
+  {
+    "id": 2825,
+    "schemeCode": "152108",
+    "schemeName": "QUANTUM SMALL CAP FUND",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "BSE 250 SmallCap TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01440"
+  },
+  {
+    "id": 655,
+    "schemeCode": "152298",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": null
+  },
+  {
+    "id": 654,
+    "schemeCode": "152299",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": null
+  },
+  {
+    "id": 657,
+    "schemeCode": "152300",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": null
+  },
+  {
+    "id": 656,
+    "schemeCode": "152301",
+    "schemeName": "Quantum Liquid Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "CRISIL Liquid Debt A-I Index",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": null
+  },
+  {
+    "id": 4699,
+    "schemeCode": "152474",
+    "schemeName": "Quantum Multi Asset Allocation Fund",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "NIFTY 50 TRI (40%)+ Nifty Composite Debt Index A – III(45%) + Domestic Price of Gold (15%)",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01457"
+  },
+  {
+    "id": 4700,
+    "schemeCode": "152475",
+    "schemeName": "Quantum Multi Asset Allocation Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "NIFTY 50 TRI (40%)+ Nifty Composite Debt Index A – III(45%) + Domestic Price of Gold (15%)",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01465"
+  },
+  {
+    "id": 2547,
+    "schemeCode": "153094",
+    "schemeName": "Quantum Ethical Fund",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "Nifty 500 Shariah TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01473"
+  },
+  {
+    "id": 2548,
+    "schemeCode": "153095",
+    "schemeName": "Quantum Ethical Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "Nifty 500 Shariah TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01481"
+  },
+  {
+    "id": 3078,
+    "schemeCode": "154515",
+    "schemeName": "Quantum Flexi Cap Fund",
+    "planType": "Direct",
+    "optionType": "Growth",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01507"
+  },
+  {
+    "id": 3079,
+    "schemeCode": "154516",
+    "schemeName": "Quantum Flexi Cap Fund",
+    "planType": "Regular",
+    "optionType": "Growth",
+    "benchmark": "BSE 500 TRI",
+    "portfolioStatus": "PORTFOLIO_VERIFIED",
+    "isin": "INF082J01515"
+  }
+]

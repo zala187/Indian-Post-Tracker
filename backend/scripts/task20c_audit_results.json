@@ -1,0 +1,276 @@
+{
+  "columnInfo": [
+    {
+      "column_name": "aum_crores",
+      "data_type": "numeric",
+      "numeric_precision": 18,
+      "numeric_scale": 4
+    }
+  ],
+  "fund122639": {
+    "id": 1,
+    "schemeCode": "122639",
+    "schemeName": "Parag Parikh Flexi Cap Fund",
+    "storedValueString": "145070.4975",
+    "storedValueNumber": 145070.4975
+  },
+  "rawSqlResult": [
+    {
+      "scheme_code": "122639",
+      "aum_crores": "145070.4975",
+      "text_val": "145070.4975"
+    }
+  ],
+  "documentedMethodSum": 739590.7579,
+  "holdingsMarketValueSum": 739488.705368556,
+  "officialWorkbookSum": 739590.7175,
+  "diffMethodVsOfficial": 0.04039999993983656,
+  "totalFunds": 14430,
+  "verifiedCount": 30,
+  "unavailableCount": 14400,
+  "totalHoldings": 2109,
+  "totalSecurities": 703,
+  "totalSyncLogs": 57,
+  "fundsDetail": [
+    {
+      "schemeCode": "118589",
+      "schemeName": "Nippon India Banking & Financial Services Fund",
+      "storedAumCrores": "7366.72",
+      "holdingsMarketValueCrores": 7366.7179,
+      "effectiveAumCrores": 7366.72,
+      "holdingsCount": 36
+    },
+    {
+      "schemeCode": "118632",
+      "schemeName": "Nippon India Large Cap Fund",
+      "storedAumCrores": "51296.06",
+      "holdingsMarketValueCrores": 51296.0649,
+      "effectiveAumCrores": 51296.06,
+      "holdingsCount": 72
+    },
+    {
+      "schemeCode": "118650",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "storedAumCrores": "53766.63",
+      "holdingsMarketValueCrores": 53766.6306,
+      "effectiveAumCrores": 53766.63,
+      "holdingsCount": 123
+    },
+    {
+      "schemeCode": "118668",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "storedAumCrores": null,
+      "holdingsMarketValueCrores": 50168.1883,
+      "effectiveAumCrores": 50168.1883,
+      "holdingsCount": 101
+    },
+    {
+      "schemeCode": "118678",
+      "schemeName": "Nippon India Vision Large & Mid Cap Fund",
+      "storedAumCrores": "7384.93",
+      "holdingsMarketValueCrores": 7384.9271,
+      "effectiveAumCrores": 7384.93,
+      "holdingsCount": 90
+    },
+    {
+      "schemeCode": "118692",
+      "schemeName": "Nippon India Focused Fund",
+      "storedAumCrores": "8083.05",
+      "holdingsMarketValueCrores": 8083.0479,
+      "effectiveAumCrores": 8083.05,
+      "holdingsCount": 32
+    },
+    {
+      "schemeCode": "118724",
+      "schemeName": "Nippon India Consumption Fund",
+      "storedAumCrores": "2255.3",
+      "holdingsMarketValueCrores": 2255.2983,
+      "effectiveAumCrores": 2255.3,
+      "holdingsCount": 48
+    },
+    {
+      "schemeCode": "118759",
+      "schemeName": "Nippon India Pharma Fund",
+      "storedAumCrores": "9166.4",
+      "holdingsMarketValueCrores": 9166.3992,
+      "effectiveAumCrores": 9166.4,
+      "holdingsCount": 39
+    },
+    {
+      "schemeCode": "118763",
+      "schemeName": "Nippon India Power & Infra Fund",
+      "storedAumCrores": "7866.8",
+      "holdingsMarketValueCrores": 7866.8015,
+      "effectiveAumCrores": 7866.8,
+      "holdingsCount": 87
+    },
+    {
+      "schemeCode": "118778",
+      "schemeName": "Nippon India Small Cap Fund",
+      "storedAumCrores": "80905.55",
+      "holdingsMarketValueCrores": 80905.5508,
+      "effectiveAumCrores": 80905.55,
+      "holdingsCount": 259
+    },
+    {
+      "schemeCode": "118784",
+      "schemeName": "Nippon India Value Fund",
+      "storedAumCrores": "8479.02",
+      "holdingsMarketValueCrores": 8479.0214,
+      "effectiveAumCrores": 8479.02,
+      "holdingsCount": 88
+    },
+    {
+      "schemeCode": "118989",
+      "schemeName": "HDFC Mid Cap Fund",
+      "storedAumCrores": "101856.06",
+      "holdingsMarketValueCrores": 101856.0604,
+      "effectiveAumCrores": 101856.06,
+      "holdingsCount": 81
+    },
+    {
+      "schemeCode": "119018",
+      "schemeName": "HDFC Large Cap Fund",
+      "storedAumCrores": null,
+      "holdingsMarketValueCrores": 37293.9508,
+      "effectiveAumCrores": 37293.9508,
+      "holdingsCount": 49
+    },
+    {
+      "schemeCode": "119133",
+      "schemeName": "Groww Large Cap Fund",
+      "storedAumCrores": "132.67",
+      "holdingsMarketValueCrores": 132.66758167600003,
+      "effectiveAumCrores": 132.67,
+      "holdingsCount": 47
+    },
+    {
+      "schemeCode": "119598",
+      "schemeName": "SBI Large Cap Fund",
+      "storedAumCrores": null,
+      "holdingsMarketValueCrores": 52372.6813,
+      "effectiveAumCrores": 52372.6813,
+      "holdingsCount": 59
+    },
+    {
+      "schemeCode": "119721",
+      "schemeName": "SBI LARGE & MIDCAP FUND",
+      "storedAumCrores": "40498.53",
+      "holdingsMarketValueCrores": 40498.5262,
+      "effectiveAumCrores": 40498.53,
+      "holdingsCount": 90
+    },
+    {
+      "schemeCode": "119727",
+      "schemeName": "SBI FOCUSED FUND",
+      "storedAumCrores": "50180.32",
+      "holdingsMarketValueCrores": 50180.3244,
+      "effectiveAumCrores": 50180.32,
+      "holdingsCount": 31
+    },
+    {
+      "schemeCode": "122639",
+      "schemeName": "Parag Parikh Flexi Cap Fund",
+      "storedAumCrores": "145070.4975",
+      "holdingsMarketValueCrores": 145070.4975,
+      "effectiveAumCrores": 145070.4975,
+      "holdingsCount": 102
+    },
+    {
+      "schemeCode": "141808",
+      "schemeName": "Groww ELSS Tax Saver Fund",
+      "storedAumCrores": "48.25",
+      "holdingsMarketValueCrores": 48.24518688,
+      "effectiveAumCrores": 48.25,
+      "holdingsCount": 100
+    },
+    {
+      "schemeCode": "143269",
+      "schemeName": "Parag Parikh Liquid Fund",
+      "storedAumCrores": "5228.31",
+      "holdingsMarketValueCrores": 5228.3126,
+      "effectiveAumCrores": 5228.31,
+      "holdingsCount": 44
+    },
+    {
+      "schemeCode": "147481",
+      "schemeName": "Parag Parikh ELSS Tax Saver Fund",
+      "storedAumCrores": "5400.57",
+      "holdingsMarketValueCrores": 5400.5705,
+      "effectiveAumCrores": 5400.57,
+      "holdingsCount": 50
+    },
+    {
+      "schemeCode": "148958",
+      "schemeName": "Parag Parikh Conservative Hybrid Fund",
+      "storedAumCrores": "3453.72",
+      "holdingsMarketValueCrores": 3453.7229,
+      "effectiveAumCrores": 3453.72,
+      "holdingsCount": 80
+    },
+    {
+      "schemeCode": "150159",
+      "schemeName": "Baroda BNP Paribas ELSS Tax Saver Fund",
+      "storedAumCrores": "857.05",
+      "holdingsMarketValueCrores": 857.0479,
+      "effectiveAumCrores": 857.05,
+      "holdingsCount": 56
+    },
+    {
+      "schemeCode": "150187",
+      "schemeName": "BARODA BNP PARIBAS LARGE CAP FUND",
+      "storedAumCrores": "2465.19",
+      "holdingsMarketValueCrores": 2416.9434,
+      "effectiveAumCrores": 2465.19,
+      "holdingsCount": 53
+    },
+    {
+      "schemeCode": "150212",
+      "schemeName": "Baroda BNP Paribas Mid Cap Fund",
+      "storedAumCrores": "2503.01",
+      "holdingsMarketValueCrores": 2503.0079,
+      "effectiveAumCrores": 2503.01,
+      "holdingsCount": 79
+    },
+    {
+      "schemeCode": "150264",
+      "schemeName": "Baroda BNP Paribas Focused Fund",
+      "storedAumCrores": "520.41",
+      "holdingsMarketValueCrores": 505.6716,
+      "effectiveAumCrores": 520.41,
+      "holdingsCount": 29
+    },
+    {
+      "schemeCode": "150387",
+      "schemeName": "Baroda BNP Paribas Flexi Cap Fund",
+      "storedAumCrores": "1185.41",
+      "holdingsMarketValueCrores": 1151.554,
+      "effectiveAumCrores": 1185.41,
+      "holdingsCount": 53
+    },
+    {
+      "schemeCode": "152033",
+      "schemeName": "Nippon India Innovation Fund",
+      "storedAumCrores": "2923.04",
+      "holdingsMarketValueCrores": 2917.1649,
+      "effectiveAumCrores": 2923.04,
+      "holdingsCount": 59
+    },
+    {
+      "schemeCode": "153693",
+      "schemeName": "Nippon India MNC Fund",
+      "storedAumCrores": "400.73",
+      "holdingsMarketValueCrores": 401.395,
+      "effectiveAumCrores": 400.73,
+      "holdingsCount": 39
+    },
+    {
+      "schemeCode": "153738",
+      "schemeName": "Capitalmind Flexi Cap Fund",
+      "storedAumCrores": "461.71",
+      "holdingsMarketValueCrores": 461.7134,
+      "effectiveAumCrores": 461.71,
+      "holdingsCount": 33
+    }
+  ]
+}

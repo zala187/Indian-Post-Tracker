@@ -1,0 +1,14 @@
+{
+  "backupTimestamp": "2026-11-14T14:16:40.498Z",
+  "database": "mf_tracker_v2",
+  "sqlFile": "task24_pre_expansion_backup_20261114_194500.sql",
+  "sqlSizeBytes": 12060335,
+  "baselineMetrics": {
+    "amcCount": 56,
+    "fundCount": 14430,
+    "holdingCount": 94032,
+    "securityCount": 3241,
+    "syncLogCount": 1905,
+    "verifiedFunds": 1536
+  }
+}

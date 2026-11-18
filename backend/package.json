@@ -1,0 +1,44 @@
+{
+  "name": "mf-tracker-backend",
+  "version": "1.0.0",
+  "description": "India Mutual Fund Portfolio & Holdings Tracker - Fastify Backend",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:generate": "prisma generate",
+    "db:seed": "node prisma/seed.js",
+    "db:studio": "prisma studio",
+    "test:db": "node scripts/verify-db.js",
+    "test:api": "node scripts/test-api.js",
+    "test:live": "node scripts/probe-live.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "mutual-funds",
+    "amfi",
+    "holdings-tracker",
+    "prisma",
+    "fastify",
+    "postgresql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "@fastify/sensible": "^6.0.3",
+    "@prisma/client": "^6.4.1",
+    "axios": "^1.21.0",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.4.7",
+    "fastify": "^5.2.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "prisma": "^6.4.1"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  }
+}

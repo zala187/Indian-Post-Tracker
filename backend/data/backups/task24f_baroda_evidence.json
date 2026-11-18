@@ -1,0 +1,214 @@
+{
+  "file": "69_baroda_bnpparibas_2024_09.xls",
+  "size": 17865179,
+  "sha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+  "props": {
+    "ModifiedDate": "2026-10-16T13:46:27.000Z",
+    "Application": "Microsoft Excel",
+    "AppVersion": "16.0300",
+    "DocSecurity": "0",
+    "HyperlinksChanged": false,
+    "SharedDoc": false,
+    "LinksUpToDate": false,
+    "ScaleCrop": false,
+    "Worksheets": 48,
+    "SheetNames": [
+      "Index",
+      "T0MD09",
+      "T0MD12",
+      "T0MD13",
+      "T0MD28",
+      "T0ME02",
+      "T0ME04",
+      "T0ME05",
+      "T0ME08",
+      "T0ME18",
+      "T0ME19",
+      "T0ME20",
+      "T0ME21",
+      "T0ME24",
+      "T0ME25",
+      "T0ME26",
+      "T0ME30",
+      "T0ME31",
+      "T0ME32",
+      "T0ME33",
+      "T0ME34",
+      "T0ME35",
+      "T0ME36",
+      "T0ME37",
+      "T0ME38",
+      "T0ME39",
+      "T0ME40",
+      "T0ME41",
+      "T0ME42",
+      "T0ME43",
+      "T0ME44",
+      "T0ME45",
+      "T0ME46",
+      "T0ME47",
+      "T0ME48",
+      "T0ME49",
+      "YR04",
+      "YR07",
+      "YR11",
+      "YR15",
+      "YR29",
+      "YR47",
+      "YR48",
+      "YR51",
+      "YR52",
+      "YR53",
+      "YR54",
+      "YR56"
+    ],
+    "NamedRanges": 48,
+    "DefinedNames": [
+      "JR_PAGE_ANCHOR_0_1",
+      "JR_PAGE_ANCHOR_0_10",
+      "JR_PAGE_ANCHOR_0_11",
+      "JR_PAGE_ANCHOR_0_12",
+      "JR_PAGE_ANCHOR_0_13",
+      "JR_PAGE_ANCHOR_0_14",
+      "JR_PAGE_ANCHOR_0_15",
+      "JR_PAGE_ANCHOR_0_16",
+      "JR_PAGE_ANCHOR_0_17",
+      "JR_PAGE_ANCHOR_0_18",
+      "JR_PAGE_ANCHOR_0_19",
+      "JR_PAGE_ANCHOR_0_2",
+      "JR_PAGE_ANCHOR_0_20",
+      "JR_PAGE_ANCHOR_0_21",
+      "JR_PAGE_ANCHOR_0_22",
+      "JR_PAGE_ANCHOR_0_23",
+      "JR_PAGE_ANCHOR_0_24",
+      "JR_PAGE_ANCHOR_0_25",
+      "JR_PAGE_ANCHOR_0_26",
+      "JR_PAGE_ANCHOR_0_27",
+      "JR_PAGE_ANCHOR_0_28",
+      "JR_PAGE_ANCHOR_0_29",
+      "JR_PAGE_ANCHOR_0_3",
+      "JR_PAGE_ANCHOR_0_30",
+      "JR_PAGE_ANCHOR_0_31",
+      "JR_PAGE_ANCHOR_0_32",
+      "JR_PAGE_ANCHOR_0_33",
+      "JR_PAGE_ANCHOR_0_34",
+      "JR_PAGE_ANCHOR_0_35",
+      "JR_PAGE_ANCHOR_0_36",
+      "JR_PAGE_ANCHOR_0_37",
+      "JR_PAGE_ANCHOR_0_38",
+      "JR_PAGE_ANCHOR_0_39",
+      "JR_PAGE_ANCHOR_0_4",
+      "JR_PAGE_ANCHOR_0_41",
+      "JR_PAGE_ANCHOR_0_42",
+      "JR_PAGE_ANCHOR_0_44",
+      "JR_PAGE_ANCHOR_0_45",
+      "JR_PAGE_ANCHOR_0_46",
+      "JR_PAGE_ANCHOR_0_47",
+      "JR_PAGE_ANCHOR_0_48",
+      "JR_PAGE_ANCHOR_0_49",
+      "JR_PAGE_ANCHOR_0_5",
+      "JR_PAGE_ANCHOR_0_50",
+      "JR_PAGE_ANCHOR_0_6",
+      "JR_PAGE_ANCHOR_0_7",
+      "JR_PAGE_ANCHOR_0_8",
+      "JR_PAGE_ANCHOR_0_9"
+    ]
+  },
+  "targetSheetsEvidence": [
+    {
+      "sheet": "T0ME38",
+      "name": "Dividend Yield",
+      "row0Title": "Baroda BNP Paribas Dividend Yield Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": []
+    },
+    {
+      "sheet": "T0ME05",
+      "name": "ELSS Tax Saver",
+      "row0Title": "Baroda BNP Paribas ELSS Tax Saver Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": []
+    },
+    {
+      "sheet": "T0ME25",
+      "name": "Flexi Cap",
+      "row0Title": "Baroda BNP Paribas Flexi Cap Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": [
+        "182 Days Tbill (MD 18/02/2027)"
+      ]
+    },
+    {
+      "sheet": "T0ME20",
+      "name": "Focused",
+      "row0Title": "Baroda BNP Paribas Focused Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": [
+        "364 Days Tbill (MD 19/02/2027)"
+      ]
+    },
+    {
+      "sheet": "YR54",
+      "name": "Large & Mid Cap",
+      "row0Title": "Baroda BNP Paribas Large & Mid Cap Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": [
+        "182 Days Tbill (MD 18/02/2027)"
+      ]
+    },
+    {
+      "sheet": "T0ME04",
+      "name": "Large Cap",
+      "row0Title": "Baroda BNP Paribas Large Cap Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": [
+        "364 Days Tbill (MD 04/02/2027)"
+      ]
+    },
+    {
+      "sheet": "T0ME02",
+      "name": "Mid Cap",
+      "row0Title": "Baroda BNP Paribas Mid Cap Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": []
+    },
+    {
+      "sheet": "YR04",
+      "name": "Multi Cap",
+      "row0Title": "Baroda BNP Paribas Multi Cap Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": []
+    },
+    {
+      "sheet": "T0ME19",
+      "name": "Aggressive Hybrid",
+      "row0Title": "Baroda BNP Paribas Aggressive Hybrid Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": [
+        "6.75% Piramal Finance Limited (26/09/2031)",
+        "8.2% Tata Capital Housing Finance Limited (25/09/2029)",
+        "7.35% Export Import Bank of India (27/07/2028) **"
+      ]
+    },
+    {
+      "sheet": "T0ME18",
+      "name": "Arbitrage",
+      "row0Title": "Baroda BNP Paribas Arbitrage Fund",
+      "row2Date": "\r\n\r\n\r\n   | Monthly Portfolio Statement as on September 30, 2026",
+      "perfLink": "Monthly Performance Link:     https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf",
+      "futureMaturitiesSample": [
+        "364 Days Tbill (MD 11/03/2027)",
+        "364 Days Tbill (MD 19/03/2027)"
+      ]
+    }
+  ]
+}

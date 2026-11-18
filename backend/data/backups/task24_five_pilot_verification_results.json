@@ -1,0 +1,409 @@
+[
+  {
+    "pilotId": 1,
+    "workbookFile": "YO13_Motilal_Nasdaq100_FoF_September_2026.xlsx",
+    "fileSha256": "4FC0A36C7FFCFC331BD9166E0DCD99B233925BFE1A72074DFCBAAC782FB6EA6A",
+    "sheetName": "YO13",
+    "sourceUrl": "https://www.motilaloswalmf.com/downloads/mutual-fund/monthly-portfolio",
+    "totalSheetRows": 506,
+    "detectedHoldingsCount": 1,
+    "sampleHoldings": [
+      {
+        "rowIdx": 11,
+        "isin": "INF247L01AP3",
+        "name": "Motilal Oswal NASDAQ 100 ETF",
+        "rawRow": [
+          1,
+          "Motilal Oswal NASDAQ 100 ETF",
+          "INF247L01AP3",
+          250248956,
+          803499.35,
+          100.04,
+          "Cash & Equivalent"
+        ]
+      }
+    ],
+    "dbVariants": [
+      {
+        "id": 8019,
+        "schemeCode": "145551",
+        "schemeName": "Motilal Oswal Nasdaq 100 Fund of Fund",
+        "isin": "INF247L01700",
+        "planType": "Regular",
+        "optionType": "Growth",
+        "latestNav": 59.7,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 8018,
+        "schemeCode": "145552",
+        "schemeName": "Motilal Oswal Nasdaq 100 Fund of Fund",
+        "isin": "INF247L01718",
+        "planType": "Regular",
+        "optionType": "Growth",
+        "latestNav": 61.5357,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      }
+    ]
+  },
+  {
+    "pilotId": 2,
+    "workbookFile": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheetName": "TDIF",
+    "sourceUrl": "https://www.tatamutualfund.com/downloads/portfolio-disclosure",
+    "totalSheetRows": 177,
+    "detectedHoldingsCount": 36,
+    "sampleHoldings": [
+      {
+        "rowIdx": 14,
+        "isin": "INE009A01021",
+        "name": "INFOSYS LTD",
+        "rawRow": [
+          "INFOSYS LTD",
+          "NA",
+          "IT - Software",
+          "INE009A01021",
+          11530857,
+          216272.75,
+          17.94
+        ]
+      },
+      {
+        "rowIdx": 15,
+        "isin": "INE669C01036",
+        "name": "TECH MAHINDRA LTD",
+        "rawRow": [
+          "TECH MAHINDRA LTD",
+          "NA",
+          "IT - Software",
+          "INE669C01036",
+          7145933,
+          112705.66,
+          9.35
+        ]
+      },
+      {
+        "rowIdx": 16,
+        "isin": "INE467B01029",
+        "name": "TATA CONSULTANCY SERVICES LTD",
+        "rawRow": [
+          "TATA CONSULTANCY SERVICES LTD",
+          "NA",
+          "IT - Software",
+          "INE467B01029",
+          2633873,
+          112426.87,
+          9.33
+        ]
+      },
+      {
+        "rowIdx": 17,
+        "isin": "INE860A01027",
+        "name": "HCL TECHNOLOGIES LTD",
+        "rawRow": [
+          "HCL TECHNOLOGIES LTD",
+          "NA",
+          "IT - Software",
+          "INE860A01027",
+          4983886,
+          89515.58,
+          7.43
+        ]
+      },
+      {
+        "rowIdx": 18,
+        "isin": "INE075A01022",
+        "name": "WIPRO LTD",
+        "rawRow": [
+          "WIPRO LTD",
+          "NA",
+          "IT - Software",
+          "INE075A01022",
+          15243662,
+          82536.81,
+          6.85
+        ]
+      }
+    ],
+    "dbVariants": [
+      {
+        "id": 2656,
+        "schemeCode": "135795",
+        "schemeName": "Tata Digital India Fund",
+        "isin": "INF277K01Z85",
+        "planType": "Direct",
+        "optionType": "Growth",
+        "latestNav": 47.7144,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 2658,
+        "schemeCode": "135796",
+        "schemeName": "Tata Digital India Fund",
+        "isin": "INF277K01Z51",
+        "planType": "Regular",
+        "optionType": "Growth",
+        "latestNav": 40.0687,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 2661,
+        "schemeCode": "135797",
+        "schemeName": "Tata Digital India Fund",
+        "isin": "INF277K01Z44",
+        "planType": "Regular",
+        "optionType": "Growth",
+        "latestNav": 41.7139,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 2657,
+        "schemeCode": "135798",
+        "schemeName": "Tata Digital India Fund",
+        "isin": "INF277K01Z93",
+        "planType": "Direct",
+        "optionType": "Growth",
+        "latestNav": 47.7144,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 2659,
+        "schemeCode": "135799",
+        "schemeName": "Tata Digital India Fund",
+        "isin": "INF277K01Z69",
+        "planType": "Regular",
+        "optionType": "Growth",
+        "latestNav": 40.0687,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 2660,
+        "schemeCode": "135800",
+        "schemeName": "Tata Digital India Fund",
+        "isin": "INF277K01Z77",
+        "planType": "Direct",
+        "optionType": "Growth",
+        "latestNav": 49.3693,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      }
+    ]
+  },
+  {
+    "pilotId": 3,
+    "workbookFile": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheetName": "SCF",
+    "sourceUrl": "https://www.sbimf.com/en-us/portfolios",
+    "totalSheetRows": 186,
+    "detectedHoldingsCount": 98,
+    "sampleHoldings": [
+      {
+        "rowIdx": 9,
+        "isin": "INE040A01034",
+        "name": "100006",
+        "rawRow": [
+          "100006",
+          "HDFC Bank Ltd.",
+          "INE040A01034",
+          "Banks",
+          12723129,
+          220370.96,
+          5.33
+        ]
+      },
+      {
+        "rowIdx": 10,
+        "isin": "INE002A01018",
+        "name": "100002",
+        "rawRow": [
+          "100002",
+          "Reliance Industries Ltd.",
+          "INE002A01018",
+          "Petroleum Products",
+          4739125,
+          139953.47,
+          3.39
+        ]
+      },
+      {
+        "rowIdx": 11,
+        "isin": "INE129A01019",
+        "name": "100176",
+        "rawRow": [
+          "100176",
+          "GAIL (India) Ltd.",
+          "INE129A01019",
+          "Gas",
+          41173788,
+          98936.5,
+          2.39
+        ]
+      },
+      {
+        "rowIdx": 12,
+        "isin": "INE237A01028",
+        "name": "100104",
+        "rawRow": [
+          "100104",
+          "Kotak Mahindra Bank Ltd.",
+          "INE237A01028",
+          "Banks",
+          5128168,
+          95073.67,
+          2.3
+        ]
+      },
+      {
+        "rowIdx": 13,
+        "isin": "INE716A01013",
+        "name": "100257",
+        "rawRow": [
+          "100257",
+          "Whirlpool of India Ltd.",
+          "INE716A01013",
+          "Consumer Durables",
+          4040000,
+          92499.84,
+          2.24
+        ]
+      }
+    ],
+    "dbVariants": [
+      {
+        "id": 1320,
+        "schemeCode": "100915",
+        "schemeName": "SBI CONTRA FUND",
+        "isin": "INF200K01347",
+        "planType": "Regular",
+        "optionType": "IDCW",
+        "latestNav": 63.9448,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 1321,
+        "schemeCode": "102414",
+        "schemeName": "SBI CONTRA FUND",
+        "isin": "INF200K01362",
+        "planType": "Regular",
+        "optionType": "Growth",
+        "latestNav": 368.759,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 1319,
+        "schemeCode": "119724",
+        "schemeName": "SBI CONTRA FUND",
+        "isin": "INF200K01QY2",
+        "planType": "Direct",
+        "optionType": "IDCW",
+        "latestNav": 85.8518,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      {
+        "id": 1318,
+        "schemeCode": "119835",
+        "schemeName": "SBI CONTRA FUND",
+        "isin": "INF200K01RA0",
+        "planType": "Direct",
+        "optionType": "Growth",
+        "latestNav": 406.7969,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      }
+    ]
+  },
+  {
+    "pilotId": 4,
+    "workbookFile": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheetName": "IP",
+    "sourceUrl": "https://mf.nipponindia.im/InvestorServices/Pages/Monthly-Portfolio-Disclosures.aspx",
+    "totalSheetRows": 240,
+    "detectedHoldingsCount": 117,
+    "sampleHoldings": [
+      {
+        "rowIdx": 7,
+        "isin": "INE556F08LE6",
+        "name": "INE556F08LE6",
+        "rawRow": [
+          "SIDB668",
+          "INE556F08LE6",
+          "Small Industries Dev Bank of India**",
+          "CRISIL AAA",
+          15000,
+          15021.06,
+          0.0169
+        ]
+      },
+      {
+        "rowIdx": 8,
+        "isin": "INE774D07VP7",
+        "name": "INE774D07VP7",
+        "rawRow": [
+          "MMFS1223",
+          "INE774D07VP7",
+          "Mahindra & Mahindra Financial Services Limited**",
+          "CRISIL AAA",
+          10000,
+          9998.26,
+          0.0112
+        ]
+      },
+      {
+        "rowIdx": 9,
+        "isin": "INE976I07DE9",
+        "name": "INE976I07DE9",
+        "rawRow": [
+          "TCAL546",
+          "INE976I07DE9",
+          "Tata Capital Limited**",
+          "CRISIL AAA",
+          7500,
+          7477.07,
+          0.0084
+        ]
+      },
+      {
+        "rowIdx": 11,
+        "isin": "IN0020020106",
+        "name": "IN0020020106",
+        "rawRow": [
+          "GOI264",
+          "IN0020020106",
+          "7.95% Government of India",
+          "SOVEREIGN",
+          10000000,
+          10418.88,
+          0.0117
+        ]
+      },
+      {
+        "rowIdx": 12,
+        "isin": "IN2120180095",
+        "name": "IN2120180095",
+        "rawRow": [
+          "GOI2197",
+          "IN2120180095",
+          "8.37% State Government Securities",
+          "SOVEREIGN",
+          10000000,
+          10210.44,
+          0.0115
+        ]
+      }
+    ],
+    "dbVariants": []
+  }
+]

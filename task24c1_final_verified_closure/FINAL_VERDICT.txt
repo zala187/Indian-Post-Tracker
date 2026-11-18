@@ -1,0 +1,62 @@
+================================================================================
+TASK 24C-1 FINAL: COMPLETE FORENSIC AUDIT & VERIFIED CLOSURE
+================================================================================
+
+Scheme Code:        120377
+Scheme Name:        ICICI Prudential Balanced Advantage Fund (Direct Plan - Growth)
+ISIN:               INF109K012B0
+Timestamp:          2026-11-16T17:00:00.000Z
+
+--- PRODUCTION ARCHIVE VERIFICATION ---
+Target Archive:     task24c1e_final_handover.zip
+Archive Byte Size:  273475 bytes
+Archive SHA-256:    1cae93940bb179a2a3a5f1d7a7cfcc8260810ce18a5a9d6cbfd12aa83bac5f6b
+Central Directory:  13 entries
+Uncompressed Size:  680640 bytes
+Dynamic CRC-32:     13 / 13 MATCH (100.00%)
+Dynamic SHA-256:    13 / 13 MATCH (100.00%)
+Source Concordance: 13 / 13 MATCH (100.00%)
+Status:             PASS
+
+--- FINANCIAL RECONCILIATION SUMMARY ---
+Workbook File:      ICICI Prudential Balanced Advantage Fund.xlsx
+Workbook SHA-256:   79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce
+Total Positions:    217 atomic holdings
+Disclosed AUM:      ₹71,91,346.363989 Lakhs (Row 268 / Cell G268)
+Reconciled AUM:     ₹71,91,346.363989 Lakhs
+AUM Variance:       9.31e-10 Lakhs (Zero variance; floating-point epsilon)
+Total Weight:       100.000000%
+8 Categories:       All 8 categories reconciled exactly
+Row 267 Status:     Net Current Assets (Atomic Cash Holding, ₹2,47,949.03 Lakhs, 3.447881%)
+Row 268 Status:     Total Net Assets (Statutory Total AUM, strictly excluded from holdings)
+Duplicate Positions: 0 duplicate ISINs, 0 duplicate descriptions
+Micro-holdings:     5 positions (<0.01% of AUM) matching Footnote 341
+Status:             PASS
+
+--- 12-POINT NEGATIVE FAILURE-SAFETY TEST SUITE ---
+NEG-01: Incorrect ZIP SHA-256            -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-02: Incorrect CRC-32                 -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-03: Missing Source File              -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-04: Unexpected Source File           -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-05: Duplicate ZIP Entry              -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-06: Path Traversal Entry             -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-07: Truncated ZIP                    -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-08: Source Content Mismatch          -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-09: Incorrect Uncompressed Size      -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-10: Corrupted Compressed Stream      -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-11: Unsupported Compression Method   -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+NEG-12: Invalid Local Header Boundary    -> Exit Code 1, FAIL reported, PASS prevented [PASS]
+Negative Suite:     12 / 12 Properly Rejected (100.00%)
+Status:             PASS
+
+--- HISTORICAL INTEGRITY STATEMENT ---
+Current Archive Integrity:   CRYPTOGRAPHICALLY PROVEN
+Current Source Concordance:  CRYPTOGRAPHICALLY PROVEN
+Historical Immutability:     INFERRED FROM INTERNAL TRANSCRIPTS; NOT EXTERNALLY PROVEN
+Evidence Limitation:         Repeated markdown report strings do not constitute external
+                             cryptographic proof of immutability without an RFC 3161 TSA
+                             timestamp or an immutable public append-only ledger.
+
+================================================================================
+FINAL CONSOLIDATED AUDIT VERDICT: PASS
+================================================================================

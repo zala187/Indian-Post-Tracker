@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "workbookPath": "task24c1e_final_handover/ICICI Prudential Balanced Advantage Fund.xlsx",
+    "workbookSha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+    "workbookSizeBytes": 216671,
+    "inspectionDate": "2026-11-16T17:06:54.027Z",
+    "schemeCode": 120377,
+    "schemeName": "ICICI Prudential Balanced Advantage Fund (Direct Plan - Growth)",
+    "isin": "INF109K012B0"
+  },
+  "row267DefinitiveAnalysis": {
+    "rowNumber": 267,
+    "cellB267_Description": "Net Current Assets",
+    "cellG267_MarketValueLakhs": -10157.570407610052,
+    "cellH267_DisclosedWeightPct": -0.14124713082960097,
+    "cellH267_RawValue": "-1.4124713082960096E-3",
+    "hasFormula": false,
+    "formula": null,
+    "statutoryRole": "ATOMIC PORTFOLIO HOLDING (Position #217)",
+    "category": "CASH_AND_EQUIVALENTS",
+    "subCategory": "Net Current Assets (accrued operational receivables minus payables)",
+    "erroneousPriorClaim": "₹247,949.03 Lakhs",
+    "discrepancyResolution": "Cell G267 is physically -10157.570407610052 Lakhs (-₹10,157.57 Lakhs). The erroneous figure ₹247,949.03 Lakhs was a narrative drafting error in Task 24C-1 FINAL report summary. The physical workbook contains NO such figure in Row 267."
+  },
+  "row268DefinitiveAnalysis": {
+    "rowNumber": 268,
+    "cellB268_Description": "Total Net Assets",
+    "cellG268_TotalAumLakhs": 7191346.36398879,
+    "cellH268_TotalWeight": 0.999999999989104,
+    "hasFormula": false,
+    "formula": null,
+    "statutoryRole": "GRAND TOTAL AUM (Benchmark total net assets; excluded from holdings list)",
+    "status": "EXCLUDED FROM HOLDINGS TO PREVENT DOUBLE COUNTING"
+  },
+  "cashRowsBreakdown": [
+    {
+      "row": 252,
+      "description": "Reverse Repo",
+      "cell": "G252",
+      "marketValueLakhs": 49999.71,
+      "weightPct": 0.69527606472,
+      "classification": "CASH_AND_EQUIVALENTS",
+      "role": "Atomic holding #214"
+    },
+    {
+      "row": 262,
+      "description": "TREPS",
+      "cell": "G262",
+      "marketValueLakhs": 210710.75,
+      "weightPct": 2.93005981542,
+      "classification": "CASH_AND_EQUIVALENTS",
+      "role": "Atomic holding #215"
+    },
+    {
+      "row": 264,
+      "description": "Others",
+      "cell": "G264",
+      "marketValueLakhs": 20403.7443964,
+      "weightPct": 0.2837263478,
+      "classification": "SECTION_HEADER",
+      "role": "Header for Derivatives Margin (Duplicate value of Row 265) - EXCLUDED"
+    },
+    {
+      "row": 265,
+      "description": "Cash Margin - Derivatives",
+      "cell": "E265/G265",
+      "marketValueLakhs": 20403.7443964,
+      "weightPct": 0.2837263478,
+      "classification": "CASH_AND_EQUIVALENTS",
+      "role": "Atomic holding #216 (Cash Margin - Derivatives)"
+    },
+    {
+      "row": 267,
+      "description": "Net Current Assets",
+      "cell": "G267",
+      "marketValueLakhs": -10157.570407610052,
+      "weightPct": -0.14124713082960097,
+      "classification": "CASH_AND_EQUIVALENTS",
+      "role": "Atomic holding #217 (Net Current Assets)"
+    }
+  ],
+  "rawRowDumps": {
+    "252": {
+      "B252": {
+        "address": "B252",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "445",
+        "displayValue": "Reverse Repo",
+        "numericValue": null
+      },
+      "C252": {
+        "address": "C252",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "D252": {
+        "address": "D252",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "E252": {
+        "address": "E252",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "F252": {
+        "address": "F252",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "G252": {
+        "address": "G252",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "49999.71",
+        "displayValue": "49999.71",
+        "numericValue": 49999.71
+      },
+      "H252": {
+        "address": "H252",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "6.9527606471999999E-3",
+        "displayValue": "6.9527606471999999E-3",
+        "numericValue": 0.0069527606472
+      },
+      "I252": {
+        "address": "I252",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "J252": {
+        "address": "J252",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      }
+    },
+    "262": {
+      "B262": {
+        "address": "B262",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "455",
+        "displayValue": "TREPS",
+        "numericValue": null
+      },
+      "C262": {
+        "address": "C262",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "D262": {
+        "address": "D262",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "E262": {
+        "address": "E262",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "F262": {
+        "address": "F262",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "G262": {
+        "address": "G262",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "210710.75",
+        "displayValue": "210710.75",
+        "numericValue": 210710.75
+      },
+      "H262": {
+        "address": "H262",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "2.9300598154200001E-2",
+        "displayValue": "2.9300598154200001E-2",
+        "numericValue": 0.0293005981542
+      },
+      "I262": {
+        "address": "I262",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "J262": {
+        "address": "J262",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      }
+    },
+    "264": {
+      "B264": {
+        "address": "B264",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "456",
+        "displayValue": "Others",
+        "numericValue": null
+      },
+      "C264": {
+        "address": "C264",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "D264": {
+        "address": "D264",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "E264": {
+        "address": "E264",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "F264": {
+        "address": "F264",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "G264": {
+        "address": "G264",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "20403.744396400001",
+        "displayValue": "20403.744396400001",
+        "numericValue": 20403.7443964
+      },
+      "H264": {
+        "address": "H264",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "2.8372634779999998E-3",
+        "displayValue": "2.8372634779999998E-3",
+        "numericValue": 0.002837263478
+      },
+      "I264": {
+        "address": "I264",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "J264": {
+        "address": "J264",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      }
+    },
+    "265": {
+      "B265": {
+        "address": "B265",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "457",
+        "displayValue": "Cash Margin - Derivatives",
+        "numericValue": null
+      },
+      "C265": {
+        "address": "C265",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "E265": {
+        "address": "E265",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "20403.744396400001",
+        "displayValue": "20403.744396400001",
+        "numericValue": 20403.7443964
+      },
+      "H265": {
+        "address": "H265",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "2.8372634779999998E-3",
+        "displayValue": "2.8372634779999998E-3",
+        "numericValue": 0.002837263478
+      },
+      "I265": {
+        "address": "I265",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "J265": {
+        "address": "J265",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      }
+    },
+    "266": {
+      "B266": {
+        "address": "B266",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "J266": {
+        "address": "J266",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      }
+    },
+    "267": {
+      "B267": {
+        "address": "B267",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "458",
+        "displayValue": "Net Current Assets",
+        "numericValue": null
+      },
+      "C267": {
+        "address": "C267",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "D267": {
+        "address": "D267",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "E267": {
+        "address": "E267",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "F267": {
+        "address": "F267",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "G267": {
+        "address": "G267",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "-10157.570407610052",
+        "displayValue": "-10157.570407610052",
+        "numericValue": -10157.570407610052
+      },
+      "H267": {
+        "address": "H267",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "-1.4124713082960096E-3",
+        "displayValue": "-1.4124713082960096E-3",
+        "numericValue": -0.0014124713082960096
+      },
+      "I267": {
+        "address": "I267",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "J267": {
+        "address": "J267",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      }
+    },
+    "268": {
+      "B268": {
+        "address": "B268",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "459",
+        "displayValue": "Total Net Assets",
+        "numericValue": null
+      },
+      "C268": {
+        "address": "C268",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "D268": {
+        "address": "D268",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "E268": {
+        "address": "E268",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "F268": {
+        "address": "F268",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "G268": {
+        "address": "G268",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "7191346.3639887897",
+        "displayValue": "7191346.3639887897",
+        "numericValue": 7191346.36398879
+      },
+      "H268": {
+        "address": "H268",
+        "type": "n",
+        "formula": null,
+        "rawXmlValue": "0.99999999998910405",
+        "displayValue": "0.99999999998910405",
+        "numericValue": 0.999999999989104
+      },
+      "I268": {
+        "address": "I268",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      },
+      "J268": {
+        "address": "J268",
+        "type": "s",
+        "formula": null,
+        "rawXmlValue": "13",
+        "displayValue": "13",
+        "numericValue": null
+      }
+    }
+  }
+}

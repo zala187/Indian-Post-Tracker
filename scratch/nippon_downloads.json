@@ -1,0 +1,30 @@
+[
+  {
+    "name": "nippon_multicap_sid.pdf",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\nippon_multicap_sid.pdf",
+    "size": 749466,
+    "sha256": "f8f168c681f2cba1aae255a7b1f7b85dcdd87d9b5406cd5536145273fd6f8448",
+    "url": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Multi-Cap-Fund.pdf"
+  },
+  {
+    "name": "nippon_growth_midcap_sid.pdf",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\nippon_growth_midcap_sid.pdf",
+    "size": 725718,
+    "sha256": "9dfb5e243510b016fdbec68240c6a8f032f22ace4ae498e64c1106d54d4c155d",
+    "url": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Growth-Mid-Cap-Fund.pdf"
+  },
+  {
+    "name": "nippon_pharma_sid.pdf",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\nippon_pharma_sid.pdf",
+    "size": 762550,
+    "sha256": "7f5a4da1df5fe9bf7d6ae4eb5e16869a1f5bc257d358bfc4ec47aa4354f38112",
+    "url": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Pharma-Fund.pdf"
+  },
+  {
+    "name": "nippon_smallcap_sid.pdf",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\nippon_smallcap_sid.pdf",
+    "size": 747711,
+    "sha256": "be23d2a46aa105975f0dc2c9f260ec4e17542af7cc348cc91e437872f344868e",
+    "url": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Small-Cap-Fund.pdf"
+  }
+]

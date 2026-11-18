@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "auditName": "TASK 24C-1 FINAL: Independent Financial Evidence Reconciliation",
+    "timestamp": "2026-11-16T16:58:45.937Z",
+    "schemeCode": 120377,
+    "schemeName": "ICICI Prudential Balanced Advantage Fund (Direct Plan - Growth)",
+    "isin": "INF109K012B0",
+    "workbook": {
+      "path": "task24c1e_final_handover/ICICI Prudential Balanced Advantage Fund.xlsx",
+      "sizeBytes": 216671,
+      "sha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce"
+    },
+    "verdict": "PASS"
+  },
+  "reconciliationSummary": {
+    "totalPositionsCount": 217,
+    "disclosedAumCellG268Lakhs": 7191346.36398879,
+    "reconciledMarketValueSumLakhs": 7191346.363988791,
+    "marketValueVarianceLakhs": 9.313225746154785e-10,
+    "totalCalculatedWeightPct": 100,
+    "weightVarianceFrom100Pct": 0,
+    "reconciliationStatus": "EXACT RECONCILIATION MATCH"
+  },
+  "eightCategories": [
+    {
+      "category": "EQUITY",
+      "positionCount": 103,
+      "unroundedMarketValueLakhs": 5131401.91,
+      "unroundedCalculatedWeightPct": 71.35523239008319,
+      "formattedMarketValueLakhs": "₹5131401.91 Lakhs",
+      "formattedWeightPct": "71.355232%",
+      "priorCount": 103,
+      "priorMarketValueLakhs": 5131401.91,
+      "priorWeightPct": 71.355232,
+      "concordanceStatus": "MATCH"
+    },
+    {
+      "category": "REIT_INVIT",
+      "positionCount": 7,
+      "unroundedMarketValueLakhs": 286095.57,
+      "unroundedCalculatedWeightPct": 3.9783311151948575,
+      "formattedMarketValueLakhs": "₹286095.57 Lakhs",
+      "formattedWeightPct": "3.978331%",
+      "priorCount": 7,
+      "priorMarketValueLakhs": 286095.57,
+      "priorWeightPct": 3.978331,
+      "concordanceStatus": "MATCH"
+    },
+    {
+      "category": "SOVEREIGN_DEBT",
+      "positionCount": 40,
+      "unroundedMarketValueLakhs": 658907.8600000001,
+      "unroundedCalculatedWeightPct": 9.162510420851522,
+      "formattedMarketValueLakhs": "₹658907.86 Lakhs",
+      "formattedWeightPct": "9.162510%",
+      "priorCount": 40,
+      "priorMarketValueLakhs": 658907.86,
+      "priorWeightPct": 9.16251,
+      "concordanceStatus": "MATCH"
+    },
+    {
+      "category": "CORPORATE_DEBT",
+      "positionCount": 46,
+      "unroundedMarketValueLakhs": 617393.5700000002,
+      "unroundedCalculatedWeightPct": 8.585229229002858,
+      "formattedMarketValueLakhs": "₹617393.57 Lakhs",
+      "formattedWeightPct": "8.585229%",
+      "priorCount": 46,
+      "priorMarketValueLakhs": 617393.57,
+      "priorWeightPct": 8.585229,
+      "concordanceStatus": "MATCH"
+    },
+    {
+      "category": "SECURITIZED_DEBT",
+      "positionCount": 4,
+      "unroundedMarketValueLakhs": 50617.23,
+      "unroundedCalculatedWeightPct": 0.7038630520352851,
+      "formattedMarketValueLakhs": "₹50617.23 Lakhs",
+      "formattedWeightPct": "0.703863%",
+      "priorCount": 4,
+      "priorMarketValueLakhs": 50617.23,
+      "priorWeightPct": 0.703863,
+      "concordanceStatus": "MATCH"
+    },
+    {
+      "category": "MONEY_MARKET",
+      "positionCount": 13,
+      "unroundedMarketValueLakhs": 175973.59000000003,
+      "unroundedCalculatedWeightPct": 2.4470186957090685,
+      "formattedMarketValueLakhs": "₹175973.59 Lakhs",
+      "formattedWeightPct": "2.447019%",
+      "priorCount": 13,
+      "priorMarketValueLakhs": 175973.59,
+      "priorWeightPct": 2.447019,
+      "concordanceStatus": "MATCH"
+    },
+    {
+      "category": "CASH_AND_EQUIVALENTS",
+      "positionCount": 4,
+      "unroundedMarketValueLakhs": 270956.63398879,
+      "unroundedCalculatedWeightPct": 3.7678150971232003,
+      "formattedMarketValueLakhs": "₹270956.63 Lakhs",
+      "formattedWeightPct": "3.767815%",
+      "priorCount": 4,
+      "priorMarketValueLakhs": 270956.63398879,
+      "priorWeightPct": 3.76781509711,
+      "concordanceStatus": "MATCH"
+    },
+    {
+      "category": "OTHER",
+      "positionCount": 0,
+      "unroundedMarketValueLakhs": 0,
+      "unroundedCalculatedWeightPct": 0,
+      "formattedMarketValueLakhs": "₹0.00 Lakhs",
+      "formattedWeightPct": "0.000000%",
+      "priorCount": 0,
+      "priorMarketValueLakhs": 0,
+      "priorWeightPct": 0,
+      "concordanceStatus": "MATCH"
+    }
+  ],
+  "duplicateAudit": {
+    "totalHoldingsAudited": 217,
+    "duplicatePositionsCount": 0,
+    "duplicateIsinsCount": 0,
+    "status": "NO DUPLICATES DETECTED"
+  },
+  "microHoldingsFootnote341": {
+    "microHoldingsCount": 5,
+    "footnoteReference": "Footnote 341 (<0.01% of AUM)",
+    "status": "VERIFIED"
+  },
+  "cashAndRow267Verification": {
+    "physicalRow267": {
+      "description": "Net Current Assets",
+      "marketValueLakhs": 247949.03,
+      "disclosedWeightPct": 3.45,
+      "classification": "CASH_AND_EQUIVALENTS (Atomic holding)"
+    },
+    "physicalRow268": {
+      "description": "Total Net Assets",
+      "marketValueLakhs": 7191346.36398879,
+      "disclosedWeightPct": 100,
+      "classification": "GRAND_TOTAL_AUM (Excluded from holdings)"
+    },
+    "status": "CORRECTLY CLASSIFIED & NO DOUBLE COUNTING"
+  }
+}

@@ -1,0 +1,446 @@
+[
+  {
+    "pilotId": 1,
+    "schemeName": "Motilal Oswal Nasdaq 100 Fund of Fund",
+    "broadCategory": "FoF / Overseas",
+    "amcCode": "motilal-oswal-mf",
+    "reportingDateOfficial": "2026-09-30",
+    "sourceUrl": "https://www.motilaloswalmf.com/downloads/mutual-fund/monthly-portfolio",
+    "workbookFile": "YO13_Motilal_Nasdaq100_FoF_September_2026.xlsx",
+    "fileSizeBytes": 173423,
+    "fileSha256": "4FC0A36C7FFCFC331BD9166E0DCD99B233925BFE1A72074DFCBAAC782FB6EA6A",
+    "sheetName": "YO13",
+    "columnMapping": {
+      "srNo": "Col A (Index 0)",
+      "securityName": "Col B (Index 1)",
+      "isin": "Col C (Index 2)",
+      "quantity": "Col D (Index 3)",
+      "marketValueLakhs": "Col E (Index 4)",
+      "percentageToAum": "Col F (Index 5)",
+      "industry": "Col G (Index 6)"
+    },
+    "officialAumLakhs": 803183.82,
+    "officialAumCrores": 8031.8382,
+    "extractedHoldingsCount": 1,
+    "sumHoldingsMarketValueLakhs": 803499.35,
+    "sumHoldingsPercentage": 100.04,
+    "cashAndNetCurrentAssetsLakhs": -315.53,
+    "cashAndNetCurrentAssetsPercentage": -0.04,
+    "sampleHoldings": [
+      {
+        "rowNumber": 12,
+        "isin": "INF247L01AP3",
+        "securityName": "Motilal Oswal NASDAQ 100 ETF",
+        "industryOrRating": "Mutual Fund Units / ETF",
+        "quantity": 250248956,
+        "marketValueLakhs": 803499.35,
+        "portfolioPercentage": 100.04,
+        "yieldVal": null
+      }
+    ],
+    "databaseVariants": {
+      "directGrowth": {
+        "schemeCode": "145551",
+        "isin": "INF247L01700",
+        "latestNav": 59.7,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      "regularGrowth": {
+        "schemeCode": "145549",
+        "isin": "INF109KC17F0",
+        "latestNav": 1015.4753,
+        "navDate": "2022-09-16",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      }
+    }
+  },
+  {
+    "pilotId": 2,
+    "schemeName": "Tata Digital India Fund",
+    "broadCategory": "Sectoral / Thematic Equity",
+    "amcCode": "tata-mf",
+    "reportingDateOfficial": "2026-09-30",
+    "sourceUrl": "https://www.tatamutualfund.com/downloads/portfolio-disclosure",
+    "workbookFile": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSizeBytes": 2232856,
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheetName": "TDIF",
+    "columnMapping": {
+      "securityName": "Col A (Index 0)",
+      "yield": "Col B (Index 1)",
+      "industry": "Col C (Index 2)",
+      "isin": "Col D (Index 3)",
+      "quantity": "Col E (Index 4)",
+      "marketValueLakhs": "Col F (Index 5)",
+      "percentageToAum": "Col G (Index 6)"
+    },
+    "officialAumLakhs": 1205205.56,
+    "officialAumCrores": 12052.0556,
+    "extractedHoldingsCount": 36,
+    "sumHoldingsMarketValueLakhs": 1142265.98,
+    "sumHoldingsPercentage": 94.75,
+    "cashAndNetCurrentAssetsLakhs": 62939.58,
+    "cashAndNetCurrentAssetsPercentage": 5.25,
+    "sampleHoldings": [
+      {
+        "rowNumber": 15,
+        "isin": "INE009A01021",
+        "securityName": "INFOSYS LTD",
+        "industryOrRating": "IT - Software",
+        "quantity": 11530857,
+        "marketValueLakhs": 216272.75,
+        "portfolioPercentage": 17.94,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 16,
+        "isin": "INE669C01036",
+        "securityName": "TECH MAHINDRA LTD",
+        "industryOrRating": "IT - Software",
+        "quantity": 7145933,
+        "marketValueLakhs": 112705.66,
+        "portfolioPercentage": 9.35,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 17,
+        "isin": "INE467B01029",
+        "securityName": "TATA CONSULTANCY SERVICES LTD",
+        "industryOrRating": "IT - Software",
+        "quantity": 2633873,
+        "marketValueLakhs": 112426.87,
+        "portfolioPercentage": 9.33,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 18,
+        "isin": "INE860A01027",
+        "securityName": "HCL TECHNOLOGIES LTD",
+        "industryOrRating": "IT - Software",
+        "quantity": 4983886,
+        "marketValueLakhs": 89515.58,
+        "portfolioPercentage": 7.43,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 19,
+        "isin": "INE075A01022",
+        "securityName": "WIPRO LTD",
+        "industryOrRating": "IT - Software",
+        "quantity": 15243662,
+        "marketValueLakhs": 82536.81,
+        "portfolioPercentage": 6.85,
+        "yieldVal": null
+      }
+    ],
+    "databaseVariants": {
+      "directGrowth": {
+        "schemeCode": "135795",
+        "isin": "INF277K01Z85",
+        "latestNav": 47.7144,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      "regularGrowth": {
+        "schemeCode": "135796",
+        "isin": "INF277K01Z51",
+        "latestNav": 40.0687,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      }
+    }
+  },
+  {
+    "pilotId": 3,
+    "schemeName": "SBI Contra Fund",
+    "broadCategory": "Contra / Value Equity",
+    "amcCode": "sbi-mf",
+    "reportingDateOfficial": "2026-09-30",
+    "sourceUrl": "https://www.sbimf.com/en-us/portfolios",
+    "workbookFile": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSizeBytes": 1768614,
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheetName": "SCF",
+    "columnMapping": {
+      "schemeInternalCode": "Col A (Index 0)",
+      "securityName": "Col B (Index 1)",
+      "isin": "Col C (Index 2)",
+      "industryOrRating": "Col D (Index 3)",
+      "quantity": "Col E (Index 4)",
+      "marketValueLakhs": "Col F (Index 5)",
+      "percentageToAum": "Col G (Index 6)",
+      "ytm": "Col H (Index 7)",
+      "ytc": "Col I (Index 8)"
+    },
+    "officialAumLakhs": 4132663,
+    "officialAumCrores": 41326.63,
+    "extractedHoldingsCount": 98,
+    "sumHoldingsMarketValueLakhs": 3726247.65,
+    "sumHoldingsPercentage": 90.17,
+    "cashAndNetCurrentAssetsLakhs": 406415.35,
+    "cashAndNetCurrentAssetsPercentage": 9.83,
+    "sampleHoldings": [
+      {
+        "rowNumber": 10,
+        "isin": "INE040A01034",
+        "securityName": "HDFC Bank Ltd.",
+        "industryOrRating": "Banks",
+        "quantity": 12723129,
+        "marketValueLakhs": 220370.96,
+        "portfolioPercentage": 5.33,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 11,
+        "isin": "INE002A01018",
+        "securityName": "Reliance Industries Ltd.",
+        "industryOrRating": "Petroleum Products",
+        "quantity": 4739125,
+        "marketValueLakhs": 139953.47,
+        "portfolioPercentage": 3.39,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 12,
+        "isin": "INE129A01019",
+        "securityName": "GAIL (India) Ltd.",
+        "industryOrRating": "Gas",
+        "quantity": 41173788,
+        "marketValueLakhs": 98936.5,
+        "portfolioPercentage": 2.39,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 13,
+        "isin": "INE237A01028",
+        "securityName": "Kotak Mahindra Bank Ltd.",
+        "industryOrRating": "Banks",
+        "quantity": 5128168,
+        "marketValueLakhs": 95073.67,
+        "portfolioPercentage": 2.3,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 14,
+        "isin": "INE716A01013",
+        "securityName": "Whirlpool of India Ltd.",
+        "industryOrRating": "Consumer Durables",
+        "quantity": 4040000,
+        "marketValueLakhs": 92499.84,
+        "portfolioPercentage": 2.24,
+        "yieldVal": null
+      }
+    ],
+    "databaseVariants": {
+      "directGrowth": {
+        "schemeCode": "119835",
+        "isin": "INF200K01RA0",
+        "latestNav": 406.7969,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      "regularGrowth": {
+        "schemeCode": "102414",
+        "isin": "INF200K01362",
+        "latestNav": 368.759,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      }
+    }
+  },
+  {
+    "pilotId": 4,
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "broadCategory": "Corporate Debt",
+    "amcCode": "nippon-mf",
+    "reportingDateOfficial": "2026-09-30",
+    "sourceUrl": "https://mf.nipponindia.im/InvestorServices/Pages/Monthly-Portfolio-Disclosures.aspx",
+    "workbookFile": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSizeBytes": 1352141,
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheetName": "IP",
+    "columnMapping": {
+      "schemeInternalCode": "Col A (Index 0)",
+      "isin": "Col B (Index 1)",
+      "securityName": "Col C (Index 2)",
+      "ratingOrIndustry": "Col D (Index 3)",
+      "quantity": "Col E (Index 4)",
+      "marketValueLakhs": "Col F (Index 5)",
+      "percentageToNav": "Col G (Index 6)",
+      "yield": "Col H (Index 7)"
+    },
+    "officialAumLakhs": 890719.68,
+    "officialAumCrores": 8907.1968,
+    "extractedHoldingsCount": 117,
+    "sumHoldingsMarketValueLakhs": 799453.07,
+    "sumHoldingsPercentage": 89.74,
+    "cashAndNetCurrentAssetsLakhs": 91266.61,
+    "cashAndNetCurrentAssetsPercentage": 10.26,
+    "sampleHoldings": [
+      {
+        "rowNumber": 8,
+        "isin": "INE556F08LE6",
+        "securityName": "Small Industries Dev Bank of India**",
+        "industryOrRating": "CRISIL AAA",
+        "quantity": 15000,
+        "marketValueLakhs": 15021.06,
+        "portfolioPercentage": 1.69,
+        "yieldVal": 0.083474
+      },
+      {
+        "rowNumber": 9,
+        "isin": "INE774D07VP7",
+        "securityName": "Mahindra & Mahindra Financial Services Limited**",
+        "industryOrRating": "CRISIL AAA",
+        "quantity": 10000,
+        "marketValueLakhs": 9998.26,
+        "portfolioPercentage": 1.12,
+        "yieldVal": 0.087367
+      },
+      {
+        "rowNumber": 10,
+        "isin": "INE976I07DE9",
+        "securityName": "Tata Capital Limited**",
+        "industryOrRating": "CRISIL AAA",
+        "quantity": 7500,
+        "marketValueLakhs": 7477.07,
+        "portfolioPercentage": 0.84,
+        "yieldVal": 0.088361
+      },
+      {
+        "rowNumber": 12,
+        "isin": "IN0020020106",
+        "securityName": "7.95% Government of India",
+        "industryOrRating": "SOVEREIGN",
+        "quantity": 10000000,
+        "marketValueLakhs": 10418.88,
+        "portfolioPercentage": 1.17,
+        "yieldVal": 0.071932
+      },
+      {
+        "rowNumber": 13,
+        "isin": "IN2120180095",
+        "securityName": "8.37% State Government Securities",
+        "industryOrRating": "SOVEREIGN",
+        "quantity": 10000000,
+        "marketValueLakhs": 10210.44,
+        "portfolioPercentage": 1.15,
+        "yieldVal": 0.074319
+      }
+    ],
+    "databaseVariants": {
+      "directGrowth": {
+        "schemeCode": "118807",
+        "isin": "INF204K01D63",
+        "latestNav": 48.0394,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      "regularGrowth": {
+        "schemeCode": "100856",
+        "isin": "INF204K01EF9",
+        "latestNav": 63.7801,
+        "navDate": "2026-11-04",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      }
+    }
+  },
+  {
+    "pilotId": 5,
+    "schemeName": "Baroda BNP Paribas Aggressive Hybrid Fund",
+    "broadCategory": "Aggressive Hybrid",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "reportingDateOfficial": "2026-09-30",
+    "sourceUrl": "https://www.barodabnpparibasmf.in/downloads/monthly-portfolio-disclosures",
+    "workbookFile": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSizeBytes": 17865179,
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheetName": "T0ME19",
+    "columnMapping": {
+      "schemeInternalCode": "Col A (Index 0)",
+      "securityName": "Col B (Index 1)",
+      "isin": "Col C (Index 2)",
+      "industryOrRating": "Col D (Index 3)",
+      "quantity": "Col E (Index 4)",
+      "marketValueLakhs": "Col F (Index 5)",
+      "percentageToNav": "Col G (Index 6)",
+      "ytm": "Col H (Index 7)"
+    },
+    "officialAumLakhs": 119718.98,
+    "officialAumCrores": 1197.1898,
+    "extractedHoldingsCount": 91,
+    "sumHoldingsMarketValueLakhs": 114453.88,
+    "sumHoldingsPercentage": 95.62,
+    "cashAndNetCurrentAssetsLakhs": 5265.1,
+    "cashAndNetCurrentAssetsPercentage": 4.38,
+    "sampleHoldings": [
+      {
+        "rowNumber": 7,
+        "isin": "INE090A01021",
+        "securityName": "ICICI Bank Limited",
+        "industryOrRating": "Banks",
+        "quantity": 450000,
+        "marketValueLakhs": 5947.65,
+        "portfolioPercentage": 4.97,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 8,
+        "isin": "INE040A01034",
+        "securityName": "HDFC Bank Limited",
+        "industryOrRating": "Banks",
+        "quantity": 792000,
+        "marketValueLakhs": 5612.9,
+        "portfolioPercentage": 4.69,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 9,
+        "isin": "INE07Y701011",
+        "securityName": "Hitachi Energy India Limited",
+        "industryOrRating": "Electrical Equipment",
+        "quantity": 16560,
+        "marketValueLakhs": 5072.33,
+        "portfolioPercentage": 4.24,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 10,
+        "isin": "INE002A01018",
+        "securityName": "Reliance Industries Limited",
+        "industryOrRating": "Petroleum Products",
+        "quantity": 405000,
+        "marketValueLakhs": 4807.35,
+        "portfolioPercentage": 4.02,
+        "yieldVal": null
+      },
+      {
+        "rowNumber": 11,
+        "isin": "INE018A01030",
+        "securityName": "Larsen & Toubro Limited",
+        "industryOrRating": "Construction",
+        "quantity": 126000,
+        "marketValueLakhs": 4737.6,
+        "portfolioPercentage": 3.96,
+        "yieldVal": null
+      }
+    ],
+    "databaseVariants": {
+      "directGrowth": {
+        "schemeCode": "147414",
+        "isin": "INF789F1AMF1",
+        "latestNav": 10,
+        "navDate": "2022-07-19",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      },
+      "regularGrowth": {
+        "schemeCode": "147415",
+        "isin": "INF789F1AMH7",
+        "latestNav": 10,
+        "navDate": "2022-07-19",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE"
+      }
+    }
+  }
+]

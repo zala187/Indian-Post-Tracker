@@ -1,0 +1,5798 @@
+[
+  {
+    "id": 1,
+    "isin": "INE040A01034",
+    "name": "HDFC Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "HDFCBANK",
+    "isValidIsin": true
+  },
+  {
+    "id": 2,
+    "isin": "INE002A01018",
+    "name": "Reliance Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Petroleum Products",
+    "ticker": "RELIANCE",
+    "isValidIsin": true
+  },
+  {
+    "id": 3,
+    "isin": "INE090A01021",
+    "name": "ICICI Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "ICICIBANK",
+    "isValidIsin": true
+  },
+  {
+    "id": 4,
+    "isin": "INE009A01021",
+    "name": "Infosys Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "INFY",
+    "isValidIsin": true
+  },
+  {
+    "id": 5,
+    "isin": "INE467B01029",
+    "name": "Tata Consultancy Services Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "TCS",
+    "isValidIsin": true
+  },
+  {
+    "id": 6,
+    "isin": "INE154A01025",
+    "name": "ITC Limited",
+    "assetType": "EQUITY",
+    "sector": "Diversified FMCG",
+    "ticker": "ITC",
+    "isValidIsin": true
+  },
+  {
+    "id": 7,
+    "isin": "INE018A01030",
+    "name": "Larsen & Toubro Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "LT",
+    "isValidIsin": true
+  },
+  {
+    "id": 8,
+    "isin": "INE397D01024",
+    "name": "Bharti Airtel Limited",
+    "assetType": "EQUITY",
+    "sector": "Telecom - Services",
+    "ticker": "BHARTIARTL",
+    "isValidIsin": true
+  },
+  {
+    "id": 9,
+    "isin": "INE238A01034",
+    "name": "Axis Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "AXISBANK",
+    "isValidIsin": true
+  },
+  {
+    "id": 11,
+    "isin": "INE935N01020",
+    "name": "Dixon Technologies (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "DIXON",
+    "isValidIsin": true
+  },
+  {
+    "id": 12,
+    "isin": "INE974X01010",
+    "name": "Tube Investments of India Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "TIINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 13,
+    "isin": "INE120A01034",
+    "name": "Carborundum Universal Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "CARBORUNIV",
+    "isValidIsin": true
+  },
+  {
+    "id": 24,
+    "isin": "SYN-TREPS-MKT",
+    "name": "TREPS",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": "Cash & Cash Equivalents",
+    "ticker": "TREPS",
+    "isValidIsin": false
+  },
+  {
+    "id": 25,
+    "isin": "SYN-NET-RECEIVABLES",
+    "name": "Net Receivable/Payable",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": "Cash & Cash Equivalents",
+    "ticker": "NET-ASSETS",
+    "isValidIsin": false
+  },
+  {
+    "id": 26,
+    "isin": "SYN-RBI-REV-REPO",
+    "name": "Triparty Repo",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": "Cash & Cash Equivalents",
+    "ticker": "REV-REPO",
+    "isValidIsin": false
+  },
+  {
+    "id": 167,
+    "isin": "INE237A01036",
+    "name": "Kotak Mahindra Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "KOTAKBANK",
+    "isValidIsin": true
+  },
+  {
+    "id": 168,
+    "isin": "INE280A01028",
+    "name": "Titan Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "TITAN",
+    "isValidIsin": true
+  },
+  {
+    "id": 170,
+    "isin": "INE685A01028",
+    "name": "Torrent Pharmaceuticals Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "TORNTPHARM",
+    "isValidIsin": true
+  },
+  {
+    "id": 172,
+    "isin": "INE918I01026",
+    "name": "Bajaj Finserv Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "BAJAJFINSV",
+    "isValidIsin": true
+  },
+  {
+    "id": 173,
+    "isin": "INE917I01010",
+    "name": "Bajaj Auto Limited",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "BAJAJ-AUTO",
+    "isValidIsin": true
+  },
+  {
+    "id": 174,
+    "isin": "INE758T01015",
+    "name": "Eternal Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "ETERNAL",
+    "isValidIsin": true
+  },
+  {
+    "id": 176,
+    "isin": "INE326A01037",
+    "name": "Lupin Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "LUPIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 177,
+    "isin": "INE121A01024",
+    "name": "Cholamandalam Invest & Finance Co Ltd",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "CHOLAFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 178,
+    "isin": "INE079A01024",
+    "name": "Ambuja Cements Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "AMBUJACEM",
+    "isValidIsin": true
+  },
+  {
+    "id": 179,
+    "isin": "INE646L01027",
+    "name": "InterGlobe Aviation Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "INDIGO",
+    "isValidIsin": true
+  },
+  {
+    "id": 181,
+    "isin": "INE1TAE01010",
+    "name": "Tata Motors Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural, Commercial & Construction Vehicles",
+    "ticker": "TMCV",
+    "isValidIsin": true
+  },
+  {
+    "id": 182,
+    "isin": "INE733E01010",
+    "name": "NTPC Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "NTPC",
+    "isValidIsin": true
+  },
+  {
+    "id": 183,
+    "isin": "INE634S01028",
+    "name": "Mankind Pharma Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "MANKIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 184,
+    "isin": "INE062A01020",
+    "name": "State Bank of India",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "SBIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 185,
+    "isin": "INE854D01024",
+    "name": "United Spirits Limited",
+    "assetType": "EQUITY",
+    "sector": "Beverages",
+    "ticker": "UNITDSPR",
+    "isValidIsin": true
+  },
+  {
+    "id": 186,
+    "isin": "INE027H01010",
+    "name": "Max Healthcare Institute Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "MAXHEALTH",
+    "isValidIsin": true
+  },
+  {
+    "id": 187,
+    "isin": "INE346A01027",
+    "name": "ICICI Prudential AMC Ltd",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "ICICIAMC",
+    "isValidIsin": true
+  },
+  {
+    "id": 188,
+    "isin": "INE095A01012",
+    "name": "IndusInd Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "INDUSINDBK",
+    "isValidIsin": true
+  },
+  {
+    "id": 189,
+    "isin": "INE01EA01019",
+    "name": "Vishal Mega Mart Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "VMM",
+    "isValidIsin": true
+  },
+  {
+    "id": 190,
+    "isin": "INE192A01025",
+    "name": "Tata Consumer Products Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural Food & other Products",
+    "ticker": "TATACONSUM",
+    "isValidIsin": true
+  },
+  {
+    "id": 191,
+    "isin": "INE00H001014",
+    "name": "SWIGGY LIMITED",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "SWIGGY",
+    "isValidIsin": true
+  },
+  {
+    "id": 192,
+    "isin": "INE0V6F01027",
+    "name": "Hyundai Motor India Limited",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "HYUNDAI",
+    "isValidIsin": true
+  },
+  {
+    "id": 193,
+    "isin": "INE176B01034",
+    "name": "Havells India Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "HAVELLS",
+    "isValidIsin": true
+  },
+  {
+    "id": 194,
+    "isin": "INE742F01042",
+    "name": "Adani Port & Special Economic Zone Ltd",
+    "assetType": "EQUITY",
+    "sector": "Transport Infrastructure",
+    "ticker": "ADANIPORTS",
+    "isValidIsin": true
+  },
+  {
+    "id": 195,
+    "isin": "INE066A01021",
+    "name": "Eicher Motors Limited",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "EICHERMOT",
+    "isValidIsin": true
+  },
+  {
+    "id": 196,
+    "isin": "INE647A01010",
+    "name": "SRF Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "SRF",
+    "isValidIsin": true
+  },
+  {
+    "id": 197,
+    "isin": "INE976I01016",
+    "name": "Tata Capital Ltd",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "TATACAP",
+    "isValidIsin": true
+  },
+  {
+    "id": 198,
+    "isin": "INE016A01026",
+    "name": "Dabur India Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Personal Products",
+    "ticker": "DABUR",
+    "isValidIsin": true
+  },
+  {
+    "id": 199,
+    "isin": "INE640G01020",
+    "name": "SBI Funds Management Ltd",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "SBIFUNDS",
+    "isValidIsin": true
+  },
+  {
+    "id": 200,
+    "isin": "INE067A01029",
+    "name": "CG Power and Industrial Solutions Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "CGPOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 201,
+    "isin": "INE101A01026",
+    "name": "Mahindra & Mahindra Limited",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "M&M",
+    "isValidIsin": true
+  },
+  {
+    "id": 202,
+    "isin": "INE263A01024",
+    "name": "Bharat Electronics Limited",
+    "assetType": "EQUITY",
+    "sector": "Aerospace & Defense",
+    "ticker": "BEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 203,
+    "isin": "INE0J1Y01017",
+    "name": "Life Insurance Corporation of India",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "LICI",
+    "isValidIsin": true
+  },
+  {
+    "id": 204,
+    "isin": "INE155A01022",
+    "name": "Tata Motors Passenger Vehicles Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "TMPV",
+    "isValidIsin": true
+  },
+  {
+    "id": 205,
+    "isin": "INE271C01023",
+    "name": "DLF Limited",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "DLF",
+    "isValidIsin": true
+  },
+  {
+    "id": 206,
+    "isin": "INE298A01020",
+    "name": "Cummins India Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "CUMMINSIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 207,
+    "isin": "INE0HOQ01053",
+    "name": "Billionbrains Garage Ventures Ltd",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "GROWW",
+    "isValidIsin": true
+  },
+  {
+    "id": 208,
+    "isin": "INE721I01024",
+    "name": "National Stock Exchange of India Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 209,
+    "isin": "INE038A01020",
+    "name": "Hindalco Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Non - Ferrous Metals",
+    "ticker": "HINDALCO",
+    "isValidIsin": true
+  },
+  {
+    "id": 210,
+    "isin": "IN0020250042",
+    "name": "6.68% GOI MAT 070740",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 217,
+    "isin": "INE775A01035",
+    "name": "Samvardhana Motherson International Ltd",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "MOTHERSON",
+    "isValidIsin": true
+  },
+  {
+    "id": 218,
+    "isin": "INE361B01024",
+    "name": "Divi's Laboratories Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "DIVISLAB",
+    "isValidIsin": true
+  },
+  {
+    "id": 221,
+    "isin": "INE021A01026",
+    "name": "Asian Paints Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "ASIANPAINT",
+    "isValidIsin": true
+  },
+  {
+    "id": 225,
+    "isin": "INE795G01014",
+    "name": "HDFC Life Insurance Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "HDFCLIFE",
+    "isValidIsin": true
+  },
+  {
+    "id": 226,
+    "isin": "INE192R01011",
+    "name": "Avenue Supermarts Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "DMART",
+    "isValidIsin": true
+  },
+  {
+    "id": 227,
+    "isin": "INE761H01022",
+    "name": "Page Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "PAGEIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 230,
+    "isin": "INE070A01015",
+    "name": "Shree Cement Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "SHREECEM",
+    "isValidIsin": true
+  },
+  {
+    "id": 231,
+    "isin": "INE200M01039",
+    "name": "Varun Beverages Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Beverages",
+    "ticker": "VBL",
+    "isValidIsin": true
+  },
+  {
+    "id": 233,
+    "isin": "INE044A01036",
+    "name": "Sun Pharmaceutical Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "SUNPHARMA",
+    "isValidIsin": true
+  },
+  {
+    "id": 234,
+    "isin": "INE669C01036",
+    "name": "Tech Mahindra Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "TECHM",
+    "isValidIsin": true
+  },
+  {
+    "id": 236,
+    "isin": "INE423A01024",
+    "name": "Adani Enterprises Limited",
+    "assetType": "EQUITY",
+    "sector": "Metals & Minerals Trading",
+    "ticker": "ADANIENT",
+    "isValidIsin": true
+  },
+  {
+    "id": 237,
+    "isin": "INE073K01018",
+    "name": "Sona BLW Precision Forgings Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "SONACOMS",
+    "isValidIsin": true
+  },
+  {
+    "id": 239,
+    "isin": "INE152A01029",
+    "name": "Thermax Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "THERMAX",
+    "isValidIsin": true
+  },
+  {
+    "id": 240,
+    "isin": "INE030A01027",
+    "name": "Hindustan Unilever Limited",
+    "assetType": "EQUITY",
+    "sector": "Diversified FMCG",
+    "ticker": "HINDUNILVR",
+    "isValidIsin": true
+  },
+  {
+    "id": 241,
+    "isin": "INE1CDF01017",
+    "name": "Vedanta Aluminium Metal Limited",
+    "assetType": "EQUITY",
+    "sector": "Non - Ferrous Metals",
+    "ticker": "VAML",
+    "isValidIsin": true
+  },
+  {
+    "id": 243,
+    "isin": "INE603J01030",
+    "name": "PI Industries Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Fertilizers & Agrochemicals",
+    "ticker": "PIIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 244,
+    "isin": "INE513A01022",
+    "name": "Schaeffler India Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "SCHAEFFLER",
+    "isValidIsin": true
+  },
+  {
+    "id": 246,
+    "isin": "INE726G01019",
+    "name": "ICICI Prudential Life Insurance Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "ICICILIFE",
+    "isValidIsin": true
+  },
+  {
+    "id": 247,
+    "isin": "INE765G01017",
+    "name": "ICICI Lombard General Insurance Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "ICICIGI",
+    "isValidIsin": true
+  },
+  {
+    "id": 248,
+    "isin": "INE019A01038",
+    "name": "JSW Steel Limited",
+    "assetType": "EQUITY",
+    "sector": "Ferrous Metals",
+    "ticker": "JSWSTEEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 249,
+    "isin": "INE481G01011",
+    "name": "UltraTech Cement Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "ULTRACEMCO",
+    "isValidIsin": true
+  },
+  {
+    "id": 250,
+    "isin": "INE02RE01045",
+    "name": "Brainbees Solutions Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "FIRSTCRY",
+    "isValidIsin": true
+  },
+  {
+    "id": 252,
+    "isin": "INE081A01020",
+    "name": "Tata Steel Limited",
+    "assetType": "EQUITY",
+    "sector": "Ferrous Metals",
+    "ticker": "TATASTEEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 253,
+    "isin": "INE931S01010",
+    "name": "Adani Energy Solutions Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "ADANIENSOL",
+    "isValidIsin": true
+  },
+  {
+    "id": 255,
+    "isin": "INE121J01017",
+    "name": "Indus Towers Limited",
+    "assetType": "EQUITY",
+    "sector": "Telecom - Services",
+    "ticker": "INDUSTOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 256,
+    "isin": "INE205A01025",
+    "name": "Vedanta Limited",
+    "assetType": "EQUITY",
+    "sector": "Diversified Metals",
+    "ticker": "VEDL",
+    "isValidIsin": true
+  },
+  {
+    "id": 257,
+    "isin": "INE0FS801015",
+    "name": "Motherson Sumi Wiring India Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "MSUMI",
+    "isValidIsin": true
+  },
+  {
+    "id": 258,
+    "isin": "INE2J8701016",
+    "name": "SKF India (Industrial) Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "SKFINDUS",
+    "isValidIsin": true
+  },
+  {
+    "id": 259,
+    "isin": "INE813H01021",
+    "name": "Torrent Power Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "TORNTPOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 260,
+    "isin": "INE640A01023",
+    "name": "SKF India Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "SKFINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 261,
+    "isin": "INE059A01026",
+    "name": "Cipla Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "CIPLA",
+    "isValidIsin": true
+  },
+  {
+    "id": 262,
+    "isin": "INE216A01030",
+    "name": "Britannia Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "BRITANNIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 263,
+    "isin": "INE694L01019",
+    "name": "Vedanta Power Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "VEDPOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 264,
+    "isin": "INE704J01044",
+    "name": "Vedanta Oil and Gas Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Oil",
+    "ticker": "VOGL",
+    "isValidIsin": true
+  },
+  {
+    "id": 265,
+    "isin": "INE1CLE01013",
+    "name": "Vedanta Iron and Steel Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Ferrous Metals",
+    "ticker": "VISL",
+    "isValidIsin": true
+  },
+  {
+    "id": 266,
+    "isin": "IN002026Y063",
+    "name": "182 DAY T-BILL 12.11.26",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 267,
+    "isin": "IN002025Z344",
+    "name": "364 DAY T-BILL 19.11.26",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 268,
+    "isin": "IN002026X222",
+    "name": "91 DAY T-BILL 03.12.26",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 270,
+    "isin": "SYN-MARGINAMOUNT",
+    "name": "Margin amount for Derivative positions",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": false
+  },
+  {
+    "id": 272,
+    "isin": "INE745G01043",
+    "name": "Multi Commodity Exchange of India Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "MCX",
+    "isValidIsin": true
+  },
+  {
+    "id": 273,
+    "isin": "INE949L01017",
+    "name": "AU Small Finance Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "AUBANK",
+    "isValidIsin": true
+  },
+  {
+    "id": 274,
+    "isin": "INE171A01029",
+    "name": "The Federal Bank  Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "FEDERALBNK",
+    "isValidIsin": true
+  },
+  {
+    "id": 275,
+    "isin": "INE663F01032",
+    "name": "Info Edge (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "NAUKRI",
+    "isValidIsin": true
+  },
+  {
+    "id": 276,
+    "isin": "INE061F01013",
+    "name": "Fortis Healthcare Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "FORTIS",
+    "isValidIsin": true
+  },
+  {
+    "id": 278,
+    "isin": "INE118H01025",
+    "name": "BSE Ltd",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "BSE",
+    "isValidIsin": true
+  },
+  {
+    "id": 279,
+    "isin": "INE020B01018",
+    "name": "REC Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "RECLTD",
+    "isValidIsin": true
+  },
+  {
+    "id": 281,
+    "isin": "INE982J01020",
+    "name": "One 97 Communications Limited",
+    "assetType": "EQUITY",
+    "sector": "Financial Technology (Fintech)",
+    "ticker": "PAYTM",
+    "isValidIsin": true
+  },
+  {
+    "id": 282,
+    "isin": "INE200A01026",
+    "name": "GE Vernova T&D India Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "GVT&D",
+    "isValidIsin": true
+  },
+  {
+    "id": 283,
+    "isin": "INE465A01025",
+    "name": "Bharat Forge Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "BHARATFORG",
+    "isValidIsin": true
+  },
+  {
+    "id": 286,
+    "isin": "INE262H01021",
+    "name": "PERSISTENT SYSTEMS LTD",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "PERSISTENT",
+    "isValidIsin": true
+  },
+  {
+    "id": 288,
+    "isin": "INE068V01023",
+    "name": "Gland Pharma Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "GLAND",
+    "isValidIsin": true
+  },
+  {
+    "id": 289,
+    "isin": "INE149A01033",
+    "name": "Cholamandalam Financial Holdings Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "CHOLAHLDNG",
+    "isValidIsin": true
+  },
+  {
+    "id": 290,
+    "isin": "INE226A01021",
+    "name": "Voltas Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "VOLTAS",
+    "isValidIsin": true
+  },
+  {
+    "id": 292,
+    "isin": "INE0ONG01011",
+    "name": "NTPC Green Energy Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "NTPCGREEN",
+    "isValidIsin": true
+  },
+  {
+    "id": 293,
+    "isin": "INE257A01026",
+    "name": "Bharat Heavy Electricals Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "BHEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 294,
+    "isin": "INE180A01020",
+    "name": "Max Financial Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "MFSL",
+    "isValidIsin": true
+  },
+  {
+    "id": 296,
+    "isin": "INE702C01027",
+    "name": "APL Apollo Tubes Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "APLAPOLLO",
+    "isValidIsin": true
+  },
+  {
+    "id": 297,
+    "isin": "INE053A01029",
+    "name": "The Indian Hotels Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "INDHOTEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 298,
+    "isin": "INE540L01014",
+    "name": "Alkem Laboratories Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "ALKEM",
+    "isValidIsin": true
+  },
+  {
+    "id": 301,
+    "isin": "INE134E01011",
+    "name": "Power Finance Corporation Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "PFC",
+    "isValidIsin": true
+  },
+  {
+    "id": 302,
+    "isin": "INE571A01038",
+    "name": "IPCA Laboratories Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "IPCALAB",
+    "isValidIsin": true
+  },
+  {
+    "id": 304,
+    "isin": "INE208A01029",
+    "name": "Ashok Leyland Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural, Commercial & Construction Vehicles",
+    "ticker": "ASHOKLEY",
+    "isValidIsin": true
+  },
+  {
+    "id": 307,
+    "isin": "INE811K01011",
+    "name": "Prestige Estates Projects Limited",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "PRESTIGE",
+    "isValidIsin": true
+  },
+  {
+    "id": 308,
+    "isin": "INE388Y01029",
+    "name": "FSN E-Commerce Ventures Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "NYKAA",
+    "isValidIsin": true
+  },
+  {
+    "id": 309,
+    "isin": "INE562A01011",
+    "name": "Indian Bank",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "INDIANB",
+    "isValidIsin": true
+  },
+  {
+    "id": 310,
+    "isin": "INE797F01020",
+    "name": "Jubilant Foodworks Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "JUBLFOOD",
+    "isValidIsin": true
+  },
+  {
+    "id": 311,
+    "isin": "INE195A01028",
+    "name": "Supreme Industries Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "SUPREMEIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 312,
+    "isin": "INE342J01019",
+    "name": "ZF Commercial Vehicle Control Systems India Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "ZFCVINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 313,
+    "isin": "INE944F01028",
+    "name": "Radico Khaitan Limited",
+    "assetType": "EQUITY",
+    "sector": "Beverages",
+    "ticker": "RADICO",
+    "isValidIsin": true
+  },
+  {
+    "id": 314,
+    "isin": "INE589A01014",
+    "name": "NLC India Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "NLCINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 318,
+    "isin": "INE756I01012",
+    "name": "HDB Financial Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "HDBFS",
+    "isValidIsin": true
+  },
+  {
+    "id": 320,
+    "isin": "INE660A01013",
+    "name": "Sundaram Finance Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "SUNDARMFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 321,
+    "isin": "INE849A01020",
+    "name": "Trent Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "TRENT",
+    "isValidIsin": true
+  },
+  {
+    "id": 322,
+    "isin": "INE787D01026",
+    "name": "Balkrishna Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "BALKRISIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 324,
+    "isin": "INE732I01021",
+    "name": "Angel One Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "ANGELONE",
+    "isValidIsin": true
+  },
+  {
+    "id": 327,
+    "isin": "INE976G01028",
+    "name": "RBL Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "RBLBANK",
+    "isValidIsin": true
+  },
+  {
+    "id": 332,
+    "isin": "INE913H01037",
+    "name": "Endurance Technologies Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "ENDURANCE",
+    "isValidIsin": true
+  },
+  {
+    "id": 333,
+    "isin": "INE774D01024",
+    "name": "Mahindra & Mahindra Financial Services Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "M&MFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 334,
+    "isin": "INE324D01010",
+    "name": "LG Electronics India Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "LGEINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 335,
+    "isin": "INE00R701025",
+    "name": "Dalmia Bharat Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "DALBHARAT",
+    "isValidIsin": true
+  },
+  {
+    "id": 336,
+    "isin": "INE686F01025",
+    "name": "United Breweries Limited",
+    "assetType": "EQUITY",
+    "sector": "Beverages",
+    "ticker": "UBL",
+    "isValidIsin": true
+  },
+  {
+    "id": 337,
+    "isin": "INE692A01016",
+    "name": "Union Bank of India",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "UNIONBANK",
+    "isValidIsin": true
+  },
+  {
+    "id": 338,
+    "isin": "INE472A01039",
+    "name": "Blue Star Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "BLUESTARCO",
+    "isValidIsin": true
+  },
+  {
+    "id": 339,
+    "isin": "INE006I01046",
+    "name": "Astral Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "ASTRAL",
+    "isValidIsin": true
+  },
+  {
+    "id": 340,
+    "isin": "INE864I01014",
+    "name": "MTAR Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "MTARTECH",
+    "isValidIsin": true
+  },
+  {
+    "id": 341,
+    "isin": "INE379A01028",
+    "name": "ITC Hotels Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "ITCHOTELS",
+    "isValidIsin": true
+  },
+  {
+    "id": 342,
+    "isin": "INE00F201020",
+    "name": "Prudent Corporate Advisory Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "PRUDENT",
+    "isValidIsin": true
+  },
+  {
+    "id": 343,
+    "isin": "INE09N301011",
+    "name": "GUJARAT FLUOROCHEMICALS LIMITED",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "FLUOROCHEM",
+    "isValidIsin": true
+  },
+  {
+    "id": 344,
+    "isin": "INE066F01020",
+    "name": "Hindustan Aeronautics Limited",
+    "assetType": "EQUITY",
+    "sector": "Aerospace & Defense",
+    "ticker": "HAL",
+    "isValidIsin": true
+  },
+  {
+    "id": 345,
+    "isin": "INE202B01038",
+    "name": "Piramal Finance Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "PIRAMALFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 346,
+    "isin": "INE356A01018",
+    "name": "MphasiS Limited.",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "MPHASIS",
+    "isValidIsin": true
+  },
+  {
+    "id": 347,
+    "isin": "INE094A01015",
+    "name": "Hindustan Petroleum Corp. Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Petroleum Products",
+    "ticker": "HINDPETRO",
+    "isValidIsin": true
+  },
+  {
+    "id": 348,
+    "isin": "INE387A01021",
+    "name": "Sundram Fasteners Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "SUNDRMFAST",
+    "isValidIsin": true
+  },
+  {
+    "id": 349,
+    "isin": "INE111A01025",
+    "name": "Container Corporation of India Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "CONCOR",
+    "isValidIsin": true
+  },
+  {
+    "id": 350,
+    "isin": "INE872J01023",
+    "name": "Devyani International Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "DEVYANI",
+    "isValidIsin": true
+  },
+  {
+    "id": 351,
+    "isin": "INE259A01022",
+    "name": "Colgate Palmolive (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Personal Products",
+    "ticker": "COLPAL",
+    "isValidIsin": true
+  },
+  {
+    "id": 352,
+    "isin": "INE169A01031",
+    "name": "Coromandel International Limited",
+    "assetType": "EQUITY",
+    "sector": "Fertilizers & Agrochemicals",
+    "ticker": "COROMANDEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 353,
+    "isin": "INE325A01013",
+    "name": "Timken India Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "TIMKEN",
+    "isValidIsin": true
+  },
+  {
+    "id": 354,
+    "isin": "INE084A01016",
+    "name": "Bank of India",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "BANKINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 355,
+    "isin": "INE470A01017",
+    "name": "3M India Limited",
+    "assetType": "EQUITY",
+    "sector": "Diversified",
+    "ticker": "3MINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 356,
+    "isin": "INE844O01030",
+    "name": "Gujarat Energy Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Gas",
+    "ticker": "GUJENERGY",
+    "isValidIsin": true
+  },
+  {
+    "id": 357,
+    "isin": "INE127D01025",
+    "name": "HDFC Asset Management Co. Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "HDFCAMC",
+    "isValidIsin": true
+  },
+  {
+    "id": 358,
+    "isin": "INE584A01023",
+    "name": "NMDC Limited",
+    "assetType": "EQUITY",
+    "sector": "Minerals & Mining",
+    "ticker": "NMDC",
+    "isValidIsin": true
+  },
+  {
+    "id": 359,
+    "isin": "INE0UOS01011",
+    "name": "Sanofi Consumer Healthcare India Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "SANOFICONR",
+    "isValidIsin": true
+  },
+  {
+    "id": 360,
+    "isin": "INE823G01014",
+    "name": "JK Cement Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "JKCEMENT",
+    "isValidIsin": true
+  },
+  {
+    "id": 361,
+    "isin": "INE377Y01014",
+    "name": "Bajaj Housing Finance Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "BAJAJHFL",
+    "isValidIsin": true
+  },
+  {
+    "id": 362,
+    "isin": "INE159A01016",
+    "name": "GlaxoSmithKline Pharmaceuticals Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "GLAXO",
+    "isValidIsin": true
+  },
+  {
+    "id": 363,
+    "isin": "INE372A01015",
+    "name": "Apar Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "APARINDS",
+    "isValidIsin": true
+  },
+  {
+    "id": 364,
+    "isin": "INE07T201019",
+    "name": "Restaurant Brands Asia Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "RBA",
+    "isValidIsin": true
+  },
+  {
+    "id": 366,
+    "isin": "INE299U01018",
+    "name": "Crompton Greaves Consumer Electricals Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "CROMPTON",
+    "isValidIsin": true
+  },
+  {
+    "id": 367,
+    "isin": "INE176A01028",
+    "name": "Bata India Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "BATAINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 368,
+    "isin": "INE288B01029",
+    "name": "Deepak Nitrite Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "DEEPAKNTR",
+    "isValidIsin": true
+  },
+  {
+    "id": 369,
+    "isin": "INE151A01013",
+    "name": "Tata Communications Limited",
+    "assetType": "EQUITY",
+    "sector": "Telecom - Services",
+    "ticker": "TATACOMM",
+    "isValidIsin": true
+  },
+  {
+    "id": 370,
+    "isin": "INE058A01010",
+    "name": "Sanofi India Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "SANOFI",
+    "isValidIsin": true
+  },
+  {
+    "id": 371,
+    "isin": "INE1TUG01013",
+    "name": "GSPL Transmission Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Gas",
+    "ticker": "GSPLTRANS",
+    "isValidIsin": true
+  },
+  {
+    "id": 375,
+    "isin": "SYN-CASHMARGINCC",
+    "name": "Cash Margin - CCIL",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": false
+  },
+  {
+    "id": 378,
+    "isin": "INE752E01010",
+    "name": "Power Grid Corporation of India Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "POWERGRID",
+    "isValidIsin": true
+  },
+  {
+    "id": 380,
+    "isin": "INE522F01014",
+    "name": "Coal India Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumable Fuels",
+    "ticker": "COALINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 382,
+    "isin": "INE118A01012",
+    "name": "Bajaj Holdings & Investment Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "BAJAJHLDNG",
+    "isValidIsin": true
+  },
+  {
+    "id": 384,
+    "isin": "INE860A01027",
+    "name": "HCL Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "HCLTECH",
+    "isValidIsin": true
+  },
+  {
+    "id": 391,
+    "isin": "INE585B01010",
+    "name": "Maruti Suzuki India Limited",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "MARUTI",
+    "isValidIsin": true
+  },
+  {
+    "id": 392,
+    "isin": "INE010B01027",
+    "name": "Zydus Lifesciences Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "ZYDUSLIFE",
+    "isValidIsin": true
+  },
+  {
+    "id": 394,
+    "isin": "INE089A01031",
+    "name": "Dr. Reddy's Laboratories Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "DRREDDY",
+    "isValidIsin": true
+  },
+  {
+    "id": 395,
+    "isin": "INE203G01027",
+    "name": "Indraprastha Gas Limited",
+    "assetType": "EQUITY",
+    "sector": "Gas",
+    "ticker": "IGL",
+    "isValidIsin": true
+  },
+  {
+    "id": 396,
+    "isin": "INE768C01028",
+    "name": "Zydus Wellness Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "ZYDUSWELL",
+    "isValidIsin": true
+  },
+  {
+    "id": 397,
+    "isin": "INE022Q01020",
+    "name": "Indian Energy Exchange Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "IEX",
+    "isValidIsin": true
+  },
+  {
+    "id": 398,
+    "isin": "INE347G01014",
+    "name": "Petronet LNG Limited",
+    "assetType": "EQUITY",
+    "sector": "Gas",
+    "ticker": "PETRONET",
+    "isValidIsin": true
+  },
+  {
+    "id": 399,
+    "isin": "INE126A01031",
+    "name": "EID Parry India Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "EIDPARRY",
+    "isValidIsin": true
+  },
+  {
+    "id": 400,
+    "isin": "INE002S01010",
+    "name": "Mahanagar Gas Limited",
+    "assetType": "EQUITY",
+    "sector": "Gas",
+    "ticker": "MGL",
+    "isValidIsin": true
+  },
+  {
+    "id": 401,
+    "isin": "INE410P01011",
+    "name": "Narayana Hrudayalaya Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "NH",
+    "isValidIsin": true
+  },
+  {
+    "id": 402,
+    "isin": "INE736A01011",
+    "name": "Central Depository Services (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "CDSL",
+    "isValidIsin": true
+  },
+  {
+    "id": 404,
+    "isin": "INE536H01010",
+    "name": "CIE Automotive India Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "CIEINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 405,
+    "isin": "INE925R01014",
+    "name": "CMS Info System Limited",
+    "assetType": "EQUITY",
+    "sector": "Commercial Services & Supplies",
+    "ticker": "CMSINFO",
+    "isValidIsin": true
+  },
+  {
+    "id": 406,
+    "isin": "INE288A01013",
+    "name": "Maharashtra Scooters Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "MAHSCOOTER",
+    "isValidIsin": true
+  },
+  {
+    "id": 407,
+    "isin": "INE725G01011",
+    "name": "ICRA Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "ICRA",
+    "isValidIsin": true
+  },
+  {
+    "id": 408,
+    "isin": "INE317F01035",
+    "name": "Nesco Limited",
+    "assetType": "EQUITY",
+    "sector": "Commercial Services & Supplies",
+    "ticker": "NESCO",
+    "isValidIsin": true
+  },
+  {
+    "id": 409,
+    "isin": "INE277A01016",
+    "name": "Swaraj Engines Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "SWARAJENG",
+    "isValidIsin": true
+  },
+  {
+    "id": 411,
+    "isin": "INE296A01032",
+    "name": "Bajaj Finance Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "BAJFINANCE",
+    "isValidIsin": true
+  },
+  {
+    "id": 413,
+    "isin": "INE476A01022",
+    "name": "Canara Bank",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "CANBK",
+    "isValidIsin": true
+  },
+  {
+    "id": 421,
+    "isin": "INE213A01029",
+    "name": "Oil & Natural Gas Corporation Limited",
+    "assetType": "EQUITY",
+    "sector": "Oil",
+    "ticker": "ONGC",
+    "isValidIsin": true
+  },
+  {
+    "id": 424,
+    "isin": "INE494B01023",
+    "name": "TVS Motor Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "TVSMOTOR",
+    "isValidIsin": true
+  },
+  {
+    "id": 426,
+    "isin": "INE047A01021",
+    "name": "Grasim Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "GRASIM",
+    "isValidIsin": true
+  },
+  {
+    "id": 430,
+    "isin": "INE092T01019",
+    "name": "IDFC First Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "IDFCFIRSTB",
+    "isValidIsin": true
+  },
+  {
+    "id": 433,
+    "isin": "INE041025011",
+    "name": "Embassy Office Parks REIT",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "EMBASSY",
+    "isValidIsin": true
+  },
+  {
+    "id": 434,
+    "isin": "INE1JAR25012",
+    "name": "Knowledge Realty Trust",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 435,
+    "isin": "INE0FDU25010",
+    "name": "Brookfield India Real Estate Trust",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "BIRET",
+    "isValidIsin": true
+  },
+  {
+    "id": 436,
+    "isin": "US02079K3059",
+    "name": "Alphabet Inc.",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "GOOGL",
+    "isValidIsin": true
+  },
+  {
+    "id": 437,
+    "isin": "US30303M1027",
+    "name": "Meta Platforms Registered Shares A",
+    "assetType": "EQUITY",
+    "sector": "Computer Software: Programming, Data Processing ##",
+    "ticker": "META",
+    "isValidIsin": true
+  },
+  {
+    "id": 438,
+    "isin": "US5949181045",
+    "name": "Microsoft Corp",
+    "assetType": "EQUITY",
+    "sector": "Computer Software: Prepackaged Software ##",
+    "ticker": "MSFT",
+    "isValidIsin": true
+  },
+  {
+    "id": 439,
+    "isin": "US0231351067",
+    "name": "Amazon Com Inc",
+    "assetType": "EQUITY",
+    "sector": "Catalog/Specialty Distribution ##",
+    "ticker": "AMZN",
+    "isValidIsin": true
+  },
+  {
+    "id": 440,
+    "isin": "INE476A16F78",
+    "name": "Canara Bank (18/12/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 441,
+    "isin": "INE237AD6109",
+    "name": "Kotak Mahindra Bank Limited (18/12/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 442,
+    "isin": "INE562A16QG2",
+    "name": "Indian Bank (22/01/2027)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 443,
+    "isin": "INE160A16VR2",
+    "name": "Punjab National Bank (01/10/2026) #",
+    "assetType": "DEBT",
+    "sector": "IND A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 444,
+    "isin": "INE261F16AE9",
+    "name": "National Bank For Agriculture and Rural Development (19/01/2027)",
+    "assetType": "DEBT",
+    "sector": "ICRA A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 445,
+    "isin": "INE261F16AD1",
+    "name": "National Bank For Agriculture and Rural Development (14/01/2027)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 446,
+    "isin": "INE556F16BL5",
+    "name": "Small Industries Dev Bank of India (13/10/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 447,
+    "isin": "INE476A16E38",
+    "name": "Canara Bank (11/11/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 448,
+    "isin": "INE237AD6117",
+    "name": "Kotak Mahindra Bank Limited (08/01/2027)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 449,
+    "isin": "INE090AD6279",
+    "name": "ICICI Bank Limited (27/01/2027)",
+    "assetType": "DEBT",
+    "sector": "ICRA A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 450,
+    "isin": "INE261F16AF6",
+    "name": "National Bank For Agriculture and Rural Development (22/01/2027)",
+    "assetType": "DEBT",
+    "sector": "ICRA A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 451,
+    "isin": "INE261F16AH2",
+    "name": "National Bank For Agriculture and Rural Development (28/01/2027)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 452,
+    "isin": "INE556F16BR2",
+    "name": "Small Industries Dev Bank of India (10/11/2026)",
+    "assetType": "DEBT",
+    "sector": "CARE A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 453,
+    "isin": "INE040A16HW5",
+    "name": "HDFC Bank Limited (13/11/2026)",
+    "assetType": "DEBT",
+    "sector": "CARE A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 454,
+    "isin": "INE040A16IK8",
+    "name": "HDFC Bank Limited (22/01/2027)",
+    "assetType": "DEBT",
+    "sector": "CARE A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 455,
+    "isin": "INE028A16LF7",
+    "name": "Bank of Baroda (04/02/2027)",
+    "assetType": "DEBT",
+    "sector": "CARE A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 456,
+    "isin": "INE028A16LH3",
+    "name": "Bank of Baroda (05/02/2027)",
+    "assetType": "DEBT",
+    "sector": "CARE A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 457,
+    "isin": "INE238AD6BP3",
+    "name": "Axis Bank Limited (27/11/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 458,
+    "isin": "INE160A16UE2",
+    "name": "Punjab National Bank (05/02/2027)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 459,
+    "isin": "INE556F16CE8",
+    "name": "Small Industries Dev Bank of India (11/06/2027) #",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 460,
+    "isin": "INE028A16KK9",
+    "name": "Bank of Baroda (25/11/2026)",
+    "assetType": "DEBT",
+    "sector": "IND A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 461,
+    "isin": "INE476A16K06",
+    "name": "Canara Bank (30/11/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 462,
+    "isin": "INE028A16MQ2",
+    "name": "Bank of Baroda (07/12/2026)",
+    "assetType": "DEBT",
+    "sector": "IND A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 463,
+    "isin": "INE514E14TQ3",
+    "name": "Export Import Bank of India (14/12/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 464,
+    "isin": "INE514E14TW1",
+    "name": "Export Import Bank of India (10/12/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 465,
+    "isin": "INE296A14I67",
+    "name": "Bajaj Finance Limited (26/10/2026)",
+    "assetType": "DEBT",
+    "sector": "ICRA A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 466,
+    "isin": "INE242A14ZC6",
+    "name": "Indian Oil Corporation Limited (08/12/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 467,
+    "isin": "INE029A14BY2",
+    "name": "Bharat Petroleum Corporation Limited (11/12/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 468,
+    "isin": "INE763G14N92",
+    "name": "ICICI Securities Limited (11/12/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 469,
+    "isin": "INE660A14ZE5",
+    "name": "Sundaram Finance Limited (17/08/2027)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 470,
+    "isin": "INE296A14D13",
+    "name": "Bajaj Finance Limited (04/11/2026)",
+    "assetType": "DEBT",
+    "sector": "ICRA A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 471,
+    "isin": "INE134E14AZ1",
+    "name": "Power Finance Corporation Limited (18/11/2026)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 472,
+    "isin": "INE296A14K48",
+    "name": "Bajaj Finance Limited (27/08/2027)",
+    "assetType": "DEBT",
+    "sector": "CRISIL A1+",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 473,
+    "isin": "IN002025Z294",
+    "name": "364 Days Tbill (MD 15/10/2026)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 474,
+    "isin": "IN002025Z419",
+    "name": "364 Days Tbill (MD 15/01/2027)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 475,
+    "isin": "IN002026Z136",
+    "name": "364 Days Tbill (MD 01/07/2027)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 476,
+    "isin": "INF879O01068",
+    "name": "Parag Parikh Liquid Fund- Direct Plan- Growth",
+    "assetType": "MUTUAL_FUND_UNIT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 477,
+    "isin": "SYN-TRP011026",
+    "name": "TRP_011026",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": false
+  },
+  {
+    "id": 1105,
+    "isin": "INE935A01035",
+    "name": "Glenmark Pharmaceuticals Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "GLENMARK",
+    "isValidIsin": true
+  },
+  {
+    "id": 1108,
+    "isin": "INE591G01025",
+    "name": "Coforge Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "COFORGE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1110,
+    "isin": "INE196A01026",
+    "name": "Marico Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural Food & other Products",
+    "ticker": "MARICO",
+    "isValidIsin": true
+  },
+  {
+    "id": 1112,
+    "isin": "INE406A01037",
+    "name": "Aurobindo Pharma Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "AUROPHARMA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1121,
+    "isin": "INE438A01022",
+    "name": "Apollo Tyres Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "APOLLOTYRE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1123,
+    "isin": "INE749A01030",
+    "name": "Jindal Steel Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Ferrous Metals",
+    "ticker": "JINDALSTEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1126,
+    "isin": "INE323A01026",
+    "name": "Bosch Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "BOSCHLTD",
+    "isValidIsin": true
+  },
+  {
+    "id": 1128,
+    "isin": "INE212H01026",
+    "name": "AIA Engineering Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "AIAENG",
+    "isValidIsin": true
+  },
+  {
+    "id": 1129,
+    "isin": "INE148O01028",
+    "name": "Delhivery Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "DELHIVERY",
+    "isValidIsin": true
+  },
+  {
+    "id": 1130,
+    "isin": "INE036D01028",
+    "name": "Karur Vysya Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "KARURVYSYA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1133,
+    "isin": "INE891D01026",
+    "name": "Redington Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Commercial Services & Supplies",
+    "ticker": "REDINGTON",
+    "isValidIsin": true
+  },
+  {
+    "id": 1134,
+    "isin": "INE575P01011",
+    "name": "Star Health and Allied Insurance Company Ltd",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "STARHEALTH",
+    "isValidIsin": true
+  },
+  {
+    "id": 1135,
+    "isin": "INE417T01026",
+    "name": "PB Fintech Limited",
+    "assetType": "EQUITY",
+    "sector": "Financial Technology (Fintech)",
+    "ticker": "POLICYBZR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1137,
+    "isin": "INE298J01013",
+    "name": "Nippon Life India Asset Management Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "NAM-INDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1139,
+    "isin": "INE102D01028",
+    "name": "Godrej Consumer Products Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Personal Products",
+    "ticker": "GODREJCP",
+    "isValidIsin": true
+  },
+  {
+    "id": 1141,
+    "isin": "INE914M01019",
+    "name": "Aster DM Quality Care Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "ASTERDM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1145,
+    "isin": "INE042A01014",
+    "name": "Escorts Kubota Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural, Commercial & Construction Vehicles",
+    "ticker": "ESCORTS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1146,
+    "isin": "INE093A01041",
+    "name": "Hexaware Technologies Ltd.",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "HEXT",
+    "isValidIsin": true
+  },
+  {
+    "id": 1147,
+    "isin": "INE491A01021",
+    "name": "City Union Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "CUB",
+    "isValidIsin": true
+  },
+  {
+    "id": 1154,
+    "isin": "INE012A01025",
+    "name": "ACC Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "ACC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1156,
+    "isin": "INE034A01011",
+    "name": "Arvind Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "ARVIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1157,
+    "isin": "INE769A01020",
+    "name": "Aarti Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "AARTIIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1158,
+    "isin": "INE881D01027",
+    "name": "Oracle Financial Services Software",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "OFSS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1162,
+    "isin": "INE389H01022",
+    "name": "KEC International Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "KEC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1163,
+    "isin": "INE825A01020",
+    "name": "Vardhman Textiles Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "VTL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1164,
+    "isin": "INE386A01023",
+    "name": "Vesuvius India Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "VESUVIUS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1166,
+    "isin": "INE225D01027",
+    "name": "Symphony Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "SYMPHONY",
+    "isValidIsin": true
+  },
+  {
+    "id": 1167,
+    "isin": "INE128S01021",
+    "name": "Five-Star Business Finance Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "FIVESTAR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1168,
+    "isin": "INE343G01021",
+    "name": "Bharti Hexacom Limited",
+    "assetType": "EQUITY",
+    "sector": "Telecom - Services",
+    "ticker": "BHARTIHEXA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1172,
+    "isin": "INE461C01038",
+    "name": "Greenply Industries Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "GREENPLY",
+    "isValidIsin": true
+  },
+  {
+    "id": 1173,
+    "isin": "INE060A01024",
+    "name": "Navneet Education Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Household Products",
+    "ticker": "NAVNETEDUL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1174,
+    "isin": "INE544R01021",
+    "name": "Greenlam Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "GREENLAM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1175,
+    "isin": "INE435G01025",
+    "name": "Dhanuka Agritech Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Fertilizers & Agrochemicals",
+    "ticker": "DHANUKA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1176,
+    "isin": "INE548C01032",
+    "name": "Emami Limited",
+    "assetType": "EQUITY",
+    "sector": "Personal Products",
+    "ticker": "EMAMILTD",
+    "isValidIsin": true
+  },
+  {
+    "id": 1177,
+    "isin": "INE199G01027",
+    "name": "Jagran Prakashan Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Media",
+    "ticker": "JAGRAN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1178,
+    "isin": "INE08ZM01014",
+    "name": "Greenpanel Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "GREENPANEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1179,
+    "isin": "INE634I01029",
+    "name": "KNR Construction limited.",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "KNRCON",
+    "isValidIsin": true
+  },
+  {
+    "id": 1182,
+    "isin": "INE403D08207",
+    "name": "8.95% Bharti Telecom NCD Ser XVII (MD 04/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1183,
+    "isin": "IN1620160227",
+    "name": "7.39% Haryana SDL (MD 09/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1184,
+    "isin": "IN2920160180",
+    "name": "7.37% Rajasthan SDL (MD 09/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1185,
+    "isin": "IN2120160071",
+    "name": "7.4% Madhya Pradesh SDL (MD 09/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1186,
+    "isin": "IN1520220154",
+    "name": "7.57% Gujarat SDL (MD 09/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1187,
+    "isin": "IN1020160371",
+    "name": "7.42% Andhra Pradesh SDL (MD 09/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1188,
+    "isin": "INE476A16K97",
+    "name": "Canara Bank (23/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1189,
+    "isin": "INE238AD6BO6",
+    "name": "Axis Bank Limited (26/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1190,
+    "isin": "INE040A16JY7",
+    "name": "HDFC Bank Limited (04/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1191,
+    "isin": "INE040A16HY1",
+    "name": "HDFC Bank Limited (19/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1193,
+    "isin": "INE556F16BU6",
+    "name": "Small Industries Dev Bank of India (18/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1195,
+    "isin": "INE562A16QO6",
+    "name": "Indian Bank (10/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1196,
+    "isin": "INE028A16MW0",
+    "name": "Bank of Baroda (11/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1197,
+    "isin": "INE238AD6CA3",
+    "name": "Axis Bank Limited (16/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1198,
+    "isin": "INE238AD6CB1",
+    "name": "Axis Bank Limited (17/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1199,
+    "isin": "INE237AD6158",
+    "name": "Kotak Mahindra Bank Limited (21/12/2026) #",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1203,
+    "isin": "INE476A16J90",
+    "name": "Canara Bank (08/12/2026) #",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1204,
+    "isin": "INE514E14TS9",
+    "name": "Export Import Bank of India (04/11/2026) #",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1205,
+    "isin": "INE556F14MR4",
+    "name": "Small Industries Dev Bank of India (02/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1206,
+    "isin": "INE115A14FY0",
+    "name": "LIC Housing Finance Limited (26/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1207,
+    "isin": "INE134E14BA2",
+    "name": "Power Finance Corporation Limited (09/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1208,
+    "isin": "INE976I14RX5",
+    "name": "Tata Capital Limited (04/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1209,
+    "isin": "INE261F14QG5",
+    "name": "National Bank For Agriculture and Rural Development (11/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1210,
+    "isin": "INE261F14QD2",
+    "name": "National Bank For Agriculture and Rural Development (27/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1211,
+    "isin": "INE763G14O34",
+    "name": "ICICI Securities Limited (22/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1212,
+    "isin": "INE976I14RV9",
+    "name": "Tata Capital Limited (23/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1213,
+    "isin": "INE700G14VU1",
+    "name": "HDFC Securities Limited (26/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1214,
+    "isin": "INE028E14XX2",
+    "name": "Kotak Securities Limited (27/11/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1215,
+    "isin": "INE514E14TT7",
+    "name": "Export Import Bank of India (04/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1216,
+    "isin": "INE296A14K14",
+    "name": "Bajaj Finance Limited (03/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1218,
+    "isin": "INE296A14K22",
+    "name": "Bajaj Finance Limited (07/12/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1219,
+    "isin": "IN002026Y030",
+    "name": "182 Days Tbill (MD 22/10/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1220,
+    "isin": "IN002026X156",
+    "name": "91 Days Tbill (MD 15/10/2026)",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1221,
+    "isin": "INF0RQ622028",
+    "name": "Corporate Debt Market Development Fund - Class A2 Units",
+    "assetType": "DEBT",
+    "sector": null,
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1222,
+    "isin": "SYN-REP5300926",
+    "name": "REP5_300926",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": "Cash & Equivalents",
+    "ticker": null,
+    "isValidIsin": false
+  },
+  {
+    "id": 1223,
+    "isin": "SYN-REP4300926",
+    "name": "REP4_300926",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": "Cash & Equivalents",
+    "ticker": null,
+    "isValidIsin": false
+  },
+  {
+    "id": 1238,
+    "isin": "INE421D01022",
+    "name": "CCL Products (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural Food & other Products",
+    "ticker": "CCL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1244,
+    "isin": "INE075A01022",
+    "name": "Wipro Ltd.",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "WIPRO",
+    "isValidIsin": true
+  },
+  {
+    "id": 1245,
+    "isin": "INE976A01021",
+    "name": "West Coast Paper Mills Limited",
+    "assetType": "EQUITY",
+    "sector": "Paper, Forest & Jute Products",
+    "ticker": "WSTCSTPAPR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1246,
+    "isin": "INE04VU01023",
+    "name": "Seshaasai Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Financial Technology (Fintech)",
+    "ticker": "STYL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1248,
+    "isin": "INE710A01016",
+    "name": "VST Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Cigarettes & Tobacco Products",
+    "ticker": "VSTIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1250,
+    "isin": "INE597I01028",
+    "name": "Sharda Motor Industries Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "SHARDAMOTR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1255,
+    "isin": "INE209A01019",
+    "name": "Sundrop Brands Ltd",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "SUNDROP",
+    "isValidIsin": true
+  },
+  {
+    "id": 1264,
+    "isin": "INE076B01028",
+    "name": "Siyaram Silk Mills Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "SIYSIL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1268,
+    "isin": "INE076B04022",
+    "name": "Siyaram Silk Mills Limited (Preference Share)",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1269,
+    "isin": "INE076B04014",
+    "name": "Siyaram Silk Mills Limited (Preference Share)",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1282,
+    "isin": "IN3120250623",
+    "name": "7.21% Tamilnadu SDL (MD 21/01/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1283,
+    "isin": "IN3320200295",
+    "name": "7.08% Uttar Pradesh SDL (MD 17/02/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1284,
+    "isin": "IN1920240232",
+    "name": "7.08% Karnataka SDL (MD 12/08/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1285,
+    "isin": "IN2220220171",
+    "name": "7.72% Maharashtra SDL (MD 01/03/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1286,
+    "isin": "IN2220220239",
+    "name": "7.72% Maharashtra SDL (MD 23/03/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1287,
+    "isin": "IN1920250272",
+    "name": "7.38% Karnataka SDL (MD 04/09/2034)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1288,
+    "isin": "IN2220220254",
+    "name": "7.73% Maharashtra SDL (MD 29/03/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1289,
+    "isin": "INE976I07DF6",
+    "name": "8.15% Tata Capital Ltd NCD (MD 11/06/2029)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1290,
+    "isin": "IN2220220122",
+    "name": "7.76% Maharashtra SDL (MD 04/10/2030)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1291,
+    "isin": "INE115A07QU9",
+    "name": "7.75% LIC Housing Fin Ltd NCD Tr444 (MD23/08/29)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1292,
+    "isin": "INE556F08KX8",
+    "name": "7.49% SIDBI NCD Ser VIII (MD 11/06/2029)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1293,
+    "isin": "INE556F08KW0",
+    "name": "7.42% SIDBI NCD Sr VII (MD 12/03/2029)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1294,
+    "isin": "INE041007217",
+    "name": "7.49% Embassy Off Park RE NCD Sr XVII (22/06/2029)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1295,
+    "isin": "IN2220210073",
+    "name": "6.78% Maharashtra SDL (MD 25/05/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1296,
+    "isin": "IN3120220188",
+    "name": "7.82% Tamilnadu SDL (MD 27/10/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1297,
+    "isin": "IN1520220071",
+    "name": "7.61% Gujarat SDL (MD 03/08/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1298,
+    "isin": "IN2220230055",
+    "name": "7.33% Maharashtra SDL (MD 31/05/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1299,
+    "isin": "INE261F08EJ7",
+    "name": "7.64% NABARD Sr 25B NCD (MD 06/12/2029)",
+    "assetType": "DEBT",
+    "sector": "ICRA AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1300,
+    "isin": "INE296A07TJ4",
+    "name": "7.3763% Bajaj Fina NCD (MD 26/06/2028) #",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1301,
+    "isin": "INE261F08EL3",
+    "name": "7.40 % NABARD NCD Sr 25D (MD 29/04/2030)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1302,
+    "isin": "IN1520250136",
+    "name": "7.01% Gujarat SDL (MD 03/09/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1303,
+    "isin": "IN3120250722",
+    "name": "7.12% Tamilnadu SDL (MD 18/02/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1304,
+    "isin": "IN1920230316",
+    "name": "7.36% Karnataka SDL (MD 13/03/2034)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1305,
+    "isin": "IN2120240246",
+    "name": "7.14% Madhya Pradesh SDL (MD 19/03/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1306,
+    "isin": "IN3320200329",
+    "name": "7.17% Uttar Pradesh SDL (MD 10/03/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1307,
+    "isin": "IN3120230021",
+    "name": "7.39% Tamilnadu SDL (MD 10/05/2033)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1308,
+    "isin": "IN1920230068",
+    "name": "7.7% Karnataka SDL (MD 08/11/2033)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1309,
+    "isin": "IN1920220168",
+    "name": "7.6% Karnataka SDL (MD 04/01/2033)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1310,
+    "isin": "IN2220220197",
+    "name": "7.7% Maharashtra SDL (MD 08/03/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1311,
+    "isin": "IN0020240076",
+    "name": "7.02% GOI (MD 18/06/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1312,
+    "isin": "IN3120240020",
+    "name": "7.5% Tamilnadu SDL (MD 24/04/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1313,
+    "isin": "INE556F08KY6",
+    "name": "7.39% SIDBI NCD Ser IX (MD 21/03/2030)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1314,
+    "isin": "INE296A07UB9",
+    "name": "7.7% Bajaj Fin Ltd NCD (MD 20/09/2029) #",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1315,
+    "isin": "INE261F08EV2",
+    "name": "7.16% NABARD NCD SR 27A (MD 14/12/2029) #",
+    "assetType": "DEBT",
+    "sector": "ICRA AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1316,
+    "isin": "INE296A07RD1",
+    "name": "7.60% Bajaj Fin Ltd NCD Opt 1 (MD 11/02/2030)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1317,
+    "isin": "INE0KUG08076",
+    "name": "7.03%National Bk Fin Infra tranch I NCD (MD8/4/30)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1318,
+    "isin": "INE115A07RG6",
+    "name": "7.07% LIC Hsg Fin Tr 455 NCD (MD 29/04/2030)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1319,
+    "isin": "INE296A07TL0",
+    "name": "7.38% Bajaj Finance Ltd NCD Opt II (MD 28/06/2030) #",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1320,
+    "isin": "INE0KUG08100",
+    "name": "6.86% National Bk Fin Infra TR I (MD 13/11/2030)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1321,
+    "isin": "IN1920210169",
+    "name": "6.89% Karnataka SDL (MD 15/12/2033)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1322,
+    "isin": "IN2020180070",
+    "name": "8.48% Kerala SDL (MD 08/08/2030)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1323,
+    "isin": "INE219X07520",
+    "name": "7.07% IndiGrid Inf NCD SR AF (20/06/2030)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1324,
+    "isin": "IN1920200327",
+    "name": "6.75% Karnataka SDL (MD 14/10/2033)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1325,
+    "isin": "IN1020180361",
+    "name": "8.43% Andhra Pradesh SDL (MD 05/12/2030)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1326,
+    "isin": "IN2920220190",
+    "name": "7.84% Rajasthan SDL (MD 27/10/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1327,
+    "isin": "IN2920220042",
+    "name": "7.83% Rajasthan SDL (MD 22/06/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1328,
+    "isin": "IN2920220349",
+    "name": "7.78% Rajasthan SDL (MD 29/03/2033)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1329,
+    "isin": "IN2220230071",
+    "name": "7.34% Maharashtra SDL (MD 14/06/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1330,
+    "isin": "IN1520210213",
+    "name": "7.12% Gujarat SDL (MD 02/03/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1331,
+    "isin": "IN3120240376",
+    "name": "7.1% Tamilnadu SDL (MD 27/11/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1332,
+    "isin": "IN2220200231",
+    "name": "7.05% Maharashtra SDL (MD 07/10/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1333,
+    "isin": "IN1920240331",
+    "name": "7.03% Karnataka SDL (MD 26/09/2033)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1334,
+    "isin": "IN1920210144",
+    "name": "6.88% Karnataka SDL (MD 08/12/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1335,
+    "isin": "IN1920250132",
+    "name": "7.15% Karnataka SDL (MD 28/07/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1336,
+    "isin": "IN2820180106",
+    "name": "8.61% Punjab SDL (MD 14/11/2028)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1337,
+    "isin": "IN1020140134",
+    "name": "8.5% Andhra Pradesh SDL (MD 28/03/2029)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1338,
+    "isin": "IN2920220018",
+    "name": "7.7% Rajasthan SDL (MD 18/05/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1339,
+    "isin": "INE219X07215",
+    "name": "7.7% IndiGRID Infra Trust Ser 3 (MD 06/05/2028)",
+    "assetType": "DEBT",
+    "sector": "CRISIL AAA",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1340,
+    "isin": "IN2220230063",
+    "name": "7.32% Maharashtra SDL (MD 31/05/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1341,
+    "isin": "IN3120210510",
+    "name": "7.3% Tamilnadu SDL (MD 30/03/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1342,
+    "isin": "IN1920240299",
+    "name": "7.22% Karnataka SDL (MD 05/09/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1343,
+    "isin": "IN3120240616",
+    "name": "7.21% Tamilnadu SDL (MD 05/09/2032)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1344,
+    "isin": "IN3120210171",
+    "name": "6.97% Tamilnadu SDL (MD 18/08/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1345,
+    "isin": "IN3120210213",
+    "name": "6.97% Tamilnadu SDL (MD 13/10/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1346,
+    "isin": "IN1920210151",
+    "name": "6.83% Karnataka SDL (MD 15/12/2031)",
+    "assetType": "DEBT",
+    "sector": "Sovereign",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1352,
+    "isin": "INE414G01012",
+    "name": "Muthoot Finance Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "MUTHOOTFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1354,
+    "isin": "INE814H01029",
+    "name": "Adani Power Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "ADANIPOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 1355,
+    "isin": "INE343H01029",
+    "name": "Solar Industries India Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "SOLARINDS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1360,
+    "isin": "INE0VDM01015",
+    "name": "Meesho Ltd",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "MEESHO",
+    "isValidIsin": true
+  },
+  {
+    "id": 1361,
+    "isin": "INE956O01016",
+    "name": "Lenskart Solutions Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "LENSKART",
+    "isValidIsin": true
+  },
+  {
+    "id": 1365,
+    "isin": "INE473B01035",
+    "name": "Hatsun Agro Product Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "HATSUN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1370,
+    "isin": "INE179A01014",
+    "name": "Procter & Gamble Hygiene and Health Care Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Personal Products",
+    "ticker": "PGHH",
+    "isValidIsin": true
+  },
+  {
+    "id": 1372,
+    "isin": "INE775A08105",
+    "name": "Samvardhana Motherson International Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 1374,
+    "isin": "US29414B1044",
+    "name": "Epam Systems Inc",
+    "assetType": "EQUITY",
+    "sector": "IT - Services",
+    "ticker": "EPAM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1384,
+    "isin": "INE463A01038",
+    "name": "Berger Paints (I) Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "BERGEPAINT",
+    "isValidIsin": true
+  },
+  {
+    "id": 1386,
+    "isin": "INE376G01013",
+    "name": "Biocon Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "BIOCON",
+    "isValidIsin": true
+  },
+  {
+    "id": 1388,
+    "isin": "INE358A01014",
+    "name": "Abbott India Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "ABBOTINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1401,
+    "isin": "INE214T01019",
+    "name": "LTM Ltd.",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "LTM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1409,
+    "isin": "INE274F01020",
+    "name": "Westlife Foodworld Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "WESTLIFE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1413,
+    "isin": "INE331A01037",
+    "name": "The Ramco Cements Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "RAMCOCEM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1415,
+    "isin": "INE121E01018",
+    "name": "JSW Energy Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "JSWENERGY",
+    "isValidIsin": true
+  },
+  {
+    "id": 1424,
+    "isin": "INE158A01026",
+    "name": "Hero MotoCorp Limited",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "HEROMOTOCO",
+    "isValidIsin": true
+  },
+  {
+    "id": 1425,
+    "isin": "INE600L01024",
+    "name": "Dr. Lal Path Labs Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "LALPATHLAB",
+    "isValidIsin": true
+  },
+  {
+    "id": 1427,
+    "isin": "INE177A01018",
+    "name": "Ingersoll Rand (India) Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "INGERRAND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1428,
+    "isin": "INE19RI01016",
+    "name": "Tenneco Clean Air India Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "TENNIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1430,
+    "isin": "INE217B01036",
+    "name": "Kajaria Ceramics Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "KAJARIACER",
+    "isValidIsin": true
+  },
+  {
+    "id": 1431,
+    "isin": "INE131B01039",
+    "name": "Relaxo Footwears Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "RELAXO",
+    "isValidIsin": true
+  },
+  {
+    "id": 1434,
+    "isin": "INE622W01025",
+    "name": "ACME Solar Holdings Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "ACMESOLAR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1435,
+    "isin": "INE671A01010",
+    "name": "Honeywell Automation India Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "HONAUT",
+    "isValidIsin": true
+  },
+  {
+    "id": 1436,
+    "isin": "INE825V01034",
+    "name": "Vedant Fashions Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "MANYAVAR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1442,
+    "isin": "INE118D01016",
+    "name": "Nuvoco Vistas Corporation Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "NUVOCO",
+    "isValidIsin": true
+  },
+  {
+    "id": 1443,
+    "isin": "INE201P01022",
+    "name": "G R Infraprojects Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "GRINFRA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1444,
+    "isin": "INE018E01016",
+    "name": "SBI Cards and Payment Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "SBICARD",
+    "isValidIsin": true
+  },
+  {
+    "id": 1449,
+    "isin": "INE03JT01014",
+    "name": "Go Digit General Insurance Limited",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "GODIGIT",
+    "isValidIsin": true
+  },
+  {
+    "id": 1452,
+    "isin": "INE916U01025",
+    "name": "Sheela Foam Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "SFL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1453,
+    "isin": "INE845D01014",
+    "name": "Ganesha Ecosphere Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "GANECOS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1457,
+    "isin": "INE970X01018",
+    "name": "Lemon Tree Hotels Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "LEMONTREE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1742,
+    "isin": "INE947Q01028",
+    "name": "Laurus Labs Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "LAURUSLABS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1760,
+    "isin": "INE570L01029",
+    "name": "Sai Life Sciences Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "SAILIFE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1761,
+    "isin": "INE572E01012",
+    "name": "PNB Housing Finance Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "PNBHOUSING",
+    "isValidIsin": true
+  },
+  {
+    "id": 1765,
+    "isin": "INE437A01024",
+    "name": "Apollo Hospitals Enterprise Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "APOLLOHOSP",
+    "isValidIsin": true
+  },
+  {
+    "id": 1766,
+    "isin": "INE0CZ201020",
+    "name": "Anthem Biosciences Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "ANTHEM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1773,
+    "isin": "INE419M01035",
+    "name": "TD Power Systems Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "TDPOWERSYS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1782,
+    "isin": "INE280B01018",
+    "name": "Elantas Beck India Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "ELANTAS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1784,
+    "isin": "INE0LCL01028",
+    "name": "Avalon Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "AVALON",
+    "isValidIsin": true
+  },
+  {
+    "id": 1787,
+    "isin": "INE732A01036",
+    "name": "Kirloskar Brothers Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "KIRLOSBROS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1788,
+    "isin": "INE146L01010",
+    "name": "Kirloskar Oil Engines Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "KIRLOSENG",
+    "isValidIsin": true
+  },
+  {
+    "id": 1790,
+    "isin": "INE119A01028",
+    "name": "Balrampur Chini Mills Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural Food & other Products",
+    "ticker": "BALRAMCHIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1793,
+    "isin": "INE716A01013",
+    "name": "Whirlpool of India Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "WHIRLPOOL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1795,
+    "isin": "INE540H01012",
+    "name": "Voltamp Transformers Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "VOLTAMP",
+    "isValidIsin": true
+  },
+  {
+    "id": 1797,
+    "isin": "INE738I01010",
+    "name": "eClerx Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Commercial Services & Supplies",
+    "ticker": "ECLERX",
+    "isValidIsin": true
+  },
+  {
+    "id": 1798,
+    "isin": "INE00LO01017",
+    "name": "CRAFTSMAN AUTOMATION LIMITED",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "CRAFTSMAN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1800,
+    "isin": "INE088F01024",
+    "name": "Paradeep Phosphates Limited",
+    "assetType": "EQUITY",
+    "sector": "Fertilizers & Agrochemicals",
+    "ticker": "PARADEEP",
+    "isValidIsin": true
+  },
+  {
+    "id": 1801,
+    "isin": "INE031B01049",
+    "name": "Ajanta Pharma Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "AJANTPHARM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1803,
+    "isin": "INE673O01025",
+    "name": "TBO Tek Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "TBOTEK",
+    "isValidIsin": true
+  },
+  {
+    "id": 1805,
+    "isin": "INE811A01038",
+    "name": "Kirloskar Pneumatic Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "KIRLPNU",
+    "isValidIsin": true
+  },
+  {
+    "id": 1809,
+    "isin": "INE05HV01027",
+    "name": "Central Mine Planning & Design Institute Limited",
+    "assetType": "EQUITY",
+    "sector": "Commercial Services & Supplies",
+    "ticker": "CMPDI",
+    "isValidIsin": true
+  },
+  {
+    "id": 1810,
+    "isin": "INE872H01027",
+    "name": "Lumax Auto Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "LUMAXTECH",
+    "isValidIsin": true
+  },
+  {
+    "id": 1812,
+    "isin": "INE220B01022",
+    "name": "Kalpataru Projects International Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "KPIL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1813,
+    "isin": "INE439A01020",
+    "name": "Asahi India Glass Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "ASAHIINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1815,
+    "isin": "INE398R01022",
+    "name": "Syngene International Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "SYNGENE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1816,
+    "isin": "INE0UH301010",
+    "name": "Omnitech Engineering Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "OMNI",
+    "isValidIsin": true
+  },
+  {
+    "id": 1818,
+    "isin": "INE699H01024",
+    "name": "AWL Agri Business Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural Food & other Products",
+    "ticker": "AWL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1819,
+    "isin": "INE048G01026",
+    "name": "Navin Fluorine International Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "NAVINFLUOR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1821,
+    "isin": "INE284A01012",
+    "name": "Esab India Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "ESABINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1822,
+    "isin": "INE182A01018",
+    "name": "Pfizer Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "PFIZER",
+    "isValidIsin": true
+  },
+  {
+    "id": 1823,
+    "isin": "INE304W01038",
+    "name": "Bluestone Jewellery and Lifestyle Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "BLUESTONE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1824,
+    "isin": "INE967H01025",
+    "name": "Krishna Institute Of Medical Sciences Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "KIMS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1825,
+    "isin": "INE0CLI01024",
+    "name": "Rategain Travel Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "RATEGAIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1828,
+    "isin": "INE16NZ01023",
+    "name": "Orkla India Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "ORKLAINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1829,
+    "isin": "INE235A01022",
+    "name": "Finolex Cables Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "FINCABLES",
+    "isValidIsin": true
+  },
+  {
+    "id": 1832,
+    "isin": "INE348L01012",
+    "name": "Mas Financial Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "MASFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1834,
+    "isin": "INE404A01024",
+    "name": "Aditya Birla Sun Life AMC Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "ABSLAMC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1835,
+    "isin": "INE203A01020",
+    "name": "AstraZeneca Pharma India Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "ASTRAZEN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1837,
+    "isin": "INE686Y01026",
+    "name": "Fine Organic Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "FINEORG",
+    "isValidIsin": true
+  },
+  {
+    "id": 1838,
+    "isin": "INE191H01014",
+    "name": "PVR INOX Limited",
+    "assetType": "EQUITY",
+    "sector": "Entertainment",
+    "ticker": "PVRINOX",
+    "isValidIsin": true
+  },
+  {
+    "id": 1839,
+    "isin": "INE0LP301011",
+    "name": "PhysicsWallah Limited",
+    "assetType": "EQUITY",
+    "sector": "Other Consumer Services",
+    "ticker": "PWL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1841,
+    "isin": "INE858B01029",
+    "name": "ISGEC Heavy Engineering Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "ISGEC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1842,
+    "isin": "INE00WC01027",
+    "name": "Affle 3i Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Services",
+    "ticker": "AFFLE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1843,
+    "isin": "INE199A01012",
+    "name": "Procter & Gamble Health Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "PGHL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1844,
+    "isin": "INE953O01021",
+    "name": "Sansera Engineering Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "SANSERA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1845,
+    "isin": "INE930H01031",
+    "name": "K.P.R. Mill Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "KPRMILL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1846,
+    "isin": "INE12UN01015",
+    "name": "Shadowfax Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "SHADOWFAX",
+    "isValidIsin": true
+  },
+  {
+    "id": 1847,
+    "isin": "INE887G01027",
+    "name": "Gokaldas Exports Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "GOKEX",
+    "isValidIsin": true
+  },
+  {
+    "id": 1848,
+    "isin": "INE386C01029",
+    "name": "Astra Microwave Products Limited",
+    "assetType": "EQUITY",
+    "sector": "Aerospace & Defense",
+    "ticker": "ASTRAMICRO",
+    "isValidIsin": true
+  },
+  {
+    "id": 1850,
+    "isin": "INE600K01018",
+    "name": "Galaxy Surfactants Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "GALAXYSURF",
+    "isValidIsin": true
+  },
+  {
+    "id": 1851,
+    "isin": "INE536A01023",
+    "name": "Grindwell Norton Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "GRINDWELL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1852,
+    "isin": "INE933K01021",
+    "name": "Bajaj Consumer Care Limited",
+    "assetType": "EQUITY",
+    "sector": "Personal Products",
+    "ticker": "BAJAJCON",
+    "isValidIsin": true
+  },
+  {
+    "id": 1854,
+    "isin": "INE511C01022",
+    "name": "Poonawalla Fincorp Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "POONAWALLA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1857,
+    "isin": "INE348B01021",
+    "name": "Century Plyboards (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "CENTURYPLY",
+    "isValidIsin": true
+  },
+  {
+    "id": 1860,
+    "isin": "INE202Z01029",
+    "name": "TSF Investments  Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "TSFINV",
+    "isValidIsin": true
+  },
+  {
+    "id": 1861,
+    "isin": "INE138Y01010",
+    "name": "KFin Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "KFINTECH",
+    "isValidIsin": true
+  },
+  {
+    "id": 1866,
+    "isin": "INE659A01023",
+    "name": "Sudarshan Chemical Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "SUDARSCHEM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1868,
+    "isin": "INE075I01017",
+    "name": "Healthcare Global Enterprises Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "HCG",
+    "isValidIsin": true
+  },
+  {
+    "id": 1869,
+    "isin": "INE136B01020",
+    "name": "Cyient Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Services",
+    "ticker": "CYIENT",
+    "isValidIsin": true
+  },
+  {
+    "id": 1870,
+    "isin": "INE01QM01018",
+    "name": "eMudhra Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Services",
+    "ticker": "EMUDHRA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1871,
+    "isin": "INE552Z01027",
+    "name": "Allied Blenders And Distillers Limited",
+    "assetType": "EQUITY",
+    "sector": "Beverages",
+    "ticker": "ABDL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1872,
+    "isin": "INE142Z01019",
+    "name": "Orient Electric Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "ORIENTELEC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1876,
+    "isin": "INE570A01022",
+    "name": "ION Exchange (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Other Utilities",
+    "ticker": "IONEXCHANG",
+    "isValidIsin": true
+  },
+  {
+    "id": 1881,
+    "isin": "INE15B701018",
+    "name": "Pine Labs Limited",
+    "assetType": "EQUITY",
+    "sector": "Financial Technology (Fintech)",
+    "ticker": "PINELABS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1882,
+    "isin": "INE594H01019",
+    "name": "Thyrocare Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "THYROCARE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1883,
+    "isin": "INE245A01021",
+    "name": "Tata Power Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "TATAPOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 1886,
+    "isin": "INE05C901015",
+    "name": "Juniper Green Energy Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "JNPR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1887,
+    "isin": "INE707A01012",
+    "name": "Vindhya Telelinks Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "VINDHYATEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1890,
+    "isin": "INE473A01011",
+    "name": "Linde India Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "LINDEINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1891,
+    "isin": "INE850D01014",
+    "name": "Godrej Agrovet Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "GODREJAGRO",
+    "isValidIsin": true
+  },
+  {
+    "id": 1892,
+    "isin": "INE112L01020",
+    "name": "Metropolis Healthcare Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "METROPOLIS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1893,
+    "isin": "INE342G01023",
+    "name": "NIIT Learning Systems Limited",
+    "assetType": "EQUITY",
+    "sector": "Other Consumer Services",
+    "ticker": "NIITMTS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1896,
+    "isin": "INE643A01035",
+    "name": "Jtekt India Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "JTEKTINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1897,
+    "isin": "INE752H01013",
+    "name": "CARE Ratings Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "CARERATING",
+    "isValidIsin": true
+  },
+  {
+    "id": 1898,
+    "isin": "INE227W01023",
+    "name": "Clean Science and Technology Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "CLEAN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1901,
+    "isin": "INE010J01012",
+    "name": "Tejas Networks Limited",
+    "assetType": "EQUITY",
+    "sector": "Telecom - Equipment & Accessories",
+    "ticker": "TEJASNET",
+    "isValidIsin": true
+  },
+  {
+    "id": 1902,
+    "isin": "INE894V01022",
+    "name": "Belrise Industries Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "BELRISE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1903,
+    "isin": "INE302A01020",
+    "name": "Exide Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "EXIDEIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1905,
+    "isin": "INE0IX101010",
+    "name": "Data Patterns (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Aerospace & Defense",
+    "ticker": "DATAPATTNS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1906,
+    "isin": "INE718I01012",
+    "name": "JSW Cement Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "JSWCEMENT",
+    "isValidIsin": true
+  },
+  {
+    "id": 1907,
+    "isin": "INE340A01012",
+    "name": "Birla Corporation Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "BIRLACORPN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1908,
+    "isin": "INE189B01011",
+    "name": "Styrenix Performance Materials Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "STYRENIX",
+    "isValidIsin": true
+  },
+  {
+    "id": 1909,
+    "isin": "INE690A01028",
+    "name": "TTK Prestige Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "TTKPRESTIG",
+    "isValidIsin": true
+  },
+  {
+    "id": 1910,
+    "isin": "INE806T01020",
+    "name": "Sapphire Foods India Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "SAPPHIRE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1911,
+    "isin": "INE764D01017",
+    "name": "V.S.T Tillers Tractors Limited",
+    "assetType": "EQUITY",
+    "sector": "Agricultural, Commercial & Construction Vehicles",
+    "ticker": "VSTTILLERS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1912,
+    "isin": "INE115A01026",
+    "name": "LIC Housing Finance Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "LICHSGFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1913,
+    "isin": "INE324A01032",
+    "name": "Jindal Saw Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "JINDALSAW",
+    "isValidIsin": true
+  },
+  {
+    "id": 1914,
+    "isin": "INE0AQ201015",
+    "name": "Leela Palaces Hotels & Resorts Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "THELEELA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1915,
+    "isin": "INE955D01029",
+    "name": "Genus Power Infrastructures Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "GENUSPOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 1916,
+    "isin": "INE462A01022",
+    "name": "Bayer Cropscience Limited",
+    "assetType": "EQUITY",
+    "sector": "Fertilizers & Agrochemicals",
+    "ticker": "BAYERCROP",
+    "isValidIsin": true
+  },
+  {
+    "id": 1917,
+    "isin": "INE668F01031",
+    "name": "Jyothy Labs Limited",
+    "assetType": "EQUITY",
+    "sector": "Household Products",
+    "ticker": "JYOTHYLAB",
+    "isValidIsin": true
+  },
+  {
+    "id": 1919,
+    "isin": "INE172A01027",
+    "name": "Castrol India Limited",
+    "assetType": "EQUITY",
+    "sector": "Petroleum Products",
+    "ticker": "CASTROLIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1921,
+    "isin": "INE320J01015",
+    "name": "RITES Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "RITES",
+    "isValidIsin": true
+  },
+  {
+    "id": 1922,
+    "isin": "INE0JUS01029",
+    "name": "Harsha Engineers International Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "HARSHA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1923,
+    "isin": "INE055A01016",
+    "name": "Aditya Birla Real Estate Limited",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "ABREL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1926,
+    "isin": "INE0BS701011",
+    "name": "Premier Energies Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "PREMIERENE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1928,
+    "isin": "INE101I01011",
+    "name": "Afcons Infrastructure Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "AFCONS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1929,
+    "isin": "INE457L01029",
+    "name": "PG Electroplast Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "PGEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1930,
+    "isin": "INE085A01013",
+    "name": "Chambal Fertilizers & Chemicals Limited",
+    "assetType": "EQUITY",
+    "sector": "Fertilizers & Agrochemicals",
+    "ticker": "CHAMBLFERT",
+    "isValidIsin": true
+  },
+  {
+    "id": 1932,
+    "isin": "INE634A01018",
+    "name": "Honda India Power Products Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "HONDAPOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 1933,
+    "isin": "INE918Z01012",
+    "name": "Kaynes Technology India Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "KAYNES",
+    "isValidIsin": true
+  },
+  {
+    "id": 1934,
+    "isin": "INE743M01012",
+    "name": "RHI Magnesita India Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "RHIM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1935,
+    "isin": "INE14LE01019",
+    "name": "Aditya Birla Lifestyle Brands Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "ABLBL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1938,
+    "isin": "INE337A01034",
+    "name": "LG Balakrishnan & Bros Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "LGBBROSLTD",
+    "isValidIsin": true
+  },
+  {
+    "id": 1939,
+    "isin": "INE258G01013",
+    "name": "Sumitomo Chemical India Limited",
+    "assetType": "EQUITY",
+    "sector": "Fertilizers & Agrochemicals",
+    "ticker": "SUMICHEM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1940,
+    "isin": "INE216P01012",
+    "name": "Aavas Financiers Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "AAVAS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1941,
+    "isin": "INE758E01017",
+    "name": "Jio Financial Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "JIOFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 1942,
+    "isin": "INE00IT01020",
+    "name": "Milky Mist Dairy Food Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "MILKYMIST",
+    "isValidIsin": true
+  },
+  {
+    "id": 1943,
+    "isin": "INE074A01025",
+    "name": "Praj Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "PRAJIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1944,
+    "isin": "INE621L01012",
+    "name": "Texmaco Rail & Engineering Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "TEXRAIL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1945,
+    "isin": "INE301A01014",
+    "name": "Raymond Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "RAYMOND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1946,
+    "isin": "INE486A01021",
+    "name": "CESC Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "CESC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1947,
+    "isin": "INE278H01035",
+    "name": "Sandhar Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "SANDHAR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1948,
+    "isin": "INE559R01029",
+    "name": "Landmark Cars Limited",
+    "assetType": "EQUITY",
+    "sector": "Automobiles",
+    "ticker": "LANDMARK",
+    "isValidIsin": true
+  },
+  {
+    "id": 1949,
+    "isin": "INE410B01037",
+    "name": "Vinati Organics Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "VINATIORGA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1950,
+    "isin": "INE09VQ01012",
+    "name": "Indigo Paints Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "INDIGOPNTS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1951,
+    "isin": "INE269B01029",
+    "name": "LMW Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "LMW",
+    "isValidIsin": true
+  },
+  {
+    "id": 1953,
+    "isin": "INE258B01022",
+    "name": "FDC Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "FDC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1955,
+    "isin": "INE03EI01018",
+    "name": "Max Estates Limited",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "MAXESTATES",
+    "isValidIsin": true
+  },
+  {
+    "id": 1956,
+    "isin": "INE497B01018",
+    "name": "Seamec Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "SEAMECLTD",
+    "isValidIsin": true
+  },
+  {
+    "id": 1958,
+    "isin": "INE753U01022",
+    "name": "Divgi Torqtransfer Systems Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "DIVGIITTS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1959,
+    "isin": "INE321T01012",
+    "name": "Doms Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Household Products",
+    "ticker": "DOMS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1960,
+    "isin": "INE04I401011",
+    "name": "KPIT Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "KPITTECH",
+    "isValidIsin": true
+  },
+  {
+    "id": 1961,
+    "isin": "INE285A01027",
+    "name": "Elgi Equipments Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "ELGIEQUIP",
+    "isValidIsin": true
+  },
+  {
+    "id": 1962,
+    "isin": "INE791I01019",
+    "name": "Brigade Enterprises Limited",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "BRIGADE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1963,
+    "isin": "INE171Z01026",
+    "name": "Bharat Dynamics Limited",
+    "assetType": "EQUITY",
+    "sector": "Aerospace & Defense",
+    "ticker": "BDL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1964,
+    "isin": "INE449A01011",
+    "name": "Automotive Axles Limited",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "AUTOAXLES",
+    "isValidIsin": true
+  },
+  {
+    "id": 1965,
+    "isin": "INE094J01016",
+    "name": "UTI Asset Management Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "UTIAMC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1966,
+    "isin": "INE596I01020",
+    "name": "Computer Age Management Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "CAMS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1967,
+    "isin": "INE12UR01024",
+    "name": "Fujiyama Power Systems Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "UTLSOLAR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1969,
+    "isin": "INE741K01010",
+    "name": "CreditAccess Grameen Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "CREDITACC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1970,
+    "isin": "INE0JA001018",
+    "name": "Venus Pipes And Tubes Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "VENUSPIPES",
+    "isValidIsin": true
+  },
+  {
+    "id": 1971,
+    "isin": "INE477A01020",
+    "name": "Can Fin Homes Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "CANFINHOME",
+    "isValidIsin": true
+  },
+  {
+    "id": 1973,
+    "isin": "INE055S01018",
+    "name": "Cyient Dlm Ltd",
+    "assetType": "EQUITY",
+    "sector": "Aerospace & Defense",
+    "ticker": "CYIENTDLM",
+    "isValidIsin": true
+  },
+  {
+    "id": 1974,
+    "isin": "INE099Z01011",
+    "name": "Mishra Dhatu Nigam Limited",
+    "assetType": "EQUITY",
+    "sector": "Aerospace & Defense",
+    "ticker": "MIDHANI",
+    "isValidIsin": true
+  },
+  {
+    "id": 1975,
+    "isin": "INE218I01013",
+    "name": "Canara Robeco Asset Management Company Ltd",
+    "assetType": "EQUITY",
+    "sector": "Capital Markets",
+    "ticker": "CRAMC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1976,
+    "isin": "INE599M01018",
+    "name": "Just Dial Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "JUSTDIAL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1978,
+    "isin": "INE0KQN01018",
+    "name": "Bajel Projects Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "BAJEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1979,
+    "isin": "INE961O01016",
+    "name": "Rainbow Childrens Medicare Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "RAINBOW",
+    "isValidIsin": true
+  },
+  {
+    "id": 1980,
+    "isin": "INE520A01027",
+    "name": "Zensar Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "ZENSARTECH",
+    "isValidIsin": true
+  },
+  {
+    "id": 1982,
+    "isin": "INE0DK501011",
+    "name": "Piramal Pharma Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "PPLPHARMA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1983,
+    "isin": "INE063P01018",
+    "name": "Equitas Small Finance Bank Limited",
+    "assetType": "EQUITY",
+    "sector": "Banks",
+    "ticker": "EQUITASBNK",
+    "isValidIsin": true
+  },
+  {
+    "id": 1984,
+    "isin": "INE926X01010",
+    "name": "H.G. Infra Engineering Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "HGINFRA",
+    "isValidIsin": true
+  },
+  {
+    "id": 1987,
+    "isin": "INE193E01025",
+    "name": "Bajaj Electricals Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "BAJAJELEC",
+    "isValidIsin": true
+  },
+  {
+    "id": 1988,
+    "isin": "INE152M01016",
+    "name": "Triveni Turbine Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "TRITURBINE",
+    "isValidIsin": true
+  },
+  {
+    "id": 1989,
+    "isin": "INE0N2P01017",
+    "name": "Rishabh Instruments Ltd",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "RISHABH",
+    "isValidIsin": true
+  },
+  {
+    "id": 1990,
+    "isin": "INE161A01038",
+    "name": "NIIT Limited",
+    "assetType": "EQUITY",
+    "sector": "Other Consumer Services",
+    "ticker": "NIITLTD",
+    "isValidIsin": true
+  },
+  {
+    "id": 1991,
+    "isin": "INE066P01011",
+    "name": "Inox Wind Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "INOXWIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 1992,
+    "isin": "INE13B501022",
+    "name": "Saatvik Green Energy Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "SAATVIKGL",
+    "isValidIsin": true
+  },
+  {
+    "id": 1993,
+    "isin": "INE278Y01022",
+    "name": "Campus Activewear Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "CAMPUS",
+    "isValidIsin": true
+  },
+  {
+    "id": 1994,
+    "isin": "INE922K01024",
+    "name": "India Shelter Finance Corporation Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "INDIASHLTR",
+    "isValidIsin": true
+  },
+  {
+    "id": 1995,
+    "isin": "INE269A01021",
+    "name": "Sonata Software Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "SONATSOFTW",
+    "isValidIsin": true
+  },
+  {
+    "id": 1996,
+    "isin": "INE836A01035",
+    "name": "Birlasoft Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Software",
+    "ticker": "BSOFT",
+    "isValidIsin": true
+  },
+  {
+    "id": 2000,
+    "isin": "INE884B01025",
+    "name": "Kirloskar Ferrous Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Ferrous Metals",
+    "ticker": "KIRLFER",
+    "isValidIsin": true
+  },
+  {
+    "id": 2001,
+    "isin": "INE633B01018",
+    "name": "Polyplex Corporation Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "POLYPLEX",
+    "isValidIsin": true
+  },
+  {
+    "id": 2002,
+    "isin": "INE0CAZ01013",
+    "name": "Urban Company Ltd.",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "URBANCO",
+    "isValidIsin": true
+  },
+  {
+    "id": 2003,
+    "isin": "INE0FOO01011",
+    "name": "Shiprocket Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "SHIPROCKET",
+    "isValidIsin": true
+  },
+  {
+    "id": 2004,
+    "isin": "INE128X01021",
+    "name": "Archean Chemical Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "ACI",
+    "isValidIsin": true
+  },
+  {
+    "id": 2005,
+    "isin": "INE045J01034",
+    "name": "Fineotex Chemical Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "FCL",
+    "isValidIsin": true
+  },
+  {
+    "id": 2007,
+    "isin": "INE287B01021",
+    "name": "Subros Ltd",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "SUBROS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2008,
+    "isin": "INE873D01024",
+    "name": "Indoco Remedies Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "INDOCO",
+    "isValidIsin": true
+  },
+  {
+    "id": 2010,
+    "isin": "INE0JPD01013",
+    "name": "Sanathan Textiles Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "SANATHAN",
+    "isValidIsin": true
+  },
+  {
+    "id": 2012,
+    "isin": "INE004A01022",
+    "name": "Protean eGov Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Services",
+    "ticker": "PROTEAN",
+    "isValidIsin": true
+  },
+  {
+    "id": 2013,
+    "isin": "INE786A01032",
+    "name": "JK Lakshmi Cement Limited",
+    "assetType": "EQUITY",
+    "sector": "Cement & Cement Products",
+    "ticker": "JKLAKSHMI",
+    "isValidIsin": true
+  },
+  {
+    "id": 2014,
+    "isin": "INE637C01025",
+    "name": "Pokarna Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "POKARNA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2015,
+    "isin": "INE590T01012",
+    "name": "Karamtara Engineering Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "KARAMTARA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2016,
+    "isin": "INE17IR01028",
+    "name": "Laser Power And Infra Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "LASERPOWER",
+    "isValidIsin": true
+  },
+  {
+    "id": 2017,
+    "isin": "INE16W401027",
+    "name": "Augmont Enterprises Limited",
+    "assetType": "EQUITY",
+    "sector": "Non - Ferrous Metals",
+    "ticker": "AUGMONT",
+    "isValidIsin": true
+  },
+  {
+    "id": 2018,
+    "isin": "INE0BJS01011",
+    "name": "Go Fashion (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "GOCOLORS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2019,
+    "isin": "INE195J01029",
+    "name": "PNC Infratech Limited",
+    "assetType": "EQUITY",
+    "sector": "Construction",
+    "ticker": "PNCINFRA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2020,
+    "isin": "INE563J01010",
+    "name": "Astec LifeSciences Limited",
+    "assetType": "EQUITY",
+    "sector": "Fertilizers & Agrochemicals",
+    "ticker": "ASTEC",
+    "isValidIsin": true
+  },
+  {
+    "id": 2021,
+    "isin": "INE01A001028",
+    "name": "Stanley Lifestyles Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "STANLEY",
+    "isValidIsin": true
+  },
+  {
+    "id": 2022,
+    "isin": "INE1KZI01025",
+    "name": "Tempsens Instruments (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "TEMPSENS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2023,
+    "isin": "INE00Q601028",
+    "name": "Studds Accessories Ltd",
+    "assetType": "EQUITY",
+    "sector": "Auto Components",
+    "ticker": "STUDDS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2024,
+    "isin": "INE0QJW01029",
+    "name": "Lohia Corp Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "LCL",
+    "isValidIsin": true
+  },
+  {
+    "id": 2025,
+    "isin": "INE00WV01027",
+    "name": "CMR Green Technologies Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Products",
+    "ticker": "CMRGREEN",
+    "isValidIsin": true
+  },
+  {
+    "id": 2026,
+    "isin": "INE02ID01020",
+    "name": "Raymond Lifestyle Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "RAYMONDLSL",
+    "isValidIsin": true
+  },
+  {
+    "id": 2027,
+    "isin": "INE0ISX01025",
+    "name": "Kusumgar Limited",
+    "assetType": "EQUITY",
+    "sector": "Textiles & Apparels",
+    "ticker": "KUSUMGAR",
+    "isValidIsin": true
+  },
+  {
+    "id": 2028,
+    "isin": "INE256D01014",
+    "name": "Genus Prime Infra Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 2052,
+    "isin": "INE123W01016",
+    "name": "SBI Life Insurance Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "SBILIFE",
+    "isValidIsin": true
+  },
+  {
+    "id": 2058,
+    "isin": "INE117A01022",
+    "name": "ABB India Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "ABB",
+    "isValidIsin": true
+  },
+  {
+    "id": 2079,
+    "isin": "INE1NPP01017",
+    "name": "Siemens Energy India Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "ENRIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 2083,
+    "isin": "INE322A01010",
+    "name": "Gillette India Limited",
+    "assetType": "EQUITY",
+    "sector": "Personal Products",
+    "ticker": "GILLETTE",
+    "isValidIsin": true
+  },
+  {
+    "id": 2084,
+    "isin": "INE230A01023",
+    "name": "EIH Limited",
+    "assetType": "EQUITY",
+    "sector": "Leisure Services",
+    "ticker": "EIHOTEL",
+    "isValidIsin": true
+  },
+  {
+    "id": 2113,
+    "isin": "INE717A01029",
+    "name": "Kennametal India Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "KENNAMET",
+    "isValidIsin": true
+  },
+  {
+    "id": 2141,
+    "isin": "INE043W01024",
+    "name": "VIJAYA DIAGNOSTIC CENTRE LIMITED",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "VIJAYA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2150,
+    "isin": "INE995S01015",
+    "name": "Niva Bupa Health Insurance Company Limited",
+    "assetType": "EQUITY",
+    "sector": "Insurance",
+    "ticker": "NIVABUPA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2162,
+    "isin": "INE531A01024",
+    "name": "Kansai Nerolac Paints Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": "KANSAINER",
+    "isValidIsin": true
+  },
+  {
+    "id": 2166,
+    "isin": "INE168P01015",
+    "name": "Emcure Pharmaceuticals Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "EMCURE",
+    "isValidIsin": true
+  },
+  {
+    "id": 2169,
+    "isin": "INE133A01011",
+    "name": "JSW Dulux Limited",
+    "assetType": "EQUITY",
+    "sector": "Consumer Durables",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 2171,
+    "isin": "INE839M01018",
+    "name": "Schneider Electric Infrastructure Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "SCHNEIDER",
+    "isValidIsin": true
+  },
+  {
+    "id": 2190,
+    "isin": "INE766P01016",
+    "name": "Mahindra Logistics Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "MAHLOG",
+    "isValidIsin": true
+  },
+  {
+    "id": 2191,
+    "isin": "INE07Y701011",
+    "name": "Hitachi Energy India Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "POWERINDIA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2193,
+    "isin": "INE366I01010",
+    "name": "VRL Logistics Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "VRLLOG",
+    "isValidIsin": true
+  },
+  {
+    "id": 2195,
+    "isin": "INE498B01024",
+    "name": "Shoppers Stop Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "SHOPERSTOP",
+    "isValidIsin": true
+  },
+  {
+    "id": 2196,
+    "isin": "INE804L01022",
+    "name": "MedPlus Health Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "MEDPLUS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2208,
+    "isin": "INE985S01024",
+    "name": "TeamLease Services Limited",
+    "assetType": "EQUITY",
+    "sector": "Commercial Services & Supplies",
+    "ticker": "TEAMLEASE",
+    "isValidIsin": true
+  },
+  {
+    "id": 2210,
+    "isin": "INE586V01016",
+    "name": "TCI Express Limited",
+    "assetType": "EQUITY",
+    "sector": "Transport Services",
+    "ticker": "TCIEXP",
+    "isValidIsin": true
+  },
+  {
+    "id": 2214,
+    "isin": "INE108V01019",
+    "name": "Awfis Space Solutions Limited",
+    "assetType": "EQUITY",
+    "sector": "Commercial Services & Supplies",
+    "ticker": "AWFIS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2217,
+    "isin": "INE647O01011",
+    "name": "Aditya Birla Fashion and Retail Limited",
+    "assetType": "EQUITY",
+    "sector": "Retailing",
+    "ticker": "ABFRL",
+    "isValidIsin": true
+  },
+  {
+    "id": 2262,
+    "isin": "INE721A01047",
+    "name": "Shriram Finance Limited",
+    "assetType": "EQUITY",
+    "sector": "Finance",
+    "ticker": "SHRIRAMFIN",
+    "isValidIsin": true
+  },
+  {
+    "id": 2295,
+    "isin": "INE2KCE01013",
+    "name": "Kwality Wall’s (India) Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "KWIL",
+    "isValidIsin": true
+  },
+  {
+    "id": 2296,
+    "isin": "INTREP011026",
+    "name": "TREPS 01-OCT-2026",
+    "assetType": "CASH_EQUIVALENT",
+    "sector": "Cash & Equivalents",
+    "ticker": null,
+    "isValidIsin": true
+  },
+  {
+    "id": 2300,
+    "isin": "INE00FF01025",
+    "name": "Acutaas Chemicals Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "ACUTAAS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2303,
+    "isin": "INE211B01039",
+    "name": "The Phoenix Mills Limited",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "PHOENIXLTD",
+    "isValidIsin": true
+  },
+  {
+    "id": 2396,
+    "isin": "INE877V01027",
+    "name": "Suraksha Diagnostic Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Services",
+    "ticker": "SURAKSHA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2400,
+    "isin": "INE09XN01023",
+    "name": "Akums Drugs and Pharmaceuticals Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "AKUMS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2406,
+    "isin": "INE869T01028",
+    "name": "Molbio Diagnostics Limited",
+    "assetType": "EQUITY",
+    "sector": "Healthcare Equipment & Supplies",
+    "ticker": "MOLBIO",
+    "isValidIsin": true
+  },
+  {
+    "id": 2409,
+    "isin": "INE338H01029",
+    "name": "Concord Biotech Limited",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "CONCORDBIO",
+    "isValidIsin": true
+  },
+  {
+    "id": 2527,
+    "isin": "INE318A01026",
+    "name": "Pidilite Industries Limited",
+    "assetType": "EQUITY",
+    "sector": "Chemicals & Petrochemicals",
+    "ticker": "PIDILITIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 2792,
+    "isin": "INE239A01024",
+    "name": "Nestle India Limited",
+    "assetType": "EQUITY",
+    "sector": "Food Products",
+    "ticker": "NESTLEIND",
+    "isValidIsin": true
+  },
+  {
+    "id": 2801,
+    "isin": "INE670K01029",
+    "name": "Lodha Developers Limited",
+    "assetType": "EQUITY",
+    "sector": "Realty",
+    "ticker": "LODHA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2806,
+    "isin": "INE0DYJ01015",
+    "name": "SYRMA SGS TECHNOLOGY LIMITED",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "SYRMA",
+    "isValidIsin": true
+  },
+  {
+    "id": 2809,
+    "isin": "INE208C01025",
+    "name": "AEGIS LOGISTICS LTD",
+    "assetType": "EQUITY",
+    "sector": "Gas",
+    "ticker": "AEGISLOG",
+    "isValidIsin": true
+  },
+  {
+    "id": 2810,
+    "isin": "INE819V01029",
+    "name": "Aditya Infotech Limited",
+    "assetType": "EQUITY",
+    "sector": "Industrial Manufacturing",
+    "ticker": "CPPLUS",
+    "isValidIsin": true
+  },
+  {
+    "id": 2814,
+    "isin": "INE1C6T01020",
+    "name": "Emmvee Photovoltaic Power Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "EMMVEE",
+    "isValidIsin": true
+  },
+  {
+    "id": 2815,
+    "isin": "INE794A01010",
+    "name": "Neuland Laboratories Ltd",
+    "assetType": "EQUITY",
+    "sector": "Pharmaceuticals & Biotechnology",
+    "ticker": "NEULANDLAB",
+    "isValidIsin": true
+  },
+  {
+    "id": 2825,
+    "isin": "INE364U01010",
+    "name": "Adani Green Energy Limited",
+    "assetType": "EQUITY",
+    "sector": "Power",
+    "ticker": "ADANIGREEN",
+    "isValidIsin": true
+  },
+  {
+    "id": 2826,
+    "isin": "INE267A01025",
+    "name": "Hindustan Zinc Limited",
+    "assetType": "EQUITY",
+    "sector": "Non - Ferrous Metals",
+    "ticker": "HINDZINC",
+    "isValidIsin": true
+  },
+  {
+    "id": 2832,
+    "isin": "INE0YD401026",
+    "name": "Jain Resource Recycling Limited",
+    "assetType": "EQUITY",
+    "sector": "Diversified Metals",
+    "ticker": "JAINREC",
+    "isValidIsin": true
+  },
+  {
+    "id": 2833,
+    "isin": "INE040H01021",
+    "name": "Suzlon Energy Limited",
+    "assetType": "EQUITY",
+    "sector": "Electrical Equipment",
+    "ticker": "SUZLON",
+    "isValidIsin": true
+  },
+  {
+    "id": 2840,
+    "isin": "INE0NT901020",
+    "name": "Netweb Technologies India Limited",
+    "assetType": "EQUITY",
+    "sector": "IT - Services",
+    "ticker": "NETWEB",
+    "isValidIsin": true
+  }
+]

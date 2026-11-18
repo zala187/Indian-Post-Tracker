@@ -1,0 +1,450 @@
+[
+  {
+    "code": "ppfas-mf",
+    "name": "PPFAS Asset Management Pvt. Ltd.",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://amc.ppfas.com",
+    "disclosureUrl": "https://amc.ppfas.com/downloads/portfolio-disclosure/"
+  },
+  {
+    "code": "hdfc-mf",
+    "name": "HDFC Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.hdfcfund.com",
+    "disclosureUrl": "https://www.hdfcfund.com/statutory-disclosure/portfolio-disclosures"
+  },
+  {
+    "code": "sbi-mf",
+    "name": "SBI Funds Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.sbimf.com",
+    "disclosureUrl": "https://www.sbimf.com/en-us/portfolios"
+  },
+  {
+    "code": "nippon-mf",
+    "name": "Nippon Life India Asset Management Limited",
+    "format": "xls",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://mf.nipponindiaim.com",
+    "disclosureUrl": "https://mf.nipponindia.im/InvestorServices/Pages/Monthly-Portfolio-Disclosures.aspx"
+  },
+  {
+    "code": "tata-mf",
+    "name": "Tata Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.tatamutualfund.com",
+    "disclosureUrl": "https://www.tatamutualfund.com/downloads/portfolio"
+  },
+  {
+    "code": "groww-mf",
+    "name": "Groww Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://groww.in/mutual-funds/amc",
+    "disclosureUrl": "https://growwmf.in/statutory-disclosures"
+  },
+  {
+    "code": "baroda-bnp-paribas-mf",
+    "name": "Baroda BNP Paribas Asset Management India Pvt. Ltd.",
+    "format": "xls",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.barodabnpparibasmf.com",
+    "disclosureUrl": "https://www.barodabnpparibasmf.com/downloads/monthly-portfolio-disclosures"
+  },
+  {
+    "code": "motilal-oswal-mf",
+    "name": "Motilal Oswal Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.motilaloswalmf.com",
+    "disclosureUrl": "https://www.motilaloswalmf.com/download/statutory-disclosure"
+  },
+  {
+    "code": "capitalmind-mf",
+    "name": "Capitalmind Financial Services Pvt. Ltd.",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.capitalmindmf.com",
+    "disclosureUrl": "https://www.capitalmindmf.com/downloads"
+  },
+  {
+    "code": "monarch-mf",
+    "name": "Monarch Networth Capital / Monarch Mutual Fund",
+    "format": "xls",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.monarchmf.com",
+    "disclosureUrl": "https://www.monarchmf.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "icici-prudential-mf",
+    "name": "ICICI Prudential Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.icicipruamc.com",
+    "disclosureUrl": "https://www.icicipruamc.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "kotak-mf",
+    "name": "Kotak Mahindra Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.kotakmf.com",
+    "disclosureUrl": "https://www.kotakmf.com/statutory-disclosures/portfolio-disclosures"
+  },
+  {
+    "code": "uti-mf",
+    "name": "UTI Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.utimf.com",
+    "disclosureUrl": "https://www.utimf.com/statutory-disclosures/portfolio-disclosures"
+  },
+  {
+    "code": "bandhan-mf",
+    "name": "Bandhan AMC Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://bandhanmutual.com",
+    "disclosureUrl": "https://bandhanmutual.com/statutory-disclosures/monthly-portfolio"
+  },
+  {
+    "code": "aditya-birla-sun-life-mf",
+    "name": "Aditya Birla Sun Life AMC Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://mutualfund.adityabirlacapital.com",
+    "disclosureUrl": "https://mutualfund.adityabirlacapital.com/forms-and-downloads/portfolio-disclosures"
+  },
+  {
+    "code": "axis-mf",
+    "name": "Axis Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.axismf.com",
+    "disclosureUrl": "https://www.axismf.com/statutory-disclosures"
+  },
+  {
+    "code": "dsp-mf",
+    "name": "DSP Asset Managers Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.dspim.com",
+    "disclosureUrl": "https://www.dspim.com/mandatory-disclosures/portfolio-disclosures"
+  },
+  {
+    "code": "franklin-templeton-mf",
+    "name": "Franklin Templeton Asset Management (India) Pvt. Ltd.",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.franklintempletonindia.com",
+    "disclosureUrl": "https://www.franklintempletonindia.com/investor/reports"
+  },
+  {
+    "code": "edelweiss-mf",
+    "name": "Edelweiss Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.edelweissmf.com",
+    "disclosureUrl": "https://www.edelweissmf.com/statutory/portfolio-disclosures"
+  },
+  {
+    "code": "mirae-mf",
+    "name": "Mirae Asset Investment Managers (India) Pvt. Ltd.",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.miraeassetmf.co.in",
+    "disclosureUrl": "https://www.miraeassetmf.co.in/downloads/portfolio-disclosure"
+  },
+  {
+    "code": "hsbc-mf",
+    "name": "HSBC Asset Management (India) Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.assetmanagement.hsbc.co.in",
+    "disclosureUrl": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources/portfolio-disclosures"
+  },
+  {
+    "code": "sundaram-mf",
+    "name": "Sundaram Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.sundarammutual.com",
+    "disclosureUrl": "https://www.sundarammutual.com/downloads/portfolio"
+  },
+  {
+    "code": "invesco-mf",
+    "name": "Invesco Asset Management (India) Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.invescomutualfund.com",
+    "disclosureUrl": "https://www.invescomutualfund.com/literature-and-form?tab=Portfolio"
+  },
+  {
+    "code": "lic-mf",
+    "name": "LIC Mutual Fund Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.licmf.com",
+    "disclosureUrl": "https://www.licmf.com/statutory-disclosure/portfolio"
+  },
+  {
+    "code": "pgim-india-mf",
+    "name": "PGIM India Asset Management Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.pgimindiamf.com",
+    "disclosureUrl": "https://www.pgimindiamf.com/statutory-disclosure/monthly-portfolio"
+  },
+  {
+    "code": "jm-financial-mf",
+    "name": "JM Financial Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.jmfinancialmf.com",
+    "disclosureUrl": "https://www.jmfinancialmf.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "union-mf",
+    "name": "Union Asset Management Company Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.unionmf.com",
+    "disclosureUrl": "https://www.unionmf.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "quant-mf",
+    "name": "Quant Money Managers Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://quantmutual.com",
+    "disclosureUrl": "https://quantmutual.com/statutory-disclosures"
+  },
+  {
+    "code": "bank-of-india-mf",
+    "name": "Bank of India Investment Managers Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.boimf.in",
+    "disclosureUrl": "https://www.boimf.in/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "canara-robeco-mf",
+    "name": "Canara Robeco Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.canararobeco.com",
+    "disclosureUrl": "https://www.canararobeco.com/statutory-disclosures/portfolio-disclosures"
+  },
+  {
+    "code": "mahindra-manulife-mf",
+    "name": "Mahindra Manulife Investment Management Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.mahindramanulife.com",
+    "disclosureUrl": "https://www.mahindramanulife.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "iti-mf",
+    "name": "ITI Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.itiamc.com",
+    "disclosureUrl": "https://www.itiamc.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "bajaj-finserv-mf",
+    "name": "Bajaj Finserv Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.bajajamc.com",
+    "disclosureUrl": "https://www.bajajamc.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "whiteoak-capital-mf",
+    "name": "WhiteOak Capital Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://mf.whiteoaktcapital.com",
+    "disclosureUrl": "https://mf.whiteoaktcapital.com/statutory-disclosures"
+  },
+  {
+    "code": "navi-mf",
+    "name": "Navi AMC Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://navi.com/mutual-fund",
+    "disclosureUrl": "https://navi.com/mutual-fund/statutory-disclosures"
+  },
+  {
+    "code": "the-wealth-company-mf",
+    "name": "The Wealth Company AMC / Trust",
+    "format": "pdf",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://thewealthcompany.com",
+    "disclosureUrl": "https://thewealthcompany.com/disclosures"
+  },
+  {
+    "code": "trust-mf",
+    "name": "Trust Asset Management Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.trustmf.com",
+    "disclosureUrl": "https://www.trustmf.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "360-one-mf",
+    "name": "360 ONE Asset Management Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.360.one/asset-management",
+    "disclosureUrl": "https://www.360.one/asset-management/mutual-fund/statutory-disclosures"
+  },
+  {
+    "code": "quantum-mf",
+    "name": "Quantum Asset Management Company Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.quantumamc.com",
+    "disclosureUrl": "https://www.quantumamc.com/statutory-disclosures"
+  },
+  {
+    "code": "shriram-mf",
+    "name": "Shriram Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.shrirammf.in",
+    "disclosureUrl": "https://www.shrirammf.in/statutory-disclosures"
+  },
+  {
+    "code": "taurus-mf",
+    "name": "Taurus Asset Management Company Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.taurusmutualfund.com",
+    "disclosureUrl": "https://www.taurusmutualfund.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "jio-blackrock-mf",
+    "name": "Jio BlackRock Asset Management Private Limited",
+    "format": "unreleased",
+    "status": "PENDING_NFO",
+    "portalUrl": "https://www.jioblackrock.com",
+    "disclosureUrl": "https://www.jioblackrock.com/disclosures"
+  },
+  {
+    "code": "helios-mf",
+    "name": "Helios Capital Asset Management (India) Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.helioscapital.in",
+    "disclosureUrl": "https://www.helioscapital.in/statutory-disclosures"
+  },
+  {
+    "code": "samco-mf",
+    "name": "Samco Asset Management Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.samcomf.com",
+    "disclosureUrl": "https://www.samcomf.com/statutory-disclosures"
+  },
+  {
+    "code": "nj-mf",
+    "name": "NJ Asset Management Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.njmutualfund.com",
+    "disclosureUrl": "https://www.njmutualfund.com/downloads/portfolio-disclosures"
+  },
+  {
+    "code": "zerodha-case-mf",
+    "name": "Zerodha Fund House",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.zerodhafundhouse.com",
+    "disclosureUrl": "https://www.zerodhafundhouse.com/statutory-disclosures"
+  },
+  {
+    "code": "abakkus-mf",
+    "name": "Abakkus Asset Manager LLP",
+    "format": "pdf",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://abakkusinvest.com",
+    "disclosureUrl": "https://abakkusinvest.com/regulatory-disclosures"
+  },
+  {
+    "code": "angel-one-mf",
+    "name": "Angel One Asset Management Company Limited",
+    "format": "unreleased",
+    "status": "PENDING_NFO",
+    "portalUrl": "https://www.angelone.in/mutual-funds/amc",
+    "disclosureUrl": "https://www.angelone.in/mutual-funds/disclosures"
+  },
+  {
+    "code": "il-fs-mf",
+    "name": "IL&FS Infra Asset Management Limited",
+    "format": "pdf",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.ilfsinfrafund.com",
+    "disclosureUrl": "https://www.ilfsinfrafund.com/disclosures.html"
+  },
+  {
+    "code": "alphagrep-mf",
+    "name": "AlphaGrep Investment Management Private Limited",
+    "format": "pdf",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://alphagrep.com",
+    "disclosureUrl": "https://alphagrep.com/disclosures"
+  },
+  {
+    "code": "old-bridge-mf",
+    "name": "Old Bridge Capital Management Private Limited",
+    "format": "xlsx",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://oldbridgecapital.com",
+    "disclosureUrl": "https://oldbridgecapital.com/disclosures"
+  },
+  {
+    "code": "choice-mf",
+    "name": "Choice Wealth Private Limited / Choice AMC",
+    "format": "unreleased",
+    "status": "PENDING_NFO",
+    "portalUrl": "https://choiceindia.com",
+    "disclosureUrl": "https://choiceindia.com/disclosures"
+  },
+  {
+    "code": "ask-mf",
+    "name": "ASK Investment Managers Limited",
+    "format": "pdf",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.askfinancials.com",
+    "disclosureUrl": "https://www.askfinancials.com/disclosures"
+  },
+  {
+    "code": "unifi-mf",
+    "name": "Unifi Capital Private Limited",
+    "format": "pdf",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://www.unificap.com",
+    "disclosureUrl": "https://www.unificap.com/downloads"
+  },
+  {
+    "code": "carnelian-mf",
+    "name": "Carnelian Asset Management & Advisors",
+    "format": "pdf",
+    "status": "ACTIVE_DISCLOSURE",
+    "portalUrl": "https://carnelianamc.com",
+    "disclosureUrl": "https://carnelianamc.com/disclosures"
+  },
+  {
+    "code": "lakshya-mf",
+    "name": "Lakshya Mutual Fund",
+    "format": "unreleased",
+    "status": "PENDING_NFO",
+    "portalUrl": "https://lakshyamf.com",
+    "disclosureUrl": "https://lakshyamf.com/disclosures"
+  }
+]

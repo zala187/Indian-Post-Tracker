@@ -1,0 +1,103 @@
+{
+  "baseline": {
+    "amcs": 56,
+    "funds": 14430,
+    "verifiedFunds": 1797,
+    "securities": 3676,
+    "holdings": 105294,
+    "syncLogs": 2230,
+    "maxLogId": 2234
+  },
+  "monthlySync": {
+    "command": "node backend/scripts/monthly-sync.js --limit=5",
+    "exitCode": 0,
+    "durationMs": 6585,
+    "holdingsBefore": 105294,
+    "holdingsAfter": 105294,
+    "holdingsDelta": 0,
+    "syncLogsBefore": 2230,
+    "syncLogsAfter": 2235,
+    "newLogsCreated": 5,
+    "newLogs": [
+      {
+        "id": 2235,
+        "schemeCode": "122639",
+        "schemeName": "Parag Parikh Flexi Cap Fund",
+        "status": "SUCCESS",
+        "recordsProcessed": 102,
+        "source": "PPFCF_PPFAS_Monthly_Portfolio_Report_September_30_2026.xlsx [PPFCF] | https://amc.ppfas.com/downloads/portfolio-disclosure/"
+      },
+      {
+        "id": 2236,
+        "schemeCode": "118668",
+        "schemeName": "Nippon India Growth Mid Cap Fund",
+        "status": "SUCCESS",
+        "recordsProcessed": 104,
+        "source": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls [GF] | https://mf.nipponindia.im/InvestorServices/Pages/Monthly-Portfolio-Disclosures.aspx"
+      },
+      {
+        "id": 2237,
+        "schemeCode": "118989",
+        "schemeName": "HDFC Mid Cap Fund",
+        "status": "SUCCESS",
+        "recordsProcessed": 81,
+        "source": "Monthly_HDFC_Mid_Cap_Fund_30_September_2026.xlsx [MIDCAP] | https://files.hdfcfund.com/s3fs-public/2026-10/Monthly%20HDFC%20Mid%20Cap%20Fund%20-%2030%20September%202026.xlsx"
+      },
+      {
+        "id": 2238,
+        "schemeCode": "119598",
+        "schemeName": "SBI Large Cap Fund",
+        "status": "SUCCESS",
+        "recordsProcessed": 59,
+        "source": "sbi-large-cap-fund-monthly-portfolio---september-2026.xlsx [SBLUECHIP] | https://www.sbimf.com/en-us/portfolios"
+      },
+      {
+        "id": 2239,
+        "schemeCode": "119018",
+        "schemeName": "HDFC Large Cap Fund",
+        "status": "SUCCESS",
+        "recordsProcessed": 49,
+        "source": "Monthly_HDFC_Large_Cap_Fund_30_September_2026.xlsx [HDFCT2] | https://www.hdfcfund.com/statutory-disclosure/portfolio-disclosures"
+      }
+    ]
+  },
+  "duplicatePrevention": {
+    "sampleFundId": 1,
+    "sampleSecurityId": 1,
+    "sampleMonth": "2026-09-30",
+    "duplicateRejected": true,
+    "errorCode": "P2002",
+    "verdict": "PASS"
+  },
+  "failedSchemeLogging": {
+    "command": "node backend/scripts/monthly-sync.js --scheme=999999",
+    "exitCode": 0,
+    "logId": 2240,
+    "status": "NO_SOURCE",
+    "errorMessage": "No verified official AMC monthly disclosure adapter configured for scheme code 999999",
+    "verdict": "PASS"
+  },
+  "retryVerification": {
+    "controlledSchemeCode": "154706",
+    "beforeStatus": "PORTFOLIO_PENDING",
+    "beforeHoldings": 0,
+    "afterStatus": "PORTFOLIO_VERIFIED",
+    "afterAumCrores": "70.9685",
+    "afterHoldingsCount": 3,
+    "successLogId": 2242,
+    "retrySummary": {
+      "success": true,
+      "totalCandidates": 10,
+      "retriedCount": 3,
+      "blockedCount": 7
+    },
+    "verdict": "PASS"
+  },
+  "batchLauncher": {
+    "command": "cmd.exe /c \"backend\\run-monthly-sync.bat --dry-run --scheme=122639\"",
+    "exitCode": 0,
+    "workingDirectory": "backend",
+    "errorPropagation": "CORRECT",
+    "verdict": "PASS"
+  }
+}
