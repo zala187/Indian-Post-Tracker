@@ -1,0 +1,21 @@
+{
+  "executedAt": "2026-11-14T16:39:45.749Z",
+  "schemesUpdated": 487,
+  "fieldUpdatesCount": 561,
+  "before": {
+    "aumCount": 1783,
+    "terCount": 9547,
+    "benchCount": 1332,
+    "mgrCount": 16,
+    "exitCount": 16,
+    "holdingsCount": 105294
+  },
+  "after": {
+    "aumCount": 1783,
+    "terCount": 9547,
+    "benchCount": 1763,
+    "mgrCount": 81,
+    "exitCount": 81,
+    "holdingsCount": 105294
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "amfiFeed": {
+    "status": "PASS",
+    "localFileSizeMb": "1.46",
+    "parsedRecords": 14430,
+    "sampleRecord": {
+      "schemeCode": "135762",
+      "isin": "INF846K01WO1",
+      "schemeName": "Axis Children's Fund",
+      "category": "Children’s Fund - Childrens' Fund",
+      "amcName": "Axis Mutual Fund",
+      "planType": "Direct",
+      "optionType": "Growth",
+      "latestNav": 30.0483,
+      "navDate": "2026-11-04",
+      "sectionType": "OPEN"
+    }
+  },
+  "sourceRegistry": {
+    "status": "PASS",
+    "registeredAmcsCount": 56,
+    "verifiedSourceCodesCount": 30,
+    "verifiedFundsChecked": 30,
+    "resolvedCount": 30,
+    "details": [
+      {
+        "schemeCode": "119018",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "Monthly_HDFC_Large_Cap_Fund_30_September_2026.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118668",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "119598",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "sbi-large-cap-fund-monthly-portfolio---september-2026.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118989",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "Monthly_HDFC_Mid_Cap_Fund_30_September_2026.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "150387",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "69_baroda_bnpparibas_2024_09.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118678",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118759",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118763",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "153693",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "143269",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "PPLF_PPFAS_Monthly_Portfolio_Report_September_30_2026.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "147481",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "PPTSF_PPFAS_Monthly_Portfolio_Report_September_30_2026.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "148958",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "PPCHF_PPFAS_Monthly_Portfolio_Report_September_30_2026.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "119727",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "sbi-focused-fund-monthly-portfolio---september-2026.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "119721",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "sbi-large-midcap-fund-monthly-portfolio---september-2026.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "153738",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "62_capitalmind_cmflexi_2024_09.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118778",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118632",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118650",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118589",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "119133",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "78_groww_monthly_portfolio_2024_09.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "150212",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "69_baroda_bnpparibas_2024_09.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118724",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118692",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "118784",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "141808",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "78_groww_monthly_portfolio_2024_09.xlsx",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "150159",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "69_baroda_bnpparibas_2024_09.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "152033",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "150187",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "69_baroda_bnpparibas_2024_09.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "150264",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "69_baroda_bnpparibas_2024_09.xls",
+        "existsOnDisk": true
+      },
+      {
+        "schemeCode": "122639",
+        "status": "VERIFIED_SOURCE_AVAILABLE",
+        "file": "PPFCF_PPFAS_Monthly_Portfolio_Report_September_30_2026.xlsx",
+        "existsOnDisk": true
+      }
+    ]
+  },
+  "monthDetection": {
+    "status": "PASS",
+    "results": [
+      {
+        "file": "PPFCF_PPFAS_Monthly_Portfolio_Report_September_30_2026.xlsx",
+        "sheet": "PPFCF",
+        "detectedMonth": "2026-09-30",
+        "holdingsExtracted": 102
+      },
+      {
+        "file": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "sheet": "GF",
+        "detectedMonth": "2026-09-30",
+        "holdingsExtracted": 101
+      }
+    ]
+  },
+  "idempotency": {
+    "status": "PASS",
+    "currentDuplicateHoldingsCount": 0,
+    "transactionMechanism": "Atomic deleteMany + create in Prisma $transaction"
+  },
+  "retryMechanism": {
+    "status": "PASS",
+    "supportedFlag": "--retry",
+    "queryFilter": "{ status: { in: ['FAILED', 'NO_SOURCE', 'NO_DATA'] } }"
+  },
+  "loggingAudit": {
+    "status": "PASS",
+    "totalLogs": 57,
+    "statusBreakdown": [
+      {
+        "status": "COMPLETED",
+        "count": 5
+      },
+      {
+        "status": "FAILED",
+        "count": 1
+      },
+      {
+        "status": "NO_SOURCE",
+        "count": 4
+      },
+      {
+        "status": "SUCCESS",
+        "count": 46
+      },
+      {
+        "status": "CORRECTED",
+        "count": 1
+      }
+    ]
+  },
+  "safetyAndBackups": {
+    "status": "PASS",
+    "totalBackupFiles": 23,
+    "latestBackups": [
+      "task9b_pre_fix_backup.json",
+      "task9b_pre_fix_backup.sql",
+      "task9_pre_import_backup.json",
+      "task9_pre_import_backup.sql"
+    ]
+  },
+  "schedulerReadiness": {
+    "status": "PASS",
+    "batchScriptPath": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\run-monthly-sync.bat",
+    "recommendedSchedule": "Monthly on the 12th at 02:00 AM IST (after AMFI/AMC statutory disclosure deadline of the 10th)",
+    "taskSchedulerCommand": "schtasks /create /tn \"IndiaMFTracker_MonthlySync\" /tr \"C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\run-monthly-sync.bat\" /sc monthly /d 12 /st 02:00"
+  }
+}

@@ -1,0 +1,12 @@
+# TASK 24C-1 FINAL CORRECTION: SHA-256 MANIFEST
+# Generated: 2026-11-16T17:09:15.842Z
+# Target Scheme: 120377 - ICICI Prudential Balanced Advantage Fund (ISIN: INF109K012B0)
+
+22dae47ee862640870624ad21f1f1767a833fb99ec26a6e66cbee324216aa455  row267_source_cell_evidence.json (13651 bytes)
+1fe7bdaaf7ca7270fb491f521b9a4e789319922d14fa4193f69922203367cedd  corrected_financial_reconciliation.json (4623 bytes)
+b211658c80d13fae1d7d3b69f2d0cf36dffcb80468cc8b5f53488ce3941a2b77  position_level_reconciliation.json (138277 bytes)
+1728d409c8a532498c76f845badfdd273461e91206bef17b9bd39364d32dc723  archive_verification_output.txt (6346 bytes)
+5660e185a255bc937614462876b8c8adc6442df6f48936f17fa2528687315e50  negative_test_execution_results.json (11353 bytes)
+d641e10709c2df8e7780a1c23c549ea90bbd92f87e84323d0033a7395958f57e  original_file_integrity.json (1351 bytes)
+df0f48890a01208e252d611d97f7040fb275ef28ff11b20d7843261f45e9ff27  final_correction_report.md (17648 bytes)
+c2c3e098c76b4fd596103e91592a449d6d0e875c7ac5b28ddad24fd05b8c159d  FINAL_VERDICT.txt (3446 bytes)

@@ -1,0 +1,86 @@
+{
+  "monarchForensics": {
+    "fileName": "93_monarch_overnight_2024_09.xls",
+    "fileSizeBytes": 257536,
+    "sheets": [
+      "Index",
+      "MNOVNFD"
+    ],
+    "amcTitleCellC2": "Monarch Mutual Fund",
+    "schemeNameCellC7": "MONARCH OVERNIGHT FUND",
+    "reportingDateCellC8": "Monthly Portfolio Statement as on September 30, 2026",
+    "navAugustDateCellD31": "NAV as on     31.08.2026 (Rs.)",
+    "navSeptemberDateCellE31": "NAV as on     30.09.2026 (Rs.)",
+    "riskOMeterDateCellC60": "14. The risk-o-meter disclosed below reflects the risk level of the scheme and its benchmark portfolio, evaluated as on September 30, 2026.",
+    "holdings": [
+      {
+        "row": 13,
+        "instrumentCodeColB": "1609260100",
+        "nameColC": "5.30% Reverse Repo",
+        "isinColD": null,
+        "marketValueLakhsColG": 5249.87,
+        "percentageColH": 0.739746813081539,
+        "mappedIdentifier": "SYN-RBI-REV-REPO"
+      },
+      {
+        "row": 14,
+        "instrumentCodeColB": "1609260100",
+        "nameColC": "TREPS",
+        "isinColD": null,
+        "marketValueLakhsColG": 1825,
+        "percentageColH": 0.25715634147531,
+        "mappedIdentifier": "SYN-TREPS-MKT"
+      },
+      {
+        "row": "18/19",
+        "nameColC": "Net Receivable / Payable",
+        "isinColD": null,
+        "marketValueLakhsColG": 21.98,
+        "percentageColH": 0.0031,
+        "mappedIdentifier": "SYN-NET-RECEIVABLES"
+      }
+    ],
+    "totalAumLakhsCellG21": 7096.85,
+    "totalWeightCellH21": 1
+  },
+  "retryTest": {
+    "targetSchemeCode": "148474",
+    "targetSchemeName": "Baroda BNP Paribas Large and Mid Cap fund",
+    "sourceFile": "69_baroda_bnpparibas_2024_09.xls",
+    "sourceSheet": "YR54",
+    "internalReportingDate": "September 30, 2026",
+    "beforeStatus": "PORTFOLIO_PENDING",
+    "beforeHoldings": 0,
+    "afterStatus": "PORTFOLIO_VERIFIED",
+    "afterAumCrores": "1762.3672",
+    "afterHoldingsCount": 56,
+    "sumWeights": 100,
+    "sumMarketValCr": 1762.3672,
+    "authenticEquitiesCount": 51,
+    "failedLogId": 2259,
+    "successLogId": 2260,
+    "verdict": "PASS"
+  },
+  "batchPropagation": {
+    "testSuccess": {
+      "command": "cmd.exe /c \"backend\\run-monthly-sync.bat --dry-run --scheme=122639\"",
+      "nodeExitCode": 0,
+      "batchExitCode": 0,
+      "verdict": "PASS"
+    },
+    "testLockCollision": {
+      "command": "cmd.exe /c \"backend\\run-monthly-sync.bat --dry-run --scheme=122639\"",
+      "nodeExitCode": 2,
+      "batchExitCode": 2,
+      "errorMessage": "[LOCK ERROR] OVERLAPPING SYNC EXECUTION PREVENTED",
+      "verdict": "PASS"
+    },
+    "testFatalDbError": {
+      "command": "cmd.exe /c \"backend\\run-monthly-sync.bat --limit=1\"",
+      "nodeExitCode": 1,
+      "batchExitCode": 1,
+      "errorMessage": "Fatal sync orchestrator error: Authentication failed / Database connection error",
+      "verdict": "PASS"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "auditName": "TASK 24C-1K: Hardened Verifier Negative Test Suite",
+    "timestamp": "2026-11-16T16:53:36.432Z",
+    "totalTests": 8,
+    "testsPassed": 8,
+    "allNegativeTestsPassed": true,
+    "verdict": "PASS"
+  },
+  "tests": [
+    {
+      "testId": "NEG-01",
+      "name": "Incorrect Expected ZIP SHA-256",
+      "description": "Valid archive tested against a bogus expected SHA-256 digest",
+      "exitCode": 1,
+      "nonZeroExitConfirmed": true,
+      "reportedFailConfirmed": true,
+      "noFalsePassConfirmed": true,
+      "matchedExpectedError": true,
+      "testOutcome": "PASS (Correctly Failed)",
+      "capturedErrorSnippet": "ZIP SHA-256 MISMATCH"
+    },
+    {
+      "testId": "NEG-02",
+      "name": "Incorrect Expected CRC-32 (Header Mismatch)",
+      "description": "ZIP archive where Central Directory CRC-32 field does not match payload",
+      "exitCode": 1,
+      "nonZeroExitConfirmed": true,
+      "reportedFailConfirmed": true,
+      "noFalsePassConfirmed": true,
+      "matchedExpectedError": true,
+      "testOutcome": "PASS (Correctly Failed)",
+      "capturedErrorSnippet": "CRC-32 MISMATCH"
+    },
+    {
+      "testId": "NEG-03",
+      "name": "Missing Source File on Disk",
+      "description": "Valid archive tested against a source folder missing one of the 13 files",
+      "exitCode": 1,
+      "nonZeroExitConfirmed": true,
+      "reportedFailConfirmed": true,
+      "noFalsePassConfirmed": true,
+      "matchedExpectedError": true,
+      "testOutcome": "PASS (Correctly Failed)",
+      "capturedErrorSnippet": "MISSING SOURCE FILE"
+    },
+    {
+      "testId": "NEG-04",
+      "name": "Unexpected Source File on Disk",
+      "description": "Source directory contains an extra file not archived in the ZIP",
+      "exitCode": 1,
+      "nonZeroExitConfirmed": true,
+      "reportedFailConfirmed": true,
+      "noFalsePassConfirmed": true,
+      "matchedExpectedError": true,
+      "testOutcome": "PASS (Correctly Failed)",
+      "capturedErrorSnippet": "UNARCHIVED SOURCE FILES"
+    },
+    {
+      "testId": "NEG-05",
+      "name": "Duplicate ZIP Entry Name",
+      "description": "ZIP archive contains two Central Directory entries with the identical filename",
+      "exitCode": 1,
+      "nonZeroExitConfirmed": true,
+      "reportedFailConfirmed": true,
+      "noFalsePassConfirmed": true,
+      "matchedExpectedError": true,
+      "testOutcome": "PASS (Correctly Failed)",
+      "capturedErrorSnippet": "INTEGRITY VIOLATION: Duplicate filename"
+    },
+    {
+      "testId": "NEG-06",
+      "name": "Unsafe ZIP Entry Path (Traversal Attack)",
+      "description": "ZIP archive entry attempts relative directory traversal (\"../evil.txt\")",
+      "exitCode": 1,
+      "nonZeroExitConfirmed": true,
+      "reportedFailConfirmed": true,
+      "noFalsePassConfirmed": true,
+      "matchedExpectedError": true,
+      "testOutcome": "PASS (Correctly Failed)",
+      "capturedErrorSnippet": "SECURITY VIOLATION: Unsafe path / path traversal detected"
+    },
+    {
+      "testId": "NEG-07",
+      "name": "Truncated ZIP Archive Data",
+      "description": "ZIP file cut short before the End of Central Directory record",
+      "exitCode": 1,
+      "nonZeroExitConfirmed": true,
+      "reportedFailConfirmed": true,
+      "noFalsePassConfirmed": true,
+      "matchedExpectedError": true,
+      "testOutcome": "PASS (Correctly Failed)",
+      "capturedErrorSnippet": "FATAL: Valid End of Central Directory signature (0x06054b50) not found"
+    },
+    {
+      "testId": "NEG-08",
+      "name": "Source Byte / SHA-256 Mismatch",
+      "description": "Counterpart source file has corrupted bytes / differing SHA-256",
+      "exitCode": 1,
+      "nonZeroExitConfirmed": true,
+      "reportedFailConfirmed": true,
+      "noFalsePassConfirmed": true,
+      "matchedExpectedError": true,
+      "testOutcome": "PASS (Correctly Failed)",
+      "capturedErrorSnippet": "SOURCE BYTE MISMATCH"
+    }
+  ]
+}

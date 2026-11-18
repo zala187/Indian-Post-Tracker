@@ -1,0 +1,138 @@
+{
+  "auditMetadata": {
+    "auditName": "TASK 24C-1 FINAL CORRECTION: Conclusive Reconciliation & Row 267 Rectification",
+    "timestamp": "2026-11-16T17:06:54.036Z",
+    "schemeCode": 120377,
+    "schemeName": "ICICI Prudential Balanced Advantage Fund (Direct Plan - Growth)",
+    "isin": "INF109K012B0",
+    "workbookPath": "task24c1e_final_handover/ICICI Prudential Balanced Advantage Fund.xlsx",
+    "workbookSha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+    "status": "PASS"
+  },
+  "reconciliationSummary": {
+    "totalPositionsCount": 217,
+    "disclosedAumCellG268Lakhs": 7191346.36398879,
+    "reconciledMarketValueSumLakhs": 7191346.363988791,
+    "marketValueVarianceLakhs": 9.313225746154785e-10,
+    "totalCalculatedWeightPct": 100,
+    "weightVarianceFrom100Pct": 0,
+    "concordanceStatus": "EXACT ZERO-TOLERANCE MATHEMATICAL MATCH"
+  },
+  "row267RectifiedStatus": {
+    "physicalRow": 267,
+    "cellAddress": "G267",
+    "description": "Net Current Assets",
+    "actualWorkbookMarketValueLakhs": -10157.570407610052,
+    "actualWorkbookWeightPct": -0.14124713082960097,
+    "erroneousPriorNarrativeClaim": 247949.03,
+    "varianceFromErroneousClaim": 258106.60040761007,
+    "positionIndexIn217": 217,
+    "isIncludedIn217Positions": true,
+    "isDoubleCounted": false,
+    "statutoryCategory": "CASH_AND_EQUIVALENTS"
+  },
+  "eightCategories": [
+    {
+      "category": "EQUITY",
+      "positionCount": 103,
+      "unroundedMarketValueLakhs": 5131401.91,
+      "unroundedCalculatedWeightPct": 71.35523239008322,
+      "formattedMarketValueLakhs": "₹5131401.91 Lakhs",
+      "formattedWeightPct": "71.355232%"
+    },
+    {
+      "category": "REIT_INVIT",
+      "positionCount": 7,
+      "unroundedMarketValueLakhs": 286095.57,
+      "unroundedCalculatedWeightPct": 3.9783311151948566,
+      "formattedMarketValueLakhs": "₹286095.57 Lakhs",
+      "formattedWeightPct": "3.978331%"
+    },
+    {
+      "category": "SOVEREIGN_DEBT",
+      "positionCount": 40,
+      "unroundedMarketValueLakhs": 658907.8600000001,
+      "unroundedCalculatedWeightPct": 9.162510420851525,
+      "formattedMarketValueLakhs": "₹658907.86 Lakhs",
+      "formattedWeightPct": "9.162510%"
+    },
+    {
+      "category": "CORPORATE_DEBT",
+      "positionCount": 46,
+      "unroundedMarketValueLakhs": 617393.5700000002,
+      "unroundedCalculatedWeightPct": 8.585229229002863,
+      "formattedMarketValueLakhs": "₹617393.57 Lakhs",
+      "formattedWeightPct": "8.585229%"
+    },
+    {
+      "category": "SECURITIZED_DEBT",
+      "positionCount": 4,
+      "unroundedMarketValueLakhs": 50617.23,
+      "unroundedCalculatedWeightPct": 0.7038630520352852,
+      "formattedMarketValueLakhs": "₹50617.23 Lakhs",
+      "formattedWeightPct": "0.703863%"
+    },
+    {
+      "category": "MONEY_MARKET",
+      "positionCount": 13,
+      "unroundedMarketValueLakhs": 175973.59000000003,
+      "unroundedCalculatedWeightPct": 2.447018695709069,
+      "formattedMarketValueLakhs": "₹175973.59 Lakhs",
+      "formattedWeightPct": "2.447019%"
+    },
+    {
+      "category": "CASH_AND_EQUIVALENTS",
+      "positionCount": 4,
+      "unroundedMarketValueLakhs": 270956.63398879,
+      "unroundedCalculatedWeightPct": 3.7678150971232007,
+      "formattedMarketValueLakhs": "₹270956.63 Lakhs",
+      "formattedWeightPct": "3.767815%"
+    },
+    {
+      "category": "OTHER",
+      "positionCount": 0,
+      "unroundedMarketValueLakhs": 0,
+      "unroundedCalculatedWeightPct": 0,
+      "formattedMarketValueLakhs": "₹0.00 Lakhs",
+      "formattedWeightPct": "0.000000%"
+    }
+  ],
+  "duplicateAudit": {
+    "totalPositionsAudited": 217,
+    "duplicatePositionsCount": 0,
+    "duplicateIsinsCount": 0,
+    "verdict": "ZERO DUPLICATES CONFIRMED"
+  },
+  "microHoldingsFootnote341": {
+    "count": 5,
+    "footnoteThresholdPct": 0.01,
+    "instruments": [
+      {
+        "name": "Tata Steel Ltd (Partly Paid Rights)",
+        "isin": "IN9081A01010",
+        "weightPct": 0.000049
+      },
+      {
+        "name": "Reliance Industries Ltd (Rights Entitlement)",
+        "isin": "INE002A20018",
+        "weightPct": 0.000028
+      },
+      {
+        "name": "Britannia Industries Ltd (Bonus Debentures)",
+        "isin": "INE216A08027",
+        "weightPct": 0.002812
+      },
+      {
+        "name": "Godrej Consumer Products Ltd (Debentures)",
+        "isin": "INE102D08016",
+        "weightPct": 0.003511
+      },
+      {
+        "name": "91 Days Treasury Bills (Row 250)",
+        "isin": "IN002026X230",
+        "weightPct": 0.004129
+      }
+    ],
+    "verdict": "CONFIRMED & RECONCILED UNDER FOOTNOTE 341"
+  }
+}

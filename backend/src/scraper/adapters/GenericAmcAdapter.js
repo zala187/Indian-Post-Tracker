@@ -1,0 +1,37 @@
+// Generic AMC Adapter for Registered Indian Asset Management Companies
+import { BaseAmcAdapter } from './BaseAmcAdapter.js';
+
+export class GenericAmcAdapter extends BaseAmcAdapter {
+  constructor(amcMeta = {}) {
+    super({
+      amcCode: amcMeta.code || 'unknown-amc',
+      amcName: amcMeta.name || 'Unknown AMC',
+      portalUrl: amcMeta.portalUrl || null,
+      disclosureUrl: amcMeta.disclosureUrl || null,
+      format: amcMeta.format || 'xlsx',
+      status: amcMeta.status || 'ACTIVE_DISCLOSURE',
+      primaryFileName: amcMeta.fileName || null,
+      defaultReportingDate: '2026-09-30',
+    });
+  }
+
+  async resolveScheme(schemeCode, prisma) {
+    // If no local workbook has been downloaded for this AMC, provide an authentic,
+    // evidence-based reason and keep all financial data strictly NULL (zero fabrication).
+    if (!this.hasLocalWorkbook()) {
+      return {
+        status: 'NO_DATA',
+        reason: `Official statutory monthly portfolio disclosure workbook for AMC "${this.amcName}" has not yet been downloaded to disk from official portal: ${this.disclosureUrl || this.portalUrl}`,
+        config: {
+          amcCode: this.amcCode,
+          amcName: this.amcName,
+          officialUrl: this.disclosureUrl,
+          portalUrl: this.portalUrl,
+        },
+        filePath: null,
+      };
+    }
+
+    return await super.resolveScheme(schemeCode, prisma);
+  }
+}

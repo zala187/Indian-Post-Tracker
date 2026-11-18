@@ -1,0 +1,105 @@
+{
+  "allPass": true,
+  "testResults": [
+    {
+      "name": "Fund Explorer Loads All AMFI Schemes",
+      "pass": true,
+      "details": "Table rows: 25/25, Master total detected: 14430"
+    },
+    {
+      "name": "Search by Scheme Name (Parag Parikh)",
+      "pass": true,
+      "details": "Found PPFAS Flexi Cap (AMFI: 122639) in results. Rows returned: 25"
+    },
+    {
+      "name": "Search by AMFI Code (118989)",
+      "pass": true,
+      "details": "Found HDFC Mid Cap Fund (Code: 118989). Rows returned: 1"
+    },
+    {
+      "name": "Search by AMC Name (Nippon)",
+      "pass": true,
+      "details": "Returned 25 schemes, all containing 'Nippon'"
+    },
+    {
+      "name": "Filter by AMC (sbi-mf)",
+      "pass": true,
+      "details": "Returned 25 SBI funds. Every row matches SBI."
+    },
+    {
+      "name": "Filter by Category Tab (EQUITY)",
+      "pass": true,
+      "details": "Returned 25 equity schemes on page 1."
+    },
+    {
+      "name": "Combined Filters (Nippon AMC + Equity Tab)",
+      "pass": true,
+      "details": "Returned 25 Nippon equity funds."
+    },
+    {
+      "name": "Filter by Min AUM (>= 50,000 Cr)",
+      "pass": true,
+      "details": "Returned 6 funds with AUM >= ₹50,000 Cr. Stored values: 145070.4975, 101856.06, 80905.55, 53766.63, 51296.06, 50180.32 Cr"
+    },
+    {
+      "name": "Filter by Max Expense Ratio (<= 0.70%)",
+      "pass": true,
+      "details": "Returned funds with TER <= 0.70%. Values: 0.62%"
+    },
+    {
+      "name": "Sort by AUM Descending",
+      "pass": true,
+      "details": "Top 3 funds: ₹145070.4975 Cr, ₹101856.06 Cr, ₹80905.55 Cr"
+    },
+    {
+      "name": "Sort by Expense Ratio Ascending",
+      "pass": true,
+      "details": "Lowest TER funds: 0.62%, 0.95%, 99%"
+    },
+    {
+      "name": "Pagination Navigation (Page 2)",
+      "pass": true,
+      "details": "Loaded 25 items on Page 2, page counter confirmed."
+    },
+    {
+      "name": "Fund Detail Metadata (PPFAS Flexi Cap 122639)",
+      "pass": true,
+      "details": "Verified Scheme Name, AMFI Code 122639, ISIN INF879O01027"
+    },
+    {
+      "name": "Exact 4-Decimal AUM Display (₹1,45,070.4975 Cr)",
+      "pass": true,
+      "details": "Displayed Month-End AUM contains exact unrounded figure: ₹1,45,070.4975 Cr"
+    },
+    {
+      "name": "Portfolio Holdings Table & Asset Allocation",
+      "pass": true,
+      "details": "Holdings rendered: 102 items displayed. Asset allocation breakdown present."
+    },
+    {
+      "name": "Security Detail & Reverse Cross-Holdings (HDFC Bank)",
+      "pass": true,
+      "details": "Security: HDFC Bank Ltd (INE040A01034). Held across exactly 21 funds in table (Total MVal: ₹35,018.78 Cr)."
+    },
+    {
+      "name": "Admin Sync Logs Page (Audit Trail)",
+      "pass": true,
+      "details": "Rendered sync audit trail table with 57 rows and verified SUCCESS badges."
+    },
+    {
+      "name": "Non-Existent Fund 404 Error State (/funds/999999)",
+      "pass": true,
+      "details": "Friendly error/not-found screen displayed with back navigation."
+    },
+    {
+      "name": "Non-Existent Security 404 Error State (/securities/INE000000000)",
+      "pass": true,
+      "details": "Friendly security not found screen displayed."
+    },
+    {
+      "name": "Mobile Responsive Layout (375x812 Viewport)",
+      "pass": true,
+      "details": "Mobile hamburger button active, responsive card layout formatted properly."
+    }
+  ]
+}

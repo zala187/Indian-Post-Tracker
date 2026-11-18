@@ -1,0 +1,675 @@
+{
+  "timestamp": "2026-11-14T14:32:45.070Z",
+  "reportingMonth": "2026-10-31",
+  "amcs": {
+    "dsp-mf": {
+      "amcCode": "dsp-mf",
+      "amcName": "DSP Asset Managers Private Limited",
+      "discoveredCount": 161,
+      "validatedCount": 161,
+      "excludedCount": 0,
+      "holdingsCount": 6983,
+      "sheetReports": {
+        "12_dsp_statutory_debt_2026_10.xlsx:GILT": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "GILT",
+          "holdingsCount": 12,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "1059.12"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:LIQUID": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "LIQUID",
+          "holdingsCount": 146,
+          "totalWeight": 99.99999999999993,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "24392.06"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:MONEYMARKET": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "MONEYMARKET",
+          "holdingsCount": 109,
+          "totalWeight": 100.00000000000004,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "8252.43"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:CORP BOND": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "CORP BOND",
+          "holdingsCount": 48,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "2628.93"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:CREDIT RISK": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "CREDIT RISK",
+          "holdingsCount": 26,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "336.00"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:OVERNIGHT": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "OVERNIGHT",
+          "holdingsCount": 9,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "2969.73"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:ULTRA": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "ULTRA",
+          "holdingsCount": 84,
+          "totalWeight": 100.00000000000006,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "3748.76"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:10YR GSEC ETF": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "10YR GSEC ETF",
+          "holdingsCount": 3,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "14.32"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:CONSERVATIVE HYBRID": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "CONSERVATIVE HYBRID",
+          "holdingsCount": 53,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "173.81"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:BANKING PSU": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "BANKING PSU",
+          "holdingsCount": 41,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "2492.42"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:DYNAMICTERM": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "DYNAMICTERM",
+          "holdingsCount": 16,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "579.69"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:FRF": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "FRF",
+          "holdingsCount": 15,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "310.73"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:MEDIUM TERM": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "MEDIUM TERM",
+          "holdingsCount": 13,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "246.74"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:FINSERV SECT DEBT": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "FINSERV SECT DEBT",
+          "holdingsCount": 36,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "1183.18"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:USTST": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "USTST",
+          "holdingsCount": 98,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "4429.78"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:IPAF": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "IPAF",
+          "holdingsCount": 5,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "1605.29"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:US DEBT FOF": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "US DEBT FOF",
+          "holdingsCount": 4,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "52.81"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:SDLGSEC2033": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "SDLGSEC2033",
+          "holdingsCount": 13,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "259.59"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:SDLGSEC2028": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "SDLGSEC2028",
+          "holdingsCount": 34,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "1638.05"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:SDLGSEC2027": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "SDLGSEC2027",
+          "holdingsCount": 12,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "83.73"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:BSE LIQUID ETF": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "BSE LIQUID ETF",
+          "holdingsCount": 2,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "1961.92"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:LIQUIDETF": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "LIQUIDETF",
+          "holdingsCount": 2,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "539.58"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:FMP SR 267 1172D": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "FMP SR 267 1172D",
+          "holdingsCount": 5,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "47.35"
+        },
+        "12_dsp_statutory_debt_2026_10.xlsx:FMP SR 270 1172D": {
+          "fileName": "12_dsp_statutory_debt_2026_10.xlsx",
+          "sheetName": "FMP SR 270 1172D",
+          "holdingsCount": 5,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "25.85"
+        }
+      },
+      "securitiesCount": 578,
+      "weightRange": {
+        "min": 99.99999999999993,
+        "max": 100.00000000000006
+      }
+    },
+    "quantum-mf": {
+      "amcCode": "quantum-mf",
+      "amcName": "Quantum Asset Management Company Private Limited",
+      "discoveredCount": 44,
+      "validatedCount": 44,
+      "excludedCount": 0,
+      "holdingsCount": 1202,
+      "sheetReports": {
+        "21_quantum_all_schemes_2026_10.xlsx:QNFOF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QNFOF",
+          "holdingsCount": 3,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "33.91"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QDBF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QDBF",
+          "holdingsCount": 16,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "77.85"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QLF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QLF",
+          "holdingsCount": 22,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "545.53"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QTSF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QTSF",
+          "holdingsCount": 38,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "197.97"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QESG": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QESG",
+          "holdingsCount": 52,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "83.09"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QETHICAL": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QETHICAL",
+          "holdingsCount": 41,
+          "totalWeight": 100.00000000000003,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "131.40"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QSCAPF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QSCAPF",
+          "holdingsCount": 57,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "246.61"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QLTEVF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QLTEVF",
+          "holdingsCount": 38,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "1054.26"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QFLEXI": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QFLEXI",
+          "holdingsCount": 41,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "66.95"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QMULTI": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QMULTI",
+          "holdingsCount": 47,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "54.82"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QEFOF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QEFOF",
+          "holdingsCount": 13,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "132.90"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QGSF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QGSF",
+          "holdingsCount": 3,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "548.13"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QMAFOF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QMAFOF",
+          "holdingsCount": 8,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "75.56"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QGF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QGF",
+          "holdingsCount": 6,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "743.46"
+        },
+        "21_quantum_all_schemes_2026_10.xlsx:QNF": {
+          "fileName": "21_quantum_all_schemes_2026_10.xlsx",
+          "sheetName": "QNF",
+          "holdingsCount": 52,
+          "totalWeight": 99.99999999999997,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "61.28"
+        }
+      },
+      "securitiesCount": 221,
+      "weightRange": {
+        "min": 99.99999999999997,
+        "max": 100.00000000000003
+      }
+    },
+    "samco-mf": {
+      "amcCode": "samco-mf",
+      "amcName": "Samco Asset Management Private Limited",
+      "discoveredCount": 29,
+      "validatedCount": 29,
+      "excludedCount": 0,
+      "holdingsCount": 1578,
+      "sheetReports": {
+        "44_samco_elss_2026_10.xlsx:SAMTSF": {
+          "fileName": "44_samco_elss_2026_10.xlsx",
+          "sheetName": "SAMTSF",
+          "holdingsCount": 37,
+          "totalWeight": 100.00000000000004,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "97.61"
+        },
+        "44_samco_largemidcap_2026_10.xlsx:SAMLMCAP": {
+          "fileName": "44_samco_largemidcap_2026_10.xlsx",
+          "sheetName": "SAMLMCAP",
+          "holdingsCount": 48,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "90.90"
+        },
+        "44_samco_largecap_2026_10.xlsx:SAMLCAP": {
+          "fileName": "44_samco_largecap_2026_10.xlsx",
+          "sheetName": "SAMLCAP",
+          "holdingsCount": 29,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "84.85"
+        },
+        "44_samco_midcap_2026_10.xlsx:SAMMID": {
+          "fileName": "44_samco_midcap_2026_10.xlsx",
+          "sheetName": "SAMMID",
+          "holdingsCount": 33,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "74.58"
+        },
+        "44_samco_multicap_2026_10.xlsx:SAMMCAP": {
+          "fileName": "44_samco_multicap_2026_10.xlsx",
+          "sheetName": "SAMMCAP",
+          "holdingsCount": 111,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "213.41"
+        },
+        "44_samco_smallcap_2026_10.xlsx:SAMSCF": {
+          "fileName": "44_samco_smallcap_2026_10.xlsx",
+          "sheetName": "SAMSCF",
+          "holdingsCount": 77,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "276.98"
+        },
+        "44_samco_activemomentum_2026_10.xlsx:SAMAMF": {
+          "fileName": "44_samco_activemomentum_2026_10.xlsx",
+          "sheetName": "SAMAMF",
+          "holdingsCount": 65,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "766.18"
+        },
+        "44_samco_flexicap_2026_10.xlsx:SAMFLEX": {
+          "fileName": "44_samco_flexicap_2026_10.xlsx",
+          "sheetName": "SAMFLEX",
+          "holdingsCount": 25,
+          "totalWeight": 99.99999999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "223.95"
+        },
+        "44_samco_specialopp_2026_10.xlsx:SAMSOPF": {
+          "fileName": "44_samco_specialopp_2026_10.xlsx",
+          "sheetName": "SAMSOPF",
+          "holdingsCount": 49,
+          "totalWeight": 100.00000000000004,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "116.08"
+        },
+        "44_samco_arbitrage_2026_10.xlsx:SAMARB": {
+          "fileName": "44_samco_arbitrage_2026_10.xlsx",
+          "sheetName": "SAMARB",
+          "holdingsCount": 44,
+          "totalWeight": 99.99999999999997,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "30.71"
+        },
+        "44_samco_dynamicasset_2026_10.xlsx:SAMDYAF": {
+          "fileName": "44_samco_dynamicasset_2026_10.xlsx",
+          "sheetName": "SAMDYAF",
+          "holdingsCount": 94,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "150.30"
+        },
+        "44_samco_multiasset_2026_10.xlsx:SAMMAS": {
+          "fileName": "44_samco_multiasset_2026_10.xlsx",
+          "sheetName": "SAMMAS",
+          "holdingsCount": 80,
+          "totalWeight": 100.00000000000004,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "367.36"
+        },
+        "44_samco_overnight_2026_10.xlsx:SAMONF": {
+          "fileName": "44_samco_overnight_2026_10.xlsx",
+          "sheetName": "SAMONF",
+          "holdingsCount": 2,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "31.37"
+        }
+      },
+      "securitiesCount": 267,
+      "weightRange": {
+        "min": 99.99999999999997,
+        "max": 100.00000000000004
+      }
+    },
+    "zerodha-case-mf": {
+      "amcCode": "zerodha-case-mf",
+      "amcName": "Zerodha CASE Mutual Fund",
+      "discoveredCount": 10,
+      "validatedCount": 9,
+      "excludedCount": 1,
+      "holdingsCount": 451,
+      "sheetReports": {
+        "49_zerodha_liquid_2026_10.xlsx:ZLIQD": {
+          "fileName": "49_zerodha_liquid_2026_10.xlsx",
+          "sheetName": "ZLIQD",
+          "holdingsCount": 3,
+          "totalWeight": 100.00099999999999,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "12004.00"
+        },
+        "49_zerodha_elss100_2026_10.xlsx:ZE100": {
+          "fileName": "49_zerodha_elss100_2026_10.xlsx",
+          "sheetName": "ZE100",
+          "holdingsCount": 102,
+          "totalWeight": 100.005,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "171.30"
+        },
+        "49_zerodha_nifty50etf_2026_10.xlsx:ZEN50": {
+          "fileName": "49_zerodha_nifty50etf_2026_10.xlsx",
+          "sheetName": "ZEN50",
+          "holdingsCount": 52,
+          "totalWeight": 103.55399999999996,
+          "valid": false,
+          "reason": "Holding weights sum to 103.55%, which deviates from the 99.0%-101.5% statutory tolerance. Incomplete source disclosure.",
+          "portfolioValueCr": "76.22"
+        },
+        "49_zerodha_midcap150_2026_10.xlsx:ZE150": {
+          "fileName": "49_zerodha_midcap150_2026_10.xlsx",
+          "sheetName": "ZE150",
+          "holdingsCount": 151,
+          "totalWeight": 99.623,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "262.03"
+        },
+        "49_zerodha_smallcap250_2026_10.xlsx:ZESML": {
+          "fileName": "49_zerodha_smallcap250_2026_10.xlsx",
+          "sheetName": "ZESML",
+          "holdingsCount": 102,
+          "totalWeight": 100.003,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "100.26"
+        },
+        "49_zerodha_gold_2026_10.xlsx:ZGOLD": {
+          "fileName": "49_zerodha_gold_2026_10.xlsx",
+          "sheetName": "ZGOLD",
+          "holdingsCount": 3,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "2494.29"
+        },
+        "49_zerodha_silver_2026_10.xlsx:ZSLVR": {
+          "fileName": "49_zerodha_silver_2026_10.xlsx",
+          "sheetName": "ZSLVR",
+          "holdingsCount": 3,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "971.89"
+        },
+        "49_zerodha_overnight_2026_10.xlsx:ZOVER": {
+          "fileName": "49_zerodha_overnight_2026_10.xlsx",
+          "sheetName": "ZOVER",
+          "holdingsCount": 3,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "123.21"
+        },
+        "49_zerodha_bse500_2026_10.xlsx:ZBSEN": {
+          "fileName": "49_zerodha_bse500_2026_10.xlsx",
+          "sheetName": "ZBSEN",
+          "holdingsCount": 32,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "20.57"
+        },
+        "49_zerodha_nifty50_2026_10.xlsx:ZNFTY": {
+          "fileName": "49_zerodha_nifty50_2026_10.xlsx",
+          "sheetName": "ZNFTY",
+          "holdingsCount": 52,
+          "totalWeight": 100.003,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "82.92"
+        }
+      },
+      "securitiesCount": 356,
+      "weightRange": {
+        "min": 99.623,
+        "max": 100.005
+      }
+    },
+    "helios-mf": {
+      "amcCode": "helios-mf",
+      "amcName": "Helios Mutual Fund",
+      "discoveredCount": 18,
+      "validatedCount": 18,
+      "excludedCount": 0,
+      "holdingsCount": 1094,
+      "sheetReports": {
+        "47_helios_flexicap_2026_10.xlsx:HFCF": {
+          "fileName": "47_helios_flexicap_2026_10.xlsx",
+          "sheetName": "HFCF",
+          "holdingsCount": 74,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "9057.32"
+        },
+        "47_helios_smallcap_2026_10.xlsx:HSCF": {
+          "fileName": "47_helios_smallcap_2026_10.xlsx",
+          "sheetName": "HSCF",
+          "holdingsCount": 100,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "1896.29"
+        },
+        "47_helios_balancedadv_2026_10.xlsx:HBAF": {
+          "fileName": "47_helios_balancedadv_2026_10.xlsx",
+          "sheetName": "HBAF",
+          "holdingsCount": 65,
+          "totalWeight": 100.00000000000001,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "264.05"
+        },
+        "47_helios_overnight_2026_10.xlsx:HOF": {
+          "fileName": "47_helios_overnight_2026_10.xlsx",
+          "sheetName": "HOF",
+          "holdingsCount": 2,
+          "totalWeight": 100,
+          "valid": true,
+          "reason": null,
+          "portfolioValueCr": "297.86"
+        }
+      },
+      "securitiesCount": 153,
+      "weightRange": {
+        "min": 100,
+        "max": 100.00000000000001
+      }
+    }
+  }
+}

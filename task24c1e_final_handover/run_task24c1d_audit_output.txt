@@ -1,0 +1,27 @@
+Workbook SHA-256: 79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce
+Total sheet rows: 366
+Disclosed AUM (G268): 7191346.36398879
+Total extracted positions: 217
+Total excluded rows: 149
+
+=== RECONCILIATION SUMMARY ===
+Grand Total Positions: 217
+Grand Total Market Value (Lakhs): 7191346.363988791
+Disclosed Total Net Assets (G268): 7191346.36398879
+Market Value Variance: 9.313225746154785e-10
+Grand Total Weight %: 100
+
+--- 8 CATEGORIES TABLE ---
+EQUITY                 | Count: 103 | MktVal:   5131401.91 Lakhs | Weight:  71.355232%
+REIT_INVIT             | Count:   7 | MktVal:    286095.57 Lakhs | Weight:   3.978331%
+SOVEREIGN_DEBT         | Count:  40 | MktVal:    658907.86 Lakhs | Weight:   9.162510%
+CORPORATE_DEBT         | Count:  46 | MktVal:    617393.57 Lakhs | Weight:   8.585229%
+SECURITIZED_DEBT       | Count:   4 | MktVal:     50617.23 Lakhs | Weight:   0.703863%
+MONEY_MARKET           | Count:  13 | MktVal:    175973.59 Lakhs | Weight:   2.447019%
+CASH_AND_EQUIVALENTS   | Count:   4 | MktVal:    270956.63 Lakhs | Weight:   3.767815%
+OTHER                  | Count:   0 | MktVal:         0.00 Lakhs | Weight:   0.000000%
+
+Prior Evidence Comparison: All Match = true
+Micro-holdings count: 5
+Review Required items count: 0
+JSON deliverables written successfully.

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "groww_elss_sid.pdf",
+    "status": 200,
+    "size": 889434,
+    "sha256": "8c5b9403f66ada84d66518269824626768423cabb2ad3bd7fd82ef0391d3e57d",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\groww_elss_sid.pdf",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20ELSS%20Tax%20Saver%20Fundx.pdf"
+  },
+  {
+    "name": "groww_largecap_sid.pdf",
+    "status": 200,
+    "size": 1138246,
+    "sha256": "26d929374bf77375e99bcb5eeb914edccd42989095fc334a72fc360519f5aaf6",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\groww_largecap_sid.pdf",
+    "url": "https://assets-netstorage.growwmf.in/compliance_docs/Downloads/SID/Equity%20Funds/Groww%20Large%20Cap%20Fund.pdf"
+  },
+  {
+    "name": "sbi_largecap_sid.pdf",
+    "status": 200,
+    "size": 1446480,
+    "sha256": "da2640cdd981dcfeb40f5b0ea416362a01ae84214ec485f0eb123e0b3a5fc73c",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\sbi_largecap_sid.pdf",
+    "url": "https://www.sbimf.com/docs/default-source/lists/sid_kim/sid---sbi-bluechip-fund.pdf"
+  },
+  {
+    "name": "sbi_largemidcap_sid.pdf",
+    "status": 200,
+    "size": 959276,
+    "sha256": "5ae43e11e5132ab086776449942f06185a6612a641e789de5ddbd30cd427a8da",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\sbi_largemidcap_sid.pdf",
+    "url": "https://www.sbimf.com/docs/default-source/lists/sid_kim/sid---sbi-large-and-midcap-fund.pdf"
+  },
+  {
+    "name": "sbi_focused_sid.pdf",
+    "status": 200,
+    "size": 907425,
+    "sha256": "fb4ead1dedf0a2765a4047fbb7cd17e931debb8063f41ebde4368f89bfb81a2c",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\sbi_focused_sid.pdf",
+    "url": "https://www.sbimf.com/docs/default-source/lists/sid_kim/sid---sbi-focused-equity-fund.pdf"
+  },
+  {
+    "name": "motilal_nasdaq100_sid.pdf",
+    "status": 404,
+    "error": "Not Found",
+    "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/sid/2026/may/SID_Motilal%20Oswal%20Nasdaq%20100%20Fund%20of%20Fund.pdf"
+  },
+  {
+    "name": "hdfc_top100_sid.pdf",
+    "status": 200,
+    "size": 1657216,
+    "sha256": "88a85a4854923b6ebe7d5c20fd1abef12b9b9e16b42a4453e434bb1cb42b511c",
+    "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-closure-task25g\\hdfc_top100_sid.pdf",
+    "url": "https://files.hdfcfund.com/s3fs-public/SID/2023-04/SID-HDFC%20Top%20100%20Fund%20dated%20April%2028%2C%202023.pdf"
+  },
+  {
+    "name": "hdfc_midcap_sid.pdf",
+    "status": 403,
+    "error": "Forbidden",
+    "url": "https://files.hdfcfund.com/s3fs-public/SID/HDFC_Mid_Cap_Opportunities_Fund_SID.pdf"
+  }
+]

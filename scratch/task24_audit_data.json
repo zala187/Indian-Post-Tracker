@@ -1,0 +1,2322 @@
+{
+  "totalRemainingAmcs": 41,
+  "remainingAmcs": [
+    {
+      "code": "icici-prudential-mf",
+      "name": "ICICI Prudential Mutual Fund",
+      "total": 2511,
+      "verifiedCount": 0,
+      "unverifiedCount": 2511,
+      "portalUrl": "https://www.icicipruamc.com",
+      "disclosureUrl": "https://www.icicipruamc.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 1917,
+        "Equity": 152,
+        "Other": 184,
+        "Hybrid": 43,
+        "ETF/Index": 144,
+        "FoF": 71
+      },
+      "samples": [
+        {
+          "code": "120710",
+          "name": "ICICI Prudential Credit Risk Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Credit Risk Fund",
+          "isin": "INF109K01V18"
+        },
+        {
+          "code": "100354",
+          "name": "ICICI Prudential ELSS - Tax Saver Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Schemes - ELSS- Tax Saver Fund",
+          "isin": "INF109K01464"
+        },
+        {
+          "code": "103028",
+          "name": "ICICI Prudential Blended Plan A",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Growth",
+          "isin": "INF109K01DZ0"
+        }
+      ]
+    },
+    {
+      "code": "uti-mf",
+      "name": "UTI Mutual Fund",
+      "total": 1373,
+      "verifiedCount": 0,
+      "unverifiedCount": 1373,
+      "portalUrl": "https://www.utimf.com",
+      "disclosureUrl": "https://www.utimf.com/statutory-disclosures/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 1154,
+        "Equity": 110,
+        "ETF/Index": 20,
+        "Other": 45,
+        "FoF": 6,
+        "Hybrid": 38
+      },
+      "samples": [
+        {
+          "code": "148085",
+          "name": "UTI - Bond Fund ( Segregated - 17022020 )",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Corporate Bond Fund",
+          "isin": "INF789F1AOW2"
+        },
+        {
+          "code": "148086",
+          "name": "UTI - Bond Fund ( Segregated - 17022020 )",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Corporate Bond Fund",
+          "isin": "INF789F1APF4"
+        },
+        {
+          "code": "148076",
+          "name": "UTI - Bond Fund ( Segregated - 17022020 )",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Corporate Bond Fund",
+          "isin": "INF789F1APK4"
+        }
+      ]
+    },
+    {
+      "code": "kotak-mf",
+      "name": "Kotak Mahindra Asset Management Company Limited",
+      "total": 943,
+      "verifiedCount": 0,
+      "unverifiedCount": 943,
+      "portalUrl": "https://www.kotakmf.com",
+      "disclosureUrl": "https://www.kotakmf.com/statutory-disclosures/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 569,
+        "Equity": 128,
+        "FoF": 56,
+        "Hybrid": 20,
+        "ETF/Index": 154,
+        "Other": 16
+      },
+      "samples": [
+        {
+          "code": "110575",
+          "name": "Kotak Treasury Advantage",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Ultra Short Duration Fund",
+          "isin": "INF174K01FE4"
+        },
+        {
+          "code": "119749",
+          "name": "Kotak Treasury Advantage",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Ultra Short Duration Fund",
+          "isin": "INF174K01JT4"
+        },
+        {
+          "code": "154098",
+          "name": "Kotak Dividend Yield Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Dividend Yield Fund",
+          "isin": "INF174KA1YM7"
+        }
+      ]
+    },
+    {
+      "code": "bandhan-mf",
+      "name": "Bandhan Mutual Fund",
+      "total": 435,
+      "verifiedCount": 0,
+      "unverifiedCount": 435,
+      "portalUrl": "https://bandhanmutual.com",
+      "disclosureUrl": "https://bandhanmutual.com/statutory-disclosures/monthly-portfolio",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 78,
+        "Hybrid": 26,
+        "Debt": 201,
+        "ETF/Index": 86,
+        "FoF": 40,
+        "Other": 4
+      },
+      "samples": [
+        {
+          "code": "108799",
+          "name": "BANDHAN LARGE CAP FUND",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF194K01516"
+        },
+        {
+          "code": "108800",
+          "name": "BANDHAN LARGE CAP FUND",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF194K01490"
+        },
+        {
+          "code": "118479",
+          "name": "BANDHAN LARGE CAP FUND",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF194K01Z44"
+        }
+      ]
+    },
+    {
+      "code": "aditya-birla-sun-life-mf",
+      "name": "Aditya Birla Sun Life Mutual Fund",
+      "total": 421,
+      "verifiedCount": 0,
+      "unverifiedCount": 421,
+      "portalUrl": "https://mutualfund.adityabirlacapital.com",
+      "disclosureUrl": "https://mutualfund.adityabirlacapital.com/forms-and-downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 138,
+        "Debt": 115,
+        "FoF": 52,
+        "ETF/Index": 76,
+        "Other": 20,
+        "Hybrid": 20
+      },
+      "samples": [
+        {
+          "code": "107745",
+          "name": "Aditya Birla Sun Life ELSS Tax Saver Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF209K01108"
+        },
+        {
+          "code": "119543",
+          "name": "Aditya Birla Sun Life ELSS Tax Saver Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF209K01P23"
+        },
+        {
+          "code": "103164",
+          "name": "Aditya Birla Sun Life ELSS Tax Saver Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF209K01090"
+        }
+      ]
+    },
+    {
+      "code": "axis-mf",
+      "name": "Axis Mutual Fund",
+      "total": 397,
+      "verifiedCount": 0,
+      "unverifiedCount": 397,
+      "portalUrl": "https://www.axismf.com",
+      "disclosureUrl": "https://www.axismf.com/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Other": 20,
+        "Equity": 124,
+        "FoF": 54,
+        "Hybrid": 28,
+        "Debt": 153,
+        "ETF/Index": 18
+      },
+      "samples": [
+        {
+          "code": "135762",
+          "name": "Axis Children's Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Children’s Fund - Childrens' Fund",
+          "isin": "INF846K01WO1"
+        },
+        {
+          "code": "135765",
+          "name": "Axis Children's Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Children’s Fund - Childrens' Fund",
+          "isin": "INF846K01WP8"
+        },
+        {
+          "code": "125352",
+          "name": "Axis Small Cap Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Schemes - Small Cap Fund",
+          "isin": "INF846K01K19"
+        }
+      ]
+    },
+    {
+      "code": "franklin-templeton-mf",
+      "name": "Franklin Templeton Mutual Fund",
+      "total": 321,
+      "verifiedCount": 0,
+      "unverifiedCount": 321,
+      "portalUrl": "https://www.franklintempletonindia.com",
+      "disclosureUrl": "https://www.franklintempletonindia.com/investor/reports",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 205,
+        "Equity": 68,
+        "Hybrid": 28,
+        "FoF": 12,
+        "ETF/Index": 4,
+        "Other": 4
+      },
+      "samples": [
+        {
+          "code": "118553",
+          "name": "Franklin India Credit Risk Fund (No. of segregated portfolios-3)",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Credit Risk Fund",
+          "isin": "INF090I01JL3"
+        },
+        {
+          "code": "118552",
+          "name": "Franklin India Credit Risk Fund (No. of segregated portfolios-3)",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Credit Risk Fund",
+          "isin": "INF090I01JJ7"
+        },
+        {
+          "code": "116153",
+          "name": "Franklin India Credit Risk Fund (No. of segregated portfolios-3)",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Credit Risk Fund",
+          "isin": "INF090I01ET7"
+        }
+      ]
+    },
+    {
+      "code": "edelweiss-mf",
+      "name": "Edelweiss Mutual Fund",
+      "total": 312,
+      "verifiedCount": 0,
+      "unverifiedCount": 312,
+      "portalUrl": "https://www.edelweissmf.com",
+      "disclosureUrl": "https://www.edelweissmf.com/statutory/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 73,
+        "Hybrid": 23,
+        "Equity": 68,
+        "FoF": 48,
+        "ETF/Index": 100
+      },
+      "samples": [
+        {
+          "code": "140190",
+          "name": "Edelweiss Liquid Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF754K01GK8"
+        },
+        {
+          "code": "140188",
+          "name": "Edelweiss Liquid Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF754K01HQ3"
+        },
+        {
+          "code": "141766",
+          "name": "Edelweiss Balanced Advantage Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage",
+          "isin": "INF754K01IK4"
+        }
+      ]
+    },
+    {
+      "code": "mirae-mf",
+      "name": "Mirae Asset Investment Managers (India) Pvt. Ltd.",
+      "total": 284,
+      "verifiedCount": 0,
+      "unverifiedCount": 284,
+      "portalUrl": "https://www.miraeassetmf.co.in",
+      "disclosureUrl": "https://www.miraeassetmf.co.in/downloads/portfolio-disclosure",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 68,
+        "FoF": 76,
+        "Hybrid": 20,
+        "Debt": 75,
+        "ETF/Index": 41,
+        "Other": 4
+      },
+      "samples": [
+        {
+          "code": "118825",
+          "name": "Mirae Asset Large Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Large Cap Fund",
+          "isin": "INF769K01AX2"
+        },
+        {
+          "code": "118826",
+          "name": "Mirae Asset Large Cap Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Schemes - Large Cap Fund",
+          "isin": "INF769K01AY0"
+        },
+        {
+          "code": "107578",
+          "name": "Mirae Asset Large Cap Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Large Cap Fund",
+          "isin": "INF769K01010"
+        }
+      ]
+    },
+    {
+      "code": "hsbc-mf",
+      "name": "HSBC Mutual Fund",
+      "total": 282,
+      "verifiedCount": 0,
+      "unverifiedCount": 282,
+      "portalUrl": "https://www.assetmanagement.hsbc.co.in",
+      "disclosureUrl": "https://www.assetmanagement.hsbc.co.in/en/mutual-funds/investor-resources/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Hybrid": 26,
+        "Debt": 157,
+        "FoF": 28,
+        "Equity": 70,
+        "ETF/Index": 1
+      },
+      "samples": [
+        {
+          "code": "151136",
+          "name": "HSBC Arbitrage Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Hybrid Schemes - Arbitrage Fund",
+          "isin": "INF917K01QV7"
+        },
+        {
+          "code": "151134",
+          "name": "HSBC Arbitrage Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Hybrid Schemes - Arbitrage Fund",
+          "isin": "INF917K01QL8"
+        },
+        {
+          "code": "151140",
+          "name": "HSBC Arbitrage Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Hybrid Schemes - Arbitrage Fund",
+          "isin": "INF917K01QN4"
+        }
+      ]
+    },
+    {
+      "code": "sundaram-mf",
+      "name": "Sundaram Mutual Fund",
+      "total": 277,
+      "verifiedCount": 0,
+      "unverifiedCount": 277,
+      "portalUrl": "https://www.sundarammutual.com",
+      "disclosureUrl": "https://www.sundarammutual.com/downloads/portfolio",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 124,
+        "Equity": 83,
+        "Other": 32,
+        "Hybrid": 26,
+        "FoF": 8,
+        "ETF/Index": 4
+      },
+      "samples": [
+        {
+          "code": "149664",
+          "name": "Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund)",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF173K01GU0"
+        },
+        {
+          "code": "149660",
+          "name": "Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund)",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF173K01DD3"
+        },
+        {
+          "code": "149662",
+          "name": "Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund)",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF173K01GV8"
+        }
+      ]
+    },
+    {
+      "code": "invesco-mf",
+      "name": "Invesco Mutual Fund",
+      "total": 249,
+      "verifiedCount": 0,
+      "unverifiedCount": 249,
+      "portalUrl": "https://www.invescomutualfund.com",
+      "disclosureUrl": "https://www.invescomutualfund.com/literature-and-form?tab=Portfolio",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 88,
+        "Debt": 118,
+        "ETF/Index": 4,
+        "FoF": 22,
+        "Hybrid": 17
+      },
+      "samples": [
+        {
+          "code": "154544",
+          "name": "Invesco India Pharma and Healthcare Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Schemes - Sectoral Fund",
+          "isin": "INF205KA1BV9"
+        },
+        {
+          "code": "120445",
+          "name": "Invesco India Banking and PSU Debt Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Banking and PSU Debt Fund",
+          "isin": "INF205K01KU2"
+        },
+        {
+          "code": "120348",
+          "name": "Invesco India Contra Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Contra Fund",
+          "isin": "INF205K01LE4"
+        }
+      ]
+    },
+    {
+      "code": "lic-mf",
+      "name": "LIC Mutual Fund",
+      "total": 220,
+      "verifiedCount": 0,
+      "unverifiedCount": 220,
+      "portalUrl": "https://www.licmf.com",
+      "disclosureUrl": "https://www.licmf.com/statutory-disclosure/portfolio",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 66,
+        "Equity": 106,
+        "Hybrid": 26,
+        "FoF": 2,
+        "ETF/Index": 18,
+        "Other": 2
+      },
+      "samples": [
+        {
+          "code": "150391",
+          "name": "LIC MF Money Market Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Money Market Fund",
+          "isin": "INF767K01RF7"
+        },
+        {
+          "code": "133710",
+          "name": "LIC MF Large & Mid Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Large & Mid Cap Fund",
+          "isin": "INF767K01NE9"
+        },
+        {
+          "code": "100332",
+          "name": "LIC MF Large Cap Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF767K01097"
+        }
+      ]
+    },
+    {
+      "code": "pgim-india-mf",
+      "name": "PGIM India Mutual Fund",
+      "total": 199,
+      "verifiedCount": 0,
+      "unverifiedCount": 199,
+      "portalUrl": "https://www.pgimindiamf.com",
+      "disclosureUrl": "https://www.pgimindiamf.com/statutory-disclosure/monthly-portfolio",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 99,
+        "Equity": 47,
+        "Hybrid": 32,
+        "FoF": 13,
+        "ETF/Index": 4,
+        "Other": 4
+      },
+      "samples": [
+        {
+          "code": "138316",
+          "name": "PGIM India Corporate Bond Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Corporate Bond Fund",
+          "isin": "INF223J01DC0"
+        },
+        {
+          "code": "138280",
+          "name": "PGIM India Liquid Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF223J01BI1"
+        },
+        {
+          "code": "138370",
+          "name": "PGIM India Equity Savings Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Hybrid Scheme - Equity Savings",
+          "isin": "INF223J01FE1"
+        }
+      ]
+    },
+    {
+      "code": "jm-financial-mf",
+      "name": "JM Financial Mutual Fund",
+      "total": 178,
+      "verifiedCount": 0,
+      "unverifiedCount": 178,
+      "portalUrl": "https://www.jmfinancialmf.com",
+      "disclosureUrl": "https://www.jmfinancialmf.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 94,
+        "Equity": 40,
+        "Hybrid": 44
+      },
+      "samples": [
+        {
+          "code": "143602",
+          "name": "JM Money Market Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Money Market Fund",
+          "isin": "INF192K01DR3"
+        },
+        {
+          "code": "143597",
+          "name": "JM Money Market Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Money Market Fund",
+          "isin": "INF192K01DS1"
+        },
+        {
+          "code": "143599",
+          "name": "JM Money Market Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Money Market Fund",
+          "isin": "INF192K01DQ5"
+        }
+      ]
+    },
+    {
+      "code": "union-mf",
+      "name": "Union Mutual Fund",
+      "total": 151,
+      "verifiedCount": 0,
+      "unverifiedCount": 151,
+      "portalUrl": "https://www.unionmf.com",
+      "disclosureUrl": "https://www.unionmf.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 58,
+        "Equity": 56,
+        "Hybrid": 16,
+        "FoF": 12,
+        "ETF/Index": 1,
+        "Other": 8
+      },
+      "samples": [
+        {
+          "code": "119311",
+          "name": "Union Dynamic Term Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Dynamic Term Fund",
+          "isin": "INF582M01799"
+        },
+        {
+          "code": "119310",
+          "name": "Union Dynamic Term Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Dynamic Term Fund",
+          "isin": "INF582M01815"
+        },
+        {
+          "code": "116555",
+          "name": "Union Dynamic Term Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Dynamic Term Fund",
+          "isin": "INF582M01336"
+        }
+      ]
+    },
+    {
+      "code": "quant-mf",
+      "name": "quant Mutual Fund",
+      "total": 145,
+      "verifiedCount": 0,
+      "unverifiedCount": 145,
+      "portalUrl": "https://quantmutual.com",
+      "disclosureUrl": "https://quantmutual.com/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 24,
+        "Equity": 100,
+        "ETF/Index": 1,
+        "FoF": 4,
+        "Hybrid": 16
+      },
+      "samples": [
+        {
+          "code": "151228",
+          "name": "quant Gilt Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Gilt Fund",
+          "isin": "INF966L01BF7"
+        },
+        {
+          "code": "152068",
+          "name": "quant Teck Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Sectoral/ Thematic",
+          "isin": "INF966L01CU4"
+        },
+        {
+          "code": "151230",
+          "name": "quant Gilt Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Gilt Fund",
+          "isin": "INF966L01BI1"
+        }
+      ]
+    },
+    {
+      "code": "bank-of-india-mf",
+      "name": "Bank of India Mutual Fund",
+      "total": 144,
+      "verifiedCount": 0,
+      "unverifiedCount": 144,
+      "portalUrl": "https://www.boimf.in",
+      "disclosureUrl": "https://www.boimf.in/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 60,
+        "Hybrid": 31,
+        "Debt": 45,
+        "Other": 8
+      },
+      "samples": [
+        {
+          "code": "119300",
+          "name": "BANK OF INDIA LARGE & MID CAP FUND",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Large & Mid Cap Fund",
+          "isin": "INF761K01629"
+        },
+        {
+          "code": "148980",
+          "name": "BANK OF INDIA LARGE CAP FUND",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF761K01FL3"
+        },
+        {
+          "code": "148981",
+          "name": "BANK OF INDIA LARGE CAP FUND",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF761K01FK5"
+        }
+      ]
+    },
+    {
+      "code": "canara-robeco-mf",
+      "name": "Canara Robeco Mutual Fund",
+      "total": 130,
+      "verifiedCount": 0,
+      "unverifiedCount": 130,
+      "portalUrl": "https://www.canararobeco.com",
+      "disclosureUrl": "https://www.canararobeco.com/statutory-disclosures/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 52,
+        "Debt": 60,
+        "Hybrid": 18
+      },
+      "samples": [
+        {
+          "code": "146130",
+          "name": "Canara Robeco Small Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Small Cap Fund",
+          "isin": "INF760K01JC6"
+        },
+        {
+          "code": "150505",
+          "name": "Canara Robeco Banking and PSU Debt Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Banking and PSU Debt Fund",
+          "isin": "INF760K01KC4"
+        },
+        {
+          "code": "118282",
+          "name": "Canara Robeco Medium To Long Term Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Medium to Long Term Fund",
+          "isin": "INF760K01FI1"
+        }
+      ]
+    },
+    {
+      "code": "mahindra-manulife-mf",
+      "name": "Mahindra Manulife Mutual Fund",
+      "total": 122,
+      "verifiedCount": 0,
+      "unverifiedCount": 122,
+      "portalUrl": "https://www.mahindramanulife.com",
+      "disclosureUrl": "https://www.mahindramanulife.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 60,
+        "Debt": 38,
+        "FoF": 8,
+        "Hybrid": 16
+      },
+      "samples": [
+        {
+          "code": "147842",
+          "name": "Mahindra Manulife Large & Mid Cap Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Schemes - Large & Mid Cap Fund",
+          "isin": "INF174V01937"
+        },
+        {
+          "code": "146550",
+          "name": "Mahindra Manulife Large Cap Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Schemes - Large Cap Fund",
+          "isin": "INF174V01747"
+        },
+        {
+          "code": "146549",
+          "name": "Mahindra Manulife Large Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Large Cap Fund",
+          "isin": "INF174V01721"
+        }
+      ]
+    },
+    {
+      "code": "iti-mf",
+      "name": "ITI Mutual Fund",
+      "total": 114,
+      "verifiedCount": 0,
+      "unverifiedCount": 114,
+      "portalUrl": "https://www.itiamc.com",
+      "disclosureUrl": "https://www.itiamc.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 52,
+        "Debt": 50,
+        "Hybrid": 12
+      },
+      "samples": [
+        {
+          "code": "147541",
+          "name": "ITI ELSS Tax Saver Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF00XX01390"
+        },
+        {
+          "code": "147542",
+          "name": "ITI ELSS Tax Saver Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF00XX01408"
+        },
+        {
+          "code": "147919",
+          "name": "ITI Small Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Small Cap Fund",
+          "isin": "INF00XX01747"
+        }
+      ]
+    },
+    {
+      "code": "bajaj-finserv-mf",
+      "name": "Bajaj Finserv Mutual Fund",
+      "total": 108,
+      "verifiedCount": 0,
+      "unverifiedCount": 108,
+      "portalUrl": "https://www.bajajamc.com",
+      "disclosureUrl": "https://www.bajajamc.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 40,
+        "Hybrid": 12,
+        "Debt": 44,
+        "ETF/Index": 12
+      },
+      "samples": [
+        {
+          "code": "152781",
+          "name": "BAJAJ FINSERV LARGE CAP FUND",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF0QA701904"
+        },
+        {
+          "code": "152780",
+          "name": "BAJAJ FINSERV LARGE CAP FUND",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF0QA701862"
+        },
+        {
+          "code": "152782",
+          "name": "BAJAJ FINSERV LARGE CAP FUND",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF0QA701870"
+        }
+      ]
+    },
+    {
+      "code": "whiteoak-capital-mf",
+      "name": "WhiteOak Capital Mutual Fund",
+      "total": 80,
+      "verifiedCount": 0,
+      "unverifiedCount": 80,
+      "portalUrl": "https://mf.whiteoaktcapital.com",
+      "disclosureUrl": "https://mf.whiteoaktcapital.com/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 20,
+        "Equity": 41,
+        "FoF": 2,
+        "Hybrid": 17
+      },
+      "samples": [
+        {
+          "code": "145965",
+          "name": "WhiteOak Capital Liquid Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF03VN01100"
+        },
+        {
+          "code": "145968",
+          "name": "WhiteOak Capital Liquid Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF03VN01126"
+        },
+        {
+          "code": "145972",
+          "name": "WhiteOak Capital Liquid Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF03VN01134"
+        }
+      ]
+    },
+    {
+      "code": "navi-mf",
+      "name": "Navi Mutual Fund",
+      "total": 76,
+      "verifiedCount": 0,
+      "unverifiedCount": 76,
+      "portalUrl": "https://navi.com/mutual-fund",
+      "disclosureUrl": "https://navi.com/mutual-fund/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 30,
+        "ETF/Index": 20,
+        "Debt": 10,
+        "Hybrid": 12,
+        "FoF": 4
+      },
+      "samples": [
+        {
+          "code": "151471",
+          "name": "NAVI ELSS TAX SAVER NIFTY50 INDEX FUND",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF959L01GR6"
+        },
+        {
+          "code": "151473",
+          "name": "NAVI ELSS TAX SAVER NIFTY50 INDEX FUND",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF959L01GT2"
+        },
+        {
+          "code": "151472",
+          "name": "NAVI ELSS TAX SAVER NIFTY50 INDEX FUND",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF959L01GS4"
+        }
+      ]
+    },
+    {
+      "code": "the-wealth-company-mf",
+      "name": "The Wealth Company Mutual Fund",
+      "total": 49,
+      "verifiedCount": 0,
+      "unverifiedCount": 49,
+      "portalUrl": "https://thewealthcompany.com",
+      "disclosureUrl": "https://thewealthcompany.com/disclosures",
+      "format": "pdf",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 24,
+        "Hybrid": 12,
+        "Debt": 8,
+        "FoF": 4,
+        "ETF/Index": 1
+      },
+      "samples": [
+        {
+          "code": "154479",
+          "name": "The Wealth Company Mid Cap Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Mid Cap Fund",
+          "isin": "INF2F0001628"
+        },
+        {
+          "code": "154000",
+          "name": "The Wealth Company Multi Asset Allocation Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Hybrid Scheme - Multi Asset Allocation",
+          "isin": "INF2F0001354"
+        },
+        {
+          "code": "153887",
+          "name": "The Wealth Company Liquid Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF2F0001073"
+        }
+      ]
+    },
+    {
+      "code": "trust-mf",
+      "name": "Trust Mutual Fund",
+      "total": 48,
+      "verifiedCount": 0,
+      "unverifiedCount": 48,
+      "portalUrl": "https://www.trustmf.com",
+      "disclosureUrl": "https://www.trustmf.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 32,
+        "Equity": 14,
+        "Hybrid": 2
+      },
+      "samples": [
+        {
+          "code": "150513",
+          "name": "TRUSTMF Money Market Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Money Market Fund",
+          "isin": "INF0GCD01503"
+        },
+        {
+          "code": "150514",
+          "name": "TRUSTMF Money Market Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Money Market Fund",
+          "isin": "INF0GCD01529"
+        },
+        {
+          "code": "150511",
+          "name": "TRUSTMF Money Market Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Money Market Fund",
+          "isin": "INF0GCD01479"
+        }
+      ]
+    },
+    {
+      "code": "360-one-mf",
+      "name": "360 ONE Mutual Fund",
+      "total": 45,
+      "verifiedCount": 0,
+      "unverifiedCount": 45,
+      "portalUrl": "https://www.360.one/asset-management",
+      "disclosureUrl": "https://www.360.one/asset-management/mutual-fund/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 18,
+        "Equity": 16,
+        "ETF/Index": 3,
+        "Hybrid": 8
+      },
+      "samples": [
+        {
+          "code": "122711",
+          "name": "360 ONE Dynamic Term Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Dynamic Term Fund",
+          "isin": "INF579M01191"
+        },
+        {
+          "code": "125349",
+          "name": "360 ONE Liquid Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF579M01688"
+        },
+        {
+          "code": "125345",
+          "name": "360 ONE Liquid Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF579M01621"
+        }
+      ]
+    },
+    {
+      "code": "shriram-mf",
+      "name": "Shriram Mutual Fund",
+      "total": 39,
+      "verifiedCount": 0,
+      "unverifiedCount": 39,
+      "portalUrl": "https://www.shrirammf.in",
+      "disclosureUrl": "https://www.shrirammf.in/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 10,
+        "ETF/Index": 1,
+        "FoF": 4,
+        "Hybrid": 10,
+        "Debt": 14
+      },
+      "samples": [
+        {
+          "code": "145819",
+          "name": "Shriram ELSS Tax Saver Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF680P01158"
+        },
+        {
+          "code": "145822",
+          "name": "Shriram ELSS Tax Saver Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF680P01166"
+        },
+        {
+          "code": "145820",
+          "name": "Shriram ELSS Tax Saver Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF680P01133"
+        }
+      ]
+    },
+    {
+      "code": "taurus-mf",
+      "name": "Taurus Mutual Fund",
+      "total": 36,
+      "verifiedCount": 0,
+      "unverifiedCount": 36,
+      "portalUrl": "https://www.taurusmutualfund.com",
+      "disclosureUrl": "https://www.taurusmutualfund.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 2,
+        "Equity": 30,
+        "ETF/Index": 4
+      },
+      "samples": [
+        {
+          "code": "104240",
+          "name": "Taurus Liquid Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF044D01542"
+        },
+        {
+          "code": "104241",
+          "name": "Taurus Liquid Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF044D01575"
+        },
+        {
+          "code": "118866",
+          "name": "Taurus ELSS Tax Saver Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF044D01CG6"
+        }
+      ]
+    },
+    {
+      "code": "jio-blackrock-mf",
+      "name": "Jio BlackRock Mutual Fund",
+      "total": 35,
+      "verifiedCount": 0,
+      "unverifiedCount": 35,
+      "portalUrl": "https://www.jioblackrock.com",
+      "disclosureUrl": "https://www.jioblackrock.com/disclosures",
+      "format": "unreleased",
+      "status": "PENDING_NFO",
+      "catCounts": {
+        "Debt": 14,
+        "Equity": 14,
+        "ETF/Index": 1,
+        "FoF": 2,
+        "Hybrid": 4
+      },
+      "samples": [
+        {
+          "code": "154642",
+          "name": "JioBlackRock Nifty 8-13 yr G-Sec Index Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Index Funds - Debt Funds",
+          "isin": "INF22M001333"
+        },
+        {
+          "code": "153859",
+          "name": "JioBlackRock Flexi Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Flexi Cap Fund",
+          "isin": "INF22M001093"
+        },
+        {
+          "code": "154641",
+          "name": "JioBlackRock Flexi Cap Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Flexi Cap Fund",
+          "isin": "INF22M001325"
+        }
+      ]
+    },
+    {
+      "code": "nj-mf",
+      "name": "NJ Mutual Fund",
+      "total": 25,
+      "verifiedCount": 0,
+      "unverifiedCount": 25,
+      "portalUrl": "https://www.njmutualfund.com",
+      "disclosureUrl": "https://www.njmutualfund.com/downloads/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 16,
+        "Hybrid": 6,
+        "Debt": 3
+      },
+      "samples": [
+        {
+          "code": "151611",
+          "name": "NJ ELSS Tax Saver Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - ELSS- Tax Saver Fund",
+          "isin": "INF0J8L01115"
+        },
+        {
+          "code": "151612",
+          "name": "NJ ELSS Tax Saver Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Schemes - ELSS- Tax Saver Fund",
+          "isin": "INF0J8L01123"
+        },
+        {
+          "code": "151609",
+          "name": "NJ ELSS Tax Saver Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Schemes - ELSS- Tax Saver Fund",
+          "isin": "INF0J8L01099"
+        }
+      ]
+    },
+    {
+      "code": "abakkus-mf",
+      "name": "Abakkus Mutual Fund",
+      "total": 19,
+      "verifiedCount": 0,
+      "unverifiedCount": 19,
+      "portalUrl": "https://abakkusinvest.com",
+      "disclosureUrl": "https://abakkusinvest.com/regulatory-disclosures",
+      "format": "pdf",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 8,
+        "Debt": 11
+      },
+      "samples": [
+        {
+          "code": "154214",
+          "name": "Abakkus Small Cap Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Small Cap Fund",
+          "isin": "INF2JJD01185"
+        },
+        {
+          "code": "154049",
+          "name": "Abakkus Liquid Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF2JJD01011"
+        },
+        {
+          "code": "154051",
+          "name": "Abakkus Liquid Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF2JJD01029"
+        }
+      ]
+    },
+    {
+      "code": "angel-one-mf",
+      "name": "Angel One Mutual Fund",
+      "total": 16,
+      "verifiedCount": 0,
+      "unverifiedCount": 16,
+      "portalUrl": "https://www.angelone.in/mutual-funds/amc",
+      "disclosureUrl": "https://www.angelone.in/mutual-funds/disclosures",
+      "format": "unreleased",
+      "status": "PENDING_NFO",
+      "catCounts": {
+        "FoF": 4,
+        "ETF/Index": 12
+      },
+      "samples": [
+        {
+          "code": "153828",
+          "name": "ANGEL ONE GOLD ETF FOF",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Other Scheme - FoF Domestic",
+          "isin": "INF1J2R01106"
+        },
+        {
+          "code": "153827",
+          "name": "ANGEL ONE GOLD ETF FOF",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Other Scheme - FoF Domestic",
+          "isin": "INF1J2R01098"
+        },
+        {
+          "code": "154206",
+          "name": "ANGEL ONE SILVER ETF FOF",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Other Scheme - FoF Domestic",
+          "isin": "INF1J2R01155"
+        }
+      ]
+    },
+    {
+      "code": "old-bridge-mf",
+      "name": "Old Bridge Mutual Fund",
+      "total": 12,
+      "verifiedCount": 0,
+      "unverifiedCount": 12,
+      "portalUrl": "https://oldbridgecapital.com",
+      "disclosureUrl": "https://oldbridgecapital.com/disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 8,
+        "Hybrid": 4
+      },
+      "samples": [
+        {
+          "code": "154225",
+          "name": "Old Bridge Flexi Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Flexi Cap Fund",
+          "isin": "INF0S5R01133"
+        },
+        {
+          "code": "154228",
+          "name": "Old Bridge Flexi Cap Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Flexi Cap Fund",
+          "isin": "INF0S5R01141"
+        },
+        {
+          "code": "154226",
+          "name": "Old Bridge Flexi Cap Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Flexi Cap Fund",
+          "isin": "INF0S5R01166"
+        }
+      ]
+    },
+    {
+      "code": "alphagrep-mf",
+      "name": "AlphaGrep Mutual Fund",
+      "total": 12,
+      "verifiedCount": 0,
+      "unverifiedCount": 12,
+      "portalUrl": "https://alphagrep.com",
+      "disclosureUrl": "https://alphagrep.com/disclosures",
+      "format": "pdf",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Hybrid": 4,
+        "Equity": 4,
+        "FoF": 4
+      },
+      "samples": [
+        {
+          "code": "154438",
+          "name": "AlphaGrep Multi Asset Allocation Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Hybrid Schemes - Multi Asset Allocation Fund",
+          "isin": "INF2VOA01012"
+        },
+        {
+          "code": "154443",
+          "name": "AlphaGrep Multi Asset Allocation Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Hybrid Schemes - Multi Asset Allocation Fund",
+          "isin": "INF2VOA01038"
+        },
+        {
+          "code": "154518",
+          "name": "AlphaGrep Flexi Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Flexi Cap Fund",
+          "isin": "INF2VOA01079"
+        }
+      ]
+    },
+    {
+      "code": "il-fs-mf",
+      "name": "IL&FS Mutual Fund",
+      "total": 12,
+      "verifiedCount": 0,
+      "unverifiedCount": 12,
+      "portalUrl": "https://www.ilfsinfrafund.com",
+      "disclosureUrl": "https://www.ilfsinfrafund.com/disclosures.html",
+      "format": "pdf",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 12
+      },
+      "samples": [
+        {
+          "code": "130565",
+          "name": "IL&FS Infrastructure Debt Fund Series 1A",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Close Ended Schemes(Income)",
+          "isin": "INF613Q01025"
+        },
+        {
+          "code": "129287",
+          "name": "IL&FS Infrastructure Debt Fund Series 1A",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Close Ended Schemes(Income)",
+          "isin": "INF613Q01017"
+        },
+        {
+          "code": "129288",
+          "name": "IL&FS Infrastructure Debt Fund Series 1C",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Close Ended Schemes(Income)",
+          "isin": "INF613Q01058"
+        }
+      ]
+    },
+    {
+      "code": "choice-mf",
+      "name": "Choice Mutual Fund",
+      "total": 10,
+      "verifiedCount": 0,
+      "unverifiedCount": 10,
+      "portalUrl": "https://choiceindia.com",
+      "disclosureUrl": "https://choiceindia.com/disclosures",
+      "format": "unreleased",
+      "status": "PENDING_NFO",
+      "catCounts": {
+        "Debt": 5,
+        "ETF/Index": 1,
+        "Equity": 4
+      },
+      "samples": [
+        {
+          "code": "154416",
+          "name": "Choice Overnight Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Overnight Fund",
+          "isin": "INF2KCX01061"
+        },
+        {
+          "code": "154414",
+          "name": "Choice Overnight Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Overnight Fund",
+          "isin": "INF2KCX01079"
+        },
+        {
+          "code": "154413",
+          "name": "Choice Overnight Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Overnight Fund",
+          "isin": "INF2KCX01087"
+        }
+      ]
+    },
+    {
+      "code": "ask-mf",
+      "name": "ASK Mutual Fund",
+      "total": 8,
+      "verifiedCount": 0,
+      "unverifiedCount": 8,
+      "portalUrl": "https://www.askfinancials.com",
+      "disclosureUrl": "https://www.askfinancials.com/disclosures",
+      "format": "pdf",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 8
+      },
+      "samples": [
+        {
+          "code": "154591",
+          "name": "ASK Liquid Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF2XUU01039"
+        },
+        {
+          "code": "154589",
+          "name": "ASK Liquid Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF2XUU01013"
+        },
+        {
+          "code": "154592",
+          "name": "ASK Liquid Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF2XUU01112"
+        }
+      ]
+    },
+    {
+      "code": "unifi-mf",
+      "name": "Unifi Mutual Fund",
+      "total": 6,
+      "verifiedCount": 0,
+      "unverifiedCount": 6,
+      "portalUrl": "https://www.unificap.com",
+      "disclosureUrl": "https://www.unificap.com/downloads",
+      "format": "pdf",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 2,
+        "Equity": 2,
+        "Hybrid": 2
+      },
+      "samples": [
+        {
+          "code": "153570",
+          "name": "UNIFI LIQUID FUND",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF1MIY01056"
+        },
+        {
+          "code": "153571",
+          "name": "UNIFI LIQUID FUND",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF1MIY01064"
+        },
+        {
+          "code": "153543",
+          "name": "UNIFI FLEXI CAP FUND",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Flexi Cap Fund",
+          "isin": "INF1MIY01031"
+        }
+      ]
+    },
+    {
+      "code": "carnelian-mf",
+      "name": "Carnelian Mutual Fund",
+      "total": 5,
+      "verifiedCount": 0,
+      "unverifiedCount": 5,
+      "portalUrl": "https://carnelianamc.com",
+      "disclosureUrl": "https://carnelianamc.com/disclosures",
+      "format": "pdf",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 5
+      },
+      "samples": [
+        {
+          "code": "154784",
+          "name": "Carnelian Liquid Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF30CN01046"
+        },
+        {
+          "code": "154782",
+          "name": "Carnelian Liquid Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF30CN01038"
+        },
+        {
+          "code": "154783",
+          "name": "Carnelian Liquid Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Income/Debt Oriented Schemes - Liquid Fund",
+          "isin": "INF30CN01053"
+        }
+      ]
+    },
+    {
+      "code": "lakshya-mf",
+      "name": "Lakshya Mutual Fund",
+      "total": 2,
+      "verifiedCount": 0,
+      "unverifiedCount": 2,
+      "portalUrl": "https://lakshyamf.com",
+      "disclosureUrl": "https://lakshyamf.com/disclosures",
+      "format": "unreleased",
+      "status": "PENDING_NFO",
+      "catCounts": {
+        "Debt": 2
+      },
+      "samples": [
+        {
+          "code": "154737",
+          "name": "LAKSHYA OVERNIGHT FUND",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Overnight Fund",
+          "isin": "INF2ZPR01022"
+        },
+        {
+          "code": "154736",
+          "name": "LAKSHYA OVERNIGHT FUND",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income/Debt Oriented Schemes - Overnight Fund",
+          "isin": "INF2ZPR01014"
+        }
+      ]
+    }
+  ],
+  "verifiedAmcs": [
+    {
+      "code": "nippon-mf",
+      "name": "Nippon Life India Asset Management Limited",
+      "total": 1870,
+      "verifiedCount": 554,
+      "unverifiedCount": 1316,
+      "portalUrl": "https://mf.nipponindiaim.com",
+      "disclosureUrl": "https://mf.nipponindia.im/InvestorServices/Pages/Monthly-Portfolio-Disclosures.aspx",
+      "format": "xls",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "ETF/Index": 28,
+        "Debt": 1210,
+        "Other": 74,
+        "FoF": 4
+      },
+      "samples": [
+        {
+          "code": "154789",
+          "name": "Nippon India CRISIL-IBX FAR Gilt ETF",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Exchange Traded Funds (ETFs",
+          "isin": "INF204KC1HS1"
+        },
+        {
+          "code": "124679",
+          "name": "Reliance Interval Fund - II - Series 1",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Income",
+          "isin": "INF204KA1AI9"
+        },
+        {
+          "code": "124681",
+          "name": "Reliance Interval Fund - II - Series 1",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Income",
+          "isin": "INF204KA1AJ7"
+        }
+      ]
+    },
+    {
+      "code": "hdfc-mf",
+      "name": "HDFC Asset Management Company Limited",
+      "total": 579,
+      "verifiedCount": 12,
+      "unverifiedCount": 567,
+      "portalUrl": "https://www.hdfcfund.com",
+      "disclosureUrl": "https://www.hdfcfund.com/statutory-disclosure/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 90,
+        "Hybrid": 26,
+        "Debt": 328,
+        "Other": 18,
+        "ETF/Index": 79,
+        "FoF": 26
+      },
+      "samples": [
+        {
+          "code": "118929",
+          "name": "HDFC Long Term Advantage Plan",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF179K01WX8"
+        },
+        {
+          "code": "100998",
+          "name": "HDFC Long Term Advantage Plan",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF179K01996"
+        },
+        {
+          "code": "118928",
+          "name": "HDFC Long Term Advantage Plan",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - ELSS",
+          "isin": "INF179K01WV2"
+        }
+      ]
+    },
+    {
+      "code": "sbi-mf",
+      "name": "SBI Funds Management Limited",
+      "total": 494,
+      "verifiedCount": 276,
+      "unverifiedCount": 218,
+      "portalUrl": "https://www.sbimf.com",
+      "disclosureUrl": "https://www.sbimf.com/en-us/portfolios",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 33,
+        "Debt": 81,
+        "FoF": 20,
+        "ETF/Index": 68,
+        "Hybrid": 12,
+        "Other": 4
+      },
+      "samples": [
+        {
+          "code": "103616",
+          "name": "SBI Large Cap Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF200K01164"
+        },
+        {
+          "code": "103504",
+          "name": "SBI Large Cap Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF200K01180"
+        },
+        {
+          "code": "119834",
+          "name": "SBI FOCUSED FUND",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Focused Fund",
+          "isin": "INF200K01RH5"
+        }
+      ]
+    },
+    {
+      "code": "motilal-oswal-mf",
+      "name": "Motilal Oswal Mutual Fund",
+      "total": 220,
+      "verifiedCount": 4,
+      "unverifiedCount": 216,
+      "portalUrl": "https://www.motilaloswalmf.com",
+      "disclosureUrl": "https://www.motilaloswalmf.com/download/statutory-disclosure",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 86,
+        "FoF": 14,
+        "ETF/Index": 78,
+        "Debt": 28,
+        "Hybrid": 10
+      },
+      "samples": [
+        {
+          "code": "153256",
+          "name": "Motilal Oswal Innovation Opportunities Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Sectoral/ Thematic",
+          "isin": "INF247L01EM2"
+        },
+        {
+          "code": "152237",
+          "name": "Motilal Oswal Small Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Small Cap Fund",
+          "isin": "INF247L01BY3"
+        },
+        {
+          "code": "152235",
+          "name": "Motilal Oswal Small Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Small Cap Fund",
+          "isin": "INF247L01BZ0"
+        }
+      ]
+    },
+    {
+      "code": "dsp-mf",
+      "name": "DSP Mutual Fund",
+      "total": 361,
+      "verifiedCount": 161,
+      "unverifiedCount": 200,
+      "portalUrl": "https://www.dspim.com",
+      "disclosureUrl": "https://www.dspim.com/mandatory-disclosures/portfolio-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 68,
+        "Debt": 4,
+        "ETF/Index": 78,
+        "Hybrid": 18,
+        "FoF": 32
+      },
+      "samples": [
+        {
+          "code": "145454",
+          "name": "DSP Healthcare Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Sectoral Fund",
+          "isin": "INF740KA1LG1"
+        },
+        {
+          "code": "149190",
+          "name": "DSP FMP Series - 264 - 60M - 17D",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Close Ended Schemes(Income)",
+          "isin": "INF740KA1QH8"
+        },
+        {
+          "code": "149191",
+          "name": "DSP FMP Series - 264 - 60M - 17D",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Close Ended Schemes(Income)",
+          "isin": "INF740KA1QI6"
+        }
+      ]
+    },
+    {
+      "code": "tata-mf",
+      "name": "Tata Mutual Fund",
+      "total": 407,
+      "verifiedCount": 217,
+      "unverifiedCount": 190,
+      "portalUrl": "https://www.tatamutualfund.com",
+      "disclosureUrl": "https://www.tatamutualfund.com/downloads/portfolio",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 76,
+        "Equity": 28,
+        "FoF": 12,
+        "ETF/Index": 48,
+        "Hybrid": 24,
+        "Other": 2
+      },
+      "samples": [
+        {
+          "code": "119097",
+          "name": "Tata Dynamic Bond Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Dynamic Bond",
+          "isin": "INF277K01MV5"
+        },
+        {
+          "code": "101909",
+          "name": "Tata Dynamic Bond Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Dynamic Bond",
+          "isin": "INF277K01360"
+        },
+        {
+          "code": "101224",
+          "name": "Tata Dynamic Bond Fund",
+          "plan": "Regular",
+          "opt": "IDCW",
+          "cat": "Debt Scheme - Dynamic Bond",
+          "isin": "INF277K01DE0"
+        }
+      ]
+    },
+    {
+      "code": "helios-mf",
+      "name": "Helios Mutual Fund",
+      "total": 34,
+      "verifiedCount": 18,
+      "unverifiedCount": 16,
+      "portalUrl": "https://www.helioscapital.in",
+      "disclosureUrl": "https://www.helioscapital.in/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Equity": 12,
+        "Hybrid": 4
+      },
+      "samples": [
+        {
+          "code": "152941",
+          "name": "Helios Large & Mid Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Large & Mid Cap Fund",
+          "isin": "INF0R8701269"
+        },
+        {
+          "code": "152942",
+          "name": "Helios Large & Mid Cap Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Schemes - Large & Mid Cap Fund",
+          "isin": "INF0R8701277"
+        },
+        {
+          "code": "152943",
+          "name": "Helios Large & Mid Cap Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Equity Schemes - Large & Mid Cap Fund",
+          "isin": "INF0R8701236"
+        }
+      ]
+    },
+    {
+      "code": "zerodha-case-mf",
+      "name": "Zerodha CASE Mutual Fund",
+      "total": 25,
+      "verifiedCount": 9,
+      "unverifiedCount": 16,
+      "portalUrl": "https://www.zerodhafundhouse.com",
+      "disclosureUrl": "https://www.zerodhafundhouse.com/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "ETF/Index": 4,
+        "FoF": 3,
+        "Hybrid": 2,
+        "Debt": 1,
+        "Equity": 3,
+        "Other": 3
+      },
+      "samples": [
+        {
+          "code": "153811",
+          "name": "Zerodha CASE Nifty 8-13 Yr G-Sec ETF",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Exchange Traded Funds (ETFs",
+          "isin": "INF0R8F01133"
+        },
+        {
+          "code": "154813",
+          "name": "Zerodha CASE BSE TOP 10 BANKS ETF",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Exchange Traded Funds (ETFs",
+          "isin": "INF0R8F01265"
+        },
+        {
+          "code": "153905",
+          "name": "Zerodha CASE Nifty 50 ETF",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Exchange Traded Funds (ETFs",
+          "isin": "INF0R8F01166"
+        }
+      ]
+    },
+    {
+      "code": "baroda-bnp-paribas-mf",
+      "name": "Baroda BNP Paribas Mutual Fund",
+      "total": 255,
+      "verifiedCount": 240,
+      "unverifiedCount": 15,
+      "portalUrl": "https://www.barodabnpparibasmf.com",
+      "disclosureUrl": "https://www.barodabnpparibasmf.com/downloads/monthly-portfolio-disclosures",
+      "format": "xls",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "ETF/Index": 4,
+        "Other": 3,
+        "FoF": 8
+      },
+      "samples": [
+        {
+          "code": "151283",
+          "name": "Baroda BNP Paribas Nifty SDL December 2026 Index Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Other Scheme - Index Funds",
+          "isin": "INF251K01RL0"
+        },
+        {
+          "code": "151281",
+          "name": "Baroda BNP Paribas Nifty SDL December 2026 Index Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Other Scheme - Index Funds",
+          "isin": "INF251K01RM8"
+        },
+        {
+          "code": "151279",
+          "name": "Baroda BNP Paribas Nifty SDL December 2026 Index Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Other Scheme - Index Funds",
+          "isin": "INF251K01RI6"
+        }
+      ]
+    },
+    {
+      "code": "ppfas-mf",
+      "name": "PPFAS Asset Management Pvt. Ltd.",
+      "total": 28,
+      "verifiedCount": 18,
+      "unverifiedCount": 10,
+      "portalUrl": "https://amc.ppfas.com",
+      "disclosureUrl": "https://amc.ppfas.com/downloads/portfolio-disclosure/",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Hybrid": 6,
+        "Equity": 4
+      },
+      "samples": [
+        {
+          "code": "152469",
+          "name": "Parag Parikh Dynamic Asset Allocation Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage",
+          "isin": "INF879O01282"
+        },
+        {
+          "code": "154155",
+          "name": "Parag Parikh Large Cap Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF879O01332"
+        },
+        {
+          "code": "154156",
+          "name": "Parag Parikh Large Cap Fund",
+          "plan": "Direct",
+          "opt": "IDCW",
+          "cat": "Equity Scheme - Large Cap Fund",
+          "isin": "INF879O01357"
+        }
+      ]
+    },
+    {
+      "code": "capitalmind-mf",
+      "name": "Capitalmind Mutual Fund",
+      "total": 12,
+      "verifiedCount": 2,
+      "unverifiedCount": 10,
+      "portalUrl": "https://www.capitalmindmf.com",
+      "disclosureUrl": "https://www.capitalmindmf.com/downloads",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Debt": 2,
+        "Hybrid": 8
+      },
+      "samples": [
+        {
+          "code": "154011",
+          "name": "Capitalmind Liquid Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF226401034"
+        },
+        {
+          "code": "154010",
+          "name": "Capitalmind Liquid Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Debt Scheme - Liquid Fund",
+          "isin": "INF226401042"
+        },
+        {
+          "code": "154236",
+          "name": "Capitalmind Arbitrage Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Hybrid Scheme - Arbitrage Fund",
+          "isin": "INF226401117"
+        }
+      ]
+    },
+    {
+      "code": "groww-mf",
+      "name": "Groww Mutual Fund",
+      "total": 217,
+      "verifiedCount": 209,
+      "unverifiedCount": 8,
+      "portalUrl": "https://groww.in/mutual-funds/amc",
+      "disclosureUrl": "https://growwmf.in/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {
+        "Hybrid": 8
+      },
+      "samples": [
+        {
+          "code": "154325",
+          "name": "Groww Arbitrage Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Hybrid Schemes - Arbitrage Fund",
+          "isin": "INF666M01OQ1"
+        },
+        {
+          "code": "154320",
+          "name": "Groww Arbitrage Fund",
+          "plan": "Direct",
+          "opt": "Growth",
+          "cat": "Hybrid Schemes - Arbitrage Fund",
+          "isin": "INF666M01ON8"
+        },
+        {
+          "code": "154324",
+          "name": "Groww Arbitrage Fund",
+          "plan": "Regular",
+          "opt": "Growth",
+          "cat": "Hybrid Schemes - Arbitrage Fund",
+          "isin": "INF666M01OR9"
+        }
+      ]
+    },
+    {
+      "code": "quantum-mf",
+      "name": "Quantum Mutual Fund",
+      "total": 44,
+      "verifiedCount": 44,
+      "unverifiedCount": 0,
+      "portalUrl": "https://www.quantumamc.com",
+      "disclosureUrl": "https://www.quantumamc.com/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {},
+      "samples": []
+    },
+    {
+      "code": "samco-mf",
+      "name": "Samco Mutual Fund",
+      "total": 29,
+      "verifiedCount": 29,
+      "unverifiedCount": 0,
+      "portalUrl": "https://www.samcomf.com",
+      "disclosureUrl": "https://www.samcomf.com/statutory-disclosures",
+      "format": "xlsx",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {},
+      "samples": []
+    },
+    {
+      "code": "monarch-mf",
+      "name": "Monarch Mutual Fund",
+      "total": 4,
+      "verifiedCount": 4,
+      "unverifiedCount": 0,
+      "portalUrl": "https://www.monarchmf.com",
+      "disclosureUrl": "https://www.monarchmf.com/downloads/portfolio-disclosures",
+      "format": "xls",
+      "status": "ACTIVE_DISCLOSURE",
+      "catCounts": {},
+      "samples": []
+    }
+  ]
+}

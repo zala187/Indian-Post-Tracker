@@ -1,0 +1,1653 @@
+{
+  "240": {
+    "B240": {
+      "cell": "B240",
+      "type": "s",
+      "formula": null,
+      "rawVal": "431",
+      "displayVal": "Treasury Bills"
+    },
+    "C240": {
+      "cell": "C240",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D240": {
+      "cell": "D240",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E240": {
+      "cell": "E240",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F240": {
+      "cell": "F240",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G240": {
+      "cell": "G240",
+      "type": "",
+      "formula": null,
+      "rawVal": "117604.17000000001",
+      "displayVal": "117604.17000000001"
+    },
+    "H240": {
+      "cell": "H240",
+      "type": "",
+      "formula": null,
+      "rawVal": "1.6353567752699995E-2",
+      "displayVal": "1.6353567752699995E-2"
+    },
+    "I240": {
+      "cell": "I240",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J240": {
+      "cell": "J240",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "241": {
+    "B241": {
+      "cell": "B241",
+      "type": "s",
+      "formula": null,
+      "rawVal": "432",
+      "displayVal": "182 Days Treasury Bills"
+    },
+    "C241": {
+      "cell": "C241",
+      "type": "s",
+      "formula": null,
+      "rawVal": "433",
+      "displayVal": "IN002026Y022"
+    },
+    "D241": {
+      "cell": "D241",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E241": {
+      "cell": "E241",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F241": {
+      "cell": "F241",
+      "type": "",
+      "formula": null,
+      "rawVal": "30000000",
+      "displayVal": "30000000"
+    },
+    "G241": {
+      "cell": "G241",
+      "type": "",
+      "formula": null,
+      "rawVal": "29940",
+      "displayVal": "29940"
+    },
+    "H241": {
+      "cell": "H241",
+      "type": "",
+      "formula": null,
+      "rawVal": "4.1633372229000001E-3",
+      "displayVal": "4.1633372229000001E-3"
+    },
+    "I241": {
+      "cell": "I241",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.23",
+      "displayVal": "5.23"
+    },
+    "J241": {
+      "cell": "J241",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "242": {
+    "B242": {
+      "cell": "B242",
+      "type": "s",
+      "formula": null,
+      "rawVal": "434",
+      "displayVal": "91 Days Treasury Bills"
+    },
+    "C242": {
+      "cell": "C242",
+      "type": "s",
+      "formula": null,
+      "rawVal": "435",
+      "displayVal": "IN002026X131"
+    },
+    "D242": {
+      "cell": "D242",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E242": {
+      "cell": "E242",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F242": {
+      "cell": "F242",
+      "type": "",
+      "formula": null,
+      "rawVal": "20000000",
+      "displayVal": "20000000"
+    },
+    "G242": {
+      "cell": "G242",
+      "type": "",
+      "formula": null,
+      "rawVal": "20000",
+      "displayVal": "20000"
+    },
+    "H242": {
+      "cell": "H242",
+      "type": "",
+      "formula": null,
+      "rawVal": "2.7811203893E-3",
+      "displayVal": "2.7811203893E-3"
+    },
+    "I242": {
+      "cell": "I242",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.3",
+      "displayVal": "5.3"
+    },
+    "J242": {
+      "cell": "J242",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "243": {
+    "B243": {
+      "cell": "B243",
+      "type": "s",
+      "formula": null,
+      "rawVal": "434",
+      "displayVal": "91 Days Treasury Bills"
+    },
+    "C243": {
+      "cell": "C243",
+      "type": "s",
+      "formula": null,
+      "rawVal": "436",
+      "displayVal": "IN002026X156"
+    },
+    "D243": {
+      "cell": "D243",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E243": {
+      "cell": "E243",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F243": {
+      "cell": "F243",
+      "type": "",
+      "formula": null,
+      "rawVal": "16600000",
+      "displayVal": "16600000"
+    },
+    "G243": {
+      "cell": "G243",
+      "type": "",
+      "formula": null,
+      "rawVal": "16566.8",
+      "displayVal": "16566.8"
+    },
+    "H243": {
+      "cell": "H243",
+      "type": "",
+      "formula": null,
+      "rawVal": "2.3037132633000001E-3",
+      "displayVal": "2.3037132633000001E-3"
+    },
+    "I243": {
+      "cell": "I243",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.23",
+      "displayVal": "5.23"
+    },
+    "J243": {
+      "cell": "J243",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "244": {
+    "B244": {
+      "cell": "B244",
+      "type": "s",
+      "formula": null,
+      "rawVal": "434",
+      "displayVal": "91 Days Treasury Bills"
+    },
+    "C244": {
+      "cell": "C244",
+      "type": "s",
+      "formula": null,
+      "rawVal": "437",
+      "displayVal": "IN002026X248"
+    },
+    "D244": {
+      "cell": "D244",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E244": {
+      "cell": "E244",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F244": {
+      "cell": "F244",
+      "type": "",
+      "formula": null,
+      "rawVal": "14900000",
+      "displayVal": "14900000"
+    },
+    "G244": {
+      "cell": "G244",
+      "type": "",
+      "formula": null,
+      "rawVal": "14729.11",
+      "displayVal": "14729.11"
+    },
+    "H244": {
+      "cell": "H244",
+      "type": "",
+      "formula": null,
+      "rawVal": "2.0481714068999999E-3",
+      "displayVal": "2.0481714068999999E-3"
+    },
+    "I244": {
+      "cell": "I244",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.5",
+      "displayVal": "5.5"
+    },
+    "J244": {
+      "cell": "J244",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "245": {
+    "B245": {
+      "cell": "B245",
+      "type": "s",
+      "formula": null,
+      "rawVal": "438",
+      "displayVal": "364 Days Treasury Bills"
+    },
+    "C245": {
+      "cell": "C245",
+      "type": "s",
+      "formula": null,
+      "rawVal": "439",
+      "displayVal": "IN002025Z286"
+    },
+    "D245": {
+      "cell": "D245",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E245": {
+      "cell": "E245",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F245": {
+      "cell": "F245",
+      "type": "",
+      "formula": null,
+      "rawVal": "12500000",
+      "displayVal": "12500000"
+    },
+    "G245": {
+      "cell": "G245",
+      "type": "",
+      "formula": null,
+      "rawVal": "12487.55",
+      "displayVal": "12487.55"
+    },
+    "H245": {
+      "cell": "H245",
+      "type": "",
+      "formula": null,
+      "rawVal": "1.7364689959E-3",
+      "displayVal": "1.7364689959E-3"
+    },
+    "I245": {
+      "cell": "I245",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.2",
+      "displayVal": "5.2"
+    },
+    "J245": {
+      "cell": "J245",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "246": {
+    "B246": {
+      "cell": "B246",
+      "type": "s",
+      "formula": null,
+      "rawVal": "438",
+      "displayVal": "364 Days Treasury Bills"
+    },
+    "C246": {
+      "cell": "C246",
+      "type": "s",
+      "formula": null,
+      "rawVal": "440",
+      "displayVal": "IN002025Z377"
+    },
+    "D246": {
+      "cell": "D246",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E246": {
+      "cell": "E246",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F246": {
+      "cell": "F246",
+      "type": "",
+      "formula": null,
+      "rawVal": "12000000",
+      "displayVal": "12000000"
+    },
+    "G246": {
+      "cell": "G246",
+      "type": "",
+      "formula": null,
+      "rawVal": "11877.79",
+      "displayVal": "11877.79"
+    },
+    "H246": {
+      "cell": "H246",
+      "type": "",
+      "formula": null,
+      "rawVal": "1.6516781973999999E-3",
+      "displayVal": "1.6516781973999999E-3"
+    },
+    "I246": {
+      "cell": "I246",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.37",
+      "displayVal": "5.37"
+    },
+    "J246": {
+      "cell": "J246",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "247": {
+    "B247": {
+      "cell": "B247",
+      "type": "s",
+      "formula": null,
+      "rawVal": "434",
+      "displayVal": "91 Days Treasury Bills"
+    },
+    "C247": {
+      "cell": "C247",
+      "type": "s",
+      "formula": null,
+      "rawVal": "441",
+      "displayVal": "IN002026X222"
+    },
+    "D247": {
+      "cell": "D247",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E247": {
+      "cell": "E247",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F247": {
+      "cell": "F247",
+      "type": "",
+      "formula": null,
+      "rawVal": "4400000",
+      "displayVal": "4400000"
+    },
+    "G247": {
+      "cell": "G247",
+      "type": "",
+      "formula": null,
+      "rawVal": "4359.63",
+      "displayVal": "4359.63"
+    },
+    "H247": {
+      "cell": "H247",
+      "type": "",
+      "formula": null,
+      "rawVal": "6.0623279410000001E-4",
+      "displayVal": "6.0623279410000001E-4"
+    },
+    "I247": {
+      "cell": "I247",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.37",
+      "displayVal": "5.37"
+    },
+    "J247": {
+      "cell": "J247",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "248": {
+    "B248": {
+      "cell": "B248",
+      "type": "s",
+      "formula": null,
+      "rawVal": "438",
+      "displayVal": "364 Days Treasury Bills"
+    },
+    "C248": {
+      "cell": "C248",
+      "type": "s",
+      "formula": null,
+      "rawVal": "442",
+      "displayVal": "IN002025Z294"
+    },
+    "D248": {
+      "cell": "D248",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E248": {
+      "cell": "E248",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F248": {
+      "cell": "F248",
+      "type": "",
+      "formula": null,
+      "rawVal": "3700000",
+      "displayVal": "3700000"
+    },
+    "G248": {
+      "cell": "G248",
+      "type": "",
+      "formula": null,
+      "rawVal": "3692.6",
+      "displayVal": "3692.6"
+    },
+    "H248": {
+      "cell": "H248",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.1347825740000002E-4",
+      "displayVal": "5.1347825740000002E-4"
+    },
+    "I248": {
+      "cell": "I248",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.23",
+      "displayVal": "5.23"
+    },
+    "J248": {
+      "cell": "J248",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "249": {
+    "B249": {
+      "cell": "B249",
+      "type": "s",
+      "formula": null,
+      "rawVal": "434",
+      "displayVal": "91 Days Treasury Bills"
+    },
+    "C249": {
+      "cell": "C249",
+      "type": "s",
+      "formula": null,
+      "rawVal": "443",
+      "displayVal": "IN002026X255"
+    },
+    "D249": {
+      "cell": "D249",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E249": {
+      "cell": "E249",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F249": {
+      "cell": "F249",
+      "type": "",
+      "formula": null,
+      "rawVal": "3700000",
+      "displayVal": "3700000"
+    },
+    "G249": {
+      "cell": "G249",
+      "type": "",
+      "formula": null,
+      "rawVal": "3653.75",
+      "displayVal": "3653.75"
+    },
+    "H249": {
+      "cell": "H249",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.0807593110000003E-4",
+      "displayVal": "5.0807593110000003E-4"
+    },
+    "I249": {
+      "cell": "I249",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.5",
+      "displayVal": "5.5"
+    },
+    "J249": {
+      "cell": "J249",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "250": {
+    "B250": {
+      "cell": "B250",
+      "type": "s",
+      "formula": null,
+      "rawVal": "434",
+      "displayVal": "91 Days Treasury Bills"
+    },
+    "C250": {
+      "cell": "C250",
+      "type": "s",
+      "formula": null,
+      "rawVal": "444",
+      "displayVal": "IN002026X230"
+    },
+    "D250": {
+      "cell": "D250",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E250": {
+      "cell": "E250",
+      "type": "s",
+      "formula": null,
+      "rawVal": "270",
+      "displayVal": "SOV"
+    },
+    "F250": {
+      "cell": "F250",
+      "type": "",
+      "formula": null,
+      "rawVal": "300000",
+      "displayVal": "300000"
+    },
+    "G250": {
+      "cell": "G250",
+      "type": "",
+      "formula": null,
+      "rawVal": "296.94",
+      "displayVal": "296.94"
+    },
+    "H250": {
+      "cell": "H250",
+      "type": "s",
+      "formula": null,
+      "rawVal": "259",
+      "displayVal": "^"
+    },
+    "I250": {
+      "cell": "I250",
+      "type": "",
+      "formula": null,
+      "rawVal": "5.37",
+      "displayVal": "5.37"
+    },
+    "J250": {
+      "cell": "J250",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "251": {
+    "B251": {
+      "cell": "B251",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J251": {
+      "cell": "J251",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "252": {
+    "B252": {
+      "cell": "B252",
+      "type": "s",
+      "formula": null,
+      "rawVal": "445",
+      "displayVal": "Reverse Repo"
+    },
+    "C252": {
+      "cell": "C252",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D252": {
+      "cell": "D252",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E252": {
+      "cell": "E252",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F252": {
+      "cell": "F252",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G252": {
+      "cell": "G252",
+      "type": "",
+      "formula": null,
+      "rawVal": "49999.71",
+      "displayVal": "49999.71"
+    },
+    "H252": {
+      "cell": "H252",
+      "type": "",
+      "formula": null,
+      "rawVal": "6.9527606471999999E-3",
+      "displayVal": "6.9527606471999999E-3"
+    },
+    "I252": {
+      "cell": "I252",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J252": {
+      "cell": "J252",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "253": {
+    "B253": {
+      "cell": "B253",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J253": {
+      "cell": "J253",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "254": {
+    "B254": {
+      "cell": "B254",
+      "type": "s",
+      "formula": null,
+      "rawVal": "446",
+      "displayVal": "Units of Infrastructure Investment Trusts (InvITs)"
+    },
+    "C254": {
+      "cell": "C254",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D254": {
+      "cell": "D254",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E254": {
+      "cell": "E254",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F254": {
+      "cell": "F254",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G254": {
+      "cell": "G254",
+      "type": "",
+      "formula": null,
+      "rawVal": "20425.879999999997",
+      "displayVal": "20425.879999999997"
+    },
+    "H254": {
+      "cell": "H254",
+      "type": "",
+      "formula": null,
+      "rawVal": "2.8403415668000003E-3",
+      "displayVal": "2.8403415668000003E-3"
+    },
+    "I254": {
+      "cell": "I254",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J254": {
+      "cell": "J254",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "255": {
+    "B255": {
+      "cell": "B255",
+      "type": "s",
+      "formula": null,
+      "rawVal": "447",
+      "displayVal": "Altius Telecom Infrastructure Trust"
+    },
+    "C255": {
+      "cell": "C255",
+      "type": "s",
+      "formula": null,
+      "rawVal": "448",
+      "displayVal": "INE0BWS23018"
+    },
+    "D255": {
+      "cell": "D255",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E255": {
+      "cell": "E255",
+      "type": "s",
+      "formula": null,
+      "rawVal": "449",
+      "displayVal": "Units of Infrastructure Investment Trusts"
+    },
+    "F255": {
+      "cell": "F255",
+      "type": "",
+      "formula": null,
+      "rawVal": "8000000",
+      "displayVal": "8000000"
+    },
+    "G255": {
+      "cell": "G255",
+      "type": "",
+      "formula": null,
+      "rawVal": "14320",
+      "displayVal": "14320"
+    },
+    "H255": {
+      "cell": "H255",
+      "type": "",
+      "formula": null,
+      "rawVal": "1.9912821987000001E-3",
+      "displayVal": "1.9912821987000001E-3"
+    },
+    "I255": {
+      "cell": "I255",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J255": {
+      "cell": "J255",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "256": {
+    "B256": {
+      "cell": "B256",
+      "type": "s",
+      "formula": null,
+      "rawVal": "450",
+      "displayVal": "Indus Infra Trust"
+    },
+    "C256": {
+      "cell": "C256",
+      "type": "s",
+      "formula": null,
+      "rawVal": "451",
+      "displayVal": "INE0NHL23019"
+    },
+    "D256": {
+      "cell": "D256",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E256": {
+      "cell": "E256",
+      "type": "s",
+      "formula": null,
+      "rawVal": "449",
+      "displayVal": "Units of Infrastructure Investment Trusts"
+    },
+    "F256": {
+      "cell": "F256",
+      "type": "",
+      "formula": null,
+      "rawVal": "3999900",
+      "displayVal": "3999900"
+    },
+    "G256": {
+      "cell": "G256",
+      "type": "",
+      "formula": null,
+      "rawVal": "5197.87",
+      "displayVal": "5197.87"
+    },
+    "H256": {
+      "cell": "H256",
+      "type": "",
+      "formula": null,
+      "rawVal": "7.2279511190000004E-4",
+      "displayVal": "7.2279511190000004E-4"
+    },
+    "I256": {
+      "cell": "I256",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J256": {
+      "cell": "J256",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "257": {
+    "B257": {
+      "cell": "B257",
+      "type": "s",
+      "formula": null,
+      "rawVal": "452",
+      "displayVal": "Raajmarg Infra Investment Trust"
+    },
+    "C257": {
+      "cell": "C257",
+      "type": "s",
+      "formula": null,
+      "rawVal": "453",
+      "displayVal": "INE2PB023011"
+    },
+    "D257": {
+      "cell": "D257",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E257": {
+      "cell": "E257",
+      "type": "s",
+      "formula": null,
+      "rawVal": "449",
+      "displayVal": "Units of Infrastructure Investment Trusts"
+    },
+    "F257": {
+      "cell": "F257",
+      "type": "",
+      "formula": null,
+      "rawVal": "750481",
+      "displayVal": "750481"
+    },
+    "G257": {
+      "cell": "G257",
+      "type": "",
+      "formula": null,
+      "rawVal": "908.01",
+      "displayVal": "908.01"
+    },
+    "H257": {
+      "cell": "H257",
+      "type": "",
+      "formula": null,
+      "rawVal": "1.262642562E-4",
+      "displayVal": "1.262642562E-4"
+    },
+    "I257": {
+      "cell": "I257",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J257": {
+      "cell": "J257",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "258": {
+    "B258": {
+      "cell": "B258",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J258": {
+      "cell": "J258",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "259": {
+    "B259": {
+      "cell": "B259",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J259": {
+      "cell": "J259",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "260": {
+    "B260": {
+      "cell": "B260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "454",
+      "displayVal": "Units of an Alternative Investment Fund (AIF)"
+    },
+    "C260": {
+      "cell": "C260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D260": {
+      "cell": "D260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E260": {
+      "cell": "E260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F260": {
+      "cell": "F260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G260": {
+      "cell": "G260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "266",
+      "displayVal": "Nil"
+    },
+    "H260": {
+      "cell": "H260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "266",
+      "displayVal": "Nil"
+    },
+    "I260": {
+      "cell": "I260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J260": {
+      "cell": "J260",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "261": {
+    "B261": {
+      "cell": "B261",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J261": {
+      "cell": "J261",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "262": {
+    "B262": {
+      "cell": "B262",
+      "type": "s",
+      "formula": null,
+      "rawVal": "455",
+      "displayVal": "TREPS"
+    },
+    "C262": {
+      "cell": "C262",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D262": {
+      "cell": "D262",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E262": {
+      "cell": "E262",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F262": {
+      "cell": "F262",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G262": {
+      "cell": "G262",
+      "type": "",
+      "formula": null,
+      "rawVal": "210710.75",
+      "displayVal": "210710.75"
+    },
+    "H262": {
+      "cell": "H262",
+      "type": "",
+      "formula": null,
+      "rawVal": "2.9300598154200001E-2",
+      "displayVal": "2.9300598154200001E-2"
+    },
+    "I262": {
+      "cell": "I262",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J262": {
+      "cell": "J262",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "263": {
+    "B263": {
+      "cell": "B263",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J263": {
+      "cell": "J263",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "264": {
+    "B264": {
+      "cell": "B264",
+      "type": "s",
+      "formula": null,
+      "rawVal": "456",
+      "displayVal": "Others"
+    },
+    "C264": {
+      "cell": "C264",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D264": {
+      "cell": "D264",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E264": {
+      "cell": "E264",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F264": {
+      "cell": "F264",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G264": {
+      "cell": "G264",
+      "type": "",
+      "formula": null,
+      "rawVal": "20403.744396400001",
+      "displayVal": "20403.744396400001"
+    },
+    "H264": {
+      "cell": "H264",
+      "type": "",
+      "formula": null,
+      "rawVal": "2.8372634779999998E-3",
+      "displayVal": "2.8372634779999998E-3"
+    },
+    "I264": {
+      "cell": "I264",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J264": {
+      "cell": "J264",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "265": {
+    "B265": {
+      "cell": "B265",
+      "type": "s",
+      "formula": null,
+      "rawVal": "457",
+      "displayVal": "Cash Margin - Derivatives"
+    },
+    "C265": {
+      "cell": "C265",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E265": {
+      "cell": "E265",
+      "type": "",
+      "formula": null,
+      "rawVal": "20403.744396400001",
+      "displayVal": "20403.744396400001"
+    },
+    "H265": {
+      "cell": "H265",
+      "type": "",
+      "formula": null,
+      "rawVal": "2.8372634779999998E-3",
+      "displayVal": "2.8372634779999998E-3"
+    },
+    "I265": {
+      "cell": "I265",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J265": {
+      "cell": "J265",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "266": {
+    "B266": {
+      "cell": "B266",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J266": {
+      "cell": "J266",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "267": {
+    "B267": {
+      "cell": "B267",
+      "type": "s",
+      "formula": null,
+      "rawVal": "458",
+      "displayVal": "Net Current Assets"
+    },
+    "C267": {
+      "cell": "C267",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D267": {
+      "cell": "D267",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E267": {
+      "cell": "E267",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F267": {
+      "cell": "F267",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G267": {
+      "cell": "G267",
+      "type": "",
+      "formula": null,
+      "rawVal": "-10157.570407610052",
+      "displayVal": "-10157.570407610052"
+    },
+    "H267": {
+      "cell": "H267",
+      "type": "",
+      "formula": null,
+      "rawVal": "-1.4124713082960096E-3",
+      "displayVal": "-1.4124713082960096E-3"
+    },
+    "I267": {
+      "cell": "I267",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J267": {
+      "cell": "J267",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "268": {
+    "B268": {
+      "cell": "B268",
+      "type": "s",
+      "formula": null,
+      "rawVal": "459",
+      "displayVal": "Total Net Assets"
+    },
+    "C268": {
+      "cell": "C268",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D268": {
+      "cell": "D268",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E268": {
+      "cell": "E268",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F268": {
+      "cell": "F268",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G268": {
+      "cell": "G268",
+      "type": "",
+      "formula": null,
+      "rawVal": "7191346.3639887897",
+      "displayVal": "7191346.3639887897"
+    },
+    "H268": {
+      "cell": "H268",
+      "type": "",
+      "formula": null,
+      "rawVal": "0.99999999998910405",
+      "displayVal": "0.99999999998910405"
+    },
+    "I268": {
+      "cell": "I268",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J268": {
+      "cell": "J268",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "269": {
+    "B269": {
+      "cell": "B269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "C269": {
+      "cell": "C269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D269": {
+      "cell": "D269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E269": {
+      "cell": "E269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F269": {
+      "cell": "F269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G269": {
+      "cell": "G269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "H269": {
+      "cell": "H269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "I269": {
+      "cell": "I269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J269": {
+      "cell": "J269",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  },
+  "270": {
+    "B270": {
+      "cell": "B270",
+      "type": "s",
+      "formula": null,
+      "rawVal": "460",
+      "displayVal": "INTEREST RATE SWAPS (At Notional Value) "
+    },
+    "C270": {
+      "cell": "C270",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "D270": {
+      "cell": "D270",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "E270": {
+      "cell": "E270",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "F270": {
+      "cell": "F270",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "G270": {
+      "cell": "G270",
+      "type": "",
+      "formula": null,
+      "rawVal": "225000",
+      "displayVal": "225000"
+    },
+    "H270": {
+      "cell": "H270",
+      "type": "",
+      "formula": null,
+      "rawVal": "3.128760438055167E-2",
+      "displayVal": "3.128760438055167E-2"
+    },
+    "I270": {
+      "cell": "I270",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    },
+    "J270": {
+      "cell": "J270",
+      "type": "s",
+      "formula": null,
+      "rawVal": "13",
+      "displayVal": "13"
+    }
+  }
+}

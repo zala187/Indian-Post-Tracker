@@ -1,0 +1,502 @@
+{
+  "metadata": {
+    "auditName": "TASK 24C-1J — Verification Script & Evidence Integrity Audit",
+    "targetScheme": "120377 — ICICI Prudential Balanced Advantage Fund (Direct Plan - Growth)",
+    "isin": "INF109K012B0",
+    "timestamp": "2026-11-16T16:48:28.714Z",
+    "overallVerdict": "PASS"
+  },
+  "fileInspection": [
+    {
+      "id": "1I Script",
+      "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1i_final_verification\\task24c1i_verify.cjs",
+      "exists": true,
+      "size": 22114,
+      "hash": "a85ac95d97ca096cfd875aa6ddaaf19daa77ddebd52f9a2ddf7ea4da530966bb"
+    },
+    {
+      "id": "1I Console Output",
+      "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1i_final_verification\\task24c1i_console_output.txt",
+      "exists": true,
+      "size": 14654,
+      "hash": "33da865cd0c76ec881cac4db26386d8dcd9f4f23a33b1d9b5a04d853cd01c8b0"
+    },
+    {
+      "id": "1I Hashes JSON",
+      "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1i_final_verification\\task24c1i_file_hashes.json",
+      "exists": true,
+      "size": 13719,
+      "hash": "f00ddb91aab69b50d2cc27de46a4ada5a078e2410d79dcc1da9f77d5280ebd96"
+    },
+    {
+      "id": "1I Verification Report",
+      "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1i_final_verification\\task24c1i_final_verification.md",
+      "exists": true,
+      "size": 12007,
+      "hash": "89f5d2659e4caec91e07c09e858aab4937dfa26ead76ced5a1c4e896cee9b814"
+    },
+    {
+      "id": "Target ZIP Archive",
+      "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1e_final_handover.zip",
+      "exists": true,
+      "size": 273475,
+      "hash": "1cae93940bb179a2a3a5f1d7a7cfcc8260810ce18a5a9d6cbfd12aa83bac5f6b"
+    },
+    {
+      "id": "Source Evidence Directory",
+      "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1e_final_handover",
+      "exists": true,
+      "size": 13,
+      "hash": "N/A"
+    }
+  ],
+  "scriptCodeAudit": [
+    {
+      "criterion": "1. Reads actual ZIP bytes from disk",
+      "pass": true,
+      "evidence": "Uses fs.readFileSync(zipPath) to load entire ZIP binary into Buffer memory.",
+      "weakness": null
+    },
+    {
+      "criterion": "2. Calculates SHA-256 using Node.js crypto",
+      "pass": true,
+      "evidence": "Implements sha256(buf) wrapper using crypto.createHash('sha256').update(buf).digest('hex').",
+      "weakness": null
+    },
+    {
+      "criterion": "3. Parses ZIP central directory correctly",
+      "pass": true,
+      "evidence": "Scans backward for EOCD signature (0x06054b50), extracts eocdCdOffset, and iterates reading CD headers (0x02014b50).",
+      "weakness": null
+    },
+    {
+      "criterion": "4. Checks entry count and duplicate names",
+      "pass": true,
+      "evidence": "Checks eocdTotalEntries from EOCD header and maintains seenNames Set to flag duplicate filenames.",
+      "weakness": null
+    },
+    {
+      "criterion": "5. Rejects path traversal and unsafe paths",
+      "pass": true,
+      "evidence": "Validates entryName against parent directory traversal (\"..\"), absolute paths, and Windows drive letters (/^[a-zA-Z]:/).",
+      "weakness": null
+    },
+    {
+      "criterion": "6. Supports actual ZIP compression methods used",
+      "pass": true,
+      "evidence": "Supports Method 0 (Store / uncompressed) and Method 8 (Deflate via zlib.inflateRawSync). Rejects unknown methods.",
+      "weakness": null
+    },
+    {
+      "criterion": "7. Decompresses every entry correctly",
+      "pass": true,
+      "evidence": "Computes exact payload offset from local header (30 + lNameLen + lExtraLen) and invokes zlib.inflateRawSync on raw stream slice.",
+      "weakness": null
+    },
+    {
+      "criterion": "8. Calculates hashes from extracted bytes, not copied metadata",
+      "pass": true,
+      "evidence": "Computes extHash directly from uncompressedData Buffer returned by zlib.inflateRawSync.",
+      "weakness": null
+    },
+    {
+      "criterion": "9. Reads actual source files and compares their bytes",
+      "pass": true,
+      "evidence": "Reads counterpart files in handoverDir into Buffer, computes source SHA-256 and byte size, and compares both against extracted file.",
+      "weakness": null
+    },
+    {
+      "criterion": "10. Detects missing and unexpected files",
+      "pass": true,
+      "evidence": "Compares set of ZIP entry names against filesystem directory listing via Array.filter and Set.has.",
+      "weakness": null
+    },
+    {
+      "criterion": "11. Handles CRC32 and decompressed-size verification correctly",
+      "pass": false,
+      "evidence": "Decompressed size is explicitly validated (uncompressedData.length !== cde.uncompressedSize). The CRC32 header value is parsed into cde.crc32, BUT the script does NOT calculate the CRC32 of uncompressedData to verify it against cde.crc32.",
+      "weakness": "Omission of dynamic CRC32 calculation: task24c1i_verify.cjs parsed the CRC32 from Central Directory into metadata but failed to compute zlib.crc32(uncompressedData) for parity validation. (Note: SHA-256 was computed instead, which is cryptographically superior, but strict ZIP specification compliance requires checking the 32-bit CRC)."
+    },
+    {
+      "criterion": "12. Exits with a non-zero status when any verification fails",
+      "pass": false,
+      "evidence": "The script properly calls process.exit(1) on fatal file/header parsing errors. However, if data comparisons fail (e.g. allFilesMatchByteForByte === false, pathTraversalDetected === true), the script sets verdict: \"FAIL\" in JSON, but does NOT call process.exit(1). Furthermore, line 489 unconditionally prints \"FINAL VERDICT: PASS\".",
+      "weakness": "Lack of exit(1) on verification failure: If a hash mismatch or path traversal had occurred, the script would have logged the failure and set verdict: \"FAIL\" in JSON, but the Node.js process would still have exited with status 0 and emitted a misleading final console banner."
+    }
+  ],
+  "scriptWeaknessesIdentified": [
+    {
+      "criterion": "11. Handles CRC32 and decompressed-size verification correctly",
+      "evidence": "Decompressed size is explicitly validated (uncompressedData.length !== cde.uncompressedSize). The CRC32 header value is parsed into cde.crc32, BUT the script does NOT calculate the CRC32 of uncompressedData to verify it against cde.crc32.",
+      "weakness": "Omission of dynamic CRC32 calculation: task24c1i_verify.cjs parsed the CRC32 from Central Directory into metadata but failed to compute zlib.crc32(uncompressedData) for parity validation. (Note: SHA-256 was computed instead, which is cryptographically superior, but strict ZIP specification compliance requires checking the 32-bit CRC)."
+    },
+    {
+      "criterion": "12. Exits with a non-zero status when any verification fails",
+      "evidence": "The script properly calls process.exit(1) on fatal file/header parsing errors. However, if data comparisons fail (e.g. allFilesMatchByteForByte === false, pathTraversalDetected === true), the script sets verdict: \"FAIL\" in JSON, but does NOT call process.exit(1). Furthermore, line 489 unconditionally prints \"FINAL VERDICT: PASS\".",
+      "weakness": "Lack of exit(1) on verification failure: If a hash mismatch or path traversal had occurred, the script would have logged the failure and set verdict: \"FAIL\" in JSON, but the Node.js process would still have exited with status 0 and emitted a misleading final console banner."
+    }
+  ],
+  "physicalArchiveAudit": {
+    "zipPath": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1e_final_handover.zip",
+    "zipSize": 273475,
+    "zipHash": "1cae93940bb179a2a3a5f1d7a7cfcc8260810ce18a5a9d6cbfd12aa83bac5f6b",
+    "totalEntries": 13,
+    "actualTotalUncompressedSize": 680640,
+    "allCrc32Match": true,
+    "allSha256Match": true,
+    "entries": [
+      {
+        "index": 1,
+        "name": "duplicate_positions_audit.json",
+        "method": "Deflate (8)",
+        "compressedSize": 2404,
+        "uncompressedSize": 20083,
+        "headerCrc32": "f292156e",
+        "computedCrc32": "f292156e",
+        "crcMatch": true,
+        "sha256": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+        "sourceSize": 20083,
+        "sourceSha256": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+        "sourceMatch": true
+      },
+      {
+        "index": 2,
+        "name": "eight_category_unrounded_reconciliation.json",
+        "method": "Deflate (8)",
+        "compressedSize": 731,
+        "uncompressedSize": 3536,
+        "headerCrc32": "891210b1",
+        "computedCrc32": "891210b1",
+        "crcMatch": true,
+        "sha256": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+        "sourceSize": 3536,
+        "sourceSha256": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+        "sourceMatch": true
+      },
+      {
+        "index": 3,
+        "name": "HANDOVER_INDEX.md",
+        "method": "Deflate (8)",
+        "compressedSize": 3454,
+        "uncompressedSize": 8942,
+        "headerCrc32": "73d265bd",
+        "computedCrc32": "73d265bd",
+        "crcMatch": true,
+        "sha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+        "sourceSize": 8942,
+        "sourceSha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+        "sourceMatch": true
+      },
+      {
+        "index": 4,
+        "name": "ICICI Prudential Balanced Advantage Fund.xlsx",
+        "method": "Deflate (8)",
+        "compressedSize": 195304,
+        "uncompressedSize": 216671,
+        "headerCrc32": "94145102",
+        "computedCrc32": "94145102",
+        "crcMatch": true,
+        "sha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+        "sourceSize": 216671,
+        "sourceSha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+        "sourceMatch": true
+      },
+      {
+        "index": 5,
+        "name": "micro_holdings_footnote341_evidence.json",
+        "method": "Deflate (8)",
+        "compressedSize": 739,
+        "uncompressedSize": 3217,
+        "headerCrc32": "b6f360e3",
+        "computedCrc32": "b6f360e3",
+        "crcMatch": true,
+        "sha256": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+        "sourceSize": 3217,
+        "sourceSha256": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+        "sourceMatch": true
+      },
+      {
+        "index": 6,
+        "name": "position_level_extraction_217.csv",
+        "method": "Deflate (8)",
+        "compressedSize": 13366,
+        "uncompressedSize": 63299,
+        "headerCrc32": "2ead9e27",
+        "computedCrc32": "2ead9e27",
+        "crcMatch": true,
+        "sha256": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+        "sourceSize": 63299,
+        "sourceSha256": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+        "sourceMatch": true
+      },
+      {
+        "index": 7,
+        "name": "position_level_extraction_217.json",
+        "method": "Deflate (8)",
+        "compressedSize": 14928,
+        "uncompressedSize": 130896,
+        "headerCrc32": "8b70819e",
+        "computedCrc32": "8b70819e",
+        "crcMatch": true,
+        "sha256": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+        "sourceSize": 130896,
+        "sourceSha256": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+        "sourceMatch": true
+      },
+      {
+        "index": 8,
+        "name": "run_task24c1d_audit.cjs",
+        "method": "Deflate (8)",
+        "compressedSize": 5887,
+        "uncompressedSize": 19859,
+        "headerCrc32": "181e559f",
+        "computedCrc32": "181e559f",
+        "crcMatch": true,
+        "sha256": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+        "sourceSize": 19859,
+        "sourceSha256": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+        "sourceMatch": true
+      },
+      {
+        "index": 9,
+        "name": "run_task24c1d_audit_output.txt",
+        "method": "Deflate (8)",
+        "compressedSize": 648,
+        "uncompressedSize": 1297,
+        "headerCrc32": "86de175c",
+        "computedCrc32": "86de175c",
+        "crcMatch": true,
+        "sha256": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+        "sourceSize": 1297,
+        "sourceSha256": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+        "sourceMatch": true
+      },
+      {
+        "index": 10,
+        "name": "SHA256_CHECKSUMS.md",
+        "method": "Deflate (8)",
+        "compressedSize": 1113,
+        "uncompressedSize": 2067,
+        "headerCrc32": "7f24bfe4",
+        "computedCrc32": "7f24bfe4",
+        "crcMatch": true,
+        "sha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+        "sourceSize": 2067,
+        "sourceSha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+        "sourceMatch": true
+      },
+      {
+        "index": 11,
+        "name": "SHA256_CHECKSUMS.txt",
+        "method": "Deflate (8)",
+        "compressedSize": 618,
+        "uncompressedSize": 1059,
+        "headerCrc32": "61c95903",
+        "computedCrc32": "61c95903",
+        "crcMatch": true,
+        "sha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+        "sourceSize": 1059,
+        "sourceSha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+        "sourceMatch": true
+      },
+      {
+        "index": 12,
+        "name": "task24c1c_independent_classification_reconciliation.json",
+        "method": "Deflate (8)",
+        "compressedSize": 17433,
+        "uncompressedSize": 148415,
+        "headerCrc32": "99e78a45",
+        "computedCrc32": "99e78a45",
+        "crcMatch": true,
+        "sha256": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+        "sourceSize": 148415,
+        "sourceSha256": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+        "sourceMatch": true
+      },
+      {
+        "index": 13,
+        "name": "task24c1c_independent_classification_reconciliation.md",
+        "method": "Deflate (8)",
+        "compressedSize": 14950,
+        "uncompressedSize": 61299,
+        "headerCrc32": "b384fe29",
+        "computedCrc32": "b384fe29",
+        "crcMatch": true,
+        "sha256": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+        "sourceSize": 61299,
+        "sourceSha256": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+        "sourceMatch": true
+      }
+    ]
+  },
+  "uncompressedSizeRecalculation": {
+    "actualSumBytes": 680640,
+    "previousNarrativeClaimedBytes": 688574,
+    "discrepancyBytes": 7934,
+    "explanation": "Sum of 13 entries in physical ZIP and source folder is exactly 680,640 bytes. The 688,574 bytes reported in Task 24C-1F, 1G, and 1I narrative summary headers was an arithmetic error carried forward (+7,934 B)."
+  },
+  "crossCheckAudit": {
+    "fullTripartiteAgreement": true,
+    "entries": [
+      {
+        "filename": "duplicate_positions_audit.json",
+        "uncompressedSize": 20083,
+        "sha256": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "eight_category_unrounded_reconciliation.json",
+        "uncompressedSize": 3536,
+        "sha256": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "HANDOVER_INDEX.md",
+        "uncompressedSize": 8942,
+        "sha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "ICICI Prudential Balanced Advantage Fund.xlsx",
+        "uncompressedSize": 216671,
+        "sha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "micro_holdings_footnote341_evidence.json",
+        "uncompressedSize": 3217,
+        "sha256": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "position_level_extraction_217.csv",
+        "uncompressedSize": 63299,
+        "sha256": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "position_level_extraction_217.json",
+        "uncompressedSize": 130896,
+        "sha256": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "run_task24c1d_audit.cjs",
+        "uncompressedSize": 19859,
+        "sha256": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "run_task24c1d_audit_output.txt",
+        "uncompressedSize": 1297,
+        "sha256": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "SHA256_CHECKSUMS.md",
+        "uncompressedSize": 2067,
+        "sha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "SHA256_CHECKSUMS.txt",
+        "uncompressedSize": 1059,
+        "sha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "task24c1c_independent_classification_reconciliation.json",
+        "uncompressedSize": 148415,
+        "sha256": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      },
+      {
+        "filename": "task24c1c_independent_classification_reconciliation.md",
+        "uncompressedSize": 61299,
+        "sha256": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+        "inJson": true,
+        "inMarkdown": true,
+        "inConsole": true,
+        "concordance": "FULL AGREEMENT"
+      }
+    ]
+  },
+  "manifestHashesAudit": [
+    {
+      "filename": "HANDOVER_INDEX.md",
+      "uncompressedSize": 8942,
+      "extractedSha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "sourceSha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "crc32": "73d265bd",
+      "match": true
+    },
+    {
+      "filename": "SHA256_CHECKSUMS.md",
+      "uncompressedSize": 2067,
+      "extractedSha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "sourceSha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "crc32": "7f24bfe4",
+      "match": true
+    },
+    {
+      "filename": "SHA256_CHECKSUMS.txt",
+      "uncompressedSize": 1059,
+      "extractedSha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "sourceSha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "crc32": "61c95903",
+      "match": true
+    }
+  ],
+  "historicalIntegrityQualification": {
+    "currentArchiveIntegrity": {
+      "status": "VERIFIED",
+      "details": "The physical file task24c1e_final_handover.zip has SHA-256 1cae93940bb179a2a3a5f1d7a7cfcc8260810ce18a5a9d6cbfd12aa83bac5f6b and size 273,475 bytes. Structural ZIP parsing, central directory validation, deflate decompression, and CRC32 checks all pass 100% without corruption."
+    },
+    "currentSourceConcordance": {
+      "status": "VERIFIED",
+      "details": "Every extracted file from task24c1e_final_handover.zip matches the file on disk in task24c1e_final_handover/ byte-for-byte across all 13 files and 680640 uncompressed bytes."
+    },
+    "historicalImmutabilityQualification": {
+      "status": "QUALIFIED_DISTINCTION_REQUIRED",
+      "postCreationImmutability": "PROVEN. The SHA-256 hash of task24c1e_final_handover.zip (1cae9394...) was recorded at the moment of ZIP packaging in Task 24C-1F (2026-11-16T16:26:22Z) and matches identically across Task 24C-1G, Task 24C-1H, Task 24C-1I, and Task 24C-1J. Thus, the physical archive has not been modified since its creation.",
+      "preCreationManifestDiscrepancy": "TRANSCRIPTION_ARTIFACT. In Task 24C-1F, the Markdown report listed draft placeholder hashes for HANDOVER_INDEX.md, SHA256_CHECKSUMS.md, and SHA256_CHECKSUMS.txt. Forensics in Task 24C-1H and 24C-1I show that the physical files placed into the ZIP in Task 24C-1F were already the final files (hash 398305..., 27c0ab..., cd6081...).",
+      "epistemologicalBound": "Because local filesystems do not possess third-party cryptographic timestamping or cryptographic append-only ledgers, statements regarding file states prior to the initial recording of the ZIP SHA-256 in Task 24C-1F rely on internal transcript evidence rather than immutable external cryptographic notarization."
+    }
+  }
+}

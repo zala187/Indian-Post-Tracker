@@ -1,0 +1,3410 @@
+[
+  {
+    "schemeCode": "100418",
+    "schemeName": "Tata Income Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 100418] Scheme has no active disclosure worksheet in official AMC workbook (Income Fund). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "100856",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "100857",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "100858",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "100859",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "100999",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "101001",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "101224",
+    "schemeName": "Tata Dynamic Bond Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 101224] Scheme has no active disclosure worksheet in official AMC workbook (Dynamic Bond). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "101605",
+    "schemeName": "Tata Medium Term Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 101605] Scheme has no active disclosure worksheet in official AMC workbook (Medium Term). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "101703",
+    "schemeName": "Tata Medium Term Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 101703] Scheme has no active disclosure worksheet in official AMC workbook (Medium Term). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "101714",
+    "schemeName": "Tata Liquid Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TFRSTF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 62,
+    "uniqueIsinCount": 62,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020190396",
+        "name": "GOI - 6.18% (04/11/2024)"
+      },
+      {
+        "isin": "INE916DA7RI1",
+        "name": "** 05.74 % KOTAK MAHINDRA PRIME LTD - 22/10/2024"
+      },
+      {
+        "isin": "INE160A16PP8",
+        "name": "** - PUNJAB NATIONAL BANK - CD - 21/11/2024"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TFRSTF (Header matches \"LIQUID\")"
+  },
+  {
+    "schemeCode": "101909",
+    "schemeName": "Tata Dynamic Bond Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 101909] Scheme has no active disclosure worksheet in official AMC workbook (Dynamic Bond). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "101932",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "101934",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "101950",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "101951",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "101952",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "102021",
+    "schemeName": "Baroda BNP Paribas Multi Cap Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "YR04",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 80,
+    "uniqueIsinCount": 80,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE048G01026",
+        "name": "PRRC03"
+      },
+      {
+        "isin": "INE036D01028",
+        "name": "KAVY06"
+      },
+      {
+        "isin": "INE494B01023",
+        "name": "SAEL02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet YR04 (Header matches \"Multi Cap\")"
+  },
+  {
+    "schemeCode": "102414",
+    "schemeName": "SBI CONTRA FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 98,
+    "uniqueIsinCount": 98,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE040A01034",
+        "name": "HDFC Bank Ltd."
+      },
+      {
+        "isin": "INE002A01018",
+        "name": "Reliance Industries Ltd."
+      },
+      {
+        "isin": "INE129A01019",
+        "name": "GAIL (India) Ltd."
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCF (Header matches \"Contra\")"
+  },
+  {
+    "schemeCode": "102505",
+    "schemeName": "SBI CREDIT RISK FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCRF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 39,
+    "uniqueIsinCount": 39,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE0NR623014",
+        "name": "Cube Highways Trust"
+      },
+      {
+        "isin": "INE883F07306",
+        "name": "Aadhar Housing Finance Ltd."
+      },
+      {
+        "isin": "INE091A07208",
+        "name": "Nirma Ltd."
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCRF (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "102506",
+    "schemeName": "SBI CREDIT RISK FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCRF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 39,
+    "uniqueIsinCount": 39,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE0NR623014",
+        "name": "Cube Highways Trust"
+      },
+      {
+        "isin": "INE883F07306",
+        "name": "Aadhar Housing Finance Ltd."
+      },
+      {
+        "isin": "INE091A07208",
+        "name": "Nirma Ltd."
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCRF (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "102672",
+    "schemeName": "Tata Liquid Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TFRSTF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 62,
+    "uniqueIsinCount": 62,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020190396",
+        "name": "GOI - 6.18% (04/11/2024)"
+      },
+      {
+        "isin": "INE916DA7RI1",
+        "name": "** 05.74 % KOTAK MAHINDRA PRIME LTD - 22/10/2024"
+      },
+      {
+        "isin": "INE160A16PP8",
+        "name": "** - PUNJAB NATIONAL BANK - CD - 21/11/2024"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TFRSTF (Header matches \"LIQUID\")"
+  },
+  {
+    "schemeCode": "102846",
+    "schemeName": "Nippon India Balanced Advantage Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "NE",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 143,
+    "uniqueIsinCount": 143,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE238A01034",
+        "name": "UTIB02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet NE (Header matches \"Balanced Advantage\")"
+  },
+  {
+    "schemeCode": "105274",
+    "schemeName": "SBI LIQUID FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SLF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 69,
+    "uniqueIsinCount": 69,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE756I07DZ0",
+        "name": "HDB Financial Services Ltd."
+      },
+      {
+        "isin": "IN0020190396",
+        "name": "6.18% CGL 2024"
+      },
+      {
+        "isin": "INE556F14KO5",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SLF (Header matches \"Liquid\")"
+  },
+  {
+    "schemeCode": "105275",
+    "schemeName": "SBI LIQUID FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SLF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 69,
+    "uniqueIsinCount": 69,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE756I07DZ0",
+        "name": "HDB Financial Services Ltd."
+      },
+      {
+        "isin": "IN0020190396",
+        "name": "6.18% CGL 2024"
+      },
+      {
+        "isin": "INE556F14KO5",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SLF (Header matches \"Liquid\")"
+  },
+  {
+    "schemeCode": "105281",
+    "schemeName": "SBI LIQUID FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SLF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 69,
+    "uniqueIsinCount": 69,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE756I07DZ0",
+        "name": "HDB Financial Services Ltd."
+      },
+      {
+        "isin": "IN0020190396",
+        "name": "6.18% CGL 2024"
+      },
+      {
+        "isin": "INE556F14KO5",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SLF (Header matches \"Liquid\")"
+  },
+  {
+    "schemeCode": "105282",
+    "schemeName": "SBI LIQUID FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SLF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 69,
+    "uniqueIsinCount": 69,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE756I07DZ0",
+        "name": "HDB Financial Services Ltd."
+      },
+      {
+        "isin": "IN0020190396",
+        "name": "6.18% CGL 2024"
+      },
+      {
+        "isin": "INE556F14KO5",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SLF (Header matches \"Liquid\")"
+  },
+  {
+    "schemeCode": "105283",
+    "schemeName": "SBI LIQUID FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SLF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 69,
+    "uniqueIsinCount": 69,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE756I07DZ0",
+        "name": "HDB Financial Services Ltd."
+      },
+      {
+        "isin": "IN0020190396",
+        "name": "6.18% CGL 2024"
+      },
+      {
+        "isin": "INE556F14KO5",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SLF (Header matches \"Liquid\")"
+  },
+  {
+    "schemeCode": "109472",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "109473",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "112936",
+    "schemeName": "Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2)",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "SH",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 129,
+    "uniqueIsinCount": 128,
+    "duplicateIsins": 1,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE397D01024",
+        "name": "BTVL02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet SH (Header matches \"Aggressive Hybrid\")"
+  },
+  {
+    "schemeCode": "112938",
+    "schemeName": "Nippon India Credit Risk Fund (Existing Number of Segregated Portfolios - 1)",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "SD",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 64,
+    "uniqueIsinCount": 64,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE605Y07239",
+        "name": "AUFP20"
+      },
+      {
+        "isin": "IN0020250141",
+        "name": "GOI7411"
+      },
+      {
+        "isin": "IN2920190443",
+        "name": "GOI3470"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet SD (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "112939",
+    "schemeName": "Nippon India Credit Risk Fund (Existing Number of Segregated Portfolios - 1)",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "SD",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 64,
+    "uniqueIsinCount": 64,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE605Y07239",
+        "name": "AUFP20"
+      },
+      {
+        "isin": "IN0020250141",
+        "name": "GOI7411"
+      },
+      {
+        "isin": "IN2920190443",
+        "name": "GOI3470"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet SD (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "113345",
+    "schemeName": "Nippon India Arbitrage Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "AF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 176,
+    "uniqueIsinCount": 176,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE318A01026",
+        "name": "PIDI02"
+      },
+      {
+        "isin": "INE117A01022",
+        "name": "ASEA02"
+      },
+      {
+        "isin": "INE216A01030",
+        "name": "BRIT03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet AF (Header matches \"Arbitrage\")"
+  },
+  {
+    "schemeCode": "118211",
+    "schemeName": "SBI CREDIT RISK FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCRF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 39,
+    "uniqueIsinCount": 39,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE0NR623014",
+        "name": "Cube Highways Trust"
+      },
+      {
+        "isin": "INE883F07306",
+        "name": "Aadhar Housing Finance Ltd."
+      },
+      {
+        "isin": "INE091A07208",
+        "name": "Nirma Ltd."
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCRF (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "118585",
+    "schemeName": "Nippon India Arbitrage Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "AF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 176,
+    "uniqueIsinCount": 176,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE318A01026",
+        "name": "PIDI02"
+      },
+      {
+        "isin": "INE117A01022",
+        "name": "ASEA02"
+      },
+      {
+        "isin": "INE216A01030",
+        "name": "BRIT03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet AF (Header matches \"Arbitrage\")"
+  },
+  {
+    "schemeCode": "118736",
+    "schemeName": "Nippon India Balanced Advantage Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "NE",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 143,
+    "uniqueIsinCount": 143,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE238A01034",
+        "name": "UTIB02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet NE (Header matches \"Balanced Advantage\")"
+  },
+  {
+    "schemeCode": "118794",
+    "schemeName": "Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2)",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "SH",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 129,
+    "uniqueIsinCount": 128,
+    "duplicateIsins": 1,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE397D01024",
+        "name": "BTVL02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet SH (Header matches \"Aggressive Hybrid\")"
+  },
+  {
+    "schemeCode": "118807",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "118808",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "118809",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "118811",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "118812",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "118814",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "119097",
+    "schemeName": "Tata Dynamic Bond Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 119097] Scheme has no active disclosure worksheet in official AMC workbook (Dynamic Bond). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "119098",
+    "schemeName": "Tata Dynamic Bond Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 119098] Scheme has no active disclosure worksheet in official AMC workbook (Dynamic Bond). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "119126",
+    "schemeName": "Tata Medium Term Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 119126] Scheme has no active disclosure worksheet in official AMC workbook (Medium Term). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "119127",
+    "schemeName": "Tata Medium Term Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 119127] Scheme has no active disclosure worksheet in official AMC workbook (Medium Term). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "119353",
+    "schemeName": "Baroda BNP Paribas Multi Cap Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "YR04",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 80,
+    "uniqueIsinCount": 80,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE048G01026",
+        "name": "PRRC03"
+      },
+      {
+        "isin": "INE036D01028",
+        "name": "KAVY06"
+      },
+      {
+        "isin": "INE494B01023",
+        "name": "SAEL02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet YR04 (Header matches \"Multi Cap\")"
+  },
+  {
+    "schemeCode": "119706",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "119707",
+    "schemeName": "SBI GILT FUND",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SMGF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 6,
+    "uniqueIsinCount": 6,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240035",
+        "name": "7.34% CGL 2064"
+      },
+      {
+        "isin": "IN0020240019",
+        "name": "7.10% CGL 2034"
+      },
+      {
+        "isin": "IN0020240027",
+        "name": "7.23% CGL 2039"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SMGF (Header matches \"Gilt\")"
+  },
+  {
+    "schemeCode": "119792",
+    "schemeName": "SBI CREDIT RISK FUND",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCRF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 39,
+    "uniqueIsinCount": 39,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE0NR623014",
+        "name": "Cube Highways Trust"
+      },
+      {
+        "isin": "INE883F07306",
+        "name": "Aadhar Housing Finance Ltd."
+      },
+      {
+        "isin": "INE091A07208",
+        "name": "Nirma Ltd."
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCRF (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "119793",
+    "schemeName": "SBI CREDIT RISK FUND",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCRF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 39,
+    "uniqueIsinCount": 39,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE0NR623014",
+        "name": "Cube Highways Trust"
+      },
+      {
+        "isin": "INE883F07306",
+        "name": "Aadhar Housing Finance Ltd."
+      },
+      {
+        "isin": "INE091A07208",
+        "name": "Nirma Ltd."
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCRF (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "119798",
+    "schemeName": "SBI CREDIT RISK FUND",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCRF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 39,
+    "uniqueIsinCount": 39,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE0NR623014",
+        "name": "Cube Highways Trust"
+      },
+      {
+        "isin": "INE883F07306",
+        "name": "Aadhar Housing Finance Ltd."
+      },
+      {
+        "isin": "INE091A07208",
+        "name": "Nirma Ltd."
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCRF (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "119804",
+    "schemeName": "SBI LIQUID FUND",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SLF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 69,
+    "uniqueIsinCount": 69,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE756I07DZ0",
+        "name": "HDB Financial Services Ltd."
+      },
+      {
+        "isin": "IN0020190396",
+        "name": "6.18% CGL 2024"
+      },
+      {
+        "isin": "INE556F14KO5",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SLF (Header matches \"Liquid\")"
+  },
+  {
+    "schemeCode": "119835",
+    "schemeName": "SBI CONTRA FUND",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 98,
+    "uniqueIsinCount": 98,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE040A01034",
+        "name": "HDFC Bank Ltd."
+      },
+      {
+        "isin": "INE002A01018",
+        "name": "Reliance Industries Ltd."
+      },
+      {
+        "isin": "INE129A01019",
+        "name": "GAIL (India) Ltd."
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCF (Header matches \"Contra\")"
+  },
+  {
+    "schemeCode": "119861",
+    "schemeName": "Tata Liquid Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TFRSTF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 62,
+    "uniqueIsinCount": 62,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020190396",
+        "name": "GOI - 6.18% (04/11/2024)"
+      },
+      {
+        "isin": "INE916DA7RI1",
+        "name": "** 05.74 % KOTAK MAHINDRA PRIME LTD - 22/10/2024"
+      },
+      {
+        "isin": "INE160A16PP8",
+        "name": "** - PUNJAB NATIONAL BANK - CD - 21/11/2024"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TFRSTF (Header matches \"LIQUID\")"
+  },
+  {
+    "schemeCode": "119862",
+    "schemeName": "Tata Liquid Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TFRSTF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 62,
+    "uniqueIsinCount": 62,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020190396",
+        "name": "GOI - 6.18% (04/11/2024)"
+      },
+      {
+        "isin": "INE916DA7RI1",
+        "name": "** 05.74 % KOTAK MAHINDRA PRIME LTD - 22/10/2024"
+      },
+      {
+        "isin": "INE160A16PP8",
+        "name": "** - PUNJAB NATIONAL BANK - CD - 21/11/2024"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TFRSTF (Header matches \"LIQUID\")"
+  },
+  {
+    "schemeCode": "119876",
+    "schemeName": "Tata Income Fund",
+    "group": "A_FIRST_500",
+    "status": "FAIL",
+    "failureCode": "NO_ACTIVE_SHEET",
+    "reason": "[AMFI 119876] Scheme has no active disclosure worksheet in official AMC workbook (Income Fund). Scheme merged or discontinued."
+  },
+  {
+    "schemeCode": "125266",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "125267",
+    "schemeName": "Nippon India Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "IP",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 117,
+    "uniqueIsinCount": 117,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE556F08LE6",
+        "name": "SIDB668"
+      },
+      {
+        "isin": "INE774D07VP7",
+        "name": "MMFS1223"
+      },
+      {
+        "isin": "INE976I07DE9",
+        "name": "TCAL546"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet IP (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "146207",
+    "schemeName": "SBI Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 83,
+    "uniqueIsinCount": 83,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE261F08EJ7",
+        "name": "National Bank for Agriculture and Rural Development"
+      },
+      {
+        "isin": "INE151A08349",
+        "name": "Tata Communications Ltd."
+      },
+      {
+        "isin": "INE556F08KN9",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCBF (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "146208",
+    "schemeName": "SBI Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 83,
+    "uniqueIsinCount": 83,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE261F08EJ7",
+        "name": "National Bank for Agriculture and Rural Development"
+      },
+      {
+        "isin": "INE151A08349",
+        "name": "Tata Communications Ltd."
+      },
+      {
+        "isin": "INE556F08KN9",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCBF (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "146210",
+    "schemeName": "SBI Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 83,
+    "uniqueIsinCount": 83,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE261F08EJ7",
+        "name": "National Bank for Agriculture and Rural Development"
+      },
+      {
+        "isin": "INE151A08349",
+        "name": "Tata Communications Ltd."
+      },
+      {
+        "isin": "INE556F08KN9",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCBF (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "146212",
+    "schemeName": "SBI Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 83,
+    "uniqueIsinCount": 83,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE261F08EJ7",
+        "name": "National Bank for Agriculture and Rural Development"
+      },
+      {
+        "isin": "INE151A08349",
+        "name": "Tata Communications Ltd."
+      },
+      {
+        "isin": "INE556F08KN9",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCBF (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "146215",
+    "schemeName": "SBI Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 83,
+    "uniqueIsinCount": 83,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE261F08EJ7",
+        "name": "National Bank for Agriculture and Rural Development"
+      },
+      {
+        "isin": "INE151A08349",
+        "name": "Tata Communications Ltd."
+      },
+      {
+        "isin": "INE556F08KN9",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCBF (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "146216",
+    "schemeName": "SBI Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "sbi-mf",
+    "amcName": "SBI Funds Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "6_sbi_all_schemes_2024_09.xlsx",
+    "fileSha256": "482A4A5BD4ECF3F98B449EC1A556DC7C3BEF661F09BA1B4F542A6AD040EC6F72",
+    "sheet": "SCBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 83,
+    "uniqueIsinCount": 83,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE261F08EJ7",
+        "name": "National Bank for Agriculture and Rural Development"
+      },
+      {
+        "isin": "INE151A08349",
+        "name": "Tata Communications Ltd."
+      },
+      {
+        "isin": "INE556F08KN9",
+        "name": "Small Industries Development Bank of India"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 6_sbi_all_schemes_2024_09.xlsx -> Sheet SCBF (Header matches \"Corporate Bond\")"
+  },
+  {
+    "schemeCode": "148262",
+    "schemeName": "Nippon India Credit Risk Fund (Existing Number of Segregated Portfolios - 1)",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "SD",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 64,
+    "uniqueIsinCount": 64,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE605Y07239",
+        "name": "AUFP20"
+      },
+      {
+        "isin": "IN0020250141",
+        "name": "GOI7411"
+      },
+      {
+        "isin": "IN2920190443",
+        "name": "GOI3470"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet SD (Header matches \"Credit Risk\")"
+  },
+  {
+    "schemeCode": "148471",
+    "schemeName": "Baroda BNP Paribas Large and Mid Cap fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "YR54",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 52,
+    "uniqueIsinCount": 52,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE982J01020",
+        "name": "ONCO02"
+      },
+      {
+        "isin": "INE171A01029",
+        "name": "FEBA02"
+      },
+      {
+        "isin": "INE944F01028",
+        "name": "RAKH02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet YR54 (Header matches \"Large & Mid Cap\")"
+  },
+  {
+    "schemeCode": "148472",
+    "schemeName": "Baroda BNP Paribas Large and Mid Cap fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "YR54",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 52,
+    "uniqueIsinCount": 52,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE982J01020",
+        "name": "ONCO02"
+      },
+      {
+        "isin": "INE171A01029",
+        "name": "FEBA02"
+      },
+      {
+        "isin": "INE944F01028",
+        "name": "RAKH02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet YR54 (Header matches \"Large & Mid Cap\")"
+  },
+  {
+    "schemeCode": "148474",
+    "schemeName": "Baroda BNP Paribas Large and Mid Cap fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "YR54",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 52,
+    "uniqueIsinCount": 52,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE982J01020",
+        "name": "ONCO02"
+      },
+      {
+        "isin": "INE171A01029",
+        "name": "FEBA02"
+      },
+      {
+        "isin": "INE944F01028",
+        "name": "RAKH02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet YR54 (Header matches \"Large & Mid Cap\")"
+  },
+  {
+    "schemeCode": "148475",
+    "schemeName": "Baroda BNP Paribas Large and Mid Cap fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "YR54",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 52,
+    "uniqueIsinCount": 52,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE982J01020",
+        "name": "ONCO02"
+      },
+      {
+        "isin": "INE171A01029",
+        "name": "FEBA02"
+      },
+      {
+        "isin": "INE944F01028",
+        "name": "RAKH02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet YR54 (Header matches \"Large & Mid Cap\")"
+  },
+  {
+    "schemeCode": "149089",
+    "schemeName": "Nippon India Flexi Cap Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "LC",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE238A01034",
+        "name": "UTIB02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet LC (Header matches \"Flexi Cap\")"
+  },
+  {
+    "schemeCode": "149094",
+    "schemeName": "Nippon India Flexi Cap Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "nippon-mf",
+    "amcName": "Nippon Life India Asset Management Limited",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+    "fileSha256": "F8B25CEDEECDD9912E0B4B19F74714FC849BAE4DAE0CB494C4863FDE42A178D1",
+    "sheet": "LC",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE238A01034",
+        "name": "UTIB02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls -> Sheet LC (Header matches \"Flexi Cap\")"
+  },
+  {
+    "schemeCode": "149351",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149352",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149353",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149354",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149355",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149356",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149357",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149358",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149359",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149360",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149361",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149362",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149363",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "149364",
+    "schemeName": "Tata Corporate Bond Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TCORPBF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 85,
+    "uniqueIsinCount": 85,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020240019",
+        "name": "GOI - 7.10% (08/04/2034)"
+      },
+      {
+        "isin": "IN2220210206",
+        "name": "SDL MAHARASHTRA 7.10% (04/08/2036)"
+      },
+      {
+        "isin": "IN0020230077",
+        "name": "GOI - 7.18% (24/07/2037)"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TCORPBF (Header matches \"CORPORATE BOND\")"
+  },
+  {
+    "schemeCode": "150156",
+    "schemeName": "Baroda BNP Paribas ELSS Tax Saver Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME05",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 56,
+    "uniqueIsinCount": 56,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE062A01020",
+        "name": "SBAI02"
+      },
+      {
+        "isin": "INE944F01028",
+        "name": "RAKH02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME05 (Header matches \"ELSS Tax Saver\")"
+  },
+  {
+    "schemeCode": "150157",
+    "schemeName": "Baroda BNP Paribas ELSS Tax Saver Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME05",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 56,
+    "uniqueIsinCount": 56,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE062A01020",
+        "name": "SBAI02"
+      },
+      {
+        "isin": "INE944F01028",
+        "name": "RAKH02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME05 (Header matches \"ELSS Tax Saver\")"
+  },
+  {
+    "schemeCode": "150158",
+    "schemeName": "Baroda BNP Paribas ELSS Tax Saver Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME05",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 56,
+    "uniqueIsinCount": 56,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE062A01020",
+        "name": "SBAI02"
+      },
+      {
+        "isin": "INE944F01028",
+        "name": "RAKH02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME05 (Header matches \"ELSS Tax Saver\")"
+  },
+  {
+    "schemeCode": "150185",
+    "schemeName": "BARODA BNP PARIBAS LARGE CAP FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME04",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 53,
+    "uniqueIsinCount": 53,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE002A01018",
+        "name": "RIND01"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME04 (Header matches \"Large Cap\")"
+  },
+  {
+    "schemeCode": "150186",
+    "schemeName": "BARODA BNP PARIBAS LARGE CAP FUND",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME04",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 53,
+    "uniqueIsinCount": 53,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE002A01018",
+        "name": "RIND01"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME04 (Header matches \"Large Cap\")"
+  },
+  {
+    "schemeCode": "150188",
+    "schemeName": "BARODA BNP PARIBAS LARGE CAP FUND",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME04",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 53,
+    "uniqueIsinCount": 53,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE002A01018",
+        "name": "RIND01"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME04 (Header matches \"Large Cap\")"
+  },
+  {
+    "schemeCode": "150209",
+    "schemeName": "Baroda BNP Paribas Mid Cap Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME02",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 77,
+    "uniqueIsinCount": 77,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE257A01026",
+        "name": "BHAH02"
+      },
+      {
+        "isin": "INE562A01011",
+        "name": "INBK01"
+      },
+      {
+        "isin": "INE571A01038",
+        "name": "IPCA03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME02 (Header matches \"Mid Cap\")"
+  },
+  {
+    "schemeCode": "150210",
+    "schemeName": "Baroda BNP Paribas Mid Cap Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME02",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 77,
+    "uniqueIsinCount": 77,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE257A01026",
+        "name": "BHAH02"
+      },
+      {
+        "isin": "INE562A01011",
+        "name": "INBK01"
+      },
+      {
+        "isin": "INE571A01038",
+        "name": "IPCA03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME02 (Header matches \"Mid Cap\")"
+  },
+  {
+    "schemeCode": "150211",
+    "schemeName": "Baroda BNP Paribas Mid Cap Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME02",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 77,
+    "uniqueIsinCount": 77,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE257A01026",
+        "name": "BHAH02"
+      },
+      {
+        "isin": "INE562A01011",
+        "name": "INBK01"
+      },
+      {
+        "isin": "INE571A01038",
+        "name": "IPCA03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME02 (Header matches \"Mid Cap\")"
+  },
+  {
+    "schemeCode": "150250",
+    "schemeName": "BARODA BNP PARIBAS ARBITRAGE FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME18",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 91,
+    "uniqueIsinCount": 91,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE669E01016",
+        "name": "BTAT01"
+      },
+      {
+        "isin": "INE238A01034",
+        "name": "UTIB02"
+      },
+      {
+        "isin": "INE476A01022",
+        "name": "CANB02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME18 (Header matches \"Arbitrage\")"
+  },
+  {
+    "schemeCode": "150251",
+    "schemeName": "BARODA BNP PARIBAS ARBITRAGE FUND",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME18",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 91,
+    "uniqueIsinCount": 91,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE669E01016",
+        "name": "BTAT01"
+      },
+      {
+        "isin": "INE238A01034",
+        "name": "UTIB02"
+      },
+      {
+        "isin": "INE476A01022",
+        "name": "CANB02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME18 (Header matches \"Arbitrage\")"
+  },
+  {
+    "schemeCode": "150258",
+    "schemeName": "BARODA BNP PARIBAS AGGRESSIVE HYBRID FUND",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME19",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 91,
+    "uniqueIsinCount": 91,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE07Y701011",
+        "name": "ABBP01"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME19 (Header matches \"Aggressive Hybrid\")"
+  },
+  {
+    "schemeCode": "150259",
+    "schemeName": "BARODA BNP PARIBAS AGGRESSIVE HYBRID FUND",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME19",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 91,
+    "uniqueIsinCount": 91,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE07Y701011",
+        "name": "ABBP01"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME19 (Header matches \"Aggressive Hybrid\")"
+  },
+  {
+    "schemeCode": "150260",
+    "schemeName": "BARODA BNP PARIBAS AGGRESSIVE HYBRID FUND",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "B_ADDITIONAL_15",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME19",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 91,
+    "uniqueIsinCount": 91,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      },
+      {
+        "isin": "INE07Y701011",
+        "name": "ABBP01"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME19 (Header matches \"Aggressive Hybrid\")"
+  },
+  {
+    "schemeCode": "150262",
+    "schemeName": "Baroda BNP Paribas Focused Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME20",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 29,
+    "uniqueIsinCount": 29,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE062A01020",
+        "name": "SBAI02"
+      },
+      {
+        "isin": "INE018A01030",
+        "name": "LARS02"
+      },
+      {
+        "isin": "INE397D01024",
+        "name": "BTVL02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME20 (Header matches \"Focused\")"
+  },
+  {
+    "schemeCode": "150263",
+    "schemeName": "Baroda BNP Paribas Focused Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME20",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 29,
+    "uniqueIsinCount": 29,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE062A01020",
+        "name": "SBAI02"
+      },
+      {
+        "isin": "INE018A01030",
+        "name": "LARS02"
+      },
+      {
+        "isin": "INE397D01024",
+        "name": "BTVL02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME20 (Header matches \"Focused\")"
+  },
+  {
+    "schemeCode": "150265",
+    "schemeName": "Baroda BNP Paribas Focused Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME20",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 29,
+    "uniqueIsinCount": 29,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE062A01020",
+        "name": "SBAI02"
+      },
+      {
+        "isin": "INE018A01030",
+        "name": "LARS02"
+      },
+      {
+        "isin": "INE397D01024",
+        "name": "BTVL02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME20 (Header matches \"Focused\")"
+  },
+  {
+    "schemeCode": "150385",
+    "schemeName": "Baroda BNP Paribas Flexi Cap Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME25",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 53,
+    "uniqueIsinCount": 53,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE171A01029",
+        "name": "FEBA02"
+      },
+      {
+        "isin": "INE982J01020",
+        "name": "ONCO02"
+      },
+      {
+        "isin": "INE018A01030",
+        "name": "LARS02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME25 (Header matches \"Flexi Cap\")"
+  },
+  {
+    "schemeCode": "150386",
+    "schemeName": "Baroda BNP Paribas Flexi Cap Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME25",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 53,
+    "uniqueIsinCount": 53,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE171A01029",
+        "name": "FEBA02"
+      },
+      {
+        "isin": "INE982J01020",
+        "name": "ONCO02"
+      },
+      {
+        "isin": "INE018A01030",
+        "name": "LARS02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME25 (Header matches \"Flexi Cap\")"
+  },
+  {
+    "schemeCode": "150388",
+    "schemeName": "Baroda BNP Paribas Flexi Cap Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME25",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 53,
+    "uniqueIsinCount": 53,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE171A01029",
+        "name": "FEBA02"
+      },
+      {
+        "isin": "INE982J01020",
+        "name": "ONCO02"
+      },
+      {
+        "isin": "INE018A01030",
+        "name": "LARS02"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME25 (Header matches \"Flexi Cap\")"
+  },
+  {
+    "schemeCode": "152807",
+    "schemeName": "Baroda BNP Paribas Dividend Yield Fund",
+    "plan": "Regular",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME38",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 44,
+    "uniqueIsinCount": 44,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE002A01018",
+        "name": "RIND01"
+      },
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME38 (Header matches \"Dividend Yield\")"
+  },
+  {
+    "schemeCode": "152808",
+    "schemeName": "Baroda BNP Paribas Dividend Yield Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME38",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 44,
+    "uniqueIsinCount": 44,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE002A01018",
+        "name": "RIND01"
+      },
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME38 (Header matches \"Dividend Yield\")"
+  },
+  {
+    "schemeCode": "152809",
+    "schemeName": "Baroda BNP Paribas Dividend Yield Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME38",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 44,
+    "uniqueIsinCount": 44,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE002A01018",
+        "name": "RIND01"
+      },
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME38 (Header matches \"Dividend Yield\")"
+  },
+  {
+    "schemeCode": "152810",
+    "schemeName": "Baroda BNP Paribas Dividend Yield Fund",
+    "plan": "Direct",
+    "option": "Growth",
+    "amcCode": "baroda-bnp-paribas-mf",
+    "amcName": "Baroda BNP Paribas Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "69_baroda_bnpparibas_2024_09.xls",
+    "fileSha256": "831E707BBB35D19C8BDEE808AE6DBF28470890F90E7A548F8B5B04633E4E41D2",
+    "sheet": "T0ME38",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 44,
+    "uniqueIsinCount": 44,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "INE002A01018",
+        "name": "RIND01"
+      },
+      {
+        "isin": "INE090A01021",
+        "name": "IBCL05"
+      },
+      {
+        "isin": "INE040A01034",
+        "name": "HDFB03"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 69_baroda_bnpparibas_2024_09.xls -> Sheet T0ME38 (Header matches \"Dividend Yield\")"
+  },
+  {
+    "schemeCode": "153688",
+    "schemeName": "Tata Liquid Fund",
+    "plan": "Regular",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TFRSTF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 62,
+    "uniqueIsinCount": 62,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020190396",
+        "name": "GOI - 6.18% (04/11/2024)"
+      },
+      {
+        "isin": "INE916DA7RI1",
+        "name": "** 05.74 % KOTAK MAHINDRA PRIME LTD - 22/10/2024"
+      },
+      {
+        "isin": "INE160A16PP8",
+        "name": "** - PUNJAB NATIONAL BANK - CD - 21/11/2024"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TFRSTF (Header matches \"LIQUID\")"
+  },
+  {
+    "schemeCode": "153689",
+    "schemeName": "Tata Liquid Fund",
+    "plan": "Direct",
+    "option": "IDCW",
+    "amcCode": "tata-mf",
+    "amcName": "Tata Mutual Fund",
+    "group": "A_FIRST_500",
+    "status": "PASS",
+    "workbook": "71_tata_all_schemes_2024_09.xlsx",
+    "fileSha256": "4846A63E861A0593950ADA6B2B7351A341EEEBAF0C7536B4BAAF42853C9FBCD9",
+    "sheet": "TFRSTF",
+    "reportingDate": "2026-09-30",
+    "holdingsCount": 62,
+    "uniqueIsinCount": 62,
+    "duplicateIsins": 0,
+    "sampleSecurities": [
+      {
+        "isin": "IN0020190396",
+        "name": "GOI - 6.18% (04/11/2024)"
+      },
+      {
+        "isin": "INE916DA7RI1",
+        "name": "** 05.74 % KOTAK MAHINDRA PRIME LTD - 22/10/2024"
+      },
+      {
+        "isin": "INE160A16PP8",
+        "name": "** - PUNJAB NATIONAL BANK - CD - 21/11/2024"
+      }
+    ],
+    "evidence": "Verified against official AMC workbook 71_tata_all_schemes_2024_09.xlsx -> Sheet TFRSTF (Header matches \"LIQUID\")"
+  }
+]

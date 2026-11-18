@@ -1,0 +1,22 @@
+{
+  "backupTimestamp": "2026-11-17T04:41:43.348Z",
+  "database": "mf_tracker",
+  "host": "localhost:5432",
+  "sqlFile": "task4_pre_verification_backup_20261117_101200.sql",
+  "sqlSizeBytes": 13127890,
+  "sqlSizeMB": 12.52,
+  "baselineMetrics": {
+    "amcCount": 56,
+    "fundCount": 14430,
+    "verifiedFunds": 1797,
+    "securityCount": 3676,
+    "holdingCount": 105294,
+    "syncLogCount": 2230,
+    "fundsWithAum": 1783,
+    "fundsWithTer": 9547,
+    "fundsWithBenchmark": 1763,
+    "fundsWithManager": 81,
+    "fundsWithExitLoad": 81
+  },
+  "verificationStatus": "VERIFIED_OK"
+}

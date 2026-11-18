@@ -1,0 +1,5255 @@
+{
+  "totalUniqueIsins": 582,
+  "existingReusedCount": 287,
+  "newCreatedCount": 295,
+  "discrepancyExplained": {
+    "previousBaselineCount": 581,
+    "previousExistingCount": 286,
+    "previousNewCount": 295,
+    "actualUniqueCount": 582,
+    "actualExistingCount": 287,
+    "actualNewCount": 295,
+    "deltaIsin": "SYN-CASHMARGINDE",
+    "deltaExplanation": "Task 24E regex /margin/ collapsed both \"Cash Margin - Derivatives\" and \"Cash Margin - CCIL\" into the single key SYN-CCIL-MARGIN (581 unique). In reality, sheet NE contains both instruments. Mapping \"Cash Margin - Derivatives\" to its distinct authentic database record SYN-CASHMARGINDE (ID: 374) expands existing securities from 286 to 287, while keeping new securities at exactly 295, totaling exactly 582 unique ISIN references without duplicate holding tuple collisions."
+  },
+  "records": [
+    {
+      "isin": "INE002A01018",
+      "name": "Reliance Industries Limited",
+      "status": "EXISTING",
+      "dbId": 2,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE090A01021",
+      "name": "ICICI Bank Limited",
+      "status": "EXISTING",
+      "dbId": 3,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE040A01034",
+      "name": "HDFC Bank Limited",
+      "status": "EXISTING",
+      "dbId": 1,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE018A01030",
+      "name": "Larsen & Toubro Limited",
+      "status": "EXISTING",
+      "dbId": 7,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE685A01028",
+      "name": "Torrent Pharmaceuticals Limited",
+      "status": "EXISTING",
+      "dbId": 170,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE361B01024",
+      "name": "Divi's Laboratories Limited",
+      "status": "EXISTING",
+      "dbId": 218,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE159A01016",
+      "name": "GlaxoSmithKline Pharmaceuticals Limited",
+      "status": "EXISTING",
+      "dbId": 362,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE944F01028",
+      "name": "Radico Khaitan Limited",
+      "status": "EXISTING",
+      "dbId": 313,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:YR04; nippon-mf:SH; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE158A01026",
+      "name": "Hero MotoCorp Limited",
+      "status": "EXISTING",
+      "dbId": 1424,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:AF"
+    },
+    {
+      "isin": "INE237A01036",
+      "name": "Kotak Mahindra Bank Limited",
+      "status": "EXISTING",
+      "dbId": 167,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE465A01025",
+      "name": "Bharat Forge Limited",
+      "status": "EXISTING",
+      "dbId": 283,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME02; nippon-mf:AF"
+    },
+    {
+      "isin": "INE200A01026",
+      "name": "GE Vernova T&D India Limited",
+      "status": "EXISTING",
+      "dbId": 282,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME18; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE239A01024",
+      "name": "Nestle India Limited",
+      "status": "EXISTING",
+      "dbId": 2792,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:AF"
+    },
+    {
+      "isin": "INE1CDF01017",
+      "name": "Vedanta Aluminium Metal Limited",
+      "status": "EXISTING",
+      "dbId": 241,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE296A01032",
+      "name": "Bajaj Finance Limited",
+      "status": "EXISTING",
+      "dbId": 411,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE481G01011",
+      "name": "UltraTech Cement Limited",
+      "status": "EXISTING",
+      "dbId": 249,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE669C01036",
+      "name": "Tech Mahindra Limited",
+      "status": "EXISTING",
+      "dbId": 234,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE062A01020",
+      "name": "State Bank of India",
+      "status": "EXISTING",
+      "dbId": 184,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE881D01027",
+      "name": "Oracle Financial Services Software Limited",
+      "status": "EXISTING",
+      "dbId": 1158,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE066A01021",
+      "name": "Eicher Motors Limited",
+      "status": "EXISTING",
+      "dbId": 195,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; nippon-mf:AF"
+    },
+    {
+      "isin": "INE323A01026",
+      "name": "Bosch Limited",
+      "status": "EXISTING",
+      "dbId": 1126,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19; nippon-mf:AF"
+    },
+    {
+      "isin": "INE19RI01016",
+      "name": "Tenneco Clean Air India Limited",
+      "status": "EXISTING",
+      "dbId": 1428,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE466L01038",
+      "name": "360 One WAM Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE274J01014",
+      "name": "Oil India Limited",
+      "status": "EXISTING",
+      "dbId": 2897,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:AF"
+    },
+    {
+      "isin": "INE267A01025",
+      "name": "Hindustan Zinc Limited",
+      "status": "EXISTING",
+      "dbId": 2826,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:AF"
+    },
+    {
+      "isin": "INE848E01016",
+      "name": "NHPC Limited",
+      "status": "EXISTING",
+      "dbId": 2330,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH"
+    },
+    {
+      "isin": "INE154A01025",
+      "name": "ITC Limited",
+      "status": "EXISTING",
+      "dbId": 6,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE213A01029",
+      "name": "Oil & Natural Gas Corporation Limited",
+      "status": "EXISTING",
+      "dbId": 421,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE121A01024",
+      "name": "Cholamandalam Investment and Finance Company Ltd",
+      "status": "EXISTING",
+      "dbId": 177,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE139A01034",
+      "name": "National Aluminium Company Limited",
+      "status": "EXISTING",
+      "dbId": 2310,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE476A01022",
+      "name": "Canara Bank",
+      "status": "EXISTING",
+      "dbId": 413,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE860A01027",
+      "name": "HCL Technologies Limited",
+      "status": "EXISTING",
+      "dbId": 384,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE522F01014",
+      "name": "Coal India Limited",
+      "status": "EXISTING",
+      "dbId": 380,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE358A01014",
+      "name": "Abbott India Limited",
+      "status": "EXISTING",
+      "dbId": 1388,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE042A01014",
+      "name": "Escorts Kubota Limited",
+      "status": "EXISTING",
+      "dbId": 1145,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE467B01029",
+      "name": "Tata Consultancy Services Limited",
+      "status": "EXISTING",
+      "dbId": 5,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:AF"
+    },
+    {
+      "isin": "INE216A01030",
+      "name": "Britannia Industries Limited",
+      "status": "EXISTING",
+      "dbId": 262,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE397D01024",
+      "name": "Bharti Airtel Limited",
+      "status": "EXISTING",
+      "dbId": 8,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE009A01021",
+      "name": "Infosys Limited",
+      "status": "EXISTING",
+      "dbId": 4,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE027H01010",
+      "name": "Max Healthcare Institute Limited",
+      "status": "EXISTING",
+      "dbId": 186,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE044A01036",
+      "name": "Sun Pharmaceutical Industries Limited",
+      "status": "EXISTING",
+      "dbId": 233,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE387A01021",
+      "name": "Sundram Fasteners Limited",
+      "status": "EXISTING",
+      "dbId": 348,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38"
+    },
+    {
+      "isin": "INE200M01039",
+      "name": "Varun Beverages Limited",
+      "status": "EXISTING",
+      "dbId": 231,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE235A01022",
+      "name": "Finolex Cables Limited",
+      "status": "EXISTING",
+      "dbId": 1829,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "SYN-NET-RECEIVABLES",
+      "name": "Net Current Assets",
+      "status": "EXISTING",
+      "dbId": 25,
+      "finalAssetType": "CASH_EQUIVALENT",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME38; baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:IP; nippon-mf:SD; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE280A01028",
+      "name": "Titan Company Limited",
+      "status": "EXISTING",
+      "dbId": 168,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE494B01023",
+      "name": "TVS Motor Company Limited",
+      "status": "EXISTING",
+      "dbId": 424,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; nippon-mf:SH; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE257A01026",
+      "name": "Bharat Heavy Electricals Limited",
+      "status": "EXISTING",
+      "dbId": 293,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE07Y701011",
+      "name": "Hitachi Energy India Limited",
+      "status": "EXISTING",
+      "dbId": 2191,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:AF"
+    },
+    {
+      "isin": "INE048G01026",
+      "name": "Navin Fluorine International Limited",
+      "status": "EXISTING",
+      "dbId": 1819,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE982J01020",
+      "name": "One 97 Communications Limited",
+      "status": "EXISTING",
+      "dbId": 281,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE473A01011",
+      "name": "Linde India Limited",
+      "status": "EXISTING",
+      "dbId": 1890,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE101A01026",
+      "name": "Mahindra & Mahindra Limited",
+      "status": "EXISTING",
+      "dbId": 201,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE298J01013",
+      "name": "Nippon Life India Asset Management Limited",
+      "status": "EXISTING",
+      "dbId": 1137,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE551W01018",
+      "name": "Ujjivan Small Finance Bank Limited",
+      "status": "EXISTING",
+      "dbId": 2302,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE298A01020",
+      "name": "Cummins India Limited",
+      "status": "EXISTING",
+      "dbId": 206,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE733E01010",
+      "name": "NTPC Limited",
+      "status": "EXISTING",
+      "dbId": 182,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE238A01034",
+      "name": "Axis Bank Limited",
+      "status": "EXISTING",
+      "dbId": 9,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE0W2G01015",
+      "name": "Sagility Limited",
+      "status": "EXISTING",
+      "dbId": 2865,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; nippon-mf:AF"
+    },
+    {
+      "isin": "INE171A01029",
+      "name": "The Federal Bank Limited",
+      "status": "EXISTING",
+      "dbId": 274,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE318A01026",
+      "name": "Pidilite Industries Limited",
+      "status": "EXISTING",
+      "dbId": 2527,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:YR04; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE263A01024",
+      "name": "Bharat Electronics Limited",
+      "status": "EXISTING",
+      "dbId": 202,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE038A01020",
+      "name": "Hindalco Industries Limited",
+      "status": "EXISTING",
+      "dbId": 209,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE1TAE01010",
+      "name": "Tata Motors Ltd",
+      "status": "EXISTING",
+      "dbId": 181,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE585B01010",
+      "name": "Maruti Suzuki India Limited",
+      "status": "EXISTING",
+      "dbId": 391,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE976I01016",
+      "name": "Tata Capital Limited",
+      "status": "EXISTING",
+      "dbId": 197,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:LC"
+    },
+    {
+      "isin": "INE121R01077",
+      "name": "Amagi Media Labs Limited",
+      "status": "EXISTING",
+      "dbId": 2874,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE674K01013",
+      "name": "Aditya Birla Capital Limited",
+      "status": "EXISTING",
+      "dbId": 2350,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE935A01035",
+      "name": "Glenmark Pharmaceuticals Limited",
+      "status": "EXISTING",
+      "dbId": 1105,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE180A01020",
+      "name": "Max Financial Services Limited",
+      "status": "EXISTING",
+      "dbId": 294,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; nippon-mf:AF"
+    },
+    {
+      "isin": "INE103V01028",
+      "name": "Travel Food Services Limited",
+      "status": "EXISTING",
+      "dbId": 2880,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE094A01015",
+      "name": "Hindustan Petroleum Corporation Limited",
+      "status": "EXISTING",
+      "dbId": 347,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE01EA01019",
+      "name": "Vishal Mega Mart Limited",
+      "status": "EXISTING",
+      "dbId": 189,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE949L01017",
+      "name": "AU Small Finance Bank Limited",
+      "status": "EXISTING",
+      "dbId": 273,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME02; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE956O01016",
+      "name": "Lenskart Solutions Limited",
+      "status": "EXISTING",
+      "dbId": 1361,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05"
+    },
+    {
+      "isin": "INE878B01027",
+      "name": "KEI Industries Limited",
+      "status": "EXISTING",
+      "dbId": 2671,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:YR54; nippon-mf:SH"
+    },
+    {
+      "isin": "INE123W01016",
+      "name": "SBI Life Insurance Company Limited",
+      "status": "EXISTING",
+      "dbId": 2052,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:YR04; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE596I01020",
+      "name": "Computer Age Management Services Limited",
+      "status": "EXISTING",
+      "dbId": 1966,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05"
+    },
+    {
+      "isin": "INE0FOO01011",
+      "name": "Shiprocket Limited",
+      "status": "EXISTING",
+      "dbId": 2003,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE417T01026",
+      "name": "PB Fintech Limited",
+      "status": "EXISTING",
+      "dbId": 1135,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE811K01011",
+      "name": "Prestige Estates Projects Limited",
+      "status": "EXISTING",
+      "dbId": 307,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:T0ME02; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE286A01017",
+      "name": "DSQ SOFTWARE #",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE981A01013",
+      "name": "TRANSTREAM INDIA COM LTD #",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME05"
+    },
+    {
+      "isin": "INE721A01047",
+      "name": "Shriram Finance Limited",
+      "status": "EXISTING",
+      "dbId": 2262,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; nippon-mf:AF"
+    },
+    {
+      "isin": "INE036D01028",
+      "name": "Karur Vysya Bank Limited",
+      "status": "EXISTING",
+      "dbId": 1130,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE326A01037",
+      "name": "Lupin Limited",
+      "status": "EXISTING",
+      "dbId": 176,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE589A01014",
+      "name": "NLC India Limited",
+      "status": "EXISTING",
+      "dbId": 314,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE095A01012",
+      "name": "IndusInd Bank Limited",
+      "status": "EXISTING",
+      "dbId": 188,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:AF"
+    },
+    {
+      "isin": "INE262H01021",
+      "name": "Persistent Systems Limited",
+      "status": "EXISTING",
+      "dbId": 286,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE455K01017",
+      "name": "Polycab India Limited",
+      "status": "EXISTING",
+      "dbId": 2899,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR04; nippon-mf:AF"
+    },
+    {
+      "isin": "INE406A01037",
+      "name": "Aurobindo Pharma Limited",
+      "status": "EXISTING",
+      "dbId": 1112,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; nippon-mf:AF"
+    },
+    {
+      "isin": "INE241U01028",
+      "name": "Manipal Payment and Identity Solutions Ltd",
+      "status": "EXISTING",
+      "dbId": 2903,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE031B01049",
+      "name": "Ajanta Pharma Limited",
+      "status": "EXISTING",
+      "dbId": 1801,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54"
+    },
+    {
+      "isin": "INE112L01020",
+      "name": "Metropolis Healthcare Limited",
+      "status": "EXISTING",
+      "dbId": 1892,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25"
+    },
+    {
+      "isin": "INE192A01025",
+      "name": "Tata Consumer Products Limited",
+      "status": "EXISTING",
+      "dbId": 190,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE491A01021",
+      "name": "City Union Bank Limited",
+      "status": "EXISTING",
+      "dbId": 1147,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE343H01029",
+      "name": "Solar Industries India Limited",
+      "status": "EXISTING",
+      "dbId": 1355,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; nippon-mf:AF"
+    },
+    {
+      "isin": "INE721I01024",
+      "name": "National Stock Exchange Of India Ltd",
+      "status": "EXISTING",
+      "dbId": 208,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE472A01039",
+      "name": "Blue Star Limited",
+      "status": "EXISTING",
+      "dbId": 338,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:YR04; nippon-mf:NE"
+    },
+    {
+      "isin": "INE212S01015",
+      "name": "Fractal Analytics Ltd",
+      "status": "EXISTING",
+      "dbId": 2901,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE111A01025",
+      "name": "Container Corporation of India Limited",
+      "status": "EXISTING",
+      "dbId": 349,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE704P01025",
+      "name": "Cochin Shipyard Limited",
+      "status": "EXISTING",
+      "dbId": 2364,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE2J8701016",
+      "name": "SKF India (Industrial) Ltd",
+      "status": "EXISTING",
+      "dbId": 258,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25"
+    },
+    {
+      "isin": "IN002026Y204",
+      "name": "182 Days Tbill (MD 18/02/2027)",
+      "status": "EXISTING",
+      "dbId": 2904,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME25; baroda-bnp-paribas-mf:YR54"
+    },
+    {
+      "isin": "INE0J1Y01017",
+      "name": "Life Insurance Corporation Of India",
+      "status": "EXISTING",
+      "dbId": 203,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE752E01010",
+      "name": "Power Grid Corporation of India Limited",
+      "status": "EXISTING",
+      "dbId": 378,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:T0ME04"
+    },
+    {
+      "isin": "INE899I01028",
+      "name": "Symbiotec Pharmalab Limited",
+      "status": "EXISTING",
+      "dbId": 2900,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME20; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN002025Z468",
+      "name": "364 Days Tbill (MD 19/02/2027)",
+      "status": "EXISTING",
+      "dbId": 2902,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME20"
+    },
+    {
+      "isin": "INE745G01043",
+      "name": "Multi Commodity Exchange of India Limited",
+      "status": "EXISTING",
+      "dbId": 272,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:LC"
+    },
+    {
+      "isin": "INE053A01029",
+      "name": "The Indian Hotels Company Limited",
+      "status": "EXISTING",
+      "dbId": 297,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE775A01035",
+      "name": "Samvardhana Motherson International Limited",
+      "status": "EXISTING",
+      "dbId": 217,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE0NAZ01010",
+      "name": "Smartworks Coworking Spaces Ltd",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:YR54"
+    },
+    {
+      "isin": "INE405E01023",
+      "name": "UNO Minda Limited",
+      "status": "EXISTING",
+      "dbId": 2346,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:T0ME02; nippon-mf:AF"
+    },
+    {
+      "isin": "INE823G01014",
+      "name": "JK Cement Limited",
+      "status": "EXISTING",
+      "dbId": 360,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR54; baroda-bnp-paribas-mf:YR04; nippon-mf:SH"
+    },
+    {
+      "isin": "INE758T01015",
+      "name": "Eternal Limited",
+      "status": "EXISTING",
+      "dbId": 174,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE160A01022",
+      "name": "Punjab National Bank",
+      "status": "EXISTING",
+      "dbId": 2896,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE324D01010",
+      "name": "LG Electronics India Ltd",
+      "status": "EXISTING",
+      "dbId": 334,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19; nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE019A01038",
+      "name": "JSW Steel Limited",
+      "status": "EXISTING",
+      "dbId": 248,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE854D01024",
+      "name": "United Spirits Limited",
+      "status": "EXISTING",
+      "dbId": 185,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE918I01026",
+      "name": "Bajaj Finserv Limited",
+      "status": "EXISTING",
+      "dbId": 172,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE245A01021",
+      "name": "Tata Power Company Limited",
+      "status": "EXISTING",
+      "dbId": 1883,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "IN002025Z377",
+      "name": "364 Days Tbill (MD 10/12/2026)",
+      "status": "EXISTING",
+      "dbId": 2373,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "IN002025Z443",
+      "name": "364 Days Tbill (MD 04/02/2027)",
+      "status": "EXISTING",
+      "dbId": 2898,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME04; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE562A01011",
+      "name": "Indian Bank",
+      "status": "EXISTING",
+      "dbId": 309,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE571A01038",
+      "name": "IPCA Laboratories Limited",
+      "status": "EXISTING",
+      "dbId": 302,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:NE"
+    },
+    {
+      "isin": "INE00FF01025",
+      "name": "Acutaas Chemicals Limited",
+      "status": "EXISTING",
+      "dbId": 2300,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE211B01039",
+      "name": "The Phoenix Mills Limited",
+      "status": "EXISTING",
+      "dbId": 2303,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:AF"
+    },
+    {
+      "isin": "INE118H01025",
+      "name": "BSE Limited",
+      "status": "EXISTING",
+      "dbId": 278,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE947N01017",
+      "name": "Aequs Limited",
+      "status": "EXISTING",
+      "dbId": 2313,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE388Y01029",
+      "name": "FSN E-Commerce Ventures Limited",
+      "status": "EXISTING",
+      "dbId": 308,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE208A01029",
+      "name": "Ashok Leyland Limited",
+      "status": "EXISTING",
+      "dbId": 304,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; nippon-mf:AF"
+    },
+    {
+      "isin": "INE660A01013",
+      "name": "Sundaram Finance Limited",
+      "status": "EXISTING",
+      "dbId": 320,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE457A01014",
+      "name": "Bank of Maharashtra",
+      "status": "EXISTING",
+      "dbId": 1744,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:AF"
+    },
+    {
+      "isin": "INE061F01013",
+      "name": "Fortis Healthcare Limited",
+      "status": "EXISTING",
+      "dbId": 276,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE342J01019",
+      "name": "ZF Commercial Vehicle Control Systems India Limited",
+      "status": "EXISTING",
+      "dbId": 312,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE528G01035",
+      "name": "Yes Bank Limited",
+      "status": "EXISTING",
+      "dbId": 2327,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE513A01022",
+      "name": "Schaeffler India Limited",
+      "status": "EXISTING",
+      "dbId": 244,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE169A01031",
+      "name": "Coromandel International Limited",
+      "status": "EXISTING",
+      "dbId": 352,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE196A01026",
+      "name": "Marico Limited",
+      "status": "EXISTING",
+      "dbId": 1110,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; nippon-mf:AF"
+    },
+    {
+      "isin": "INE634S01028",
+      "name": "Mankind Pharma Limited",
+      "status": "EXISTING",
+      "dbId": 183,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE765G01017",
+      "name": "ICICI Lombard General Insurance Company Limited",
+      "status": "EXISTING",
+      "dbId": 247,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE470A01017",
+      "name": "3M India Limited",
+      "status": "EXISTING",
+      "dbId": 355,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:NE"
+    },
+    {
+      "isin": "INE343G01021",
+      "name": "Bharti Hexacom Limited",
+      "status": "EXISTING",
+      "dbId": 1168,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:LC"
+    },
+    {
+      "isin": "INE914M01019",
+      "name": "Aster DM Quality Care Limited",
+      "status": "EXISTING",
+      "dbId": 1141,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE540L01014",
+      "name": "Alkem Laboratories Limited",
+      "status": "EXISTING",
+      "dbId": 298,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE356A01018",
+      "name": "Mphasis Limited",
+      "status": "EXISTING",
+      "dbId": 346,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE121E01018",
+      "name": "JSW Energy Limited",
+      "status": "EXISTING",
+      "dbId": 1415,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME18; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE591G01025",
+      "name": "Coforge Limited",
+      "status": "EXISTING",
+      "dbId": 1108,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE498L01015",
+      "name": "L&T Finance Limited",
+      "status": "EXISTING",
+      "dbId": 2244,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE006I01046",
+      "name": "Astral Limited",
+      "status": "EXISTING",
+      "dbId": 339,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE684F01012",
+      "name": "Firstsource Solutions Limited",
+      "status": "EXISTING",
+      "dbId": 2358,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE481N01025",
+      "name": "Home First Finance Company India Limited",
+      "status": "EXISTING",
+      "dbId": 2359,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE073K01018",
+      "name": "Sona BLW Precision Forgings Limited",
+      "status": "EXISTING",
+      "dbId": 237,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE155A01022",
+      "name": "Tata Motors Passenger Vehicles Limited",
+      "status": "EXISTING",
+      "dbId": 204,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:AF"
+    },
+    {
+      "isin": "INE115Q01022",
+      "name": "Inventurus Knowledge Solutions Limited",
+      "status": "EXISTING",
+      "dbId": 2362,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE202B01038",
+      "name": "Piramal Finance Limited",
+      "status": "EXISTING",
+      "dbId": 345,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; nippon-mf:NE"
+    },
+    {
+      "isin": "INE643A01035",
+      "name": "Jtekt India Limited",
+      "status": "EXISTING",
+      "dbId": 1896,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE379A01028",
+      "name": "ITC Hotels Limited",
+      "status": "EXISTING",
+      "dbId": 341,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE179A01014",
+      "name": "Procter & Gamble Hygiene and Health Care Limited",
+      "status": "EXISTING",
+      "dbId": 1370,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02"
+    },
+    {
+      "isin": "INE15B701018",
+      "name": "Pine Labs Limited",
+      "status": "EXISTING",
+      "dbId": 1881,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE383A01012",
+      "name": "The India Cements Limited",
+      "status": "EXISTING",
+      "dbId": 2372,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME02; baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE600L01024",
+      "name": "Dr. Lal Path Labs Limited",
+      "status": "EXISTING",
+      "dbId": 1425,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE148O01028",
+      "name": "Delhivery Limited",
+      "status": "EXISTING",
+      "dbId": 1129,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; nippon-mf:SH; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE663F01032",
+      "name": "Info Edge (India) Limited",
+      "status": "EXISTING",
+      "dbId": 275,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE089C01029",
+      "name": "Sterlite Technologies Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE258A01024",
+      "name": "BEML Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE325A01013",
+      "name": "Timken India Limited",
+      "status": "EXISTING",
+      "dbId": 353,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE976G01028",
+      "name": "RBL Bank Limited",
+      "status": "EXISTING",
+      "dbId": 327,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE404A01024",
+      "name": "Aditya Birla Sun Life AMC Limited",
+      "status": "EXISTING",
+      "dbId": 1834,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; nippon-mf:LC"
+    },
+    {
+      "isin": "INE545U01014",
+      "name": "Bandhan Bank Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE301O01023",
+      "name": "National Securities Depository Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE1NPP01017",
+      "name": "Siemens Energy India Limited",
+      "status": "EXISTING",
+      "dbId": 2079,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE741K01010",
+      "name": "CreditAccess Grameen Limited",
+      "status": "EXISTING",
+      "dbId": 1969,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE371P01015",
+      "name": "Amber Enterprises India Limited",
+      "status": "EXISTING",
+      "dbId": 2438,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE168A01041",
+      "name": "The Jammu & Kashmir Bank Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE584A01023",
+      "name": "NMDC Limited",
+      "status": "EXISTING",
+      "dbId": 358,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE00F201020",
+      "name": "Prudent Corporate Advisory Services Limited",
+      "status": "EXISTING",
+      "dbId": 342,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE776C01039",
+      "name": "GMR Airports Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE756I01012",
+      "name": "HDB Financial Services Limited",
+      "status": "EXISTING",
+      "dbId": 318,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE572E01012",
+      "name": "PNB Housing Finance Limited",
+      "status": "EXISTING",
+      "dbId": 1761,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:YR04; baroda-bnp-paribas-mf:T0ME18; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE639A01017",
+      "name": "SIV Industries Limited #",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:YR04"
+    },
+    {
+      "isin": "INE00VM01036",
+      "name": "Manorama Industries Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE0AQ201015",
+      "name": "Leela Palaces Hotels & Resorts Limited",
+      "status": "EXISTING",
+      "dbId": 1914,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE322A01010",
+      "name": "Gillette India Limited",
+      "status": "EXISTING",
+      "dbId": 2083,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19; nippon-mf:NE"
+    },
+    {
+      "isin": "INE718I01012",
+      "name": "JSW Cement Limited",
+      "status": "EXISTING",
+      "dbId": 1906,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE002S01010",
+      "name": "Mahanagar Gas Limited",
+      "status": "EXISTING",
+      "dbId": 400,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE182A01018",
+      "name": "Pfizer Limited",
+      "status": "EXISTING",
+      "dbId": 1822,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE0NHL23019",
+      "name": "Indus Infra Trust",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE2PB023011",
+      "name": "Raajmarg Infra Investment Trust",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE516Y07444",
+      "name": "6.75% Piramal Finance Limited (26/09/2031)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE033L07IW4",
+      "name": "8.2% Tata Capital Housing Finance Limited (25/09/2029)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19; nippon-mf:IP"
+    },
+    {
+      "isin": "INE514E08GE8",
+      "name": "7.35% Export Import Bank of India (27/07/2028) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19; nippon-mf:IP"
+    },
+    {
+      "isin": "INE634S07033",
+      "name": "7.97% Mankind Pharma Limited (16/11/2027) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE403D08306",
+      "name": "7.3% Bharti Telecom Limited (01/12/2027) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE537P07901",
+      "name": "7.92% India Infradebt Limited (23/12/2031) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN0020220037",
+      "name": "7.38% Government of India (20/06/2027)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE556F08KY6",
+      "name": "7.39% Small Industries Dev Bank of India (21/03/2030) **",
+      "status": "EXISTING",
+      "dbId": 1313,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN2220200017",
+      "name": "7.83% State Government Securities (08/04/2030)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN0020210186",
+      "name": "5.74% Government of India (15/11/2026)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE414G07JA0",
+      "name": "8.85% Muthoot Finance Limited (30/01/2029) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE377Y07300",
+      "name": "7.7% Bajaj Housing Finance Limited (21/05/2027)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE118D08078",
+      "name": "7.70% Nuvoco Vistas Corporation Limited (18/09/2028)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE020B08FW6",
+      "name": "6.52% REC Limited (31/01/2028) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN0020240118",
+      "name": "7.09% Government of India (05/08/2054)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE414G07IR6",
+      "name": "8.78% Muthoot Finance Limited (20/05/2027) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE403D08272",
+      "name": "7.35% Bharti Telecom Limited (15/10/2027) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE094A08150",
+      "name": "7.74% Hindustan Petroleum Corporation Limited (02/03/2028) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN0020250042",
+      "name": "6.68% Government of India (07/07/2040)",
+      "status": "EXISTING",
+      "dbId": 210,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE002A08542",
+      "name": "8.95% Reliance Industries Limited (09/11/2028) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN2220220148",
+      "name": "7.78% State Government Securities (27/10/2030)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN0020240076",
+      "name": "7.02% Government of India (18/06/2031)",
+      "status": "EXISTING",
+      "dbId": 1311,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19; nippon-mf:SD"
+    },
+    {
+      "isin": "INE018A08BE9",
+      "name": "7.725% Larsen & Toubro Limited (28/04/2028) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE685A07132",
+      "name": "7.45% Torrent Pharmaceuticals Limited (19/01/2028) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE134E08NO0",
+      "name": "7.44% Power Finance Corporation Limited (15/01/2030) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19; nippon-mf:IP"
+    },
+    {
+      "isin": "INE572E07183",
+      "name": "8.15% PNB Housing Finance Limited (29/07/2027) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN0020240126",
+      "name": "6.79% Government of India (07/10/2034)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "IN0020250075",
+      "name": "7.24% Government of India (18/08/2055)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE1CBK15037",
+      "name": "India Universal Trust (21/11/2030) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE17O215012",
+      "name": "Sansar Trust (25/09/2029) **",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE692A16LM6",
+      "name": "Union Bank of India (02/03/2027) ** #",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME19"
+    },
+    {
+      "isin": "INE669E01016",
+      "name": "Vodafone Idea Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE931S01010",
+      "name": "Adani Energy Solutions Limited",
+      "status": "EXISTING",
+      "dbId": 253,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE522D01027",
+      "name": "Manappuram Finance Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE814H01029",
+      "name": "Adani Power Limited",
+      "status": "EXISTING",
+      "dbId": 1354,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE364U01010",
+      "name": "Adani Green Energy Limited",
+      "status": "EXISTING",
+      "dbId": 2825,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE114A01011",
+      "name": "Steel Authority of India Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE121J01017",
+      "name": "Indus Towers Limited",
+      "status": "EXISTING",
+      "dbId": 255,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE299U01018",
+      "name": "Crompton Greaves Consumer Electricals Limited",
+      "status": "EXISTING",
+      "dbId": 366,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE066P01011",
+      "name": "Inox Wind Limited",
+      "status": "EXISTING",
+      "dbId": 1991,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE758E01017",
+      "name": "Jio Financial Services Limited",
+      "status": "EXISTING",
+      "dbId": 1941,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE081A01020",
+      "name": "Tata Steel Limited",
+      "status": "EXISTING",
+      "dbId": 252,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE059A01026",
+      "name": "Cipla Limited",
+      "status": "EXISTING",
+      "dbId": 261,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE423A01024",
+      "name": "Adani Enterprises Limited",
+      "status": "EXISTING",
+      "dbId": 236,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE047A01021",
+      "name": "Grasim Industries Limited",
+      "status": "EXISTING",
+      "dbId": 426,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE022Q01020",
+      "name": "Indian Energy Exchange Limited",
+      "status": "EXISTING",
+      "dbId": 397,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18"
+    },
+    {
+      "isin": "INE079A01024",
+      "name": "Ambuja Cements Limited",
+      "status": "EXISTING",
+      "dbId": 178,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE692A01016",
+      "name": "Union Bank of India",
+      "status": "EXISTING",
+      "dbId": 337,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE484J01027",
+      "name": "Godrej Properties Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE376G01013",
+      "name": "Biocon Limited",
+      "status": "EXISTING",
+      "dbId": 1386,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE457L01029",
+      "name": "PG Electroplast Limited",
+      "status": "EXISTING",
+      "dbId": 1929,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE115A01026",
+      "name": "LIC Housing Finance Limited",
+      "status": "EXISTING",
+      "dbId": 1912,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE066F01020",
+      "name": "Hindustan Aeronautics Limited",
+      "status": "EXISTING",
+      "dbId": 344,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE259A01022",
+      "name": "Colgate Palmolive (India) Limited",
+      "status": "EXISTING",
+      "dbId": 351,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE795G01014",
+      "name": "HDFC Life Insurance Company Limited",
+      "status": "EXISTING",
+      "dbId": 225,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE670A01012",
+      "name": "Tata Elxsi Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18"
+    },
+    {
+      "isin": "INE084A01016",
+      "name": "Bank of India",
+      "status": "EXISTING",
+      "dbId": 354,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE749A01030",
+      "name": "Jindal Steel Limited",
+      "status": "EXISTING",
+      "dbId": 1123,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE702C01027",
+      "name": "APL Apollo Tubes Limited",
+      "status": "EXISTING",
+      "dbId": 296,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE095N01031",
+      "name": "NBCC (India) Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE619A01035",
+      "name": "Patanjali Foods Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE303R01014",
+      "name": "Kalyan Jewellers India Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE646L01027",
+      "name": "InterGlobe Aviation Limited",
+      "status": "EXISTING",
+      "dbId": 179,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE010B01027",
+      "name": "Zydus Lifesciences Limited",
+      "status": "EXISTING",
+      "dbId": 392,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE028A01039",
+      "name": "Bank of Baroda",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "INE021A01026",
+      "name": "Asian Paints Limited",
+      "status": "EXISTING",
+      "dbId": 221,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18; nippon-mf:AF"
+    },
+    {
+      "isin": "IN002025Z492",
+      "name": "364 Days Tbill (MD 11/03/2027)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18"
+    },
+    {
+      "isin": "IN002026Y071",
+      "name": "182 Days Tbill (MD 19/11/2026)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18"
+    },
+    {
+      "isin": "IN002025Z351",
+      "name": "364 Days Tbill (MD 26/11/2026)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18"
+    },
+    {
+      "isin": "IN002025Z500",
+      "name": "364 Days Tbill (MD 19/03/2027)",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18"
+    },
+    {
+      "isin": "INF955L01AL0",
+      "name": "Baroda BNP Paribas Liquid Fund - Direct Growth",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "MUTUAL_FUND_UNIT",
+      "action": "CREATE",
+      "sheets": "baroda-bnp-paribas-mf:T0ME18"
+    },
+    {
+      "isin": "INE556F08LE6",
+      "name": "Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE774D07VP7",
+      "name": "Mahindra & Mahindra Financial Services Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:NE"
+    },
+    {
+      "isin": "INE976I07DE9",
+      "name": "Tata Capital Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:NE"
+    },
+    {
+      "isin": "IN0020020106",
+      "name": "7.95% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN2120180095",
+      "name": "8.37% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN0020160019",
+      "name": "7.61% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN2220220122",
+      "name": "7.76% State Government Securities",
+      "status": "EXISTING",
+      "dbId": 1290,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN0020250059",
+      "name": "6.28% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN2220220080",
+      "name": "7.86% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN0020180454",
+      "name": "7.26% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SH"
+    },
+    {
+      "isin": "IN1520200156",
+      "name": "6.7% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN3320200121",
+      "name": "6.91% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN3320200105",
+      "name": "6.74% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN2920190336",
+      "name": "7.17% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN1020260015",
+      "name": "7.96% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "IN0020250091",
+      "name": "6.48% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE261F08EO7",
+      "name": "7.48% National Bank For Agriculture and Rural Development",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:NE"
+    },
+    {
+      "isin": "INE053F07AY7",
+      "name": "8.45% Indian Railway Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE296A07UC7",
+      "name": "7.79% Bajaj Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE020B08FZ9",
+      "name": "6.6% REC Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE556F08KX8",
+      "name": "7.49% Small Industries Dev Bank of India**",
+      "status": "EXISTING",
+      "dbId": 1292,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE1JAR07028",
+      "name": "7.54% Knowledge Realty Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE377Y07656",
+      "name": "8.25% Bajaj Housing Finance Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE460K08079",
+      "name": "8.2% RJ Corp Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE756I07FR2",
+      "name": "7.9% HDB Financial Services Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE0NR607074",
+      "name": "6.93% Cube Highways Trust-InvIT Fund**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE261F08EH1",
+      "name": "7.62% National Bank For Agriculture and Rural Development**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SD; nippon-mf:NE"
+    },
+    {
+      "isin": "INE261F08EJ7",
+      "name": "7.64% National Bank For Agriculture and Rural Development**",
+      "status": "EXISTING",
+      "dbId": 1299,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE556F08KS8",
+      "name": "7.34% Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE033L07IU8",
+      "name": "7.79% Tata Capital Housing Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE0FDU07018",
+      "name": "7.06% Brookfield India Real Estate Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE507T07138",
+      "name": "7.89% Summit Digitel Infrastructure Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE976I07DH2",
+      "name": "8.05% Tata Capital Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE0NDH07035",
+      "name": "7.72% Nexus Select Trust - REIT**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE556F08LD8",
+      "name": "7.61% Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SH"
+    },
+    {
+      "isin": "INE041007159",
+      "name": "7.73% Embassy Office Parks REIT**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE128M08086",
+      "name": "6.68% L&T Metro Rail (Hyderabad) Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE556F08KR0",
+      "name": "7.47% Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE403D08322",
+      "name": "7.85% Bharti Telecom Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08GI3",
+      "name": "7.28% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:NE"
+    },
+    {
+      "isin": "INE377Y07680",
+      "name": "7.87% Bajaj Housing Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:NE"
+    },
+    {
+      "isin": "INE134E08NR3",
+      "name": "6.64% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE831R07573",
+      "name": "7.86% Aditya Birla Housing Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE507T07070",
+      "name": "7.4% Summit Digitel Infrastructure Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08LX5",
+      "name": "7.59% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08JI0",
+      "name": "7.74% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE0KXY07034",
+      "name": "8.34% Vertis Infrastructure Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE774D07VM4",
+      "name": "8.25% Mahindra & Mahindra Financial Services Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE033L07IH5",
+      "name": "8.05% Tata Capital Housing Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE674K07143",
+      "name": "8.26% Aditya Birla Capital Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE403D08314",
+      "name": "7.75% Bharti Telecom Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE377Y07649",
+      "name": "7.83% Bajaj Housing Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08GG7",
+      "name": "7.3% REC Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE0NDH07068",
+      "name": "6.98% Nexus Select Trust - REIT**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE296A07TX5",
+      "name": "8% Bajaj Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE282H07026",
+      "name": "7.08% JIO Credit Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE033L07IJ1",
+      "name": "7.86% Tata Capital Housing Finance Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE726G08030",
+      "name": "7.69% ICICI Prudential Life Insurance Company Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE128M08094",
+      "name": "7.55% L&T Metro Rail (Hyderabad) Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE020B08BU9",
+      "name": "8.3% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE053F07AA7",
+      "name": "7.49% Indian Railway Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE556F08KL3",
+      "name": "7.83% Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08FF1",
+      "name": "7.56% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08FA2",
+      "name": "7.59% REC Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE071G07736",
+      "name": "7.94% ICICI Home Finance Company Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE674K07036",
+      "name": "7.38% Aditya Birla Capital Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE282H07067",
+      "name": "8.15% JIO Credit Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:NE"
+    },
+    {
+      "isin": "INE282H07018",
+      "name": "7.19% JIO Credit Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08BG8",
+      "name": "8.56% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE0CCU07116",
+      "name": "7.96% Mindspace Business Parks REIT**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SD"
+    },
+    {
+      "isin": "INE511C07AA1",
+      "name": "8.25% Poonawalla Fincorp Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE053F07BD9",
+      "name": "8.3% Indian Railway Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE377Y07664",
+      "name": "7.64% Bajaj Housing Finance Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE403D08280",
+      "name": "7.45% Bharti Telecom Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08GH8",
+      "name": "9.39% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08BH6",
+      "name": "8.37% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE053F07BE7",
+      "name": "8.23% Indian Railway Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08JP5",
+      "name": "7.85% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:NE"
+    },
+    {
+      "isin": "INE134E08KV1",
+      "name": "7.75% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08LM8",
+      "name": "6.95% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08BC7",
+      "name": "8.7% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08FQ1",
+      "name": "8.94% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08BO2",
+      "name": "8.3% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE018A08BF6",
+      "name": "8% Larsen & Toubro Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08AY3",
+      "name": "8.01% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08JG4",
+      "name": "7.65% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08KK4",
+      "name": "7.86% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08EX7",
+      "name": "7.64% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08FD6",
+      "name": "7.58% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE746L07022",
+      "name": "8.07% Goldman Sachs India Finance Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE134E08NS1",
+      "name": "6.61% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08GF9",
+      "name": "7.17% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08BS3",
+      "name": "8.8% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SD"
+    },
+    {
+      "isin": "INE053F07AZ4",
+      "name": "8.4% Indian Railway Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE020B08AC9",
+      "name": "7.54% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE976I07DF6",
+      "name": "8.15% Tata Capital Limited**",
+      "status": "EXISTING",
+      "dbId": 1289,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "nippon-mf:IP; nippon-mf:NE"
+    },
+    {
+      "isin": "INE020B08EK4",
+      "name": "7.46% REC Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE033L07IK9",
+      "name": "7.71% Tata Capital Housing Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE511C07946",
+      "name": "7.55% Poonawalla Fincorp Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE053F07BC1",
+      "name": "8.35% Indian Railway Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE756I07FH3",
+      "name": "7.18% HDB Financial Services Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE261F08DV4",
+      "name": "7.62% National Bank For Agriculture and Rural Development**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE0H7R07066",
+      "name": "National Highways Infra Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE667F07II0",
+      "name": "Sundaram Home Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE053F08536",
+      "name": "Indian Railway Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE0H7R07058",
+      "name": "National Highways Infra Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE2I7G15010",
+      "name": "Shivshakti Securitisation Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE2I7F15012",
+      "name": "Siddhivinayak Securitisation Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE028A16KY0",
+      "name": "Bank of Baroda",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE556F16BT8",
+      "name": "Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE476A16F94",
+      "name": "Canara Bank",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE040A16IJ0",
+      "name": "HDFC Bank Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "INE476A16G10",
+      "name": "Canara Bank**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP"
+    },
+    {
+      "isin": "SYN-TREPS-MKT",
+      "name": "TREPS - Tri-party Repo",
+      "status": "EXISTING",
+      "dbId": 24,
+      "finalAssetType": "CASH_EQUIVALENT",
+      "action": "REUSE",
+      "sheets": "nippon-mf:IP; nippon-mf:SD; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INF0RQ622028",
+      "name": "Corporate Debt Market Development Fund Class A2",
+      "status": "EXISTING",
+      "dbId": 1221,
+      "finalAssetType": "DEBT",
+      "action": "REUSE",
+      "sheets": "nippon-mf:IP; nippon-mf:SD"
+    },
+    {
+      "isin": "SYN-CCIL-MARGIN",
+      "name": "Cash Margin - CCIL",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "CASH_EQUIVALENT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:IP; nippon-mf:SD; nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE605Y07239",
+      "name": "Auxilo Finserve Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN0020250141",
+      "name": "6.36% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN2920190443",
+      "name": "6.84% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN0020220060",
+      "name": "7.26% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN3120200347",
+      "name": "6.57% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN0020230135",
+      "name": "7.32% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN4520160149",
+      "name": "7.65% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN1920180156",
+      "name": "8.22% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN2120180053",
+      "name": "8.42% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "IN0020230036",
+      "name": "7.17% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:NE"
+    },
+    {
+      "isin": "INE2I4607011",
+      "name": "10.5% Triumph Composites Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:SH"
+    },
+    {
+      "isin": "INE2TXL07012",
+      "name": "11.81% Prospera Healthcorp Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE261F08EU4",
+      "name": "7.44% National Bank For Agriculture and Rural Development",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE0GCN07054",
+      "name": "8.45% Adani Airport Holdings Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE657H08035",
+      "name": "9.75% Delhi International Airport Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE261F08EP4",
+      "name": "6.66% National Bank For Agriculture and Rural Development**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE549K08590",
+      "name": "10.4% Muthoot Fincorp Ltd**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:NE"
+    },
+    {
+      "isin": "INE342T07627",
+      "name": "10.2% Navi Finserv Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE1BEC07011",
+      "name": "10.96% Gaursons India Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE055A08060",
+      "name": "8.55% Aditya Birla Real Estate Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:NE"
+    },
+    {
+      "isin": "INE205A08020",
+      "name": "9.5% Vedanta Aluminium Metal Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE07UF07026",
+      "name": "9.95% Hiranandani Financial Services Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE776C08083",
+      "name": "5% GMR Airports Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE432R07414",
+      "name": "9.25% Truhome Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE08BT07017",
+      "name": "8.28% Mancherial Repallewada Road Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE0M2307321",
+      "name": "9.15% Andhra Pradesh State Beverages Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE205A08095",
+      "name": "8.95% Vedanta Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE556F08KK5",
+      "name": "7.79% Small Industries Dev Bank of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE814H07190",
+      "name": "8% Adani Power Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE776C08091",
+      "name": "5% GMR Airports Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE321N07665",
+      "name": "8.9% Incred Financial Services Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE882Z08098",
+      "name": "10.1% Muthoot Housing Finance Co ltd**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE755L07015",
+      "name": "10.81% Bamboo Hotel And Global Centre (Delhi) Private limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE118D08045",
+      "name": "10.15% Nuvoco Vistas Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE776C08075",
+      "name": "5% GMR Airports Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE813H07440",
+      "name": "8.15% Torrent Power Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE101Q07BY9",
+      "name": "9.25% Muthoot Mcred Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE448U07349",
+      "name": "8.9% Veritas Finance Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:NE"
+    },
+    {
+      "isin": "INE046W07362",
+      "name": "9.7% Muthoot Microfin Ltd**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE403Q07GF7",
+      "name": "10% Kosamattam Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE134E08IT9",
+      "name": "7.6% Power Finance Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE0YRB07050",
+      "name": "7.7% Adani Transmission Step-Two Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE08BR07029",
+      "name": "8.08% Suryapet Khammam Road Ltd**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:NE"
+    },
+    {
+      "isin": "INE205A08053",
+      "name": "9.45% Vedanta Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:NE"
+    },
+    {
+      "isin": "INE205A08046",
+      "name": "9.31% Vedanta Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE101Q07BV5",
+      "name": "9.25% Muthoot Mcred Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE08Z607174",
+      "name": "8.95% Vastu Finserve India Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD; nippon-mf:NE"
+    },
+    {
+      "isin": "INE01AI07033",
+      "name": "9.4% Indostar Home Finance Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE484J08071",
+      "name": "8.55% Godrej Properties Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE1C3207081",
+      "name": "9.35% Telangana State Industrial Infrastructure Corporation Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE2QI808033",
+      "name": "JSW Kalinga Steel Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE1D4O08012",
+      "name": "Jubilant Beverages Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE1D4P08019",
+      "name": "Jubilant Bevco Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE303715010",
+      "name": "Samriddhi Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE028A16LC4",
+      "name": "Bank of Baroda**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE040A16JC3",
+      "name": "HDFC Bank Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE556F16CE8",
+      "name": "Small Industries Dev Bank of India",
+      "status": "EXISTING",
+      "dbId": 459,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SD"
+    },
+    {
+      "isin": "INE094J01016",
+      "name": "UTI Asset Management Company Limited",
+      "status": "EXISTING",
+      "dbId": 1965,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE146L01010",
+      "name": "Kirloskar Oil Engines Limited",
+      "status": "EXISTING",
+      "dbId": 1788,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE437A01024",
+      "name": "Apollo Hospitals Enterprise Limited",
+      "status": "EXISTING",
+      "dbId": 1765,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE00H001014",
+      "name": "Swiggy Limited",
+      "status": "EXISTING",
+      "dbId": 191,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE961O01016",
+      "name": "Rainbow Childrens Medicare Limited",
+      "status": "EXISTING",
+      "dbId": 1979,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE935N01020",
+      "name": "Dixon Technologies (India) Limited",
+      "status": "EXISTING",
+      "dbId": 11,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE063P01018",
+      "name": "Equitas Small Finance Bank Limited",
+      "status": "EXISTING",
+      "dbId": 1983,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE918Z01012",
+      "name": "Kaynes Technology India Limited",
+      "status": "EXISTING",
+      "dbId": 1933,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE0ONG01011",
+      "name": "NTPC Green Energy Limited",
+      "status": "EXISTING",
+      "dbId": 292,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE0VDM01015",
+      "name": "Meesho Ltd",
+      "status": "EXISTING",
+      "dbId": 1360,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE17IR01028",
+      "name": "Laser Power And Infra Limited",
+      "status": "EXISTING",
+      "dbId": 2016,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE797F01020",
+      "name": "Jubilant Foodworks Limited",
+      "status": "EXISTING",
+      "dbId": 310,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE226A01021",
+      "name": "Voltas Limited",
+      "status": "EXISTING",
+      "dbId": 290,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE732I01021",
+      "name": "Angel One Limited",
+      "status": "EXISTING",
+      "dbId": 324,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE003A01024",
+      "name": "Siemens Limited",
+      "status": "EXISTING",
+      "dbId": 2074,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE622W01025",
+      "name": "Acme Solar Holdings Ltd",
+      "status": "EXISTING",
+      "dbId": 1434,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE192R01011",
+      "name": "Avenue Supermarts Limited",
+      "status": "EXISTING",
+      "dbId": 226,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE149A01033",
+      "name": "Cholamandalam Financial Holdings Limited",
+      "status": "EXISTING",
+      "dbId": 289,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE068V01023",
+      "name": "Gland Pharma Limited",
+      "status": "EXISTING",
+      "dbId": 288,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE716A01013",
+      "name": "Whirlpool of India Limited",
+      "status": "EXISTING",
+      "dbId": 1793,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE849A01020",
+      "name": "Trent Limited",
+      "status": "EXISTING",
+      "dbId": 321,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE00U401027",
+      "name": "Unicommerce Esolutions Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE804L01022",
+      "name": "MedPlus Health Services Limited",
+      "status": "EXISTING",
+      "dbId": 2196,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE138Y01010",
+      "name": "KFin Technologies Limited",
+      "status": "EXISTING",
+      "dbId": 1861,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC"
+    },
+    {
+      "isin": "INE974X01010",
+      "name": "Tube Investments of India Limited",
+      "status": "EXISTING",
+      "dbId": 12,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE029A01011",
+      "name": "Bharat Petroleum Corporation Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:AF"
+    },
+    {
+      "isin": "INE486A01021",
+      "name": "CESC Limited",
+      "status": "EXISTING",
+      "dbId": 1946,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE274F01020",
+      "name": "Westlife Foodworld Limited",
+      "status": "EXISTING",
+      "dbId": 1409,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE0I7C01011",
+      "name": "Latent View Analytics Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE010V01017",
+      "name": "L&T Technology Services Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE0FDU25010",
+      "name": "Brookfield India Real Estate Trust",
+      "status": "EXISTING",
+      "dbId": 435,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE0CCU25019",
+      "name": "Mindspace Business Parks REIT",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE0NDH25011",
+      "name": "Nexus Select Trust - REIT",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE1JAR25012",
+      "name": "Knowledge Realty Trust",
+      "status": "EXISTING",
+      "dbId": 434,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE219X23014",
+      "name": "IndiGrid Infrastructure Trust",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE0NR623014",
+      "name": "Cube Highways Trust-InvIT Fund",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE414G07JZ7",
+      "name": "Muthoot Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE957N07906",
+      "name": "Hero Fincorp Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "IN1520180317",
+      "name": "8.35% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "IN4520250684",
+      "name": "7.76% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "IN0020230077",
+      "name": "7.18% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "IN3120240012",
+      "name": "7.42% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "IN0020170042",
+      "name": "6.68% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "IN0020190065",
+      "name": "7.57% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "IN0020210160",
+      "name": "6.17% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE08BR07011",
+      "name": "8.28% Suryapet Khammam Road Ltd**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE813H07259",
+      "name": "8.65% Torrent Power Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE647U07114",
+      "name": "8.49% Clean Max Enviro Energy Solutions Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE814H07208",
+      "name": "8.2% Adani Power Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE124N07820",
+      "name": "9.1% SK Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE604O07225",
+      "name": "9.5% DMI Finance Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE171A08032",
+      "name": "8.2% The Federal Bank Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE08BT07025",
+      "name": "8.08% Mancherial Repallewada Road Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE321N07533",
+      "name": "9.5% Incred Financial Services Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE896L07975",
+      "name": "9.95% IndoStar Capital Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE08Z607091",
+      "name": "9.25% Vastu Finserve India Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE556F08LG1",
+      "name": "7.29% Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE04MH07034",
+      "name": "9% Aptus Finance India Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE205A08038",
+      "name": "9.4% Vedanta Aluminium Metal Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH; nippon-mf:NE"
+    },
+    {
+      "isin": "INE949L08442",
+      "name": "9.3% AU Small Finance Bank Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE975F07JB0",
+      "name": "7.61% Kotak Mahindra Investments Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE02PE08036",
+      "name": "JTPM Metal Traders Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE261F16AE9",
+      "name": "National Bank For Agriculture and Rural Development**",
+      "status": "EXISTING",
+      "dbId": 444,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:SH"
+    },
+    {
+      "isin": "INE067A01029",
+      "name": "CG Power and Industrial Solutions Limited",
+      "status": "EXISTING",
+      "dbId": 200,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE570L01029",
+      "name": "Sai Life Sciences Limited",
+      "status": "EXISTING",
+      "dbId": 1760,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE575P01011",
+      "name": "Star Health And Allied Insurance Company Limited",
+      "status": "EXISTING",
+      "dbId": 1134,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE102D01028",
+      "name": "Godrej Consumer Products Limited",
+      "status": "EXISTING",
+      "dbId": 1139,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE699H01024",
+      "name": "AWL Agri Business Limited",
+      "status": "EXISTING",
+      "dbId": 1818,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE872J01023",
+      "name": "Devyani International Limited",
+      "status": "EXISTING",
+      "dbId": 350,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE686F01025",
+      "name": "United Breweries Limited",
+      "status": "EXISTING",
+      "dbId": 336,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE787D01026",
+      "name": "Balkrishna Industries Limited",
+      "status": "EXISTING",
+      "dbId": 322,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE761H01022",
+      "name": "Page Industries Limited",
+      "status": "EXISTING",
+      "dbId": 227,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE117A01022",
+      "name": "ABB India Limited",
+      "status": "EXISTING",
+      "dbId": 2058,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:AF"
+    },
+    {
+      "isin": "INE791I01019",
+      "name": "Brigade Enterprises Limited",
+      "status": "EXISTING",
+      "dbId": 1962,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE214T01019",
+      "name": "LTM Limited",
+      "status": "EXISTING",
+      "dbId": 1401,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE089A01031",
+      "name": "Dr. Reddy's Laboratories Limited",
+      "status": "EXISTING",
+      "dbId": 394,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:LC"
+    },
+    {
+      "isin": "INE474Q01031",
+      "name": "Global Health Limited",
+      "status": "EXISTING",
+      "dbId": 2538,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE127D01025",
+      "name": "HDFC Asset Management Company Limited",
+      "status": "EXISTING",
+      "dbId": 357,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE; nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE195J01029",
+      "name": "PNC Infratech Limited",
+      "status": "EXISTING",
+      "dbId": 2019,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE2OVN25015",
+      "name": "Bagmane Prime Office REIT",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE0H7R23014",
+      "name": "National Highways Infra Trust",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE414G07KC4",
+      "name": "Muthoot Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN1020220126",
+      "name": "7.67% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN0020230085",
+      "name": "7.18% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN0020220102",
+      "name": "7.41% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN0020240019",
+      "name": "7.1% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN0020250018",
+      "name": "6.9% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN0020220144",
+      "name": "7.29% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN3120210361",
+      "name": "7.03% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN2220260029",
+      "name": "7.91% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN0020120062",
+      "name": "8.3% Government of India",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN2920220356",
+      "name": "7.84% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "IN3120210296",
+      "name": "7.04% State Government Securities",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE08Z607125",
+      "name": "8.75% Vastu Finserve India Private Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE205A08103",
+      "name": "8.75% Vedanta Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE787H08154",
+      "name": "7.47% India Infrastructure Fin Co Ltd**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE091A07208",
+      "name": "8.5% Nirma Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE377Y07359",
+      "name": "7.89% Bajaj Housing Finance Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE774D08MY6",
+      "name": "8.3% Mahindra & Mahindra Financial Services Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE2QEZ15011",
+      "name": "Samriddhi Trust**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "DEBT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "SYN-CASHMARGINDE",
+      "name": "Cash Margin - Derivatives",
+      "status": "EXISTING",
+      "dbId": 374,
+      "finalAssetType": "CASH_EQUIVALENT",
+      "action": "REUSE",
+      "sheets": "nippon-mf:NE"
+    },
+    {
+      "isin": "INE330T01021",
+      "name": "Happy Forgings Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE205A01025",
+      "name": "Vedanta Limited",
+      "status": "EXISTING",
+      "dbId": 256,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC; nippon-mf:AF"
+    },
+    {
+      "isin": "INE151A01013",
+      "name": "Tata Communications Limited",
+      "status": "EXISTING",
+      "dbId": 369,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE852O01025",
+      "name": "Aptus Value Housing Finance India Limited",
+      "status": "EXISTING",
+      "dbId": 2246,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE520A01027",
+      "name": "Zensar Technologies Limited",
+      "status": "EXISTING",
+      "dbId": 1980,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE355A01028",
+      "name": "Somany Ceramics Limited",
+      "status": "EXISTING",
+      "dbId": 2644,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE136B01020",
+      "name": "Cyient Limited",
+      "status": "EXISTING",
+      "dbId": 1869,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE398R01022",
+      "name": "Syngene International Limited",
+      "status": "EXISTING",
+      "dbId": 1815,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE304W01038",
+      "name": "Bluestone Jewellery and Lifestyle Limited",
+      "status": "EXISTING",
+      "dbId": 1823,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE671A01010",
+      "name": "Honeywell Automation India Limited",
+      "status": "EXISTING",
+      "dbId": 1435,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE995S01015",
+      "name": "Niva Bupa Health Insurance Company Limited",
+      "status": "EXISTING",
+      "dbId": 2150,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE108V01019",
+      "name": "Awfis Space Solutions Limited",
+      "status": "EXISTING",
+      "dbId": 2214,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE0J1N01028",
+      "name": "Orient Cables (India) Limited",
+      "status": "EXISTING",
+      "dbId": 2493,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:LC"
+    },
+    {
+      "isin": "INE271C01023",
+      "name": "DLF Limited",
+      "status": "EXISTING",
+      "dbId": 205,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE092T01019",
+      "name": "IDFC First Bank Limited",
+      "status": "EXISTING",
+      "dbId": 430,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE414G01012",
+      "name": "Muthoot Finance Limited",
+      "status": "EXISTING",
+      "dbId": 1352,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE242A01010",
+      "name": "Indian Oil Corporation Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE134E01011",
+      "name": "Power Finance Corporation Limited",
+      "status": "EXISTING",
+      "dbId": 301,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE195A01028",
+      "name": "Supreme Industries Limited",
+      "status": "EXISTING",
+      "dbId": 311,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE947Q01028",
+      "name": "Laurus Labs Limited",
+      "status": "EXISTING",
+      "dbId": 1742,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE726G01019",
+      "name": "ICICI Prudential Life Insurance Company Limited",
+      "status": "EXISTING",
+      "dbId": 246,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE917I01010",
+      "name": "Bajaj Auto Limited",
+      "status": "EXISTING",
+      "dbId": 173,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE018E01016",
+      "name": "SBI Cards and Payment Services Limited",
+      "status": "EXISTING",
+      "dbId": 1444,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE016A01026",
+      "name": "Dabur India Limited",
+      "status": "EXISTING",
+      "dbId": 198,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE647A01010",
+      "name": "SRF Limited",
+      "status": "EXISTING",
+      "dbId": 196,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE742F01042",
+      "name": "Adani Ports and Special Economic Zone Limited",
+      "status": "EXISTING",
+      "dbId": 194,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE118A01012",
+      "name": "Bajaj Holdings & Investment Limited",
+      "status": "EXISTING",
+      "dbId": 382,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE129A01019",
+      "name": "GAIL (India) Limited",
+      "status": "EXISTING",
+      "dbId": 2463,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE0LEZ01016",
+      "name": "Ather Energy Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE040H01021",
+      "name": "Suzlon Energy Limited",
+      "status": "EXISTING",
+      "dbId": 2833,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE04I401011",
+      "name": "KPIT Technologies Limited",
+      "status": "EXISTING",
+      "dbId": 1960,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE670K01029",
+      "name": "Lodha Developers Limited",
+      "status": "EXISTING",
+      "dbId": 2801,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE628A01036",
+      "name": "UPL Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE093I01010",
+      "name": "Oberoi Realty Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE556F16BV4",
+      "name": "Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE261F16AQ3",
+      "name": "National Bank For Agriculture and Rural Development",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE040A16II2",
+      "name": "HDFC Bank Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE556F16CB4",
+      "name": "Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE040A16KD9",
+      "name": "HDFC Bank Limited",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE238AD6CO4",
+      "name": "Axis Bank Limited**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE556F16CC2",
+      "name": "Small Industries Dev Bank of India**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE028A16LE0",
+      "name": "Bank of Baroda**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE261F16AN0",
+      "name": "National Bank For Agriculture and Rural Development**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE261F16AP5",
+      "name": "National Bank For Agriculture and Rural Development**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE028A16KT0",
+      "name": "Bank of Baroda**",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "EQUITY",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INE160A16UE2",
+      "name": "Punjab National Bank**",
+      "status": "EXISTING",
+      "dbId": 458,
+      "finalAssetType": "EQUITY",
+      "action": "REUSE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INF204K01ZP3",
+      "name": "Nippon India Money Market Fund Dir Pl-Growth-Gr Op",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "MUTUAL_FUND_UNIT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    },
+    {
+      "isin": "INF204K01YH3",
+      "name": "Nippon India Ultra Short Term Fund- Dr Gr Op",
+      "status": "NEW",
+      "dbId": null,
+      "finalAssetType": "MUTUAL_FUND_UNIT",
+      "action": "CREATE",
+      "sheets": "nippon-mf:AF"
+    }
+  ]
+}

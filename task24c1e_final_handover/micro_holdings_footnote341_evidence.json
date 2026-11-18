@@ -1,0 +1,72 @@
+{
+  "statutoryThreshold": "0.01% of NAV in absolute terms",
+  "aumInLakhs": 7191346.36398879,
+  "thresholdInLakhs": 719.134636398879,
+  "footnoteRow": 341,
+  "footnoteExactText": "^ Value Less than 0.01% of NAV in absolute terms.",
+  "microHoldingsCount": 5,
+  "totalMicroHoldingsMarketValueLakhs": 1026.79,
+  "totalMicroHoldingsWeightPct": 0.014278133023069623,
+  "positions": [
+    {
+      "excelRow": 113,
+      "instrumentName": "Grasim Industries Ltd.",
+      "isin": "INE047A01021",
+      "marketValueLakhs": 326.92,
+      "disclosedColumnHText": "^",
+      "disclosedCellDataType": "string",
+      "calculatedWeightPct": 0.0045460193884844236,
+      "isStrictlyBelowThreshold": true,
+      "differenceBelowThresholdLakhs": 392.214636398879,
+      "reconciliationHandling": "Calculated exact mathematical weight (mktVal / AUM * 100) incorporated into category totals, preserving exact 100.000000% portfolio weight reconciliation."
+    },
+    {
+      "excelRow": 114,
+      "instrumentName": "Indian Oil Corporation Ltd.",
+      "isin": "INE242A01010",
+      "marketValueLakhs": 76.08,
+      "disclosedColumnHText": "^",
+      "disclosedCellDataType": "string",
+      "calculatedWeightPct": 0.0010579381961210539,
+      "isStrictlyBelowThreshold": true,
+      "differenceBelowThresholdLakhs": 643.054636398879,
+      "reconciliationHandling": "Calculated exact mathematical weight (mktVal / AUM * 100) incorporated into category totals, preserving exact 100.000000% portfolio weight reconciliation."
+    },
+    {
+      "excelRow": 164,
+      "instrumentName": "State Government of Uttar Pradesh",
+      "isin": "IN3320250126",
+      "marketValueLakhs": 205.05,
+      "disclosedColumnHText": "^",
+      "disclosedCellDataType": "string",
+      "calculatedWeightPct": 0.0028513436792142756,
+      "isStrictlyBelowThreshold": true,
+      "differenceBelowThresholdLakhs": 514.084636398879,
+      "reconciliationHandling": "Calculated exact mathematical weight (mktVal / AUM * 100) incorporated into category totals, preserving exact 100.000000% portfolio weight reconciliation."
+    },
+    {
+      "excelRow": 165,
+      "instrumentName": "Government Securities",
+      "isin": "IN0020230085",
+      "marketValueLakhs": 121.8,
+      "disclosedColumnHText": "^",
+      "disclosedCellDataType": "string",
+      "calculatedWeightPct": 0.0016937023171338637,
+      "isStrictlyBelowThreshold": true,
+      "differenceBelowThresholdLakhs": 597.3346363988791,
+      "reconciliationHandling": "Calculated exact mathematical weight (mktVal / AUM * 100) incorporated into category totals, preserving exact 100.000000% portfolio weight reconciliation."
+    },
+    {
+      "excelRow": 250,
+      "instrumentName": "91 Days Treasury Bills",
+      "isin": "IN002026X230",
+      "marketValueLakhs": 296.94,
+      "disclosedColumnHText": "^",
+      "disclosedCellDataType": "string",
+      "calculatedWeightPct": 0.004129129442116006,
+      "isStrictlyBelowThreshold": true,
+      "differenceBelowThresholdLakhs": 422.194636398879,
+      "reconciliationHandling": "Calculated exact mathematical weight (mktVal / AUM * 100) incorporated into category totals, preserving exact 100.000000% portfolio weight reconciliation."
+    }
+  ]
+}

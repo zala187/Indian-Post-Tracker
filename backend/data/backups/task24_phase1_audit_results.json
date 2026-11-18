@@ -1,0 +1,1156 @@
+{
+  "totalFunds": 14430,
+  "metrics": [
+    {
+      "field": "Scheme Name",
+      "available": 14430,
+      "missing": 0
+    },
+    {
+      "field": "AMFI Scheme Code",
+      "available": 14430,
+      "missing": 0
+    },
+    {
+      "field": "ISIN (Growth/Div)",
+      "available": 14264,
+      "missing": 166
+    },
+    {
+      "field": "AMC Association",
+      "available": 14430,
+      "missing": 0
+    },
+    {
+      "field": "Scheme Category",
+      "available": 14430,
+      "missing": 0
+    },
+    {
+      "field": "Latest NAV",
+      "available": 14430,
+      "missing": 0
+    },
+    {
+      "field": "NAV Valuation Date",
+      "available": 14430,
+      "missing": 0
+    },
+    {
+      "field": "Month-End AUM (₹ Cr)",
+      "available": 27,
+      "missing": 14403
+    },
+    {
+      "field": "Expense Ratio (TER %)",
+      "available": 2,
+      "missing": 14428
+    },
+    {
+      "field": "Fund Manager",
+      "available": 3,
+      "missing": 14427
+    },
+    {
+      "field": "Exit Load Policy",
+      "available": 3,
+      "missing": 14427
+    },
+    {
+      "field": "Benchmark Index",
+      "available": 3,
+      "missing": 14427
+    },
+    {
+      "field": "Portfolio Turnover",
+      "available": 2,
+      "missing": 14428
+    },
+    {
+      "field": "Riskometer Level",
+      "available": 3,
+      "missing": 14427
+    },
+    {
+      "field": "Portfolio Holdings Disclosed",
+      "available": 30,
+      "missing": 14400
+    },
+    {
+      "field": "Verified Portfolio Status",
+      "available": 30,
+      "missing": 14400
+    }
+  ],
+  "amcStats": [
+    {
+      "id": 13,
+      "code": "icici-prudential-mf",
+      "name": "ICICI Prudential Mutual Fund",
+      "_count": {
+        "mutualFunds": 2511
+      }
+    },
+    {
+      "id": 3,
+      "code": "nippon-mf",
+      "name": "Nippon Life India Asset Management Limited",
+      "_count": {
+        "mutualFunds": 1870
+      }
+    },
+    {
+      "id": 19,
+      "code": "uti-mf",
+      "name": "UTI Mutual Fund",
+      "_count": {
+        "mutualFunds": 1373
+      }
+    },
+    {
+      "id": 6,
+      "code": "kotak-mf",
+      "name": "Kotak Mahindra Asset Management Company Limited",
+      "_count": {
+        "mutualFunds": 943
+      }
+    },
+    {
+      "id": 2,
+      "code": "hdfc-mf",
+      "name": "HDFC Asset Management Company Limited",
+      "_count": {
+        "mutualFunds": 579
+      }
+    },
+    {
+      "id": 4,
+      "code": "sbi-mf",
+      "name": "SBI Funds Management Limited",
+      "_count": {
+        "mutualFunds": 494
+      }
+    },
+    {
+      "id": 11,
+      "code": "bandhan-mf",
+      "name": "Bandhan Mutual Fund",
+      "_count": {
+        "mutualFunds": 435
+      }
+    },
+    {
+      "id": 10,
+      "code": "aditya-birla-sun-life-mf",
+      "name": "Aditya Birla Sun Life Mutual Fund",
+      "_count": {
+        "mutualFunds": 421
+      }
+    },
+    {
+      "id": 16,
+      "code": "tata-mf",
+      "name": "Tata Mutual Fund",
+      "_count": {
+        "mutualFunds": 407
+      }
+    },
+    {
+      "id": 7,
+      "code": "axis-mf",
+      "name": "Axis Mutual Fund",
+      "_count": {
+        "mutualFunds": 397
+      }
+    },
+    {
+      "id": 12,
+      "code": "dsp-mf",
+      "name": "DSP Mutual Fund",
+      "_count": {
+        "mutualFunds": 361
+      }
+    },
+    {
+      "id": 8,
+      "code": "franklin-templeton-mf",
+      "name": "Franklin Templeton Mutual Fund",
+      "_count": {
+        "mutualFunds": 321
+      }
+    },
+    {
+      "id": 25,
+      "code": "edelweiss-mf",
+      "name": "Edelweiss Mutual Fund",
+      "_count": {
+        "mutualFunds": 312
+      }
+    },
+    {
+      "id": 5,
+      "code": "mirae-mf",
+      "name": "Mirae Asset Investment Managers (India) Pvt. Ltd.",
+      "_count": {
+        "mutualFunds": 284
+      }
+    },
+    {
+      "id": 42,
+      "code": "hsbc-mf",
+      "name": "HSBC Mutual Fund",
+      "_count": {
+        "mutualFunds": 282
+      }
+    },
+    {
+      "id": 15,
+      "code": "sundaram-mf",
+      "name": "Sundaram Mutual Fund",
+      "_count": {
+        "mutualFunds": 277
+      }
+    },
+    {
+      "id": 34,
+      "code": "baroda-bnp-paribas-mf",
+      "name": "Baroda BNP Paribas Mutual Fund",
+      "_count": {
+        "mutualFunds": 255
+      }
+    },
+    {
+      "id": 38,
+      "code": "invesco-mf",
+      "name": "Invesco Mutual Fund",
+      "_count": {
+        "mutualFunds": 249
+      }
+    },
+    {
+      "id": 26,
+      "code": "lic-mf",
+      "name": "LIC Mutual Fund",
+      "_count": {
+        "mutualFunds": 220
+      }
+    },
+    {
+      "id": 27,
+      "code": "motilal-oswal-mf",
+      "name": "Motilal Oswal Mutual Fund",
+      "_count": {
+        "mutualFunds": 220
+      }
+    },
+    {
+      "id": 41,
+      "code": "groww-mf",
+      "name": "Groww Mutual Fund",
+      "_count": {
+        "mutualFunds": 217
+      }
+    },
+    {
+      "id": 14,
+      "code": "pgim-india-mf",
+      "name": "PGIM India Mutual Fund",
+      "_count": {
+        "mutualFunds": 199
+      }
+    },
+    {
+      "id": 32,
+      "code": "jm-financial-mf",
+      "name": "JM Financial Mutual Fund",
+      "_count": {
+        "mutualFunds": 178
+      }
+    },
+    {
+      "id": 18,
+      "code": "union-mf",
+      "name": "Union Mutual Fund",
+      "_count": {
+        "mutualFunds": 151
+      }
+    },
+    {
+      "id": 23,
+      "code": "quant-mf",
+      "name": "quant Mutual Fund",
+      "_count": {
+        "mutualFunds": 145
+      }
+    },
+    {
+      "id": 20,
+      "code": "bank-of-india-mf",
+      "name": "Bank of India Mutual Fund",
+      "_count": {
+        "mutualFunds": 144
+      }
+    },
+    {
+      "id": 40,
+      "code": "canara-robeco-mf",
+      "name": "Canara Robeco Mutual Fund",
+      "_count": {
+        "mutualFunds": 130
+      }
+    },
+    {
+      "id": 33,
+      "code": "mahindra-manulife-mf",
+      "name": "Mahindra Manulife Mutual Fund",
+      "_count": {
+        "mutualFunds": 122
+      }
+    },
+    {
+      "id": 9,
+      "code": "iti-mf",
+      "name": "ITI Mutual Fund",
+      "_count": {
+        "mutualFunds": 114
+      }
+    },
+    {
+      "id": 22,
+      "code": "bajaj-finserv-mf",
+      "name": "Bajaj Finserv Mutual Fund",
+      "_count": {
+        "mutualFunds": 108
+      }
+    },
+    {
+      "id": 39,
+      "code": "whiteoak-capital-mf",
+      "name": "WhiteOak Capital Mutual Fund",
+      "_count": {
+        "mutualFunds": 80
+      }
+    },
+    {
+      "id": 28,
+      "code": "navi-mf",
+      "name": "Navi Mutual Fund",
+      "_count": {
+        "mutualFunds": 76
+      }
+    },
+    {
+      "id": 30,
+      "code": "the-wealth-company-mf",
+      "name": "The Wealth Company Mutual Fund",
+      "_count": {
+        "mutualFunds": 49
+      }
+    },
+    {
+      "id": 17,
+      "code": "trust-mf",
+      "name": "Trust Mutual Fund",
+      "_count": {
+        "mutualFunds": 48
+      }
+    },
+    {
+      "id": 45,
+      "code": "360-one-mf",
+      "name": "360 ONE Mutual Fund",
+      "_count": {
+        "mutualFunds": 45
+      }
+    },
+    {
+      "id": 21,
+      "code": "quantum-mf",
+      "name": "Quantum Mutual Fund",
+      "_count": {
+        "mutualFunds": 44
+      }
+    },
+    {
+      "id": 35,
+      "code": "shriram-mf",
+      "name": "Shriram Mutual Fund",
+      "_count": {
+        "mutualFunds": 39
+      }
+    },
+    {
+      "id": 29,
+      "code": "taurus-mf",
+      "name": "Taurus Mutual Fund",
+      "_count": {
+        "mutualFunds": 36
+      }
+    },
+    {
+      "id": 48,
+      "code": "jio-blackrock-mf",
+      "name": "Jio BlackRock Mutual Fund",
+      "_count": {
+        "mutualFunds": 35
+      }
+    },
+    {
+      "id": 47,
+      "code": "helios-mf",
+      "name": "Helios Mutual Fund",
+      "_count": {
+        "mutualFunds": 34
+      }
+    },
+    {
+      "id": 44,
+      "code": "samco-mf",
+      "name": "Samco Mutual Fund",
+      "_count": {
+        "mutualFunds": 29
+      }
+    },
+    {
+      "id": 1,
+      "code": "ppfas-mf",
+      "name": "PPFAS Asset Management Pvt. Ltd.",
+      "_count": {
+        "mutualFunds": 28
+      }
+    },
+    {
+      "id": 43,
+      "code": "nj-mf",
+      "name": "NJ Mutual Fund",
+      "_count": {
+        "mutualFunds": 25
+      }
+    },
+    {
+      "id": 49,
+      "code": "zerodha-case-mf",
+      "name": "Zerodha CASE Mutual Fund",
+      "_count": {
+        "mutualFunds": 25
+      }
+    },
+    {
+      "id": 36,
+      "code": "abakkus-mf",
+      "name": "Abakkus Mutual Fund",
+      "_count": {
+        "mutualFunds": 19
+      }
+    },
+    {
+      "id": 55,
+      "code": "angel-one-mf",
+      "name": "Angel One Mutual Fund",
+      "_count": {
+        "mutualFunds": 16
+      }
+    },
+    {
+      "id": 56,
+      "code": "il-fs-mf",
+      "name": "IL&FS Mutual Fund",
+      "_count": {
+        "mutualFunds": 12
+      }
+    },
+    {
+      "id": 24,
+      "code": "capitalmind-mf",
+      "name": "Capitalmind Mutual Fund",
+      "_count": {
+        "mutualFunds": 12
+      }
+    },
+    {
+      "id": 46,
+      "code": "alphagrep-mf",
+      "name": "AlphaGrep Mutual Fund",
+      "_count": {
+        "mutualFunds": 12
+      }
+    },
+    {
+      "id": 37,
+      "code": "old-bridge-mf",
+      "name": "Old Bridge Mutual Fund",
+      "_count": {
+        "mutualFunds": 12
+      }
+    },
+    {
+      "id": 50,
+      "code": "choice-mf",
+      "name": "Choice Mutual Fund",
+      "_count": {
+        "mutualFunds": 10
+      }
+    },
+    {
+      "id": 51,
+      "code": "ask-mf",
+      "name": "ASK Mutual Fund",
+      "_count": {
+        "mutualFunds": 8
+      }
+    },
+    {
+      "id": 31,
+      "code": "unifi-mf",
+      "name": "Unifi Mutual Fund",
+      "_count": {
+        "mutualFunds": 6
+      }
+    },
+    {
+      "id": 52,
+      "code": "carnelian-mf",
+      "name": "Carnelian Mutual Fund",
+      "_count": {
+        "mutualFunds": 5
+      }
+    },
+    {
+      "id": 54,
+      "code": "monarch-mf",
+      "name": "Monarch Mutual Fund",
+      "_count": {
+        "mutualFunds": 4
+      }
+    },
+    {
+      "id": 53,
+      "code": "lakshya-mf",
+      "name": "Lakshya Mutual Fund",
+      "_count": {
+        "mutualFunds": 2
+      }
+    }
+  ],
+  "categoryStats": [
+    {
+      "_count": {
+        "id": 4350
+      },
+      "category": "Close Ended Schemes(Income)"
+    },
+    {
+      "_count": {
+        "id": 1047
+      },
+      "category": "Other Scheme - Index Funds"
+    },
+    {
+      "_count": {
+        "id": 725
+      },
+      "category": "Equity Scheme - Sectoral/ Thematic"
+    },
+    {
+      "_count": {
+        "id": 337
+      },
+      "category": "Other Scheme - FoF Domestic"
+    },
+    {
+      "_count": {
+        "id": 301
+      },
+      "category": "Debt Scheme - Liquid Fund"
+    },
+    {
+      "_count": {
+        "id": 256
+      },
+      "category": "Income/Debt Oriented Schemes - Ultra Short to Short Term Fund"
+    },
+    {
+      "_count": {
+        "id": 255
+      },
+      "category": "Index Funds - Equity Funds"
+    },
+    {
+      "_count": {
+        "id": 253
+      },
+      "category": "Fund of Funds Scheme (Domestic"
+    },
+    {
+      "_count": {
+        "id": 240
+      },
+      "category": "Close Ended Schemes(Growth)"
+    },
+    {
+      "_count": {
+        "id": 230
+      },
+      "category": "Equity Schemes - Thematic Fund"
+    },
+    {
+      "_count": {
+        "id": 224
+      },
+      "category": "Income/Debt Oriented Schemes - Ultra Short Term Fund"
+    },
+    {
+      "_count": {
+        "id": 208
+      },
+      "category": "Other Scheme - Other  ETFs"
+    },
+    {
+      "_count": {
+        "id": 202
+      },
+      "category": "Income/Debt Oriented Schemes - Short Term Fund"
+    },
+    {
+      "_count": {
+        "id": 200
+      },
+      "category": "Debt Scheme - Overnight Fund"
+    },
+    {
+      "_count": {
+        "id": 200
+      },
+      "category": "Income/Debt Oriented Schemes - Liquid Fund"
+    },
+    {
+      "_count": {
+        "id": 175
+      },
+      "category": "Income/Debt Oriented Schemes - Dynamic Term Fund"
+    },
+    {
+      "_count": {
+        "id": 173
+      },
+      "category": "Income"
+    },
+    {
+      "_count": {
+        "id": 158
+      },
+      "category": "Income/Debt Oriented Schemes - Banking and PSU Debt Fund"
+    },
+    {
+      "_count": {
+        "id": 154
+      },
+      "category": "Debt Scheme - Money Market Fund"
+    },
+    {
+      "_count": {
+        "id": 145
+      },
+      "category": "Exchange Traded Funds (ETFs"
+    },
+    {
+      "_count": {
+        "id": 135
+      },
+      "category": "Debt Scheme - Credit Risk Fund"
+    },
+    {
+      "_count": {
+        "id": 131
+      },
+      "category": "Debt Scheme - Corporate Bond Fund"
+    },
+    {
+      "_count": {
+        "id": 131
+      },
+      "category": "Hybrid Scheme - Equity Savings"
+    },
+    {
+      "_count": {
+        "id": 128
+      },
+      "category": "Equity Scheme - Flexi Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 120
+      },
+      "category": "Hybrid Schemes - Aggressive Hybrid Fund"
+    },
+    {
+      "_count": {
+        "id": 119
+      },
+      "category": "Income/Debt Oriented Schemes - Floating Interest Rates Fund"
+    },
+    {
+      "_count": {
+        "id": 119
+      },
+      "category": "Other Scheme - FoF Overseas"
+    },
+    {
+      "_count": {
+        "id": 118
+      },
+      "category": "Hybrid Scheme - Arbitrage Fund"
+    },
+    {
+      "_count": {
+        "id": 117
+      },
+      "category": "Income/Debt Oriented Schemes - Medium Term Fund"
+    },
+    {
+      "_count": {
+        "id": 110
+      },
+      "category": "Equity Scheme - ELSS"
+    },
+    {
+      "_count": {
+        "id": 110
+      },
+      "category": "Equity Scheme - Large Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 109
+      },
+      "category": "Income/Debt Oriented Schemes - Overnight Fund"
+    },
+    {
+      "_count": {
+        "id": 101
+      },
+      "category": "Equity Scheme - Large & Mid Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 98
+      },
+      "category": "Income/Debt Oriented Schemes - Medium to Long Term Fund"
+    },
+    {
+      "_count": {
+        "id": 96
+      },
+      "category": "Equity Scheme - Small Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 94
+      },
+      "category": "Hybrid Scheme - Dynamic Asset Allocation or Balanced Advantage"
+    },
+    {
+      "_count": {
+        "id": 91
+      },
+      "category": "Income/Debt Oriented Schemes - Money Market Fund"
+    },
+    {
+      "_count": {
+        "id": 87
+      },
+      "category": "Debt Scheme - Gilt Fund"
+    },
+    {
+      "_count": {
+        "id": 86
+      },
+      "category": "Equity Schemes - ELSS- Tax Saver Fund"
+    },
+    {
+      "_count": {
+        "id": 85
+      },
+      "category": "Income/Debt Oriented Schemes - Corporate Bond Fund"
+    },
+    {
+      "_count": {
+        "id": 84
+      },
+      "category": "Solution Oriented Scheme - Retirement Fund"
+    },
+    {
+      "_count": {
+        "id": 82
+      },
+      "category": "Hybrid Scheme - Multi Asset Allocation"
+    },
+    {
+      "_count": {
+        "id": 81
+      },
+      "category": "Equity Scheme - Mid Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 80
+      },
+      "category": "Equity Schemes - Sectoral Fund"
+    },
+    {
+      "_count": {
+        "id": 80
+      },
+      "category": "Debt Scheme - Ultra Short Duration Fund"
+    },
+    {
+      "_count": {
+        "id": 79
+      },
+      "category": "Hybrid Schemes - Arbitrage Fund"
+    },
+    {
+      "_count": {
+        "id": 77
+      },
+      "category": "Close Ended Schemes(ELSS)"
+    },
+    {
+      "_count": {
+        "id": 75
+      },
+      "category": "Hybrid Schemes - Conservative Hybrid Fund"
+    },
+    {
+      "_count": {
+        "id": 74
+      },
+      "category": "Equity Scheme - Focused Fund"
+    },
+    {
+      "_count": {
+        "id": 73
+      },
+      "category": "Hybrid Scheme - Aggressive Hybrid Fund"
+    },
+    {
+      "_count": {
+        "id": 72
+      },
+      "category": "Hybrid Scheme - Conservative Hybrid Fund"
+    },
+    {
+      "_count": {
+        "id": 72
+      },
+      "category": "Equity Scheme - Multi Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 71
+      },
+      "category": "Index Funds - Debt Funds"
+    },
+    {
+      "_count": {
+        "id": 71
+      },
+      "category": "Debt Scheme - Short Duration Fund"
+    },
+    {
+      "_count": {
+        "id": 70
+      },
+      "category": "Income/Debt Oriented Schemes - Long Term Fund"
+    },
+    {
+      "_count": {
+        "id": 70
+      },
+      "category": "Hybrid Schemes - Multi Asset Allocation Fund"
+    },
+    {
+      "_count": {
+        "id": 70
+      },
+      "category": "Overseas Fund of Funds - Fund of Funds investing overseas"
+    },
+    {
+      "_count": {
+        "id": 70
+      },
+      "category": "Income/Debt Oriented Schemes - Gilt Fund"
+    },
+    {
+      "_count": {
+        "id": 66
+      },
+      "category": "Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation"
+    },
+    {
+      "_count": {
+        "id": 62
+      },
+      "category": "Equity Scheme - Value Fund"
+    },
+    {
+      "_count": {
+        "id": 60
+      },
+      "category": "Equity Schemes - Flexi Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 58
+      },
+      "category": "Equity Schemes - Multi Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 56
+      },
+      "category": "Debt Scheme - Medium Duration Fund"
+    },
+    {
+      "_count": {
+        "id": 54
+      },
+      "category": "Equity Schemes - Mid Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 54
+      },
+      "category": "Equity Schemes - Large Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 50
+      },
+      "category": "Equity Schemes - Large & Mid Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 47
+      },
+      "category": "Equity Schemes - Small Cap Fund"
+    },
+    {
+      "_count": {
+        "id": 42
+      },
+      "category": "Equity Schemes - Value Fund"
+    },
+    {
+      "_count": {
+        "id": 42
+      },
+      "category": "Income/Debt Oriented Schemes - 10-year Constant Maturity Gilt Fund"
+    },
+    {
+      "_count": {
+        "id": 41
+      },
+      "category": "Hybrid Schemes - Equity Savings Fund"
+    },
+    {
+      "_count": {
+        "id": 41
+      },
+      "category": "Interval Fund Schemes(Income)"
+    },
+    {
+      "_count": {
+        "id": 40
+      },
+      "category": "Equity Schemes - Focused Fund"
+    },
+    {
+      "_count": {
+        "id": 38
+      },
+      "category": "Equity Scheme - Dividend Yield Fund"
+    },
+    {
+      "_count": {
+        "id": 37
+      },
+      "category": "Income/Debt Oriented Schemes - Credit Risk Fund"
+    },
+    {
+      "_count": {
+        "id": 34
+      },
+      "category": "Debt Scheme - Dynamic Bond"
+    },
+    {
+      "_count": {
+        "id": 31
+      },
+      "category": "Solution Oriented Scheme - Children’s Fund"
+    },
+    {
+      "_count": {
+        "id": 22
+      },
+      "category": "Solution Oriented Schemes ** - Retirement Fund"
+    },
+    {
+      "_count": {
+        "id": 18
+      },
+      "category": "Debt Scheme - Low Duration Fund"
+    },
+    {
+      "_count": {
+        "id": 17
+      },
+      "category": "Debt Scheme - Banking and PSU Fund"
+    },
+    {
+      "_count": {
+        "id": 15
+      },
+      "category": "Other Scheme - Gold ETF"
+    },
+    {
+      "_count": {
+        "id": 15
+      },
+      "category": "Hybrid Schemes - Balanced Hybrid Fund"
+    },
+    {
+      "_count": {
+        "id": 13
+      },
+      "category": "Gilt"
+    },
+    {
+      "_count": {
+        "id": 12
+      },
+      "category": "Equity Scheme - Contra Fund"
+    },
+    {
+      "_count": {
+        "id": 12
+      },
+      "category": "Equity Schemes - Contra Fund"
+    },
+    {
+      "_count": {
+        "id": 12
+      },
+      "category": "Close Ended Schemes(Income/Debt Oriented Schemes - Fixed Term Plan)"
+    },
+    {
+      "_count": {
+        "id": 12
+      },
+      "category": "Equity Schemes - Dividend Yield Fund"
+    },
+    {
+      "_count": {
+        "id": 9
+      },
+      "category": "Index Funds - Hybrid Fund"
+    },
+    {
+      "_count": {
+        "id": 8
+      },
+      "category": "Children’s Fund - Childrens' Fund"
+    },
+    {
+      "_count": {
+        "id": 8
+      },
+      "category": "Income/Debt Oriented Schemes - Sectoral Fund"
+    },
+    {
+      "_count": {
+        "id": 6
+      },
+      "category": "Debt Scheme - Medium to Long Duration Fund"
+    },
+    {
+      "_count": {
+        "id": 5
+      },
+      "category": "Close Ended Schemes(Income/Debt Oriented Schemes - Other Debt Scheme)"
+    },
+    {
+      "_count": {
+        "id": 5
+      },
+      "category": "Growth"
+    },
+    {
+      "_count": {
+        "id": 4
+      },
+      "category": "Hybrid Scheme - Balanced Hybrid Fund"
+    },
+    {
+      "_count": {
+        "id": 4
+      },
+      "category": "Life Cycle Funds - Life Cycle Fund with Maturity of 30 Years"
+    },
+    {
+      "_count": {
+        "id": 3
+      },
+      "category": "Life Cycle Funds - Life Cycle Fund with Maturity of 15 Years"
+    },
+    {
+      "_count": {
+        "id": 3
+      },
+      "category": "Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years"
+    },
+    {
+      "_count": {
+        "id": 3
+      },
+      "category": "Life Cycle Funds - Life Cycle Fund with Maturity of 5 Years"
+    },
+    {
+      "_count": {
+        "id": 2
+      },
+      "category": "Debt Scheme - Long Duration Fund"
+    }
+  ],
+  "planStats": [
+    {
+      "_count": {
+        "id": 2156
+      },
+      "planType": "Direct",
+      "optionType": "Growth"
+    },
+    {
+      "_count": {
+        "id": 7767
+      },
+      "planType": "Regular",
+      "optionType": "Growth"
+    },
+    {
+      "_count": {
+        "id": 2197
+      },
+      "planType": "Direct",
+      "optionType": "IDCW"
+    },
+    {
+      "_count": {
+        "id": 2310
+      },
+      "planType": "Regular",
+      "optionType": "IDCW"
+    }
+  ],
+  "timestamp": "2026-11-07T12:31:06.774Z"
+}

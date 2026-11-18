@@ -1,0 +1,46 @@
+{
+  "defect1_fof_isin": {
+    "status": "PASS",
+    "currentUrl": "http://127.0.0.1:5173/funds/INF879O01068",
+    "newTitle": "Parag Parikh Liquid Fund",
+    "has404": false,
+    "schemeDetails": {
+      "hasLiquid": true,
+      "hasSchemeCode": true,
+      "hasIsin": true,
+      "hasHoldings": true
+    },
+    "evidence": "t28a_fof_isin_nav_success.png"
+  },
+  "defect2_retry": {
+    "status": "PASS",
+    "clickResult": {
+      "clicked": true,
+      "text": "Retry Failed Funds"
+    },
+    "modalText": "India MF Tracker\nPRO\n\nPortfolio & Holdings Analytics\n\nCORE MODULES\nMutual Funds\n14430\nCross-Holdings\nStocks\nSync History\nAudit\nSYSTEM COVERAGE\nSecurities\n3676\nTracked\nHoldings\n1255\nVerified\nBackend En",
+    "hasRetry400": false,
+    "evidence": "t28a_retry_failed_funds_success.png"
+  },
+  "defect3_family_aum_sort": {
+    "status": "PASS",
+    "descTop": [
+      "SBI Nifty 50 ETF Regular IDCW SBI Funds Management Limited AMFI: 135106 ISIN: INF200KA1FS1 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Other Scheme - Other ETFs \t₹258.36\t0.05%\t ₹2,12,885.7573 Cr Scheme Corpus \t Very High \t View Portfolio",
+      "Parag Parikh Flexi Cap Fund Direct Growth PPFAS Asset Management Pvt. Ltd. AMFI: 122639 ISIN: INF879O01027 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Flexi Cap Fund \t₹91.40\t0.68%\t ₹1,45,070.4975 Cr Scheme Corpus \t Very High \t View Portfolio",
+      "Parag Parikh Flexi Cap Fund Direct IDCW PPFAS Asset Management Pvt. Ltd. AMFI: 153964 ISIN: INF879O01308 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Equity Scheme - Flexi Cap Fund \t₹91.40\t0.68%\t ₹1,45,070.4975 Cr Scheme Corpus \t Very High \t View Portfolio"
+    ],
+    "ascTop": [
+      "Groww Nifty 500 Low Volatility 50 ETF Regular Growth Groww Mutual Fund AMFI: 153583 ISIN: INF666M01LB9 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Exchange Traded Funds (ETFs \t₹10.25\t0.00%\t ₹3.8138 Cr Scheme Corpus \t Very High \t View Portfolio",
+      "Baroda BNP Paribas Nifty Bank ETF Regular Growth Baroda BNP Paribas Mutual Fund AMFI: 152683 ISIN: INF251K01TL6 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Other Scheme - Other ETFs \t₹56.39\t0.51%\t ₹4.0658 Cr Scheme Corpus \t Very High \t View Portfolio",
+      "Groww Nifty PSU Bank Index Fund Direct Growth Groww Mutual Fund AMFI: 154278 ISIN: INF666M01OH0 AMFI Master Verified Portfolio Verified (30 Sep 2026) NAV Date: 2026-11-04 \t Index Funds - Equity Funds \t₹9.83\t1.24%\t ₹5.4257 Cr Scheme Corpus \t Very High \t View Portfolio"
+    ],
+    "descHas400": false,
+    "ascHas400": false,
+    "evidence": {
+      "desc": "t28a_family_aum_sort_desc.png",
+      "asc": "t28a_family_aum_sort_asc.png"
+    }
+  },
+  "networkFailures": [],
+  "consoleErrors": []
+}

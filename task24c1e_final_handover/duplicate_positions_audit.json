@@ -1,0 +1,674 @@
+{
+  "auditFinding": "Zero duplicate ISINs and zero duplicate positions detected across all 217 positions.",
+  "totalIsinPositions": 213,
+  "uniqueIsinsCount": 213,
+  "duplicateIsinCount": 0,
+  "duplicateIsinsList": [],
+  "atomicNonIsinCashPositionsCount": 4,
+  "atomicNonIsinCashPositions": [
+    {
+      "excelRow": 252,
+      "label": "Reverse Repo",
+      "mktVal": 49999.71,
+      "isDuplicate": false
+    },
+    {
+      "excelRow": 262,
+      "label": "TREPS",
+      "mktVal": 210710.75,
+      "isDuplicate": false
+    },
+    {
+      "excelRow": 265,
+      "label": "Cash Margin - Derivatives",
+      "mktVal": 20403.7443964,
+      "isDuplicate": false
+    },
+    {
+      "excelRow": 267,
+      "label": "Net Current Assets",
+      "mktVal": -10157.570407610052,
+      "isDuplicate": false
+    }
+  ],
+  "excludedSubtotalRow": {
+    "excelRow": 264,
+    "label": "Others",
+    "marketValueLakhs": 20403.7443964,
+    "notes": "Category header with value identical to Row 265. Excluded from atomic positions to prevent double counting."
+  },
+  "multiTrancheIssuersAnalysis": {
+    "issuersWithMultipleHoldingsCount": 23,
+    "issuers": [
+      {
+        "issuerDescription": "Bajaj Finance Ltd.",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 32,
+            "isin": "INE296A01032",
+            "mktVal": 71037.94,
+            "category": "EQUITY"
+          },
+          {
+            "excelRow": 174,
+            "isin": "INE296A07UB9",
+            "mktVal": 24586.9,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "Government Securities",
+        "rowCount": 7,
+        "positions": [
+          {
+            "excelRow": 126,
+            "isin": "IN0020260025",
+            "mktVal": 194692.22,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 127,
+            "isin": "IN0020250018",
+            "mktVal": 78491.88,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 128,
+            "isin": "IN0020210137",
+            "mktVal": 58494.98,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 129,
+            "isin": "IN0020250075",
+            "mktVal": 55576.45,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 145,
+            "isin": "IN0020260082",
+            "mktVal": 9033.88,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 163,
+            "isin": "IN0020200120",
+            "mktVal": 1042.5,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 165,
+            "isin": "IN0020230085",
+            "mktVal": 121.8,
+            "category": "SOVEREIGN_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "State Government of Uttar Pradesh",
+        "rowCount": 3,
+        "positions": [
+          {
+            "excelRow": 130,
+            "isin": "IN3320250092",
+            "mktVal": 19092.5,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 158,
+            "isin": "IN3320250050",
+            "mktVal": 2543.95,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 164,
+            "isin": "IN3320250126",
+            "mktVal": 205.05,
+            "category": "SOVEREIGN_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "State Government of Madhya Pradesh",
+        "rowCount": 4,
+        "positions": [
+          {
+            "excelRow": 131,
+            "isin": "IN2120250138",
+            "mktVal": 18916.74,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 133,
+            "isin": "IN2120250120",
+            "mktVal": 16066.43,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 141,
+            "isin": "IN2120250195",
+            "mktVal": 9521.99,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 149,
+            "isin": "IN2120250187",
+            "mktVal": 6886.67,
+            "category": "SOVEREIGN_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "State Government of Rajasthan",
+        "rowCount": 6,
+        "positions": [
+          {
+            "excelRow": 132,
+            "isin": "IN2920250171",
+            "mktVal": 18676.95,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 134,
+            "isin": "IN2920250213",
+            "mktVal": 14469.15,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 136,
+            "isin": "IN2920250338",
+            "mktVal": 11405.38,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 137,
+            "isin": "IN2920250296",
+            "mktVal": 9849.23,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 138,
+            "isin": "IN2920250221",
+            "mktVal": 9684.76,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 151,
+            "isin": "IN2920250312",
+            "mktVal": 5603.12,
+            "category": "SOVEREIGN_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "State Government of Maharashtra",
+        "rowCount": 5,
+        "positions": [
+          {
+            "excelRow": 135,
+            "isin": "IN2220250301",
+            "mktVal": 12131.35,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 142,
+            "isin": "IN2220240435",
+            "mktVal": 9427.37,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 143,
+            "isin": "IN2220250376",
+            "mktVal": 9379.21,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 144,
+            "isin": "IN2220240427",
+            "mktVal": 9369.74,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 162,
+            "isin": "IN2220250319",
+            "mktVal": 1260.41,
+            "category": "SOVEREIGN_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "State Government of Telangana",
+        "rowCount": 3,
+        "positions": [
+          {
+            "excelRow": 146,
+            "isin": "IN4520250684",
+            "mktVal": 8698.32,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 150,
+            "isin": "IN4520260063",
+            "mktVal": 6058.78,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 153,
+            "isin": "IN4520250528",
+            "mktVal": 3944.8,
+            "category": "SOVEREIGN_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "State Government of Andhra Pradesh",
+        "rowCount": 3,
+        "positions": [
+          {
+            "excelRow": 147,
+            "isin": "IN1020250321",
+            "mktVal": 8646.01,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 148,
+            "isin": "IN1020250339",
+            "mktVal": 8635,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 154,
+            "isin": "IN1020250313",
+            "mktVal": 3626.49,
+            "category": "SOVEREIGN_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "State Government of Haryana",
+        "rowCount": 4,
+        "positions": [
+          {
+            "excelRow": 152,
+            "isin": "IN1620250135",
+            "mktVal": 4708.37,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 155,
+            "isin": "IN1620250192",
+            "mktVal": 2771.39,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 156,
+            "isin": "IN1620250184",
+            "mktVal": 2675.92,
+            "category": "SOVEREIGN_DEBT"
+          },
+          {
+            "excelRow": 159,
+            "isin": "IN1620250325",
+            "mktVal": 2417.71,
+            "category": "SOVEREIGN_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "Muthoot Finance Ltd. **",
+        "rowCount": 5,
+        "positions": [
+          {
+            "excelRow": 169,
+            "isin": "INE414G07KC4",
+            "mktVal": 50018.7,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 171,
+            "isin": "INE414G07JX2",
+            "mktVal": 29684.61,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 180,
+            "isin": "INE414G07IR6",
+            "mktVal": 15029.78,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 183,
+            "isin": "INE414G07JB8",
+            "mktVal": 12534.45,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 202,
+            "isin": "INE414G07IQ8",
+            "mktVal": 5008.19,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "Small Industries Development Bank Of India. **",
+        "rowCount": 4,
+        "positions": [
+          {
+            "excelRow": 172,
+            "isin": "INE556F08LH9",
+            "mktVal": 24875.48,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 178,
+            "isin": "INE556F08LF3",
+            "mktVal": 19596.98,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 187,
+            "isin": "INE556F08LG1",
+            "mktVal": 11808.53,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 236,
+            "isin": "INE556F16BV4",
+            "mktVal": 4902.76,
+            "category": "MONEY_MARKET"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "NABARD **",
+        "rowCount": 3,
+        "positions": [
+          {
+            "excelRow": 177,
+            "isin": "INE261F08DV4",
+            "mktVal": 19955.26,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 206,
+            "isin": "INE261F08EG3",
+            "mktVal": 4977.87,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 207,
+            "isin": "INE261F08EJ7",
+            "mktVal": 4966.72,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "NABARD",
+        "rowCount": 4,
+        "positions": [
+          {
+            "excelRow": 179,
+            "isin": "INE261F08EV2",
+            "mktVal": 15692.8,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 181,
+            "isin": "INE261F08EO7",
+            "mktVal": 14916.78,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 192,
+            "isin": "INE261F08EU4",
+            "mktVal": 9900.08,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 203,
+            "isin": "INE261F08EF5",
+            "mktVal": 5005.49,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "Godrej Industries Ltd. **",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 185,
+            "isin": "INE233A08204",
+            "mktVal": 12032.03,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 186,
+            "isin": "INE233A08212",
+            "mktVal": 12026.99,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "TVS Credit Services Ltd. **",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 193,
+            "isin": "INE729N08063",
+            "mktVal": 8529.17,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 210,
+            "isin": "INE729N08055",
+            "mktVal": 2508.45,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "Tyger Capital Private Ltd. **",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 195,
+            "isin": "INE01EQ07103",
+            "mktVal": 7485.53,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 196,
+            "isin": "INE01EQ07095",
+            "mktVal": 7481.03,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "Adani Power Ltd. **",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 197,
+            "isin": "INE814H07208",
+            "mktVal": 7459.91,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 211,
+            "isin": "INE814H07190",
+            "mktVal": 2489.53,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "Bahadur Chand Investments Pvt. Ltd. **",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 201,
+            "isin": "INE087M08126",
+            "mktVal": 5009.47,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 204,
+            "isin": "INE087M08134",
+            "mktVal": 4992.54,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "Torrent Power Ltd. **",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 209,
+            "isin": "INE813H07432",
+            "mktVal": 4483.9,
+            "category": "CORPORATE_DEBT"
+          },
+          {
+            "excelRow": 213,
+            "isin": "INE813H07374",
+            "mktVal": 1002.5,
+            "category": "CORPORATE_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "India Universal Trust AL2 **",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 220,
+            "isin": "INE1CBK15037",
+            "mktVal": 21311.33,
+            "category": "SECURITIZED_DEBT"
+          },
+          {
+            "excelRow": 222,
+            "isin": "INE1CBK15029",
+            "mktVal": 12286.63,
+            "category": "SECURITIZED_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "India Universal Trust AL1 **",
+        "rowCount": 2,
+        "positions": [
+          {
+            "excelRow": 221,
+            "isin": "INE16J715035",
+            "mktVal": 13952.72,
+            "category": "SECURITIZED_DEBT"
+          },
+          {
+            "excelRow": 223,
+            "isin": "INE16J715027",
+            "mktVal": 3066.55,
+            "category": "SECURITIZED_DEBT"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "91 Days Treasury Bills",
+        "rowCount": 6,
+        "positions": [
+          {
+            "excelRow": 242,
+            "isin": "IN002026X131",
+            "mktVal": 20000,
+            "category": "MONEY_MARKET"
+          },
+          {
+            "excelRow": 243,
+            "isin": "IN002026X156",
+            "mktVal": 16566.8,
+            "category": "MONEY_MARKET"
+          },
+          {
+            "excelRow": 244,
+            "isin": "IN002026X248",
+            "mktVal": 14729.11,
+            "category": "MONEY_MARKET"
+          },
+          {
+            "excelRow": 247,
+            "isin": "IN002026X222",
+            "mktVal": 4359.63,
+            "category": "MONEY_MARKET"
+          },
+          {
+            "excelRow": 249,
+            "isin": "IN002026X255",
+            "mktVal": 3653.75,
+            "category": "MONEY_MARKET"
+          },
+          {
+            "excelRow": 250,
+            "isin": "IN002026X230",
+            "mktVal": 296.94,
+            "category": "MONEY_MARKET"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      },
+      {
+        "issuerDescription": "364 Days Treasury Bills",
+        "rowCount": 3,
+        "positions": [
+          {
+            "excelRow": 245,
+            "isin": "IN002025Z286",
+            "mktVal": 12487.55,
+            "category": "MONEY_MARKET"
+          },
+          {
+            "excelRow": 246,
+            "isin": "IN002025Z377",
+            "mktVal": 11877.79,
+            "category": "MONEY_MARKET"
+          },
+          {
+            "excelRow": 248,
+            "isin": "IN002025Z294",
+            "mktVal": 3692.6,
+            "category": "MONEY_MARKET"
+          }
+        ],
+        "auditFinding": "Distinct financial issuances / tranches with separate unique ISINs and contractual terms. Zero duplicate positions."
+      }
+    ]
+  }
+}

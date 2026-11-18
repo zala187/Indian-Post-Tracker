@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "auditName": "TASK 24C-1I — Independent Physical Archive Verification",
+    "targetScheme": "120377 — ICICI Prudential Balanced Advantage Fund (Direct Plan - Growth)",
+    "isin": "INF109K012B0",
+    "timestamp": "2026-11-16T16:43:34.834Z",
+    "zipFile": {
+      "path": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task24c1e_final_handover.zip",
+      "sizeBytes": 273475,
+      "sha256": "1cae93940bb179a2a3a5f1d7a7cfcc8260810ce18a5a9d6cbfd12aa83bac5f6b"
+    },
+    "centralDirectory": {
+      "eocdOffset": 273453,
+      "totalEntries": 13,
+      "cdSizeBytes": 1043,
+      "cdOffset": 272410,
+      "pathTraversalDetected": false,
+      "duplicateEntriesDetected": false
+    },
+    "verdict": "PASS"
+  },
+  "manifestHashesAudit": {
+    "HANDOVER_INDEX.md": {
+      "actualExtractedHash": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "actualSourceHash": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "byteSize": 8942,
+      "status": "EXACT MATCH"
+    },
+    "SHA256_CHECKSUMS.md": {
+      "actualExtractedHash": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "actualSourceHash": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "byteSize": 2067,
+      "status": "EXACT MATCH"
+    },
+    "SHA256_CHECKSUMS.txt": {
+      "actualExtractedHash": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "actualSourceHash": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "byteSize": 1059,
+      "status": "EXACT MATCH"
+    }
+  },
+  "entries": [
+    {
+      "index": 1,
+      "filename": "duplicate_positions_audit.json",
+      "uncompressedSize": 20083,
+      "sourceSize": 20083,
+      "extractedSha256": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+      "sourceSha256": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 2,
+      "filename": "eight_category_unrounded_reconciliation.json",
+      "uncompressedSize": 3536,
+      "sourceSize": 3536,
+      "extractedSha256": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+      "sourceSha256": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 3,
+      "filename": "HANDOVER_INDEX.md",
+      "uncompressedSize": 8942,
+      "sourceSize": 8942,
+      "extractedSha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "sourceSha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 4,
+      "filename": "ICICI Prudential Balanced Advantage Fund.xlsx",
+      "uncompressedSize": 216671,
+      "sourceSize": 216671,
+      "extractedSha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "sourceSha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 5,
+      "filename": "micro_holdings_footnote341_evidence.json",
+      "uncompressedSize": 3217,
+      "sourceSize": 3217,
+      "extractedSha256": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+      "sourceSha256": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 6,
+      "filename": "position_level_extraction_217.csv",
+      "uncompressedSize": 63299,
+      "sourceSize": 63299,
+      "extractedSha256": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+      "sourceSha256": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 7,
+      "filename": "position_level_extraction_217.json",
+      "uncompressedSize": 130896,
+      "sourceSize": 130896,
+      "extractedSha256": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+      "sourceSha256": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 8,
+      "filename": "run_task24c1d_audit.cjs",
+      "uncompressedSize": 19859,
+      "sourceSize": 19859,
+      "extractedSha256": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+      "sourceSha256": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 9,
+      "filename": "run_task24c1d_audit_output.txt",
+      "uncompressedSize": 1297,
+      "sourceSize": 1297,
+      "extractedSha256": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+      "sourceSha256": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 10,
+      "filename": "SHA256_CHECKSUMS.md",
+      "uncompressedSize": 2067,
+      "sourceSize": 2067,
+      "extractedSha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "sourceSha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 11,
+      "filename": "SHA256_CHECKSUMS.txt",
+      "uncompressedSize": 1059,
+      "sourceSize": 1059,
+      "extractedSha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "sourceSha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 12,
+      "filename": "task24c1c_independent_classification_reconciliation.json",
+      "uncompressedSize": 148415,
+      "sourceSize": 148415,
+      "extractedSha256": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+      "sourceSha256": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+      "concordance": "EXACT MATCH"
+    },
+    {
+      "index": 13,
+      "filename": "task24c1c_independent_classification_reconciliation.md",
+      "uncompressedSize": 61299,
+      "sourceSize": 61299,
+      "extractedSha256": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+      "sourceSha256": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+      "concordance": "EXACT MATCH"
+    }
+  ],
+  "reportCrossExamination": [
+    {
+      "filename": "duplicate_positions_audit.json",
+      "actualSha256": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+      "reportedInTask24C1F": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "95ff953323f376befeabe6c6570e912805705e1c7d56933e621207e54a453bc8",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "eight_category_unrounded_reconciliation.json",
+      "actualSha256": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+      "reportedInTask24C1F": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "0edcad806b308b8e868701e72cf87f116f7cebac7536e088800adb787bd41272",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "HANDOVER_INDEX.md",
+      "actualSha256": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "reportedInTask24C1F": "3b1df8f13b6326e2a23e5900be466e342898950d879ba9eb34a1705e49bbdf30",
+      "concordance24C1F": "INCORRECT",
+      "reportedInTask24C1G": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "39830515d89a73952553ea50395bbe6003176a916e03a281e7453c1faa09b799",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "ICICI Prudential Balanced Advantage Fund.xlsx",
+      "actualSha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "reportedInTask24C1F": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "micro_holdings_footnote341_evidence.json",
+      "actualSha256": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+      "reportedInTask24C1F": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "1150f0ec6f57b43af673fb88267f84b3b082395a7a2b64733003c93d82f04799",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "position_level_extraction_217.csv",
+      "actualSha256": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+      "reportedInTask24C1F": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "5d9f66fac7dc2fcadfee377ba1120063c7ee0bacdef86b2a0212cf15c2b66a1c",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "position_level_extraction_217.json",
+      "actualSha256": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+      "reportedInTask24C1F": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "7c1eaf41ef8d4ce52cab43bb21bc73989568c7eb2e34e1849980fde80f49adde",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "run_task24c1d_audit.cjs",
+      "actualSha256": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+      "reportedInTask24C1F": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "fed54c3451907111185e4de7e89d2c5a164df1fa10d22cb18a41d040e69ddd01",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "run_task24c1d_audit_output.txt",
+      "actualSha256": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+      "reportedInTask24C1F": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "fdfc358ddab42eabbf16b720cfd86c5b28ec2125a27f0cde3b9671048337b3cf",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "SHA256_CHECKSUMS.md",
+      "actualSha256": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "reportedInTask24C1F": "f5f2420790757a3e877eeb0c965c7f8c148cf4ee1cb3229bca59e9334dd1639d",
+      "concordance24C1F": "INCORRECT",
+      "reportedInTask24C1G": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "27c0aba2fdafccdedcaada04c5a99500eb84e57e6d43acacf8b091394027aac7",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "SHA256_CHECKSUMS.txt",
+      "actualSha256": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "reportedInTask24C1F": "e3575c3db08f375f4d80a1492ba64380e227a8080f583e742ea3beae02e07198",
+      "concordance24C1F": "INCORRECT",
+      "reportedInTask24C1G": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "cd608159365b0f3762f286541eb7f421d3b69e90d40338131a772b05c6b75217",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "task24c1c_independent_classification_reconciliation.json",
+      "actualSha256": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+      "reportedInTask24C1F": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "c0d36e4b38ea74fb6993362f865b02868e1f0bedfd3e1cd3c8b0586d5dfbaaaf",
+      "concordance24C1H": "CORRECT"
+    },
+    {
+      "filename": "task24c1c_independent_classification_reconciliation.md",
+      "actualSha256": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+      "reportedInTask24C1F": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+      "concordance24C1F": "CORRECT",
+      "reportedInTask24C1G": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+      "concordance24C1G": "CORRECT",
+      "reportedInTask24C1H": "408acabdea97cb18e85f2cff281b1a399095ed4e4fe6fb916ab45ded929793c9",
+      "concordance24C1H": "CORRECT"
+    }
+  ]
+}

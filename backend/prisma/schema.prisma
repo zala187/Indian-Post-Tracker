@@ -1,0 +1,162 @@
+// India Mutual Fund Portfolio & Holdings Tracker - Prisma Schema
+// Database: mf_tracker
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AssetType {
+  EQUITY // Common stocks (Large, Mid, Small Cap)
+  DEBT // Government bonds, Treasury Bills, Corporate Bonds, Debentures
+  CASH_EQUIVALENT // TREPS, Net Receivables / Payables, Reverse Repo, Bank Deposits
+  MUTUAL_FUND_UNIT // Underlying mutual funds for Fund of Funds (FoF) schemes
+}
+
+model Amc {
+  id         Int      @id @default(autoincrement())
+  code       String   @unique @db.VarChar(50) // Slug, e.g. "ppfas-mf", "hdfc-mf", "sbi-mf"
+  name       String   @db.VarChar(255) // AMC legal name
+  websiteUrl String?  @map("website_url") @db.VarChar(500)
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  mutualFunds MutualFund[]
+
+  @@map("amcs")
+}
+
+model MutualFund {
+  id            Int       @id @default(autoincrement())
+  amcId         Int       @map("amc_id")
+  schemeCode    String    @unique @map("scheme_code") @db.VarChar(20) // AMFI Scheme Code (e.g. "122639")
+  isin          String?   @map("isin") @db.VarChar(20) // Scheme Growth ISIN (e.g. "INF879001027")
+  schemeName    String    @map("scheme_name") @db.VarChar(500) // Full fund name
+  category      String    @db.VarChar(100) // Category (e.g. "Flexi Cap Fund", "Large Cap Fund", "FoF - Overseas")
+  planType      String    @default("Direct") @map("plan_type") @db.VarChar(50) // "Direct" or "Regular"
+  optionType    String    @default("Growth") @map("option_type") @db.VarChar(50) // "Growth" or "IDCW"
+  aumCrores     Decimal?  @map("aum_crores") @db.Decimal(18, 4) // AUM corpus in INR Crores
+  expenseRatio  Decimal?  @map("expense_ratio") @db.Decimal(5, 2) // Expense ratio % (e.g. 0.65)
+  latestNav     Decimal?  @map("latest_nav") @db.Decimal(12, 4) // Net Asset Value per unit
+  navDate       DateTime? @map("nav_date") @db.Date // NAV valuation date
+  fundManager   String?   @map("fund_manager") @db.VarChar(255) // Primary Fund Manager(s)
+  benchmark     String?   @db.VarChar(255) // Benchmark index name
+  exitLoad      String?   @map("exit_load") @db.Text // Exit load terms
+  riskLevel     String?   @map("risk_level") @db.VarChar(50) // Riskometer: "Very High", "Moderate", "Low", etc.
+  turnoverRatio   Decimal?  @map("turnover_ratio") @db.Decimal(6, 2) // Portfolio turnover ratio %
+  isFoF           Boolean   @default(false) @map("is_fof") // True if Fund of Funds
+  amfiStatus      String    @default("AMFI_MASTER_VERIFIED") @map("amfi_status") @db.VarChar(50) // AMFI verification status
+  portfolioStatus String    @default("PORTFOLIO_UNAVAILABLE") @map("portfolio_status") @db.VarChar(50) // "PORTFOLIO_VERIFIED" or "PORTFOLIO_UNAVAILABLE"
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+
+  amc      Amc            @relation(fields: [amcId], references: [id], onDelete: Cascade)
+  holdings FundHolding[]
+  syncLogs BatchSyncLog[]
+  auditLogs MetadataAuditLog[]
+
+  @@index([amcId])
+  @@index([category])
+  @@index([schemeCode])
+  @@index([portfolioStatus])
+  @@index([amfiStatus])
+  @@map("mutual_funds")
+}
+
+model Security {
+  id                Int       @id @default(autoincrement())
+  isin              String    @unique @db.VarChar(50) // NSE/BSE ISIN (e.g. "INE040A01034") or synthetic ISIN
+  name              String    @db.VarChar(500) // Security / Instrument name
+  ticker            String?   @db.VarChar(50) // Exchange ticker (e.g. "HDFCBANK", "RELIANCE")
+  assetType         AssetType @map("asset_type") // EQUITY, DEBT, CASH_EQUIVALENT, MUTUAL_FUND_UNIT
+  sector            String?   @db.VarChar(150) // Industry / Sector
+  marketCapCategory String?   @map("market_cap_category") @db.VarChar(50) // Large Cap, Mid Cap, Small Cap, etc.
+  creditRating      String?   @map("credit_rating") @db.VarChar(50) // For debt: "SOVEREIGN", "CRISIL AAA", etc.
+  issuer            String?   @db.VarChar(255) // Issuer entity
+  couponRate        Decimal?  @map("coupon_rate") @db.Decimal(5, 2) // Annual coupon % for fixed income
+  maturityDate      DateTime? @map("maturity_date") @db.Date // Maturity date for bonds/G-secs
+  createdAt         DateTime  @default(now()) @map("created_at")
+  updatedAt         DateTime  @updatedAt @map("updated_at")
+
+  fundHoldings FundHolding[]
+
+  @@index([isin])
+  @@index([assetType])
+  @@index([sector])
+  @@map("securities")
+}
+
+model FundHolding {
+  id               Int      @id @default(autoincrement())
+  mutualFundId     Int      @map("mutual_fund_id")
+  securityId       Int      @map("security_id")
+  portfolioMonth   DateTime @map("portfolio_month") @db.Date // Portfolio disclosure month snapshot date (e.g. 2026-09-30)
+  quantity         Decimal? @db.Decimal(18, 4) // Holding quantity (shares, units, contracts)
+  marketValueInInr Decimal  @map("market_value_in_inr") @db.Decimal(18, 2) // Value of holding in INR
+  percentageOfNav  Decimal  @map("percentage_of_nav") @db.Decimal(6, 3) // Weight % relative to fund NAV (e.g. 7.420%)
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  mutualFund MutualFund @relation(fields: [mutualFundId], references: [id], onDelete: Cascade)
+  security   Security   @relation(fields: [securityId], references: [id], onDelete: Cascade)
+
+  // Prevent duplicate monthly holdings for the exact same security in the same fund disclosure month
+  @@unique([mutualFundId, securityId, portfolioMonth], name: "unique_fund_security_month")
+  @@index([mutualFundId, portfolioMonth])
+  @@index([securityId, portfolioMonth])
+  @@index([portfolioMonth])
+  @@map("fund_holdings")
+}
+
+model BatchSyncLog {
+  id               Int       @id @default(autoincrement())
+  mutualFundId     Int?      @map("mutual_fund_id")
+  portfolioMonth   DateTime? @map("portfolio_month") @db.Date
+  syncType         String    @map("sync_type") @db.VarChar(50) // "MONTHLY_HOLDINGS", "DAILY_NAV", "SEED_DATA", etc.
+  status           String    @db.VarChar(50) // "SUCCESS", "FAILED", "PARTIAL", "SKIPPED"
+  recordsProcessed Int       @default(0) @map("records_processed")
+  source           String?   @db.VarChar(255) // Data source origin
+  errorMessage     String?   @map("error_message") @db.Text
+  executionTimeMs  Int?      @map("execution_time_ms")
+  startedAt        DateTime  @default(now()) @map("started_at")
+  completedAt      DateTime? @map("completed_at")
+
+  mutualFund MutualFund? @relation(fields: [mutualFundId], references: [id], onDelete: SetNull)
+
+  @@index([mutualFundId])
+  @@index([status])
+  @@index([startedAt])
+  @@map("batch_sync_logs")
+}
+
+model MetadataAuditLog {
+  id              Int       @id @default(autoincrement())
+  stagingRecordId String    @map("staging_record_id") @db.VarChar(50)
+  schemeCode      String    @map("scheme_code") @db.VarChar(20)
+  reviewerId      String    @map("reviewer_id") @db.VarChar(100)
+  reviewerRole    String    @map("reviewer_role") @db.VarChar(50)
+  action          String    @map("action") @db.VarChar(50)
+  timestamp       DateTime  @default(now()) @map("timestamp")
+  sourceUrl       String    @map("source_url") @db.Text
+  sourceSha256    String    @map("source_sha256") @db.VarChar(64)
+  publicationDate DateTime? @map("publication_date") @db.Date
+  effectiveDate   DateTime? @map("effective_date") @db.Date
+  oldValues       Json      @map("old_values")
+  newValues       Json      @map("new_values")
+  promotionResult String    @map("promotion_result") @db.VarChar(50)
+  txRef           String?   @map("tx_ref") @db.VarChar(100)
+  mutualFundId    Int?      @map("mutual_fund_id")
+
+  mutualFund      MutualFund? @relation(fields: [mutualFundId], references: [id], onDelete: SetNull)
+
+  @@index([schemeCode])
+  @@index([stagingRecordId])
+  @@index([reviewerId])
+  @@index([timestamp])
+  @@index([action])
+  @@map("metadata_audit_logs")
+}
+
