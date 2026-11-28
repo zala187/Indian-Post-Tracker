@@ -5,7 +5,7 @@ const { parseHoldingsFromSheet } = require('./task24e-proposed-import-script.cjs
 const xlsx = require('xlsx');
 
 const prisma = new PrismaClient({
-  datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public' } }
+  datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public' } }
 });
 
 const manifest = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../data/backups/task24d_import_manifest.json'))).manifest;

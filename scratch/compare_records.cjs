@@ -3,10 +3,10 @@ const { PrismaClient } = require(path.resolve(__dirname, '../backend/node_module
 
 async function compareRecords() {
   const clientV1 = new PrismaClient({
-    datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public' } }
+    datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public' } }
   });
   const clientV2 = new PrismaClient({
-    datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public' } }
+    datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public' } }
   });
 
   try {

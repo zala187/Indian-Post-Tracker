@@ -6,7 +6,7 @@ async function safeMigrate() {
   
   // Connect to postgres default maintenance database
   const maintenanceClient = new PrismaClient({
-    datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/postgres?schema=public' } }
+    datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/postgres?schema=public' } }
   });
 
   try {
@@ -51,7 +51,7 @@ async function safeMigrate() {
 
     console.log('\n[Step 4] Verifying new mf_tracker database...');
     const clientNew = new PrismaClient({
-      datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public' } }
+      datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public' } }
     });
     
     const fundCount = await clientNew.mutualFund.count();

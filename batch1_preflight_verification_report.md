@@ -411,7 +411,7 @@ For all nine proposed AMCs, the original statutory SIDs/factsheets were matched,
 #### Check 2: Database Name Configuration Conflict — **FAIL / WARNING**
 - **Configuration in `backend/.env`:**
   ```env
-  DATABASE_URL="postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public"
+  DATABASE_URL="postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public"
   ```
 - **Observed Database Backups in `database_backups/`:**
   - `mf_tracker_backup.sql`: **468,830 bytes** (0.45 MB) — Contains schema and minimal baseline seed records.

@@ -5,7 +5,7 @@ const assert = require('assert');
 const path = require('path');
 const { PrismaClient } = require('../node_modules/@prisma/client');
 
-const DATABASE_URL = process.env.DATABASE_URL || 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public';
+const DATABASE_URL = process.env.DATABASE_URL || 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public';
 
 async function runTestSuite() {
   console.log('================================================================');

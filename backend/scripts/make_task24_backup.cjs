@@ -18,7 +18,7 @@ async function backup() {
   const cmd = `"${pgDumpExe}" -h localhost -p 5432 -U postgres -d mf_tracker_v2 -F p -f "${sqlFile}"`;
   
   execSync(cmd, {
-    env: { ...process.env, PGPASSWORD: '<admin_password>' },
+    env: { ...process.env, PGPASSWORD: '7043' },
     stdio: 'inherit'
   });
 

@@ -32,7 +32,7 @@ const csvRegisterPath = path.resolve(__dirname, '../data/backups/task24h_295_sec
 const disclosuresDir = path.resolve(__dirname, '../data/verified-disclosures');
 
 const prisma = new PrismaClient({
-  datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public' } }
+  datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public' } }
 });
 
 async function runTestSuite() {

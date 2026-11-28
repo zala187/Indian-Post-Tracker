@@ -59,7 +59,7 @@ Before modifying any database records, two complete backups were generated in `b
 ### 1.3 Rollback Procedure
 If a rollback is ever required, execute the following command:
 ```powershell
-$env:PGPASSWORD="<admin_password>"; & "C:\Program Files\PostgreSQL\18\bin\psql.exe" -h localhost -p 5432 -U postgres -d mf_tracker_v2 -f "backend/data/backups/task23_pre_backup.sql"
+$env:PGPASSWORD="7043"; & "C:\Program Files\PostgreSQL\18\bin\psql.exe" -h localhost -p 5432 -U postgres -d mf_tracker_v2 -f "backend/data/backups/task23_pre_backup.sql"
 ```
 
 ---

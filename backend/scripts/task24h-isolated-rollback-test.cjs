@@ -9,12 +9,12 @@ const { PrismaClient } = require('@prisma/client');
 
 // Dedicated client for TEST database
 const prismaTest = new PrismaClient({
-  datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_test?schema=public' } }
+  datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_test?schema=public' } }
 });
 
 // Read-only client for PROD database to verify zero-impact
 const prismaProd = new PrismaClient({
-  datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public' } }
+  datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public' } }
 });
 
 async function runIsolatedRollbackTest() {

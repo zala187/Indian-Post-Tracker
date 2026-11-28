@@ -3,7 +3,7 @@ const { PrismaClient } = require(path.resolve(__dirname, '../backend/node_module
 
 async function verifyActiveDb() {
   const prisma = new PrismaClient({
-    datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public' } }
+    datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public' } }
   });
 
   try {
@@ -56,7 +56,7 @@ async function verifyActiveDb() {
       console.log(`   ✓ Database 'mf_tracker_legacy_archive' EXISTS! Size: ${legacyCheck[0].size}`);
       
       const clientLegacy = new PrismaClient({
-        datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_legacy_archive?schema=public' } }
+        datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_legacy_archive?schema=public' } }
       });
       const [legFunds] = await clientLegacy.$queryRaw`SELECT COUNT(*) as count FROM mutual_funds;`;
       const [legHoldings] = await clientLegacy.$queryRaw`SELECT COUNT(*) as count FROM fund_holdings;`;

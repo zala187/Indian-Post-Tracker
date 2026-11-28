@@ -44,7 +44,7 @@ The following table itemizes every requirement, prompt, click badge, screen, and
 | **6** | Page 1, Sec 1 | **Click stock to see which funds hold it** | **PASS** | Screen 3 opens via `/securities/:isin` displaying all mutual funds in India holding that stock. |
 | **7** | Page 1, Sec 1 | **Monthly automated sync via batch file** | **PASS** | `run-monthly-sync.bat` exists in `backend/` and orchestrates `scripts/monthly-sync.js`. |
 | **8** | Page 1, Sec 2 | **Node.js (v20 LTS or newer)** | **PASS** | Verified runtime: Node.js v22.17.1. |
-| **9** | Page 2, Sec 2 | **PostgreSQL database connection (`DATABASE_URL`)** | **PASS** | Connected to `postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public` on PostgreSQL 18.6. |
+| **9** | Page 2, Sec 2 | **PostgreSQL database connection (`DATABASE_URL`)** | **PASS** | Connected to `postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public` on PostgreSQL 18.6. |
 | **10** | Page 2, Sec 3 | **Screen 1: Top Navigation Bar & Brand Header** | **PASS** | Implemented in `Navbar.jsx` with tracking metrics, dynamic breadcrumbs, and live freshness context. |
 | **11** | Page 2, CLICK #5 | **Monthly Sync button in top right header** | **PASS** | Links to `/admin/sync-logs` displaying `Portfolio: 30 Sep 2026 ✓`. |
 | **12** | Page 2, CLICK #1 | **Search bar for fund name, AMC, or code** | **PASS** | Implemented in `FundExplorer.jsx` searching `schemeName`, `schemeCode`, and `isin`. |

@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { PrismaClient } = require('../backend/node_modules/@prisma/client');
 
-const TEST_DB_URL = 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_task4_isolated?schema=public';
+const TEST_DB_URL = 'postgresql://postgres:7043@localhost:5432/mf_tracker_task4_isolated?schema=public';
 process.env.DATABASE_URL = TEST_DB_URL;
 
 async function runTask4Verification() {

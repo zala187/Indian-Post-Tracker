@@ -30,7 +30,7 @@ In strict adherence to Task 4 safety guidelines:
    - Fully restored from `task4_pre_verification_backup_20261117_101200.sql`.
    - Verified starting counts matched `mf_tracker` exactly (56 AMCs, 14,430 schemes, 3,676 securities, 105,294 holdings, 2,230 sync logs).
    - All write tests were directed to:
-     `DATABASE_URL="postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_task4_isolated?schema=public"`
+     `DATABASE_URL="postgresql://postgres:7043@localhost:5432/mf_tracker_task4_isolated?schema=public"`
 4. **Post-Test Production Verification**:
    - Post-test query on production `mf_tracker` confirmed **100% data preservation**:
      - AMCs: **56** (Delta: 0)

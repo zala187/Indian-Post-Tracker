@@ -4,7 +4,7 @@ const { execSync } = require('child_process');
 const { PrismaClient } = require('../node_modules/@prisma/client');
 
 const prisma = new PrismaClient({
-  datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public' } }
+  datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public' } }
 });
 
 async function main() {
@@ -117,7 +117,7 @@ async function main() {
   const dumpCmd = `${pgDumpPath} -U postgres -h localhost -p 5432 -d mf_tracker_v2 -f "${sqlBackupPath}"`;
   
   try {
-    process.env.PGPASSWORD="<admin_password>";
+    process.env.PGPASSWORD = '7043';
     execSync(dumpCmd, { stdio: 'inherit', env: process.env });
     const sqlStat = fs.statSync(sqlBackupPath);
     console.log(`  ✓ SQL Backup saved to: ${sqlBackupPath} (${sqlStat.size.toLocaleString()} bytes)`);

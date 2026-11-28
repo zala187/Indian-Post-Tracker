@@ -18,7 +18,7 @@ async function createBackup() {
   const cmd = `"${pgDumpExe}" -h localhost -p 5432 -U postgres -d mf_tracker -F p -f "${sqlFile}"`;
 
   execSync(cmd, {
-    env: { ...process.env, PGPASSWORD: '<admin_password>' },
+    env: { ...process.env, PGPASSWORD: '7043' },
     stdio: 'inherit'
   });
 
@@ -29,7 +29,7 @@ async function createBackup() {
   const prisma = new PrismaClient({
     datasources: {
       db: {
-        url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public'
+        url: 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public'
       }
     }
   });

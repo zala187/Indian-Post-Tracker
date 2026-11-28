@@ -4,7 +4,7 @@ const path = require('path');
 const xlsx = require('../backend/node_modules/xlsx');
 const { PrismaClient } = require('../backend/node_modules/@prisma/client');
 
-const TEST_DB_URL = 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_task4_isolated?schema=public';
+const TEST_DB_URL = 'postgresql://postgres:7043@localhost:5432/mf_tracker_task4_isolated?schema=public';
 process.env.DATABASE_URL = TEST_DB_URL;
 
 async function runTask4AVerification() {
@@ -84,7 +84,7 @@ async function runTask4AVerification() {
   const backupFile = path.resolve(__dirname, '../backend/data/backups/task4a_pre_retry_isolated_backup_20261117_102000.sql');
   console.log(`  Taking verified backup of mf_tracker_task4_isolated to ${backupFile}...`);
   execSync(`"${pgDumpExe}" -h localhost -p 5432 -U postgres -d mf_tracker_task4_isolated -F p -f "${backupFile}"`, {
-    env: { ...process.env, PGPASSWORD: '<admin_password>' },
+    env: { ...process.env, PGPASSWORD: '7043' },
     stdio: 'inherit'
   });
   console.log(`  ✓ Backup complete: ${(fs.statSync(backupFile).size / (1024 * 1024)).toFixed(2)} MB`);

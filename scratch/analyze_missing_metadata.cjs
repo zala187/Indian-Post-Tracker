@@ -1,6 +1,6 @@
 const { PrismaClient } = require('../backend/node_modules/@prisma/client');
 const prisma = new PrismaClient({
-  datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public' } }
+  datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public' } }
 });
 
 async function analyze() {

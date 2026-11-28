@@ -3,7 +3,7 @@ const { PrismaClient } = require(path.resolve(__dirname, '../backend/node_module
 const { buildApp } = require(path.resolve(__dirname, '../backend/src/app.js'));
 
 const prisma = new PrismaClient({
-  datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public' } }
+  datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public' } }
 });
 
 async function runAudit() {

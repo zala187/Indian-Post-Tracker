@@ -32,7 +32,7 @@ async function testBackup() {
   // 3. Create isolated temporary database for restoration test
   console.log(`\nCreating isolated test database "${TEST_DB}"...`);
   const adminPrisma = new PrismaClient({
-    datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/postgres' } },
+    datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/postgres' } },
   });
 
   try {
@@ -43,7 +43,7 @@ async function testBackup() {
 
     // 4. Restore backup into isolated test database using psql
     console.log(`Restoring backup into "${TEST_DB}" via psql.exe...`);
-    const env = { ...process.env, PGPASSWORD: '<admin_password>' };
+    const env = { ...process.env, PGPASSWORD: '7043' };
     const cmd = `"${PSQL}" -U postgres -h localhost -p 5432 -d ${TEST_DB} -f "${backupPath}"`;
     
     const output = execSync(cmd, { env, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] });
@@ -51,7 +51,7 @@ async function testBackup() {
 
     // 5. Connect to restored database and verify counts
     const testDbPrisma = new PrismaClient({
-      datasources: { db: { url: `postgresql://postgres:<admin_password>@localhost:5432/${TEST_DB}` } },
+      datasources: { db: { url: `postgresql://postgres:7043@localhost:5432/${TEST_DB}` } },
     });
 
     try {

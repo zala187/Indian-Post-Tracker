@@ -3,7 +3,7 @@ const fs = require('fs');
 const { PrismaClient } = require('../node_modules/@prisma/client');
 
 const prisma = new PrismaClient({
-  datasources: { db: { url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public' } }
+  datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public' } }
 });
 
 const navAllPath = path.resolve(__dirname, '../data/verified-disclosures/NAVAll.txt');

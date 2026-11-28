@@ -8,7 +8,7 @@ const { PrismaClient } = require('../node_modules/@prisma/client');
 const prisma = new PrismaClient({
   datasources: {
     db: {
-      url: 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public'
+      url: 'postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public'
     }
   }
 });
@@ -230,7 +230,7 @@ async function run() {
   console.log(`Exporting SQL dump to: ${sqlBackupPath}...`);
   try {
     execSync(`pg_dump -U postgres -h localhost -p 5432 -d mf_tracker_v2 -f "${sqlBackupPath}"`, {
-      env: { ...process.env, PGPASSWORD: '<admin_password>' }
+      env: { ...process.env, PGPASSWORD: '7043' }
     });
     const sqlSize = fs.statSync(sqlBackupPath).size;
     console.log(`SQL Dump completed successfully (${sqlSize.toLocaleString()} bytes).`);

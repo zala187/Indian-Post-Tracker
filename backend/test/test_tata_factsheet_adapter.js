@@ -16,7 +16,7 @@ import { PrismaClient } from '@prisma/client';
 const prisma = new PrismaClient({
   datasources: {
     db: {
-      url: process.env.DATABASE_URL || 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker?schema=public'
+      url: process.env.DATABASE_URL || 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public'
     }
   }
 });

@@ -26,9 +26,9 @@ const {
   FORBIDDEN_DB_NAMES
 } = require('./task24e-proposed-import-script.cjs');
 
-const ADMIN_DB_URL = 'postgresql://postgres:<admin_password>@localhost:5432/postgres?schema=public';
-const ISOLATED_DB_URL = 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_isolated_rehearsal_tmp?schema=public';
-const PROD_DB_URL = 'postgresql://postgres:<admin_password>@localhost:5432/mf_tracker_v2?schema=public';
+const ADMIN_DB_URL = 'postgresql://postgres:7043@localhost:5432/postgres?schema=public';
+const ISOLATED_DB_URL = 'postgresql://postgres:7043@localhost:5432/mf_tracker_isolated_rehearsal_tmp?schema=public';
+const PROD_DB_URL = 'postgresql://postgres:7043@localhost:5432/mf_tracker_v2?schema=public';
 
 const manifestPath = path.resolve(__dirname, '../data/backups/task24d_import_manifest.json');
 const secReconPath = path.resolve(__dirname, '../data/backups/task24k_582_security_reconciliation.json');
