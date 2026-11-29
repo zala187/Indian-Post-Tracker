@@ -6,7 +6,7 @@ import { buildApp } from './app.js';
 import prisma from './prisma.js';
 
 const PORT = parseInt(process.env.PORT || '5000', 10);
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || "0.0.0.0";
 
 async function start() {
   const app = await buildApp({
