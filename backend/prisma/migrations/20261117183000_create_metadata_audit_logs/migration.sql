@@ -66,19 +66,4 @@ FOR EACH ROW EXECUTE FUNCTION prevent_metadata_audit_log_mutation();
 REVOKE UPDATE, DELETE, TRUNCATE ON "metadata_audit_logs" FROM PUBLIC;
 GRANT SELECT, INSERT ON "metadata_audit_logs" TO PUBLIC;
 
--- 8. Create and configure dedicated application role (mf_app_user) for testing and least privilege
-DO $$
-BEGIN
-    IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'mf_app_user') THEN
-        CREATE ROLE mf_app_user WITH LOGIN PASSWORD 'mf_app_password_2026';
-    END IF;
-END $$;
 
-GRANT CONNECT ON DATABASE mf_tracker TO mf_app_user;
-GRANT USAGE ON SCHEMA public TO mf_app_user;
-GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO mf_app_user;
-GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA public TO mf_app_user;
-
--- Explicitly revoke mutation privileges from application role on audit table
-REVOKE UPDATE, DELETE, TRUNCATE ON "metadata_audit_logs" FROM mf_app_user;
-GRANT SELECT, INSERT ON "metadata_audit_logs" TO mf_app_user;
