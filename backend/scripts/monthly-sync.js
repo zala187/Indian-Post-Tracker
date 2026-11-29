@@ -1,27 +1,33 @@
 // Monthly Portfolio Sync Orchestrator
 // Usage: node scripts/monthly-sync.js [--dry-run] [--limit=5] [--month=2026-10-31] [--retry] [--scheme=122639] [--schemes=122639,118668,...] [--all]
-import dotenv from 'dotenv';
-dotenv.config();
-
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
 import { fileURLToPath } from 'url';
-
-import prisma from '../src/prisma.js';
-import { getAmfiMasterMap } from '../src/scraper/amfiFeed.js';
-import { resolveSchemeSource, resolveSchemeSourceAsync } from '../src/scraper/sourceRegistry.js';
-import { parseDisclosureWorkbook } from '../src/scraper/excelParser.js';
-import { ingestFundHoldingsSnapshot, logSyncFailure } from '../src/scraper/ingestionService.js';
-import {
-  ELIGIBLE_RETRY_CANDIDATES,
-  INELIGIBLE_FAILED_CANDIDATES,
-  ALL_FAILED_CANDIDATES,
-} from '../src/services/retryIngestionService.js';
+import dotenv from 'dotenv';
+import { assertTestDatabase } from '../src/utils/testDatabaseGuard.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const backendDir = path.resolve(__dirname, '..');
+
+dotenv.config({ path: path.resolve(backendDir, '.env') });
+
+// Mandatory fail-closed isolated database guard (cannot be bypassed via CLI flags or env fallbacks)
+const verifiedTarget = assertTestDatabase(process.env.APP_DATABASE_URL, 'monthly-sync.js');
+process.env.APP_DATABASE_URL = verifiedTarget.rawUrl;
+
+const { default: prisma } = await import('../src/prisma.js');
+const { getAmfiMasterMap } = await import('../src/scraper/amfiFeed.js');
+const { resolveSchemeSource, resolveSchemeSourceAsync } = await import('../src/scraper/sourceRegistry.js');
+const { parseDisclosureWorkbook } = await import('../src/scraper/excelParser.js');
+const { ingestFundHoldingsSnapshot, logSyncFailure } = await import('../src/scraper/ingestionService.js');
+const {
+  ELIGIBLE_RETRY_CANDIDATES,
+  INELIGIBLE_FAILED_CANDIDATES,
+  ALL_FAILED_CANDIDATES,
+} = await import('../src/services/retryIngestionService.js');
+
 const logsDir = path.resolve(backendDir, 'logs');
 const lockFilePath = path.resolve(backendDir, 'monthly-sync.lock');
 
@@ -480,8 +486,9 @@ async function runMonthlySync() {
       prisma.mutualFund.count({ where: { portfolioStatus: 'PORTFOLIO_VERIFIED' } }),
     ]);
 
+    const activeDbName = (process.env.APP_DATABASE_URL || '').split('/').pop()?.split('?')[0] || 'mf_tracker_task4_isolated';
     log('\n----------------------------------------------------------------------');
-    log('CURRENT DATABASE INVENTORY (mf_tracker):');
+    log(`CURRENT DATABASE INVENTORY (${activeDbName}):`);
     log(`  - Registered AMCs:        ${totalAmcs}`);
     log(`  - Total Master Schemes:   ${totalFunds}`);
     log(`  - Verified Funds:         ${verifiedFunds}`);

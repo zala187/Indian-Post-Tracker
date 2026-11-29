@@ -8,9 +8,6 @@ import assert from 'node:assert';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: path.join(__dirname, '../.env') });
-if (!process.env.DATABASE_URL) {
-  process.env.DATABASE_URL = 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public';
-}
 
 import Fastify from 'fastify';
 import adminMetadataRoutes from '../src/routes/adminMetadata.js';

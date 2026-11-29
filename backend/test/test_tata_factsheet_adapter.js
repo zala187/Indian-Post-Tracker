@@ -12,14 +12,9 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 dotenv.config({ path: path.resolve(__dirname, '../.env') });
 
-import { PrismaClient } from '@prisma/client';
-const prisma = new PrismaClient({
-  datasources: {
-    db: {
-      url: process.env.DATABASE_URL || 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public'
-    }
-  }
-});
+import { createReadOnlyAuditClient } from '../src/utils/testDatabaseGuard.js';
+const auditClient = createReadOnlyAuditClient('PROD_READONLY_DATABASE_URL');
+const prisma = auditClient.prisma;
 
 import { TataFactsheetAdapter, TATA_DEFAULT_SID_PATH, TATA_EXPECTED_SHA256 } from '../src/services/adapters/factsheet/TataFactsheetAdapter.js';
 import { MetadataStagingService } from '../src/services/staging/metadataStagingService.js';

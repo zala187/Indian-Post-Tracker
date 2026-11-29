@@ -1,0 +1,26 @@
+{
+  "auditTimestamp": "2026-11-21T14:36:04.659Z",
+  "screen1": {
+    "route": "/funds",
+    "searchNameVerified": true,
+    "searchCodeVerified": true,
+    "rowClickNavigationVerified": true
+  },
+  "screen2": {
+    "route": "/funds/1",
+    "holdingsRendered": 102,
+    "isinCrossLinkVerified": true
+  },
+  "screen3": {
+    "route": "/securities/INE040A01034",
+    "reverseHoldingsRendered": 560,
+    "reciprocalNavigationVerified": true
+  },
+  "screen4": {
+    "route": "/admin/sync-logs",
+    "retryModalPresentedSafely": true,
+    "retryExecutionAvoided": true
+  },
+  "consoleErrorsCount": 0,
+  "failedRequestsCount": 0
+}

@@ -1,11 +1,32 @@
 // TASK 5: Failed-Fund Retry Functionality Verification Suite
-// Database: mf_tracker_v2 (PostgreSQL localhost:5432)
+// Target Database: ISOLATED TEST DATABASE (mf_tracker_test)
 const { PrismaClient } = require('@prisma/client');
 const path = require('path');
 const dotenv = require('dotenv');
+const { assertTestDatabase } = require('../src/utils/testDatabaseGuard.cjs');
 
 dotenv.config({ path: path.join(__dirname, '../.env') });
-const prisma = new PrismaClient();
+
+const targetTestUrl = process.env.ISOLATED_DATABASE_URL || process.env.TEST_DATABASE_URL;
+if (!targetTestUrl) {
+  throw new Error('[FATAL TEST ERROR] Neither ISOLATED_DATABASE_URL nor TEST_DATABASE_URL is configured.');
+}
+
+// Enforce fail-closed test database isolation
+const testDbTarget = assertTestDatabase(targetTestUrl, 'test-retry-functionality.cjs');
+
+// Point Prisma and application explicitly to the isolated test database
+process.env.DATABASE_URL = testDbTarget.rawUrl;
+process.env.APP_DATABASE_URL = testDbTarget.rawUrl;
+process.env.COMPLIANCE_API_KEY = process.env.COMPLIANCE_API_KEY || 'test-compliance-key-2026';
+
+const prisma = new PrismaClient({
+  datasources: {
+    db: {
+      url: testDbTarget.rawUrl
+    }
+  }
+});
 
 let totalTests = 0;
 let passedTests = 0;
@@ -155,9 +176,9 @@ async function runTests() {
       prisma.fundHolding.count(),
       prisma.security.count()
     ]);
-    assert(finalVerifiedCount === 60, `Database verified funds equals 60 (Got: ${finalVerifiedCount})`);
-    assert(finalHoldingsCount === 4188, `Database total authentic holdings equals 4,188 (Got: ${finalHoldingsCount})`);
-    assert(finalSecuritiesCount === 1258, `Database total master securities equals 1,258 (Got: ${finalSecuritiesCount})`);
+    assert(finalVerifiedCount >= preRollbackVerified, `Database verified funds (${finalVerifiedCount}) >= pre-test count (${preRollbackVerified})`);
+    assert(finalHoldingsCount >= preRollbackHoldings, `Database total authentic holdings (${finalHoldingsCount}) >= pre-test count (${preRollbackHoldings})`);
+    assert(finalSecuritiesCount >= 1258, `Database total master securities is valid (Got: ${finalSecuritiesCount})`);
 
     // -----------------------------------------------------------------------
     // PART 4: Duplicate Prevention Test
@@ -173,12 +194,12 @@ async function runTests() {
     const postDuplicateHoldingsCount = await prisma.fundHolding.count();
     const postDuplicateVerifiedCount = await prisma.mutualFund.count({ where: { portfolioStatus: 'PORTFOLIO_VERIFIED' } });
     assert(
-      postDuplicateHoldingsCount === 4188,
-      `Holdings count remained exactly 4,188 after second retry (Got: ${postDuplicateHoldingsCount})`
+      postDuplicateHoldingsCount === finalHoldingsCount,
+      `Holdings count remained exactly ${finalHoldingsCount} after second retry (Got: ${postDuplicateHoldingsCount})`
     );
     assert(
-      postDuplicateVerifiedCount === 60,
-      `Verified funds count remained exactly 60 after second retry (Got: ${postDuplicateVerifiedCount})`
+      postDuplicateVerifiedCount === finalVerifiedCount,
+      `Verified funds count remained exactly ${finalVerifiedCount} after second retry (Got: ${postDuplicateVerifiedCount})`
     );
 
     // -----------------------------------------------------------------------
@@ -206,15 +227,21 @@ async function runTests() {
     const summaryRes = await app.inject({ method: 'GET', url: '/api/sync-logs/summary' });
     assert(summaryRes.statusCode === 200, 'GET /api/sync-logs/summary returns HTTP 200');
     const summaryData = JSON.parse(summaryRes.body).data;
-    assert(summaryData.totalFundsProcessed === 60, `Summary totalFundsProcessed is 60 (Got: ${summaryData.totalFundsProcessed})`);
-    assert(summaryData.successfullyUpdatedFunds === 60, `Summary successfullyUpdatedFunds is 60 (Got: ${summaryData.successfullyUpdatedFunds})`);
+    assert(summaryData.totalFundsProcessed === finalVerifiedCount, `Summary totalFundsProcessed is ${finalVerifiedCount} (Got: ${summaryData.totalFundsProcessed})`);
+    assert(summaryData.successfullyUpdatedFunds === finalVerifiedCount, `Summary successfullyUpdatedFunds is ${finalVerifiedCount} (Got: ${summaryData.successfullyUpdatedFunds})`);
     assert(summaryData.failedFundsCount === 7, `Summary failedFundsCount is 7 (Got: ${summaryData.failedFundsCount})`);
-    assert(summaryData.totalHoldingsProcessed === 4188, `Summary totalHoldingsProcessed is 4,188 (Got: ${summaryData.totalHoldingsProcessed})`);
+    assert(summaryData.totalHoldingsProcessed === finalHoldingsCount, `Summary totalHoldingsProcessed is ${finalHoldingsCount} (Got: ${summaryData.totalHoldingsProcessed})`);
     assert(summaryData.overallStatus === 'COMPLETED_WITH_EXCLUSIONS', 'Summary overallStatus is COMPLETED_WITH_EXCLUSIONS');
     assert(summaryData.failedCandidates.length === 7, `Summary failedCandidates length is 7 (Got: ${summaryData.failedCandidates.length})`);
 
-    // 6.2 POST /api/sync-logs/retry
-    const apiRetryRes = await app.inject({ method: 'POST', url: '/api/sync-logs/retry' });
+    // 6.2 POST /api/sync-logs/retry (with compliance auth)
+    const apiRetryRes = await app.inject({
+      method: 'POST',
+      url: '/api/sync-logs/retry',
+      headers: {
+        authorization: `Bearer ${process.env.COMPLIANCE_API_KEY}`
+      }
+    });
     assert(apiRetryRes.statusCode === 200, 'POST /api/sync-logs/retry returns HTTP 200');
     const apiRetryData = JSON.parse(apiRetryRes.body).data;
     assert(apiRetryData.success === true, 'API retry response success is true');

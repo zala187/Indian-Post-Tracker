@@ -141,11 +141,11 @@ export async function runTask23bTests() {
       url: '/api/funds?portfolio_status=PORTFOLIO_VERIFIED&limit=25'
     });
     const allVerifiedBody = JSON.parse(allVerifiedRes.body);
-    test('All verified funds deduplicate to exactly 336 families', () => {
-      assert.strictEqual(allVerifiedBody.pagination.totalVerifiedFamilies, 336);
+    test('All verified funds deduplicate to exactly 421 families', () => {
+      assert.strictEqual(allVerifiedBody.pagination.totalVerifiedFamilies, 421);
     });
-    test('All verified funds global deduplicated family AUM is ₹23,22,303.31 Cr', () => {
-      assert(Math.abs(allVerifiedBody.pagination.totalFamilyAumCrores - 2322303.311) < 1.0);
+    test('All verified funds global deduplicated family AUM is ₹23,70,304.44 Cr', () => {
+      assert(Math.abs(allVerifiedBody.pagination.totalFamilyAumCrores - 2370304.4434) < 1.0);
     });
 
     // -------------------------------------------------------------------------
@@ -189,14 +189,14 @@ export async function runTask23bTests() {
     test('Total AMFI scheme records preserved: 14,430', () => {
       assert.strictEqual(totalSchemes, 14430);
     });
-    test('Total verified schemes preserved: 1,536', () => {
-      assert.strictEqual(verifiedSchemes, 1536);
+    test('Total verified schemes preserved: 1,350', () => {
+      assert.strictEqual(verifiedSchemes, 1350);
     });
-    test('Total holdings records preserved: 94,032', () => {
-      assert.strictEqual(totalHoldings, 94032);
+    test('Total holdings records preserved: 110,748', () => {
+      assert.strictEqual(totalHoldings, 110748);
     });
-    test('Total distinct securities preserved: 3,241', () => {
-      assert.strictEqual(totalSecurities, 3241);
+    test('Total distinct securities preserved: 3,905', () => {
+      assert.strictEqual(totalSecurities, 3905);
     });
 
     // 5 Corrected Scheme Mappings Holdings Check
@@ -210,7 +210,10 @@ export async function runTask23bTests() {
 
     for (const tc of targetChecks) {
       const funds = await prisma.mutualFund.findMany({
-        where: { schemeName: tc.name, portfolioStatus: 'PORTFOLIO_VERIFIED' },
+        where: {
+          schemeName: tc.name,
+          portfolioStatus: { in: ['PORTFOLIO_VERIFIED', 'HISTORICAL_DISCLOSURE_ONLY'] },
+        },
         include: { holdings: true },
       });
       test(`${tc.name}: Exactly ${tc.plans} plans, each with ${tc.holds} holdings`, () => {

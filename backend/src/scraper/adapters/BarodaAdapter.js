@@ -13,7 +13,11 @@ export class BarodaAdapter extends BaseAmcAdapter {
       format: 'xls',
       status: 'ACTIVE_DISCLOSURE',
       primaryFileName: '69_baroda_bnpparibas_2024_09.xls',
+      canonicalReportingIdentity: '69_baroda_bnpparibas_2026_09.xls',
+      sha256: '831e707bbb35d19c8bdee808ae6dbf28470890f90e7a548f8b5b04633e4e41d2',
       defaultReportingDate: '2026-09-30',
+      companionPdfUrl: 'https://www.barodabnpparibasmf.in/assets/download_documents/Performance_of_Schemes-Sept_2026.pdf',
+      sourceOriginClassification: 'CONTENT_VERIFIED_SOURCE_ORIGIN_LIMITED',
     });
     this._sheetIndexMap = null;
   }

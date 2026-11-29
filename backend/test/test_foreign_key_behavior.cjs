@@ -1,6 +1,11 @@
 // Task 17C: Foreign Key Behavior and Cascading Action Analysis
-const { PrismaClient } = require('../node_modules/@prisma/client');
-const prisma = new PrismaClient();
+const path = require('path');
+const dotenv = require('dotenv');
+dotenv.config({ path: path.resolve(__dirname, '../.env') });
+const { createIsolatedWriteClient } = require('../src/utils/testDatabaseGuard.cjs');
+
+const isoClient = createIsolatedWriteClient('ISOLATED_DATABASE_URL');
+const prisma = isoClient.prisma;
 
 async function testFkBehavior() {
   console.log('================================================================');

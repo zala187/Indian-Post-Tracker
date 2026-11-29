@@ -1,4 +1,8 @@
 // Task 17C: Verification of Application Role (mf_app_user) Privilege Boundaries
+const path = require('path');
+const dotenv = require('dotenv');
+dotenv.config({ path: path.resolve(__dirname, '../.env') });
+
 const { PrismaClient } = require('../node_modules/@prisma/client');
 
 async function testAppUserBoundaries() {
@@ -7,10 +11,15 @@ async function testAppUserBoundaries() {
   console.log(' Testing whether mf_app_user can bypass or alter security controls');
   console.log('================================================================\n');
 
+  const appUrl = process.env.APP_DATABASE_URL;
+  if (!appUrl) {
+    throw new Error('[FATAL] APP_DATABASE_URL is not configured.');
+  }
+
   const appPrisma = new PrismaClient({
     datasources: {
       db: {
-        url: 'postgresql://mf_app_user:mf_app_password_2026@localhost:5432/mf_tracker?schema=public',
+        url: appUrl,
       },
     },
   });

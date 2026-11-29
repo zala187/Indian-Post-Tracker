@@ -1,32 +1,37 @@
-import React from 'react';
-import { CheckCircle2, Database } from 'lucide-react';
+import React, { useState } from 'react';
+import { CheckCircle2, Database, X } from 'lucide-react';
 import { useFreshness } from '../context/FreshnessContext';
 
 export default function DemoBanner() {
   const { freshness } = useFreshness();
+  const [dismissed, setDismissed] = useState(false);
+
+  if (dismissed) return null;
 
   return (
-    <div className="bg-emerald-50 border-b border-emerald-200 text-emerald-950 px-4 py-1.5 text-xs flex flex-wrap items-center justify-between gap-2">
-      <div className="flex items-center space-x-2">
-        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-        <span className="leading-tight">
-          <strong className="font-semibold text-emerald-950">AUTHENTIC FINANCIAL DISCLOSURES:</strong>{' '}
-          Latest verified portfolio disclosure:{' '}
-          <span className="font-bold underline decoration-emerald-500/60">
-            {freshness.latestPortfolioMonthFormatted || '30 Sep 2026'}
-          </span>{' '}
-          ({freshness.verifiedSchemesCount || 30} verified schemes • newer October 2026 disclosures pending AMC release under SEBI Regulations 2026 & Master Circular dated March 20, 2026). Daily AMFI NAV valuation:{' '}
-          <span className="font-semibold">
-            {freshness.latestNavDateFormatted || '05 Nov 2026'}
-          </span>
-          . Zero demo data.
+    <div className="bg-slate-900 border-b border-slate-800 text-slate-300 px-4 py-1.5 text-xs flex items-center justify-between gap-2 select-none">
+      <div className="flex items-center space-x-2 overflow-hidden">
+        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+        <span className="text-[11px] truncate">
+          <strong className="text-white font-semibold">SEBI STATUTORY PORTFOLIOS:</strong>{' '}
+          Reporting Month: <span className="font-mono text-emerald-400 font-semibold">{freshness.latestPortfolioMonthFormatted || '—'}</span> •{' '}
+          Daily NAV Valued: <span className="font-mono text-blue-300">{freshness.latestNavDateFormatted || '—'}</span> •{' '}
+          Zero synthetic data.
         </span>
       </div>
-      <div className="hidden lg:flex items-center space-x-2">
-        <div className="flex items-center space-x-1.5 bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded text-[10px] font-mono border border-emerald-300">
-          <Database className="w-3 h-3 text-emerald-700" />
-          <span>mf_tracker_v2 • {freshness.currentDateFormatted || '07 Nov 2026'} Live</span>
+
+      <div className="flex items-center space-x-2 shrink-0">
+        <div className="hidden md:flex items-center space-x-1 text-[10px] font-mono text-slate-400 bg-slate-800/80 px-2 py-0.5 rounded border border-slate-700/60">
+          <Database className="w-3 h-3 text-slate-400" />
+          <span>mf_tracker_v2</span>
         </div>
+        <button
+          onClick={() => setDismissed(true)}
+          className="text-slate-400 hover:text-white p-0.5 rounded transition"
+          aria-label="Dismiss banner"
+        >
+          <X className="w-3.5 h-3.5" />
+        </button>
       </div>
     </div>
   );

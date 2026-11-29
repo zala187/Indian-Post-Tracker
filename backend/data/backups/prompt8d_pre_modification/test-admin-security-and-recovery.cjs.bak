@@ -1,0 +1,258 @@
+/**
+ * ====================================================================================================
+ * DEDICATED TEST SUITE: ADMIN SECURITY & DATABASE RECOVERY REMEDIATION (PROMPT 8B)
+ * India Mutual Fund Portfolio Tracker V2
+ * 
+ * Verifies:
+ * 1. Sync Retry Authentication & Authorization (401, 403, 200, timing-safe rbac, fail-closed)
+ * 2. Database Protection Guards (rejection of mf_tracker, mf_tracker_task4_isolated, credential redaction)
+ * 3. Recovery CLI Validation (SHA-256 verification, invalid file rejection, target rejection)
+ * 4. Zero exposure of privileged API keys in client-side artifacts
+ * ====================================================================================================
+ */
+
+const { PrismaClient } = require('@prisma/client');
+const path = require('path');
+const fs = require('fs');
+const dotenv = require('dotenv');
+const { buildApp } = require('../src/app.js');
+const { assertTestDatabase, sanitizeDbUrl, extractDbName } = require('../src/utils/testDatabaseGuard.cjs');
+const { enforceRecoveryTargetSafety, computeSha256 } = require('./verify-db-restore.cjs');
+const { verifyComplianceAuth, requireComplianceRole } = require('../src/utils/rbac.js');
+
+dotenv.config({ path: path.join(__dirname, '../.env') });
+
+const targetTestUrl = process.env.TEST_DATABASE_URL || 'postgresql://postgres:7043@localhost:5432/mf_tracker_task4_isolated?schema=public';
+const testDbTarget = assertTestDatabase(targetTestUrl, 'test-admin-security-and-recovery.cjs');
+
+// Configure isolated environment
+process.env.DATABASE_URL = testDbTarget.rawUrl;
+process.env.APP_DATABASE_URL = testDbTarget.rawUrl;
+const TEST_KEY = 'test-compliance-secret-key-2026';
+process.env.COMPLIANCE_API_KEY = TEST_KEY;
+process.env.ADMIN_API_KEY = 'test-admin-secret-key-2026';
+
+let totalTests = 0;
+let passedTests = 0;
+let failedTests = 0;
+
+function assert(condition, message, details = null) {
+  totalTests++;
+  if (condition) {
+    passedTests++;
+    console.log(`  ✓ PASS: ${message}`);
+  } else {
+    failedTests++;
+    console.error(`  ✗ FAIL: ${message}`);
+    if (details) console.error(`         Details: ${JSON.stringify(details)}`);
+  }
+}
+
+async function runAllTests() {
+  console.log('======================================================================');
+  console.log('   PROMPT 8B: ADMIN SECURITY & DATABASE RECOVERY REMEDIATION SUITE    ');
+  console.log('======================================================================');
+
+  const app = await buildApp();
+
+  try {
+    // -----------------------------------------------------------------------
+    // PART 1: SYNC RETRY AUTHENTICATION & TIMING-SAFE AUTHORIZATION
+    // -----------------------------------------------------------------------
+    console.log('\n[1/4] Testing POST /api/sync-logs/retry Authentication & RBAC...');
+
+    // 1.1 Missing credentials -> 401
+    const resNoAuth = await app.inject({
+      method: 'POST',
+      url: '/api/sync-logs/retry'
+    });
+    assert(resNoAuth.statusCode === 401, 'POST /api/sync-logs/retry without credentials returns HTTP 401');
+    const bodyNoAuth = JSON.parse(resNoAuth.body);
+    assert(bodyNoAuth.error?.code === 'UNAUTHORIZED_ACCESS', 'Error code is UNAUTHORIZED_ACCESS for missing credentials');
+
+    // 1.2 Invalid Bearer token -> 403
+    const resInvalidBearer = await app.inject({
+      method: 'POST',
+      url: '/api/sync-logs/retry',
+      headers: {
+        authorization: 'Bearer completely-invalid-secret-key-xyz'
+      }
+    });
+    assert(resInvalidBearer.statusCode === 403, 'POST /api/sync-logs/retry with invalid Bearer token returns HTTP 403');
+    const bodyInvalidBearer = JSON.parse(resInvalidBearer.body);
+    assert(bodyInvalidBearer.error?.code === 'INVALID_CREDENTIALS', 'Error code is INVALID_CREDENTIALS for wrong token');
+
+    // 1.3 Invalid x-compliance-token header -> 403
+    const resInvalidHeader = await app.inject({
+      method: 'POST',
+      url: '/api/sync-logs/retry',
+      headers: {
+        'x-compliance-token': 'wrong-header-token'
+      }
+    });
+    assert(resInvalidHeader.statusCode === 403, 'POST /api/sync-logs/retry with invalid x-compliance-token returns HTTP 403');
+
+    // 1.4 Valid Bearer COMPLIANCE_API_KEY -> 200
+    const resValidBearer = await app.inject({
+      method: 'POST',
+      url: '/api/sync-logs/retry',
+      headers: {
+        authorization: `Bearer ${TEST_KEY}`
+      }
+    });
+    assert(resValidBearer.statusCode === 200, 'POST /api/sync-logs/retry with valid COMPLIANCE_API_KEY returns HTTP 200');
+    const bodyValidBearer = JSON.parse(resValidBearer.body);
+    assert(bodyValidBearer.data?.success === true, 'Response data success is true for authorized retry');
+
+    // 1.5 Valid Bearer ADMIN_API_KEY -> 200
+    const resValidAdmin = await app.inject({
+      method: 'POST',
+      url: '/api/sync-logs/retry',
+      headers: {
+        authorization: 'Bearer test-admin-secret-key-2026'
+      }
+    });
+    assert(resValidAdmin.statusCode === 200, 'POST /api/sync-logs/retry with valid ADMIN_API_KEY returns HTTP 200');
+
+    // 1.6 Server unconfigured fail-closed test
+    const origKey1 = process.env.COMPLIANCE_API_KEY;
+    const origKey2 = process.env.ADMIN_API_KEY;
+    delete process.env.COMPLIANCE_API_KEY;
+    delete process.env.ADMIN_API_KEY;
+
+    const resUnconfigured = await app.inject({
+      method: 'POST',
+      url: '/api/sync-logs/retry',
+      headers: {
+        authorization: `Bearer ${TEST_KEY}`
+      }
+    });
+    assert(resUnconfigured.statusCode === 403, 'POST /api/sync-logs/retry fails closed with HTTP 403 when server keys unconfigured');
+    const bodyUnconf = JSON.parse(resUnconfigured.body);
+    assert(bodyUnconf.error?.code === 'SERVER_AUTH_NOT_CONFIGURED', 'Error code is SERVER_AUTH_NOT_CONFIGURED when keys not configured');
+
+    // Restore keys
+    process.env.COMPLIANCE_API_KEY = origKey1;
+    process.env.ADMIN_API_KEY = origKey2;
+
+    // -----------------------------------------------------------------------
+    // PART 2: FRONTEND BUNDLE CREDENTIAL LEAKAGE AUDIT
+    // -----------------------------------------------------------------------
+    console.log('\n[2/4] Auditing Frontend Source & Built Chunks for Secret Leakage...');
+
+    const frontendClientPath = path.resolve(__dirname, '../../frontend/src/api/client.js');
+    const clientCode = fs.readFileSync(frontendClientPath, 'utf8');
+    assert(!clientCode.includes('test-compliance-secret-key'), 'client.js contains no hardcoded test keys');
+    assert(!clientCode.includes('7043'), 'client.js contains no database passwords');
+    assert(!/ADMIN_API_KEY|COMPLIANCE_API_KEY\s*=\s*['"]/.test(clientCode), 'client.js contains no assigned API keys');
+
+    const frontendSyncLogsPath = path.resolve(__dirname, '../../frontend/src/pages/SyncLogs.jsx');
+    const syncLogsCode = fs.readFileSync(frontendSyncLogsPath, 'utf8');
+    assert(!/Bearer\s+['"][A-Za-z0-9_-]{8,}['"]/.test(syncLogsCode), 'SyncLogs.jsx contains no hardcoded Bearer token');
+    assert(syncLogsCode.includes('executeRetryWithToken'), 'SyncLogs.jsx uses dynamic user prompt / modal for token entry');
+
+    // Check built distribution files
+    const distDir = path.resolve(__dirname, '../../frontend/dist/assets');
+    if (fs.existsSync(distDir)) {
+      const distFiles = fs.readdirSync(distDir).filter(f => f.endsWith('.js'));
+      let secretsFoundInDist = false;
+      for (const df of distFiles) {
+        const distContent = fs.readFileSync(path.join(distDir, df), 'utf8');
+        if (distContent.includes('test-compliance-secret-key') || distContent.includes('7043')) {
+          secretsFoundInDist = true;
+        }
+      }
+      assert(!secretsFoundInDist, 'Vite production distribution bundle contains zero leaked secret credentials');
+    }
+
+    // -----------------------------------------------------------------------
+    // PART 3: DATABASE PROTECTION GUARDS
+    // -----------------------------------------------------------------------
+    console.log('\n[3/4] Testing Production & Active Test Database Protection Guards...');
+
+    // 3.1 Reject production DBs in recovery CLI
+    let prodRejected = false;
+    try {
+      enforceRecoveryTargetSafety('mf_tracker', 'postgresql://localhost:5432/mf_tracker');
+    } catch (e) {
+      prodRejected = e.message.includes('PRODUCTION database');
+    }
+    assert(prodRejected, 'Recovery safety guard strictly rejects "mf_tracker"');
+
+    let prodV2Rejected = false;
+    try {
+      enforceRecoveryTargetSafety('mf_tracker_v2', 'postgresql://localhost:5432/mf_tracker_v2');
+    } catch (e) {
+      prodV2Rejected = e.message.includes('PRODUCTION database');
+    }
+    assert(prodV2Rejected, 'Recovery safety guard strictly rejects "mf_tracker_v2"');
+
+    // 3.2 Reject active test DBs in recovery CLI
+    let activeTestRejected = false;
+    try {
+      enforceRecoveryTargetSafety('mf_tracker_task4_isolated', 'postgresql://localhost:5432/mf_tracker_task4_isolated');
+    } catch (e) {
+      activeTestRejected = e.message.includes('ACTIVE TEST database');
+    }
+    assert(activeTestRejected, 'Recovery safety guard strictly rejects active test DB "mf_tracker_task4_isolated"');
+
+    // 3.3 Reject arbitrary names without disposable token
+    let nonDisposableRejected = false;
+    try {
+      enforceRecoveryTargetSafety('arbitrary_database', 'postgresql://localhost:5432/arbitrary_database');
+    } catch (e) {
+      nonDisposableRejected = e.message.includes('must explicitly contain');
+    }
+    assert(nonDisposableRejected, 'Recovery safety guard strictly rejects names lacking recovery/verify/disposable');
+
+    // 3.4 Accept approved disposable names
+    let disposableAccepted = false;
+    try {
+      disposableAccepted = enforceRecoveryTargetSafety('mf_tracker_recovery_verify_disposable', 'postgresql://localhost:5432/mf_tracker_recovery_verify_disposable');
+    } catch (e) {
+      disposableAccepted = false;
+    }
+    assert(disposableAccepted, 'Recovery safety guard accepts valid disposable name: "mf_tracker_recovery_verify_disposable"');
+
+    // 3.5 URL Credential sanitization
+    const dirtyUrl = 'postgresql://admin_user:super_secret_password_777@localhost:5432/mf_tracker?schema=public';
+    const cleanUrl = sanitizeDbUrl(dirtyUrl);
+    assert(!cleanUrl.includes('super_secret_password_777'), 'Sanitized DB URL strips password completely');
+    assert(!cleanUrl.includes('admin_user'), 'Sanitized DB URL strips username completely');
+    assert(cleanUrl === 'postgresql://localhost:5432/mf_tracker?schema=public', 'Sanitized DB URL preserves host, port, db, and query');
+
+    // -----------------------------------------------------------------------
+    // PART 4: RECOVERY CLI INTEGRITY & SHA-256 VERIFICATION
+    // -----------------------------------------------------------------------
+    console.log('\n[4/4] Testing Recovery CLI Backup Integrity Checks...');
+
+    const authenticSql = path.resolve(__dirname, '../data/backups/batch1_pre_import_backup_20261118_095500.sql');
+    const authenticHash = 'e0529a227faac11c641202667f7fd6a0acfe0a2f9388bb46370ca29ee3f21eee';
+
+    const calculatedHash = computeSha256(authenticSql);
+    assert(calculatedHash.toLowerCase() === authenticHash.toLowerCase(), 'computeSha256 matches authentic official authority hash');
+
+    // Nonexistent file test
+    const fakeFile = path.resolve(__dirname, '../data/backups/nonexistent_backup_file.sql');
+    assert(!fs.existsSync(fakeFile), 'Fake backup file correctly detected as nonexistent');
+
+  } finally {
+    await app.close();
+  }
+
+  console.log('\n======================================================================');
+  console.log(`TEST SUMMARY: Total: ${totalTests} | Passed: ${passedTests} | Failed: ${failedTests}`);
+  console.log(`PASS RATE: ${((passedTests / totalTests) * 100).toFixed(1)}%`);
+  console.log('======================================================================\n');
+
+  if (failedTests > 0) {
+    process.exit(1);
+  } else {
+    process.exit(0);
+  }
+}
+
+runAllTests().catch(err => {
+  console.error('Test suite failed:', err);
+  process.exit(1);
+});

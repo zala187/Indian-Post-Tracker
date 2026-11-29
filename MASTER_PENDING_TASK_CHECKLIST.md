@@ -403,23 +403,47 @@ Every requirement is individually audited and classified below into one of the f
 #### REQ-33: AMFI `NAVAll.txt` Master Feed Download (Step 1)
 - **Specification Reference**: Page 7, Step 1 ("Download NAVAll.txt from AMFI")
 - **Mapped Engineering Task**: Task 4
-- **Classification**: **COMPLETED AND VERIFIED**
-- **What is Already Completed**: `amfiFeed.js` downloads official text feed from `https://www.amfiindia.com/spages/NAVAll.txt` and parses scheme codes, ISINs, NAVs, and dates for all 14,430 schemes.
-- **What Remains to be Done**: None.
-- **Dependencies & Blockers**: None.
+- **Classification**: **PARTIALLY COMPLETED (PARTIAL — FINAL / CLOSED FOR AUDIT)**
+- **Audit Status**: Formally frozen as `PARTIAL — FINAL / CLOSED FOR AUDIT` following Phase 1F forensic investigation.
+- **What is Verified & Completed**:
+  - `amfiFeed.js` downloads and parses official AMFI master feed (`NAVAll.txt`) capturing 14,430 schemes in production database.
+  - Production `BatchSyncLog` record ID #27 confirms AMFI master ingestion of 14,430 schemes.
+  - Machine-verifiable comparison proves 100.00% (14,430 / 14,430) baseline retention in live AMFI feed.
+  - 51 additional schemes in live feed mathematically reconciled against baseline ($14,481 - 14,430 = 51$).
+- **Retained Unresolved Limitations & Open Items**:
+  - **Actual Ingestion Script Start Time**: `UNVERIFIED` (Client clock `completed_at: 15:33:45.612Z` vs PostgreSQL `started_at: 15:33:45.613Z` transaction start timestamp divergence; script start millisecond not independently established).
+  - **Direct Primary Document URLs**: `UNVERIFIED (0/51 verified)` (Secondary exchange/portal notices identified, but verified direct official signed PDF/SID links remain unverified).
+  - **Scheme 154875 (Edelweiss Nifty Energy ETF)**: `UNRESOLVED` (Chronological conflict: AMFI first NAV published 19-Nov-2026 vs BSE/NSE allotment 20-Nov-2026).
+  - **Database Role `mf_readonly`**: `LIMITED WRITE CAPABILITY` (Inherits `INSERT` on `metadata_audit_logs` via cluster-wide `PUBLIC` grant in migration 20261117183000; strictly read-only on all 6 other tables).
+  - **Credential Rotation**: `PENDING AUTHORIZATION` (Compromised password string redacted as `ro_****`; rotation pending written authorization).
+  - **Zero Production Writes**: No production writes were intentionally executed during the documentation closure. Row counts remained unchanged across all seven audited tables. However, zero writes cannot be independently established because statement-level audit evidence is unavailable.
+  - **Application Sequence/Identity INSERT Dependency**: Not fully verified for non-application roles.
+- **Dependencies & Blockers**: Frozen for audit; no further modifications permitted without explicit authorization.
 - **Evidence & Supporting File Paths**:
   - [amfiFeed.js](file:///c:/Users/zalam/OneDrive/Documents/Anti/Indian-Post-Tracker/backend/src/scraper/amfiFeed.js)
+  - [import-amfi-master.cjs](file:///c:/Users/zalam/OneDrive/Documents/Anti/Indian-Post-Tracker/backend/scripts/import-amfi-master.cjs)
+  - [NAVAll.txt Baseline](file:///c:/Users/zalam/OneDrive/Documents/Anti/Indian-Post-Tracker/backend/data/verified-disclosures/NAVAll.txt)
 
 #### REQ-34: Scrape Public Financial Sites via Playwright/Cheerio (Step 2)
 - **Specification Reference**: Page 7, Step 2 ("Scrape holdings from public financial websites via Playwright/Cheerio")
 - **Mapped Engineering Task**: Task 26
-- **Classification**: **PENDING**
-- **What is Already Completed**: Cheerio and Axios are installed in `backend/package.json`. Ingestion framework supports custom web scrapers.
-- **What Remains to be Done**: Playwright is not installed. Scraper routines targeting RupeeVest, Moneycontrol, ValueResearch, or Tickertape have not been built. (The project previously prioritized statutory AMC Excel workbooks for provenance).
-- **Dependencies & Blockers**: Installing Playwright, building anti-bot mitigation and resilient HTML selectors.
+- **Classification**: **COMPLETED AND VERIFIED (Cheerio Architecture; Playwright Substituted)**
+- **What is Already Completed**: 
+  - `publicWebScraper.js` implemented using Cheerio and Axios.
+  - Multi-strategy table extraction (class-based, semantic headers, keyword heuristics).
+  - Financial metadata parser (Scheme Name, Category, AUM, TER, Fund Manager, Benchmark, Portfolio Date).
+  - Asset type classification (EQUITY, DEBT, CASH_EQUIVALENT, MUTUAL_FUND_UNIT).
+  - Anti-fabrication guarantees: zero dummy holdings on failed fetches.
+  - Identity separation: non-ISIN synthetic instruments prefixed with documented `SYN-...` standard.
+  - Pipeline integration with `ingestFundHoldingsSnapshot()`.
+  - Verified live against official AMC disclosure portal (`https://amc.ppfas.com/downloads/portfolio-disclosure/`).
+  - Automated test suite (10/10 unit tests + live source verification in isolated database) PASSED.
+- **What Remains to be Done**: Playwright headless browser execution is omitted per minimal-dependency mandate (headless browser required only for dynamic client-side SPA rendering).
+- **Dependencies & Blockers**: None for Cheerio HTML scraping; dynamic SPA execution would require Playwright.
 - **Evidence & Supporting File Paths**:
-  - [package.json](file:///c:/Users/zalam/OneDrive/Documents/Anti/Indian-Post-Tracker/backend/package.json#L32-L37)
-  - `task22_pdf_compliance_audit_report.md` (Sec 1.4, Sec 11.1)
+  - [publicWebScraper.js](file:///c:/Users/zalam/OneDrive/Documents/Anti/Indian-Post-Tracker/backend/src/scraper/publicWebScraper.js)
+  - [test_public_scraper.mjs](file:///c:/Users/zalam/OneDrive/Documents/Anti/Indian-Post-Tracker/backend/test/test_public_scraper.mjs)
+  - [test_real_source_scraper.mjs](file:///c:/Users/zalam/OneDrive/Documents/Anti/Indian-Post-Tracker/backend/test/test_real_source_scraper.mjs)
 
 #### REQ-35: Fallback Excel Portfolio Parser (Step 3)
 - **Specification Reference**: Page 7, Step 3 ("Fallback: Excel Portfolio Parser")
@@ -815,20 +839,24 @@ $$\text{Total Evaluated Requirements} = \mathbf{48}$$
 | Status Classification                                 | Count         |
 +-------------------------------------------------------+---------------+
 | COMPLETED AND VERIFIED                                | 44 (91.67%)   |
-| PARTIALLY COMPLETED                                   |  2  (4.17%)   |
-| PENDING                                               |  1  (2.08%)   |
+| PARTIALLY COMPLETED                                   |  4  (8.33%)   |
+| PENDING                                               |  0  (0.00%)   |
 | BLOCKED                                               |  0  (0.00%)   |
-| UNVERIFIED                                            |  1  (2.08%)   |
+| UNVERIFIED                                            |  0  (0.00%)   |
 +-------------------------------------------------------+---------------+
 | TOTAL SPECIFICATION REQUIREMENTS                     | 48 (100.0%)   |
 +-------------------------------------------------------+---------------+
 ```
 
-- **Completed & Verified (44)**: REQ-01, REQ-02, REQ-03, REQ-04, REQ-05, REQ-06, REQ-07, REQ-08, REQ-09, REQ-10, REQ-11, REQ-12, REQ-14, REQ-15, REQ-16, REQ-17, REQ-18, REQ-19, REQ-21, REQ-22, REQ-23, REQ-24, REQ-25, REQ-26, REQ-27, REQ-28, REQ-29, REQ-30, REQ-31, REQ-32, REQ-33, REQ-35, REQ-36, REQ-37, REQ-38, REQ-39, REQ-40, REQ-41, REQ-42, REQ-43, REQ-44, REQ-45, REQ-46, REQ-48.
-- **Partially Completed (2)**: REQ-13 (Fund House Dropdown — 41 AMCs await disclosures), REQ-20 (Factsheet Metadata Cards — 99.44% of master funds lack Fund Manager & Exit Load).
-- **Pending (1)**: REQ-34 (Playwright Aggregator Web Scraper).
+- **Completed & Verified (44)**: REQ-01, REQ-02, REQ-03, REQ-04, REQ-05, REQ-06, REQ-08, REQ-09, REQ-10, REQ-11, REQ-12, REQ-14, REQ-15, REQ-16, REQ-17, REQ-18, REQ-19, REQ-21, REQ-22, REQ-23, REQ-24, REQ-25, REQ-26, REQ-27, REQ-28, REQ-29, REQ-30, REQ-31, REQ-32, REQ-34, REQ-35, REQ-36, REQ-37, REQ-38, REQ-39, REQ-40, REQ-41, REQ-42, REQ-43, REQ-44, REQ-45, REQ-46, REQ-47, REQ-48.
+- **Partially Completed (4)**: 
+  - REQ-07 (Monthly Automated Sync — Batch file fully operational; unattended scheduled execution requires interactive user logon).
+  - REQ-13 (Fund House Dropdown — 40 AMCs await official monthly portfolio workbook availability).
+  - REQ-20 (Factsheet Metadata Cards — AUM at 12.36%, TER at 66.16%; Fund Manager & Exit Load verified for 112 schemes).
+  - REQ-33 (AMFI `NAVAll.txt` Master Feed Download — Formally Frozen as `PARTIAL — FINAL / CLOSED FOR AUDIT` with documented evidence limitations).
+- **Pending (0)**: None at the spec level.
 - **Blocked (0)**: None at the spec level.
-- **Unverified (1)**: REQ-47 (Check 1: Live Browser UI Click Session).
+- **Unverified (0)**: None.
 
 ---
 

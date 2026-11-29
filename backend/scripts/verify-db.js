@@ -1,9 +1,18 @@
 // Verification Script for India Mutual Fund Portfolio Tracker (mf_tracker)
 // Task 1: Database Foundation Verification
 
-import { PrismaClient } from '@prisma/client';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import dotenv from 'dotenv';
 
-const prisma = new PrismaClient();
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+dotenv.config({ path: path.resolve(__dirname, '../.env') });
+
+import { createReadOnlyAuditClient } from '../src/utils/testDatabaseGuard.js';
+
+const auditClient = createReadOnlyAuditClient('PROD_READONLY_DATABASE_URL');
+const prisma = auditClient.prisma;
 
 async function runVerification() {
   console.log('======================================================================');

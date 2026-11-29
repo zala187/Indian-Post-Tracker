@@ -1,0 +1,153 @@
+{
+  "timestamp": "2026-11-24T17:53:24.092Z",
+  "testResults": [
+    {
+      "test": "Screen 1 Desktop Render",
+      "passed": true
+    },
+    {
+      "test": "Screen 1 Family Expansion",
+      "passed": true
+    },
+    {
+      "test": "Screen 2 Overview Tab",
+      "passed": true
+    },
+    {
+      "test": "Screen 2 Holdings Tab",
+      "passed": true
+    },
+    {
+      "test": "Screen 2 Holdings Search Filter",
+      "passed": true
+    },
+    {
+      "test": "Screen 3 Cross-Holdings Render",
+      "passed": true
+    },
+    {
+      "test": "Screen 3 Family Variant Expansion",
+      "passed": true
+    },
+    {
+      "test": "Screen 4 Sync Logs Render",
+      "passed": true
+    },
+    {
+      "test": "Screen 4 Failed Candidates Audit",
+      "passed": true
+    },
+    {
+      "test": "Screen 4 Compliance Retry Modal",
+      "passed": true
+    },
+    {
+      "test": "Sidebar Metrics Guide Modal",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    {
+      "screen": "Screen 1 — Fund Explorer (Desktop)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen1_fund_explorer_desktop.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen1_fund_explorer_desktop.png",
+      "size": 200489,
+      "rows": 25
+    },
+    {
+      "screen": "Screen 1 — Fund Explorer (Expanded Family)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen1_fund_explorer_expanded_family.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen1_fund_explorer_expanded_family.png",
+      "size": 187937,
+      "variants": 1
+    },
+    {
+      "screen": "Screen 1 — Fund Explorer (Mobile Viewport)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen1_fund_explorer_mobile.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen1_fund_explorer_mobile.png",
+      "size": 63096
+    },
+    {
+      "screen": "Sidebar & Navigation (Mobile Drawer)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\sidebar_mobile_drawer.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\sidebar_mobile_drawer.png",
+      "size": 59203
+    },
+    {
+      "screen": "Screen 2 — Fund Details (Overview Tab)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen2_fund_details_overview.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen2_fund_details_overview.png",
+      "size": 207550,
+      "fund": "Parag Parikh Flexi Cap Fund"
+    },
+    {
+      "screen": "Screen 2 — Fund Details (Portfolio Holdings Tab)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen2_fund_details_portfolio_holdings.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen2_fund_details_portfolio_holdings.png",
+      "size": 197540,
+      "positions": 102
+    },
+    {
+      "screen": "Screen 2 — Fund Details (Sector Allocation Tab)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen2_fund_details_sectors.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen2_fund_details_sectors.png",
+      "size": 195681
+    },
+    {
+      "screen": "Screen 2 — Fund Details (Asset Allocation Tab)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen2_fund_details_assets.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen2_fund_details_assets.png",
+      "size": 195682
+    },
+    {
+      "screen": "Screen 2 — Fund Details (Fund Information Tab)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen2_fund_details_info.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen2_fund_details_info.png",
+      "size": 195680
+    },
+    {
+      "screen": "Screen 3 — Stock Cross-Holdings (Desktop)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen3_stock_cross_holdings_desktop.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen3_stock_cross_holdings_desktop.png",
+      "size": 195848,
+      "families": 127
+    },
+    {
+      "screen": "Screen 3 — Cross-Holdings (Expanded Family)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen3_stock_cross_holdings_expanded.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen3_stock_cross_holdings_expanded.png",
+      "size": 188349,
+      "variants": 1
+    },
+    {
+      "screen": "Screen 4 — Monthly Sync Logs (Desktop)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen4_sync_logs_desktop.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen4_sync_logs_desktop.png",
+      "size": 200861,
+      "kpis": 7,
+      "logs": 100
+    },
+    {
+      "screen": "Screen 4 — Failed Candidates Audit Tab",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen4_sync_logs_failed_candidates.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen4_sync_logs_failed_candidates.png",
+      "size": 197310,
+      "candidates": 10
+    },
+    {
+      "screen": "Screen 4 — Retry Authorization Modal",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen4_retry_authorization_modal.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\screen4_retry_authorization_modal.png",
+      "size": 190309
+    },
+    {
+      "screen": "Sidebar — Metrics Definition Guide",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\sidebar_metrics_architecture_guide.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\8954a4b8-b6e5-44e4-9cac-d54ffcd6a740\\screenshots\\sidebar_metrics_architecture_guide.png",
+      "size": 206433
+    }
+  ],
+  "consoleErrorsCount": 0,
+  "failedRequestsCount": 0,
+  "verdict": "ALL_PASSED"
+}

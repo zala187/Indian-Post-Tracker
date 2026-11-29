@@ -12,7 +12,9 @@
     "db:studio": "prisma studio",
     "test:db": "node scripts/verify-db.js",
     "test:api": "node scripts/test-api.js",
+    "test:reporting-month": "node scripts/test-reporting-month.js",
     "test:live": "node scripts/probe-live.js",
+    "db:restore:verify": "node scripts/verify-db-restore.cjs",
     "start": "node src/server.js"
   },
   "keywords": [

@@ -1,0 +1,902 @@
+[
+  {
+    "canonical_family_name": "Nippon India Balanced Advantage Fund",
+    "amc_id": 3,
+    "amc_name": "Nippon Life India Asset Management Limited",
+    "impl2_single_family": "Nippon India Balanced Advantage Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Nippon India Balanced Advantage Fund",
+        "category": "Hybrid Scheme - Dynamic Asset Allocation",
+        "variant_count": 1,
+        "representative_codes": [
+          "118737"
+        ]
+      },
+      {
+        "scheme_name": "Nippon India Balanced Advantage Fund",
+        "category": "Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation",
+        "variant_count": 5,
+        "representative_codes": [
+          "118738",
+          "118736",
+          "102848",
+          "102847"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Nippon India ELSS Tax Saver Fund",
+    "amc_id": 3,
+    "amc_name": "Nippon Life India Asset Management Limited",
+    "impl2_single_family": "Nippon India ELSS Tax Saver Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Nippon India ELSS Tax Saver Fund",
+        "category": "Equity Scheme - ELSS",
+        "variant_count": 1,
+        "representative_codes": [
+          "118803"
+        ]
+      },
+      {
+        "scheme_name": "Nippon India ELSS Tax Saver Fund",
+        "category": "Equity Schemes - ELSS- Tax Saver Fund",
+        "variant_count": 5,
+        "representative_codes": [
+          "133866",
+          "133865",
+          "118801",
+          "103197"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Nippon India Multi Cap Fund",
+    "amc_id": 3,
+    "amc_name": "Nippon Life India Asset Management Limited",
+    "impl2_single_family": "Nippon India Multi Cap Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Nippon India Multi Cap Fund",
+        "category": "Equity Scheme - Multi Cap Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "118650"
+        ]
+      },
+      {
+        "scheme_name": "Nippon India Multi Cap Fund",
+        "category": "Equity Schemes - Multi Cap Fund",
+        "variant_count": 7,
+        "representative_codes": [
+          "118652",
+          "118651",
+          "101163",
+          "106252"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Nippon India Pharma Fund",
+    "amc_id": 3,
+    "amc_name": "Nippon Life India Asset Management Limited",
+    "impl2_single_family": "Nippon India Pharma Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Nippon India Pharma Fund",
+        "category": "Equity Scheme - Sectoral / Thematic",
+        "variant_count": 1,
+        "representative_codes": [
+          "118759"
+        ]
+      },
+      {
+        "scheme_name": "Nippon India Pharma Fund",
+        "category": "Equity Schemes - Sectoral Fund",
+        "variant_count": 5,
+        "representative_codes": [
+          "118756",
+          "118758",
+          "102433",
+          "102432"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "SBI NIFTY 1D Rate Liquid ETF",
+    "amc_id": 4,
+    "amc_name": "SBI Funds Management Limited",
+    "impl2_single_family": "SBI NIFTY 1D Rate Liquid ETF",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "SBI NIFTY 1D Rate Liquid ETF - Growth",
+        "category": "Other Scheme - Other  ETFs",
+        "variant_count": 1,
+        "representative_codes": [
+          "153796"
+        ]
+      },
+      {
+        "scheme_name": "SBI NIFTY 1D Rate Liquid ETF - IDCW",
+        "category": "Other Scheme - Other  ETFs",
+        "variant_count": 1,
+        "representative_codes": [
+          "152168"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Mirae Asset Nifty 1D Rate Liquid ETF",
+    "amc_id": 5,
+    "amc_name": "Mirae Asset Investment Managers (India) Pvt. Ltd.",
+    "impl2_single_family": "Mirae Asset Nifty 1D Rate Liquid ETF",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Mirae Asset Nifty 1D Rate Liquid ETF-IDCW",
+        "category": "Exchange Traded Funds (ETFs",
+        "variant_count": 1,
+        "representative_codes": [
+          "151908"
+        ]
+      },
+      {
+        "scheme_name": "Mirae Asset Nifty 1D Rate Liquid ETF - Growth",
+        "category": "Exchange Traded Funds (ETFs",
+        "variant_count": 1,
+        "representative_codes": [
+          "153045"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Bandhan 10 year Constant Maturity Gilt Fund",
+    "amc_id": 11,
+    "amc_name": "Bandhan Mutual Fund",
+    "impl2_single_family": "Bandhan 10 year Constant Maturity Gilt Fund",
+    "impl1_split_families_count": 4,
+    "split_families": [
+      {
+        "scheme_name": "Bandhan    10 year Constant Maturity Gilt Fund",
+        "category": "Income/Debt Oriented Schemes - 10-year Constant Maturity Gilt Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108646"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan   10 year Constant Maturity Gilt Fund",
+        "category": "Income/Debt Oriented Schemes - 10-year Constant Maturity Gilt Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108753"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan 10  year Constant Maturity Gilt Fund",
+        "category": "Income/Debt Oriented Schemes - 10-year Constant Maturity Gilt Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "111343"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan 10 year Constant Maturity Gilt Fund",
+        "category": "Income/Debt Oriented Schemes - 10-year Constant Maturity Gilt Fund",
+        "variant_count": 7,
+        "representative_codes": [
+          "118387",
+          "118390",
+          "131390",
+          "118388"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "BANDHAN Dynamic Term Fund",
+    "amc_id": 11,
+    "amc_name": "Bandhan Mutual Fund",
+    "impl2_single_family": "BANDHAN Dynamic Term Fund",
+    "impl1_split_families_count": 3,
+    "split_families": [
+      {
+        "scheme_name": "BANDHAN Dynamic Term   Fund",
+        "category": "Income/Debt Oriented Schemes - Dynamic Term Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108561"
+        ]
+      },
+      {
+        "scheme_name": "BANDHAN Dynamic Term  Fund",
+        "category": "Income/Debt Oriented Schemes - Dynamic Term Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108675"
+        ]
+      },
+      {
+        "scheme_name": "BANDHAN Dynamic Term Fund",
+        "category": "Income/Debt Oriented Schemes - Dynamic Term Fund",
+        "variant_count": 10,
+        "representative_codes": [
+          "111524",
+          "122868",
+          "111523",
+          "131397"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Bandhan Gilt Fund",
+    "amc_id": 11,
+    "amc_name": "Bandhan Mutual Fund",
+    "impl2_single_family": "Bandhan Gilt Fund",
+    "impl1_split_families_count": 4,
+    "split_families": [
+      {
+        "scheme_name": "Bandhan Gilt    Fund",
+        "category": "Debt Scheme - Gilt Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108557"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan Gilt   Fund",
+        "category": "Debt Scheme - Gilt Fund",
+        "variant_count": 9,
+        "representative_codes": [
+          "118467",
+          "118464",
+          "118465",
+          "118463"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan Gilt  Fund",
+        "category": "Debt Scheme - Gilt Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108559"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan Gilt Fund",
+        "category": "Debt Scheme - Gilt Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108558"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Bandhan Money Market Fund",
+    "amc_id": 11,
+    "amc_name": "Bandhan Mutual Fund",
+    "impl2_single_family": "Bandhan Money Market Fund",
+    "impl1_split_families_count": 4,
+    "split_families": [
+      {
+        "scheme_name": "Bandhan Money  Market Fund",
+        "category": "Debt Scheme - Money Market Fund",
+        "variant_count": 7,
+        "representative_codes": [
+          "131389",
+          "108701",
+          "118383",
+          "118384"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan Money Market   Fund",
+        "category": "Debt Scheme - Money Market Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108650"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan Money Market  Fund",
+        "category": "Debt Scheme - Money Market Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108756"
+        ]
+      },
+      {
+        "scheme_name": "Bandhan Money Market Fund",
+        "category": "Debt Scheme - Money Market Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "108757"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "ICICI Prudential Aggressive Hybrid Active FOF",
+    "amc_id": 13,
+    "amc_name": "ICICI Prudential Mutual Fund",
+    "impl2_single_family": "ICICI Prudential Aggressive Hybrid Active FOF",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "ICICI Prudential Aggressive Hybrid Active FOF",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 2,
+        "representative_codes": [
+          "120700",
+          "102135"
+        ]
+      },
+      {
+        "scheme_name": "ICICI Prudential Aggressive Hybrid Active FOF - Dividend Option",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 1,
+        "representative_codes": [
+          "102136"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "ICICI Prudential BSE Liquid Rate ETF",
+    "amc_id": 13,
+    "amc_name": "ICICI Prudential Mutual Fund",
+    "impl2_single_family": "ICICI Prudential BSE Liquid Rate ETF",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "ICICI Prudential BSE Liquid Rate ETF - Growth",
+        "category": "Other Scheme - Other  ETFs",
+        "variant_count": 1,
+        "representative_codes": [
+          "153378"
+        ]
+      },
+      {
+        "scheme_name": "ICICI Prudential BSE Liquid Rate ETF - IDCW",
+        "category": "Other Scheme - Other  ETFs",
+        "variant_count": 1,
+        "representative_codes": [
+          "144947"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "ICICI Prudential Diversified Debt Strategy Active FOF",
+    "amc_id": 13,
+    "amc_name": "ICICI Prudential Mutual Fund",
+    "impl2_single_family": "ICICI Prudential Diversified Debt Strategy Active FOF",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "ICICI Prudential Diversified Debt Strategy Active FOF",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 3,
+        "representative_codes": [
+          "120702",
+          "120703",
+          "102141"
+        ]
+      },
+      {
+        "scheme_name": "ICICI Prudential Diversified Debt Strategy Active FOF - Dividend option",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 1,
+        "representative_codes": [
+          "102143"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "ICICI Prudential Dynamic Asset Allocation Active FOF",
+    "amc_id": 13,
+    "amc_name": "ICICI Prudential Mutual Fund",
+    "impl2_single_family": "ICICI Prudential Dynamic Asset Allocation Active FOF",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "ICICI Prudential Dynamic Asset Allocation Active FOF",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 3,
+        "representative_codes": [
+          "120679",
+          "120680",
+          "102137"
+        ]
+      },
+      {
+        "scheme_name": "ICICI Prudential Dynamic Asset Allocation Active FOF- Dividend",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 1,
+        "representative_codes": [
+          "102138"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "ICICI Prudential Income plus Arbitrage Omni FOF",
+    "amc_id": 13,
+    "amc_name": "ICICI Prudential Mutual Fund",
+    "impl2_single_family": "ICICI Prudential Income plus Arbitrage Omni FOF",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "ICICI Prudential Income plus Arbitrage Omni FOF",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 3,
+        "representative_codes": [
+          "120313",
+          "120314",
+          "102139"
+        ]
+      },
+      {
+        "scheme_name": "ICICI Prudential Income plus Arbitrage Omni FOF - Dividend Option",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 1,
+        "representative_codes": [
+          "102140"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "ICICI Prudential Money Market Fund",
+    "amc_id": 13,
+    "amc_name": "ICICI Prudential Mutual Fund",
+    "impl2_single_family": "ICICI Prudential Money Market Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "ICICI Prudential Money Market Fund",
+        "category": "Debt Scheme - Money Market Fund",
+        "variant_count": 10,
+        "representative_codes": [
+          "130946",
+          "130945",
+          "115328",
+          "120209"
+        ]
+      },
+      {
+        "scheme_name": "ICICI Prudential Money Market Fund - Cash Option",
+        "category": "Debt Scheme - Money Market Fund",
+        "variant_count": 6,
+        "representative_codes": [
+          "103634",
+          "103633",
+          "130013",
+          "103637"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "ICICI Prudential Multi Sector Passive FOF",
+    "amc_id": 13,
+    "amc_name": "ICICI Prudential Mutual Fund",
+    "impl2_single_family": "ICICI Prudential Multi Sector Passive FOF",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "ICICI Prudential Multi Sector Passive FOF",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 3,
+        "representative_codes": [
+          "120243",
+          "120242",
+          "102133"
+        ]
+      },
+      {
+        "scheme_name": "ICICI Prudential Multi Sector Passive FOF-Dividend Option",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 1,
+        "representative_codes": [
+          "102134"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "ICICI Prudential Short Term Fund",
+    "amc_id": 13,
+    "amc_name": "ICICI Prudential Mutual Fund",
+    "impl2_single_family": "ICICI Prudential Short Term Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "ICICI Prudential Short Term Fund",
+        "category": "Debt Scheme - Short Duration Fund",
+        "variant_count": 9,
+        "representative_codes": [
+          "122674",
+          "122909",
+          "120754",
+          "131478"
+        ]
+      },
+      {
+        "scheme_name": "ICICI Prudential Short Term Fund - Div. Option",
+        "category": "Debt Scheme - Short Duration Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "101165"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Motilal Oswal Nasdaq 100 Fund of Fund",
+    "amc_id": 27,
+    "amc_name": "Motilal Oswal Mutual Fund",
+    "impl2_single_family": "Motilal Oswal Nasdaq 100 Fund of Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Motilal Oswal Nasdaq 100 Fund of Fund",
+        "category": "Other Scheme - FoF Domestic",
+        "variant_count": 1,
+        "representative_codes": [
+          "145551"
+        ]
+      },
+      {
+        "scheme_name": "Motilal Oswal Nasdaq 100 Fund of Fund",
+        "category": "Other Scheme - FoF Overseas",
+        "variant_count": 1,
+        "representative_codes": [
+          "145552"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "BARODA BNP PARIBAS AGGRESSIVE HYBRID FUND",
+    "amc_id": 34,
+    "amc_name": "Baroda BNP Paribas Mutual Fund",
+    "impl2_single_family": "BARODA BNP PARIBAS AGGRESSIVE HYBRID FUND",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "BARODA BNP PARIBAS AGGRESSIVE HYBRID FUND",
+        "category": "Hybrid Scheme - Aggressive Hybrid Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "150260"
+        ]
+      },
+      {
+        "scheme_name": "BARODA BNP PARIBAS AGGRESSIVE HYBRID FUND",
+        "category": "Hybrid Schemes - Aggressive Hybrid Fund",
+        "variant_count": 3,
+        "representative_codes": [
+          "150259",
+          "150261",
+          "150258"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Baroda BNP Paribas Balanced Advantage Fund",
+    "amc_id": 34,
+    "amc_name": "Baroda BNP Paribas Mutual Fund",
+    "impl2_single_family": "Baroda BNP Paribas Balanced Advantage Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Baroda BNP Paribas Balanced Advantage Fund",
+        "category": "Hybrid Scheme - Dynamic Asset Allocation",
+        "variant_count": 1,
+        "representative_codes": [
+          "145396"
+        ]
+      },
+      {
+        "scheme_name": "Baroda BNP Paribas Balanced Advantage Fund",
+        "category": "Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation",
+        "variant_count": 3,
+        "representative_codes": [
+          "145397",
+          "145387",
+          "145389"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Baroda BNP Paribas Business Cycle Fund",
+    "amc_id": 34,
+    "amc_name": "Baroda BNP Paribas Mutual Fund",
+    "impl2_single_family": "Baroda BNP Paribas Business Cycle Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Baroda BNP Paribas Business Cycle Fund",
+        "category": "Equity Scheme - Sectoral/ Thematic",
+        "variant_count": 3,
+        "representative_codes": [
+          "149143",
+          "149140",
+          "149142"
+        ]
+      },
+      {
+        "scheme_name": "Baroda BNP Paribas Business Cycle Fund",
+        "category": "Equity Schemes - Thematic Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "149141"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "BARODA BNP PARIBAS CONSERVATIVE HYBRID FUND",
+    "amc_id": 34,
+    "amc_name": "Baroda BNP Paribas Mutual Fund",
+    "impl2_single_family": "BARODA BNP PARIBAS CONSERVATIVE HYBRID FUND",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "BARODA BNP PARIBAS CONSERVATIVE HYBRID FUND",
+        "category": "Hybrid Scheme - Conservative Hybrid Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "150206"
+        ]
+      },
+      {
+        "scheme_name": "BARODA BNP PARIBAS CONSERVATIVE HYBRID FUND",
+        "category": "Hybrid Schemes - Conservative Hybrid Fund",
+        "variant_count": 5,
+        "representative_codes": [
+          "150207",
+          "150208",
+          "150203",
+          "150204"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Baroda BNP Paribas India Consumption Fund",
+    "amc_id": 34,
+    "amc_name": "Baroda BNP Paribas Mutual Fund",
+    "impl2_single_family": "Baroda BNP Paribas India Consumption Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Baroda BNP Paribas India Consumption Fund",
+        "category": "Equity Scheme - Sectoral/ Thematic",
+        "variant_count": 3,
+        "representative_codes": [
+          "150269",
+          "150268",
+          "150267"
+        ]
+      },
+      {
+        "scheme_name": "Baroda BNP Paribas India Consumption Fund",
+        "category": "Equity Schemes - Thematic Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "150266"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Baroda BNP Paribas Innovation Fund",
+    "amc_id": 34,
+    "amc_name": "Baroda BNP Paribas Mutual Fund",
+    "impl2_single_family": "Baroda BNP Paribas Innovation Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Baroda BNP Paribas Innovation Fund",
+        "category": "Equity Scheme - Sectoral/ Thematic",
+        "variant_count": 3,
+        "representative_codes": [
+          "152471",
+          "152472",
+          "152473"
+        ]
+      },
+      {
+        "scheme_name": "Baroda BNP Paribas Innovation Fund",
+        "category": "Equity Schemes - Thematic Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "152470"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Baroda BNP Paribas Manufacturing Fund",
+    "amc_id": 34,
+    "amc_name": "Baroda BNP Paribas Mutual Fund",
+    "impl2_single_family": "Baroda BNP Paribas Manufacturing Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Baroda BNP Paribas Manufacturing Fund",
+        "category": "Equity Scheme - Sectoral/ Thematic",
+        "variant_count": 3,
+        "representative_codes": [
+          "152698",
+          "152696",
+          "152699"
+        ]
+      },
+      {
+        "scheme_name": "Baroda BNP Paribas Manufacturing Fund",
+        "category": "Equity Schemes - Thematic Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "152697"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Groww Banking & Financial Services Fund",
+    "amc_id": 41,
+    "amc_name": "Groww Mutual Fund",
+    "impl2_single_family": "Groww Banking & Financial Services Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Groww Banking & Financial Services Fund",
+        "category": "Equity Schemes - Sectoral Fund",
+        "variant_count": 3,
+        "representative_codes": [
+          "152274",
+          "152276",
+          "152273"
+        ]
+      },
+      {
+        "scheme_name": "Groww Banking & Financial Services Fund",
+        "category": "Equity Schemes - Sectoral/ Thematic",
+        "variant_count": 1,
+        "representative_codes": [
+          "152254"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Groww ELSS Tax Saver Fund",
+    "amc_id": 41,
+    "amc_name": "Groww Mutual Fund",
+    "impl2_single_family": "Groww ELSS Tax Saver Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Groww ELSS Tax Saver Fund",
+        "category": "Equity Scheme - ELSS",
+        "variant_count": 1,
+        "representative_codes": [
+          "141808"
+        ]
+      },
+      {
+        "scheme_name": "Groww ELSS Tax Saver Fund",
+        "category": "Equity Schemes - ELSS- Tax Saver Fund",
+        "variant_count": 3,
+        "representative_codes": [
+          "141807",
+          "141810",
+          "141862"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Groww Large Cap Fund",
+    "amc_id": 41,
+    "amc_name": "Groww Mutual Fund",
+    "impl2_single_family": "Groww Large Cap Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Groww Large Cap Fund",
+        "category": "Equity Scheme - Large Cap Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "119133"
+        ]
+      },
+      {
+        "scheme_name": "Groww Large Cap Fund",
+        "category": "Equity Schemes - Large Cap Fund",
+        "variant_count": 9,
+        "representative_codes": [
+          "116547",
+          "119134",
+          "140814",
+          "140809"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Groww Liquid Fund",
+    "amc_id": 41,
+    "amc_name": "Groww Mutual Fund",
+    "impl2_single_family": "Groww Liquid Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Groww Liquid Fund",
+        "category": "Debt Scheme - Liquid Fund",
+        "variant_count": 1,
+        "representative_codes": [
+          "119135"
+        ]
+      },
+      {
+        "scheme_name": "Groww Liquid Fund",
+        "category": "Income/Debt Oriented Schemes - Liquid Fund",
+        "variant_count": 9,
+        "representative_codes": [
+          "119136",
+          "115991",
+          "119138",
+          "119139"
+        ]
+      }
+    ]
+  },
+  {
+    "canonical_family_name": "Groww Nifty Smallcap 250 Index Fund",
+    "amc_id": 41,
+    "amc_name": "Groww Mutual Fund",
+    "impl2_single_family": "Groww Nifty Smallcap 250 Index Fund",
+    "impl1_split_families_count": 2,
+    "split_families": [
+      {
+        "scheme_name": "Groww Nifty Smallcap 250 Index Fund",
+        "category": "Index Funds - Equity Funds",
+        "variant_count": 3,
+        "representative_codes": [
+          "152436",
+          "152433",
+          "152434"
+        ]
+      },
+      {
+        "scheme_name": "Groww Nifty Smallcap 250 Index Fund",
+        "category": "Other Scheme - Index Funds",
+        "variant_count": 1,
+        "representative_codes": [
+          "152431"
+        ]
+      }
+    ]
+  }
+]

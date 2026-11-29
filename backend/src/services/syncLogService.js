@@ -16,17 +16,78 @@ import {
 export { ALL_FAILED_CANDIDATES, INELIGIBLE_FAILED_CANDIDATES, ELIGIBLE_RETRY_CANDIDATES };
 
 export async function listSyncLogs(query = {}) {
+  const page = Math.max(1, parseInt(query.page, 10) || 1);
   const limit = Math.min(200, Math.max(1, parseInt(query.limit, 10) || 50));
+  const skip = (page - 1) * limit;
   const where = {};
 
   if (query.status && query.status.trim()) {
-    where.status = query.status.trim().toUpperCase();
+    const st = query.status.trim().toUpperCase();
+    if (st === 'SUCCESS') {
+      where.status = { in: ['SUCCESS', 'CORRECTED'] };
+    } else if (st === 'FAILED') {
+      where.status = { in: ['FAILED', 'NO_SOURCE'] };
+    } else {
+      where.status = st;
+    }
   }
 
   if (query.fund_id) {
     const parsedFundId = parseInt(query.fund_id, 10);
     if (!isNaN(parsedFundId)) {
       where.mutualFundId = parsedFundId;
+    }
+  }
+
+  if (query.execution_type && query.execution_type.trim()) {
+    const execType = query.execution_type.trim().toUpperCase();
+    if (execType === 'DRY_RUN') {
+      where.OR = [
+        { syncType: { contains: 'DRY', mode: 'insensitive' } },
+        { syncType: { contains: 'TEST', mode: 'insensitive' } },
+      ];
+    } else if (execType === 'PRODUCTION') {
+      where.AND = [
+        { NOT: { syncType: { contains: 'DRY', mode: 'insensitive' } } },
+        { NOT: { syncType: { contains: 'TEST', mode: 'insensitive' } } },
+      ];
+    }
+  }
+
+  if (query.amc && query.amc.trim()) {
+    const amcSearch = query.amc.trim();
+    where.AND = [
+      ...(where.AND || []),
+      {
+        mutualFund: {
+          amc: {
+            OR: [
+              { code: { equals: amcSearch, mode: 'insensitive' } },
+              { name: { contains: amcSearch, mode: 'insensitive' } },
+            ],
+          },
+        },
+      },
+    ];
+  }
+
+  if (query.search && query.search.trim()) {
+    const q = query.search.trim();
+    const searchOr = [
+      { source: { contains: q, mode: 'insensitive' } },
+      { mutualFund: { schemeName: { contains: q, mode: 'insensitive' } } },
+      { mutualFund: { schemeCode: { contains: q, mode: 'insensitive' } } },
+      { mutualFund: { amc: { name: { contains: q, mode: 'insensitive' } } } },
+      { mutualFund: { amc: { code: { contains: q, mode: 'insensitive' } } } },
+    ];
+    if (/^\d+$/.test(q)) {
+      searchOr.push({ id: parseInt(q, 10) });
+    }
+    if (where.OR) {
+      where.AND = [...(where.AND || []), { OR: where.OR }, { OR: searchOr }];
+      delete where.OR;
+    } else {
+      where.AND = [...(where.AND || []), { OR: searchOr }];
     }
   }
 
@@ -47,6 +108,7 @@ export async function listSyncLogs(query = {}) {
         startedAt: 'desc',
       },
       take: limit,
+      skip,
     }),
   ]);
 
@@ -67,10 +129,16 @@ export async function listSyncLogs(query = {}) {
     isDemoData: (log.source || '').includes('DEMO') || (log.mutualFund?.schemeName || '').includes('[DEMO'),
   }));
 
+  const totalPages = Math.ceil(total / limit) || 1;
+
   return {
     logs: formattedLogs,
     total,
+    page,
     limit,
+    totalPages,
+    hasPrev: page > 1,
+    hasNext: page < totalPages,
   };
 }
 

@@ -20,8 +20,8 @@ import { TableSkeleton, CardSkeleton } from '../components/LoadingSkeleton';
 import ErrorMessage from '../components/ErrorMessage';
 
 export default function MetadataApproval() {
-  const [token, setToken] = useState(() => localStorage.getItem('compliance_auth_token') || '');
-  const [savedToken, setSavedToken] = useState(() => localStorage.getItem('compliance_auth_token') || '');
+  const [token, setToken] = useState('');
+  const [savedToken, setSavedToken] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [pendingRecords, setPendingRecords] = useState([]);
@@ -38,9 +38,19 @@ export default function MetadataApproval() {
 
   const handleSaveToken = (e) => {
     e.preventDefault();
-    localStorage.setItem('compliance_auth_token', token);
-    setSavedToken(token);
-    setActionSuccess('Compliance credentials configured.');
+    if (!token.trim()) return;
+    setSavedToken(token.trim());
+    setToken('');
+    setActionSuccess('Compliance credentials configured for this session.');
+    setTimeout(() => setActionSuccess(null), 3000);
+  };
+
+  const handleClearToken = () => {
+    setToken('');
+    setSavedToken('');
+    setPendingRecords([]);
+    setSelectedRecord(null);
+    setActionSuccess('Compliance credentials cleared.');
     setTimeout(() => setActionSuccess(null), 3000);
   };
 
@@ -55,6 +65,9 @@ export default function MetadataApproval() {
       const res = await api.getPendingMetadata(authHeaders);
       setPendingRecords(res?.data?.records || []);
     } catch (err) {
+      if (err.statusCode === 401 || err.statusCode === 403) {
+        setSavedToken('');
+      }
       setError(err);
       setPendingRecords([]);
     } finally {
@@ -78,6 +91,9 @@ export default function MetadataApproval() {
       setSelectedRecord(res?.data);
       setActiveTab('detail');
     } catch (err) {
+      if (err.statusCode === 401 || err.statusCode === 403 || err.code === 'UNAUTHORIZED_ACCESS' || err.code === 'INVALID_CREDENTIALS' || err.code === 'FORBIDDEN_INSUFFICIENT_ROLE') {
+        setSavedToken('');
+      }
       setActionError(err.message || 'Failed to load record details');
     } finally {
       setDetailLoading(false);
@@ -100,6 +116,9 @@ export default function MetadataApproval() {
       handleSelectRecord(selectedRecord.record.id);
       fetchPending();
     } catch (err) {
+      if (err.statusCode === 401 || err.statusCode === 403 || err.code === 'UNAUTHORIZED_ACCESS' || err.code === 'INVALID_CREDENTIALS' || err.code === 'FORBIDDEN_INSUFFICIENT_ROLE') {
+        setSavedToken('');
+      }
       setActionError(err.message || 'Approval failed.');
     } finally {
       setExecutingAction(false);
@@ -121,6 +140,9 @@ export default function MetadataApproval() {
       setDryRunResult(res?.data);
       setActionSuccess('Dry-run completed successfully. All 7 gates verified.');
     } catch (err) {
+      if (err.statusCode === 401 || err.statusCode === 403 || err.code === 'UNAUTHORIZED_ACCESS' || err.code === 'INVALID_CREDENTIALS' || err.code === 'FORBIDDEN_INSUFFICIENT_ROLE') {
+        setSavedToken('');
+      }
       setActionError(`Dry run failed: ${err.message}`);
     } finally {
       setExecutingAction(false);
@@ -147,6 +169,9 @@ export default function MetadataApproval() {
       handleSelectRecord(selectedRecord.record.id);
       fetchPending();
     } catch (err) {
+      if (err.statusCode === 401 || err.statusCode === 403 || err.code === 'UNAUTHORIZED_ACCESS' || err.code === 'INVALID_CREDENTIALS' || err.code === 'FORBIDDEN_INSUFFICIENT_ROLE') {
+        setSavedToken('');
+      }
       setActionError(`Promotion rejected by safety gate: ${err.message}`);
     } finally {
       setExecutingAction(false);
@@ -172,24 +197,41 @@ export default function MetadataApproval() {
         </div>
 
         {/* Auth Credentials Header Box */}
-        <form onSubmit={handleSaveToken} className="flex items-center gap-2">
-          <div className="relative">
-            <Lock className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
-            <input
-              type="password"
-              placeholder="Compliance API Token"
-              value={token}
-              onChange={(e) => setToken(e.target.value)}
-              className="pl-9 pr-3 py-1.5 text-xs font-mono bg-white border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none w-56"
-            />
-          </div>
-          <button
-            type="submit"
-            className="px-3 py-1.5 text-xs font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition"
-          >
-            Authenticate
-          </button>
-        </form>
+        <div className="flex items-center gap-2">
+          {savedToken ? (
+            <div className="flex items-center gap-2 px-3 py-1.5 bg-emerald-50 border border-emerald-200 rounded-lg text-emerald-800 text-xs font-medium">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span>Token Active (In-Memory)</span>
+              <button
+                type="button"
+                onClick={handleClearToken}
+                className="ml-1 text-slate-400 hover:text-rose-600 font-bold px-1 transition"
+                title="Clear compliance token from memory"
+              >
+                ✕
+              </button>
+            </div>
+          ) : (
+            <form onSubmit={handleSaveToken} className="flex items-center gap-2">
+              <div className="relative">
+                <Lock className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
+                <input
+                  type="password"
+                  placeholder="Compliance API Token"
+                  value={token}
+                  onChange={(e) => setToken(e.target.value)}
+                  className="pl-9 pr-3 py-1.5 text-xs font-mono bg-white border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none w-56"
+                />
+              </div>
+              <button
+                type="submit"
+                className="px-3 py-1.5 text-xs font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition"
+              >
+                Authenticate
+              </button>
+            </form>
+          )}
+        </div>
       </div>
 
       {actionSuccess && (

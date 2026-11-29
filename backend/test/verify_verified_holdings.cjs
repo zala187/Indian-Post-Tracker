@@ -1,5 +1,10 @@
-const { PrismaClient } = require('../node_modules/@prisma/client');
-const prisma = new PrismaClient();
+const path = require('path');
+const dotenv = require('dotenv');
+dotenv.config({ path: path.resolve(__dirname, '../.env') });
+const { createReadOnlyAuditClient } = require('../src/utils/testDatabaseGuard.cjs');
+
+const auditClient = createReadOnlyAuditClient('PROD_READONLY_DATABASE_URL');
+const prisma = auditClient.prisma;
 
 async function run() {
   const verifiedCount = await prisma.mutualFund.count({

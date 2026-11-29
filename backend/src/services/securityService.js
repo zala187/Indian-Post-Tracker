@@ -1,8 +1,39 @@
 // Security Service: Business logic for Securities & Cross-Holding ownership
 import prisma from '../prisma.js';
 import { formatSecurity, toNumber, formatDate } from '../utils/formatters.js';
+import { extractFundFamilyName } from '../utils/fundGrouping.js';
 
-export async function getSecurityByIsin(isinInput) {
+// Relative reporting-period policy constants
+const CURRENT_PERIOD_WINDOW_DAYS = 90;
+let cachedLatestReportingDate = null;
+let lastCacheTimestamp = 0;
+const CACHE_TTL_MS = 60 * 1000; // 1 minute in-memory cache
+
+/**
+ * Returns the latest statutory portfolio reporting date recorded across all funds in the system.
+ * Future-safe: dynamically tracks the latest available disclosure date without calendar-year hardcoding.
+ * Supports optional referenceDate override for testing future-year boundary conditions.
+ */
+export async function getLatestSystemReportingDate(referenceDate = null) {
+  if (referenceDate) {
+    return new Date(referenceDate);
+  }
+  const now = Date.now();
+  if (cachedLatestReportingDate && (now - lastCacheTimestamp < CACHE_TTL_MS)) {
+    return cachedLatestReportingDate;
+  }
+  const latestHolding = await prisma.fundHolding.findFirst({
+    orderBy: { portfolioMonth: 'desc' },
+    select: { portfolioMonth: true },
+  });
+  if (latestHolding?.portfolioMonth) {
+    cachedLatestReportingDate = new Date(latestHolding.portfolioMonth);
+    lastCacheTimestamp = now;
+  }
+  return cachedLatestReportingDate;
+}
+
+export async function getSecurityByIsin(isinInput, options = {}) {
   if (!isinInput || !isinInput.trim()) {
     return null;
   }
@@ -17,6 +48,12 @@ export async function getSecurityByIsin(isinInput) {
   if (!security) {
     return null;
   }
+
+  // Determine dynamic reporting horizon: disclosures within 90 days of the latest system reporting date are current
+  const systemLatestReportingDate = await getLatestSystemReportingDate(options.referenceDate);
+  const cutoffDate = systemLatestReportingDate
+    ? new Date(systemLatestReportingDate.getTime() - CURRENT_PERIOD_WINDOW_DAYS * 24 * 60 * 60 * 1000)
+    : null;
 
   // Find all fund holdings for this security
   // We want the holdings corresponding to each mutual fund's latest portfolio month
@@ -52,24 +89,67 @@ export async function getSecurityByIsin(isinInput) {
   let totalQuantity = 0;
   let hasQuantity = false;
 
+  let currentMarketValueInInr = 0;
+  let currentQuantity = 0;
+  const currentFamilyKeys = new Set();
+  const currentFamilyMarketValueMap = new Map();
+
+  let historicalMarketValueInInr = 0;
+  let historicalQuantity = 0;
+  const historicalFamilyKeys = new Set();
+  const historicalFamilyMarketValueMap = new Map();
+
+  const distinctFamilyKeys = new Set();
+  const familyMarketValueMap = new Map();
+
   const holdingFunds = Array.from(latestByFund.values())
     .map((h) => {
       const fund = h.mutualFund;
       const mktVal = toNumber(h.marketValueInInr) || 0;
       const qty = toNumber(h.quantity);
       const pctNav = toNumber(h.percentageOfNav) || 0;
+      // Future-safe dynamic classification: current if within relative 90-day window
+      const isCurrent = Boolean(
+        h.portfolioMonth && cutoffDate && new Date(h.portfolioMonth) >= cutoffDate
+      );
 
-      totalMarketValueInInr += mktVal;
-      if (qty !== null) {
-        totalQuantity += qty;
-        hasQuantity = true;
+      const famKey = `${fund.amc?.id || ''}:::${extractFundFamilyName(fund.schemeName).toLowerCase()}`;
+      distinctFamilyKeys.add(famKey);
+
+      // De-duplicate market value across Direct/Regular companion plans to prevent double-counting shared corpus
+      if (!familyMarketValueMap.has(famKey)) {
+        familyMarketValueMap.set(famKey, mktVal);
+        totalMarketValueInInr += mktVal;
+        if (qty !== null) {
+          totalQuantity += qty;
+          hasQuantity = true;
+        }
+      }
+
+      if (isCurrent) {
+        currentFamilyKeys.add(famKey);
+        if (!currentFamilyMarketValueMap.has(famKey)) {
+          currentFamilyMarketValueMap.set(famKey, mktVal);
+          currentMarketValueInInr += mktVal;
+          if (qty !== null) currentQuantity += qty;
+        }
+      } else {
+        historicalFamilyKeys.add(famKey);
+        if (!historicalFamilyMarketValueMap.has(famKey)) {
+          historicalFamilyMarketValueMap.set(famKey, mktVal);
+          historicalMarketValueInInr += mktVal;
+          if (qty !== null) historicalQuantity += qty;
+        }
       }
 
       return {
         holdingId: h.id,
         fundId: fund.id,
         schemeCode: fund.schemeCode,
+        isin: fund.isin,
         schemeName: fund.schemeName,
+        planType: fund.planType,
+        optionType: fund.optionType,
         amc: fund.amc
           ? {
               id: fund.amc.id,
@@ -83,18 +163,54 @@ export async function getSecurityByIsin(isinInput) {
         marketValueInInr: mktVal,
         marketValueCrores: Number((mktVal / 10000000).toFixed(4)),
         percentageOfNav: pctNav,
+        isCurrentPeriod: Boolean(isCurrent),
       };
     })
     .sort((a, b) => b.marketValueInInr - a.marketValueInInr);
+
+  const latestReportingMonth = holdingFunds.reduce(
+    (max, h) => (!max || h.portfolioMonth > max ? h.portfolioMonth : max),
+    null
+  );
+
+  const isCurrentPeriod = Boolean(
+    latestReportingMonth && cutoffDate && new Date(latestReportingMonth) >= cutoffDate
+  );
+
+  const classification = holdingFunds.length === 0
+    ? 'NO_HOLDINGS_RECORDED'
+    : (currentFamilyKeys.size > 0 && historicalFamilyKeys.size > 0
+      ? 'MULTI_PERIOD_DISCLOSURE'
+      : (currentFamilyKeys.size > 0 ? 'CURRENT_PERIOD_VERIFIED' : 'HISTORICAL_DISCLOSURE_ONLY'));
 
   return {
     security: formatSecurity(security),
     summary: {
       totalFundsHolding: holdingFunds.length,
+      totalDistinctFundFamilies: distinctFamilyKeys.size,
+      totalSchemesHolding: holdingFunds.length,
       totalMarketValueInInr,
       totalMarketValueCrores: Number((totalMarketValueInInr / 10000000).toFixed(4)),
       totalQuantity: hasQuantity ? totalQuantity : null,
-      portfolioMonth: holdingFunds.length > 0 ? holdingFunds[0].portfolioMonth : '2026-09-30',
+      portfolioMonth: latestReportingMonth || null,
+      latestPortfolioMonth: latestReportingMonth || null,
+      isCurrentPeriodVerified: Boolean(isCurrentPeriod),
+      reportingPeriodClassification: classification,
+      reportingMonths: Array.from(new Set(holdingFunds.map((h) => h.portfolioMonth))).sort().reverse(),
+      currentPeriod: {
+        totalFundsHolding: holdingFunds.filter((h) => h.isCurrentPeriod).length,
+        totalDistinctFundFamilies: currentFamilyKeys.size,
+        totalMarketValueInInr: currentMarketValueInInr,
+        totalMarketValueCrores: Number((currentMarketValueInInr / 10000000).toFixed(4)),
+        totalQuantity: currentQuantity,
+      },
+      historicalBaseline: {
+        totalFundsHolding: holdingFunds.filter((h) => !h.isCurrentPeriod).length,
+        totalDistinctFundFamilies: historicalFamilyKeys.size,
+        totalMarketValueInInr: historicalMarketValueInInr,
+        totalMarketValueCrores: Number((historicalMarketValueInInr / 10000000).toFixed(4)),
+        totalQuantity: historicalQuantity,
+      },
     },
     holdingFunds,
   };

@@ -131,11 +131,11 @@ export async function runTask23aVerification() {
     test('Page 1 response includes pagination.totalFamilyAumCrores', () => {
       assert(page1Body.pagination.totalFamilyAumCrores !== undefined);
     });
-    test('Global verified families count is exactly 336', () => {
-      assert.strictEqual(page1Body.pagination.totalVerifiedFamilies, 336);
+    test('Global verified families count is exactly 421', () => {
+      assert.strictEqual(page1Body.pagination.totalVerifiedFamilies, 421);
     });
-    test('Global deduplicated family AUM is ₹23,22,303.31 Cr', () => {
-      assert(Math.abs(page1Body.pagination.totalFamilyAumCrores - 2322303.311) < 1.0);
+    test('Global deduplicated family AUM is ₹23,70,304.44 Cr', () => {
+      assert(Math.abs(page1Body.pagination.totalFamilyAumCrores - 2370304.4434) < 1.0);
     });
 
     // -------------------------------------------------------------------------
@@ -201,14 +201,14 @@ export async function runTask23aVerification() {
     test('Total AMFI schemes preserved at 14,430', () => {
       assert.strictEqual(totalSchemes, 14430);
     });
-    test('Total verified schemes preserved at 1,536', () => {
-      assert.strictEqual(verifiedSchemes, 1536);
+    test('Total verified schemes preserved at 1,350', () => {
+      assert.strictEqual(verifiedSchemes, 1350);
     });
-    test('Total holdings preserved at 94,032', () => {
-      assert.strictEqual(totalHoldings, 94032);
+    test('Total holdings preserved at 110,748', () => {
+      assert.strictEqual(totalHoldings, 110748);
     });
-    test('Total securities preserved at 3,241', () => {
-      assert.strictEqual(totalSecurities, 3241);
+    test('Total securities preserved at 3,905', () => {
+      assert.strictEqual(totalSecurities, 3905);
     });
 
     console.log('\n======================================================================');

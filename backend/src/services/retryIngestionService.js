@@ -522,25 +522,55 @@ export async function ingestCandidateInTransaction(data) {
 }
 
 /**
- * Record failure log for an ineligible candidate
+ * Record failure log for an ineligible candidate (Safely Deduplicated & Idempotent)
  */
 export async function logIneligibleFailure(candidate) {
   const targetDate = new Date(`${candidate.reportingMonth}T00:00:00.000Z`);
-  const fund = candidate.schemeCode
-    ? await prisma.mutualFund.findUnique({ where: { schemeCode: candidate.schemeCode } })
-    : null;
+  const source = `${candidate.sourceFile} (${candidate.sourceSheet})`;
+  const rejectionReason = candidate.rejectionReason;
 
-  return await prisma.batchSyncLog.create({
-    data: {
-      mutualFundId: fund ? fund.id : null,
-      portfolioMonth: targetDate,
-      syncType: 'RETRY',
-      status: 'FAILED',
-      recordsProcessed: 0,
-      source: `${candidate.sourceFile} (${candidate.sourceSheet})`,
-      errorMessage: candidate.rejectionReason,
-      startedAt: new Date(),
-      completedAt: new Date()
+  return await prisma.$transaction(async (tx) => {
+    // 1. Concurrency protection: serialize concurrent retry attempts for the same candidate disclosure
+    await tx.$executeRawUnsafe(
+      `SELECT pg_advisory_xact_lock(hashtext($1));`,
+      `retry_ineligible_${source}_${candidate.reportingMonth}`
+    );
+
+    // 2. Query for existing identical failure log
+    const existingLog = await tx.batchSyncLog.findFirst({
+      where: {
+        source,
+        portfolioMonth: targetDate,
+        syncType: 'RETRY',
+        status: 'FAILED',
+        errorMessage: rejectionReason,
+      },
+      orderBy: { id: 'desc' },
+    });
+
+    if (existingLog) {
+      // Identical failure rationale already recorded; return existing record without duplicate insertion
+      return existingLog;
     }
+
+    // 3. Resolve mutualFund if schemeCode exists
+    const fund = candidate.schemeCode
+      ? await tx.mutualFund.findUnique({ where: { schemeCode: candidate.schemeCode } })
+      : null;
+
+    // 4. Record new failure log
+    return await tx.batchSyncLog.create({
+      data: {
+        mutualFundId: fund ? fund.id : null,
+        portfolioMonth: targetDate,
+        syncType: 'RETRY',
+        status: 'FAILED',
+        recordsProcessed: 0,
+        source,
+        errorMessage: rejectionReason,
+        startedAt: new Date(),
+        completedAt: new Date(),
+      },
+    });
   });
 }

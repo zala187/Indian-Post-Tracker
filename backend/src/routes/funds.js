@@ -78,7 +78,14 @@ export default async function fundsRoutes(fastify) {
       search,
       amc,
       category,
+      plan_type,
+      planType,
+      option_type,
+      optionType,
       portfolio_status,
+      portfolioStatus,
+      group_by,
+      groupBy,
       min_aum,
       max_aum,
       min_expense_ratio,
@@ -88,6 +95,11 @@ export default async function fundsRoutes(fastify) {
       page,
       limit,
     } = request.query;
+
+    const effectivePortfolioStatus = portfolio_status || portfolioStatus;
+    const effectiveGroupBy = group_by || groupBy;
+    const effectivePlanType = plan_type || planType;
+    const effectiveOptionType = option_type || optionType;
 
     // Validate page & limit
     if (page !== undefined) {
@@ -162,7 +174,10 @@ export default async function fundsRoutes(fastify) {
         search,
         amc,
         category,
-        portfolio_status,
+        plan_type: effectivePlanType,
+        option_type: effectiveOptionType,
+        portfolio_status: effectivePortfolioStatus,
+        group_by: effectiveGroupBy,
         min_aum: parsedMinAum,
         max_aum: parsedMaxAum,
         min_expense_ratio: parsedMinTER,

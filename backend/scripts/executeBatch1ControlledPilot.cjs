@@ -570,7 +570,6 @@ async function executeBatch1ControlledPilot() {
       data: {
         portfolioStatus: 'PORTFOLIO_VERIFIED',
         aumCrores: 71913.4636,
-        portfolioDate: new Date('2026-09-30T00:00:00.000Z'),
         updatedAt: new Date()
       }
     });

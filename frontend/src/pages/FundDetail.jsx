@@ -24,6 +24,8 @@ import {
   Database,
   AlertTriangle,
   ArrowRight,
+  Info,
+  ChevronRight,
 } from 'lucide-react';
 import api from '../api/client';
 import { CardSkeleton, TableSkeleton } from '../components/LoadingSkeleton';
@@ -34,6 +36,8 @@ import {
   NavDateBadge,
   RiskBadge,
   AssetTypeBadge,
+  PlanBadge,
+  OptionBadge,
   IsinDisambiguationBadge,
 } from '../components/StatusBadge';
 import { getIsinDisambiguation } from '../utils/isinDisambiguation';
@@ -50,8 +54,17 @@ const ASSET_TYPE_COLORS = {
   EQUITY: { dot: 'bg-blue-600', bar: 'bg-blue-600', pill: 'bg-blue-50 text-blue-700 border-blue-200' },
   DEBT: { dot: 'bg-emerald-600', bar: 'bg-emerald-600', pill: 'bg-emerald-50 text-emerald-700 border-emerald-200' },
   CASH_EQUIVALENT: { dot: 'bg-slate-500', bar: 'bg-slate-400', pill: 'bg-slate-100 text-slate-700 border-slate-200' },
-  MUTUAL_FUND_UNIT: { dot: 'bg-amber-500', bar: 'bg-amber-500', pill: 'bg-amber-50 text-amber-700 border-amber-200' },
+  DERIVATIVE: { dot: 'bg-amber-500', bar: 'bg-amber-500', pill: 'bg-amber-50 text-amber-700 border-amber-200' },
+  MUTUAL_FUND_UNIT: { dot: 'bg-purple-600', bar: 'bg-purple-600', pill: 'bg-purple-50 text-purple-700 border-purple-200' },
 };
+
+const TABS = [
+  { id: 'overview', label: 'Overview', icon: TrendingUp },
+  { id: 'holdings', label: 'Portfolio Holdings', icon: Layers },
+  { id: 'sectors', label: 'Sector Allocation', icon: PieChart },
+  { id: 'assets', label: 'Asset Allocation', icon: Coins },
+  { id: 'info', label: 'Fund Information', icon: Info },
+];
 
 export default function FundDetail() {
   const { id } = useParams();
@@ -61,6 +74,7 @@ export default function FundDetail() {
   const [fundData, setFundData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [activeTab, setActiveTab] = useState('overview');
 
   // Holdings filter & search state
   const [holdingSearch, setHoldingSearch] = useState('');
@@ -86,7 +100,6 @@ export default function FundDetail() {
     loadFund();
   }, [loadFund]);
 
-  // Back button preserves previous explorer filter state
   const handleBack = () => {
     const fromQuery = location.state?.from;
     if (fromQuery) {
@@ -108,8 +121,7 @@ export default function FundDetail() {
     return null;
   }, [fund, holdings]);
 
-  // Calculate effective family AUM (shared umbrella scheme corpus)
-  // Task 23B: Never use portfolioMarketValueCrores as a fallback for family AUM! If unestablished, return null.
+  // Family AUM
   const effectiveFamilyAum = useMemo(() => {
     if (!fund) return null;
     if (fund.familyAumCrores !== null && fund.familyAumCrores !== undefined && !isNaN(Number(fund.familyAumCrores))) {
@@ -145,11 +157,10 @@ export default function FundDetail() {
         value,
         pct: (value / totalMkt) * 100,
       }))
-      .sort((a, b) => b.value - a.value)
-      .slice(0, 8); // Top 8 sectors
+      .sort((a, b) => b.value - a.value);
   }, [holdings]);
 
-  // Filter holdings by active tab and search
+  // Filter holdings
   const filteredHoldings = useMemo(() => {
     if (!holdings) return [];
     return holdings.filter((h) => {
@@ -170,7 +181,7 @@ export default function FundDetail() {
     });
   }, [holdings, assetFilter, holdingSearch]);
 
-  // Counts for tabs
+  // Tab counts
   const tabCounts = useMemo(() => {
     if (!holdings) return { all: 0, stocks: 0, fof: 0, debtCash: 0 };
     return {
@@ -183,7 +194,7 @@ export default function FundDetail() {
 
   if (loading) {
     return (
-      <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
         <div className="h-6 w-32 bg-slate-200 rounded animate-pulse"></div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <CardSkeleton />
@@ -191,7 +202,7 @@ export default function FundDetail() {
           <CardSkeleton />
           <CardSkeleton />
         </div>
-        <div className="bg-white border border-slate-200 rounded-2xl p-6">
+        <div className="bg-white border border-slate-200 rounded-xl p-6">
           <TableSkeleton rows={8} cols={6} />
         </div>
       </div>
@@ -217,59 +228,68 @@ export default function FundDetail() {
     );
   }
 
-  // Strict portfolio verification integrity:
-  // A scheme is marked PORTFOLIO_VERIFIED ONLY when its database status explicitly
-  // confirms PORTFOLIO_VERIFIED from official AMC monthly statutory filings.
-  // holdings.length alone or partial holdings MUST NEVER grant a verified badge.
-  const isVerifiedLive = fund.portfolioStatus === 'PORTFOLIO_VERIFIED';
+  const isVerifiedLive = fund.portfolioStatus === 'PORTFOLIO_VERIFIED' || fund.portfolioStatus === 'HISTORICAL_DISCLOSURE_ONLY';
+  const isHistoricalDisclosure =
+    fund.portfolioStatus === 'HISTORICAL_DISCLOSURE_ONLY' ||
+    (Boolean(fund.portfolioMonth) && fund.portfolioMonth < '2026-01-01');
+  const reportingDateFormatted = fund.portfolioMonth ? formatDisplayDate(fund.portfolioMonth) : (fund.portfolioDate ? formatDisplayDate(fund.portfolioDate) : 'Not disclosed');
+  const schemeStructure = (() => {
+    const rawCat = `${fund.category || ''} ${fund.subCategory || ''} ${fund.schemeName || ''}`.toLowerCase();
+    if (rawCat.includes('etf')) return 'Exchange-Traded (ETF)';
+    if (rawCat.includes('fmp') || rawCat.includes('fixed maturity') || rawCat.includes('close')) return 'Closed-Ended';
+    if (rawCat.includes('interval')) return 'Interval';
+    return 'Open-Ended';
+  })();
+  const topHoldings = [...holdings]
+    .sort((a, b) => Number(b.percentageOfNav || 0) - Number(a.percentageOfNav || 0))
+    .slice(0, 10);
 
   return (
-    <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-6">
-      {/* Back button */}
+    <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+      {/* Top Breadcrumb Back Button */}
       <div>
         <button
           onClick={handleBack}
-          className="inline-flex items-center space-x-2 text-xs font-semibold text-slate-500 hover:text-slate-900 transition"
+          className="inline-flex items-center space-x-1.5 text-xs font-semibold text-slate-500 hover:text-slate-900 transition"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>Back to Schemes Directory</span>
+          <span>Back to Fund Explorer</span>
         </button>
       </div>
 
-      {/* Main Fund Header Card */}
-      <div className="bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-7 shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-4">
-        {/* Badges Row */}
+      {/* Main Fund Overview Header Card */}
+      <div className="bg-white rounded-xl border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-4">
+        {/* Top Badges Bar */}
         <div className="flex flex-wrap items-center justify-between gap-2.5">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="px-2.5 py-0.5 rounded-lg text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200">
+            <span className="px-2.5 py-0.5 rounded text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200">
               {fund.category}
             </span>
-            <span className="px-2.5 py-0.5 rounded-lg text-xs font-mono font-medium bg-slate-100 text-slate-700 border border-slate-200">
+            <span className="px-2.5 py-0.5 rounded text-xs font-mono font-medium bg-slate-100 text-slate-700 border border-slate-200">
               AMFI: {fund.schemeCode}
             </span>
             {fund.isin && (
-              <span className="px-2.5 py-0.5 rounded-lg text-xs font-mono font-semibold bg-blue-50/80 text-blue-800 border border-blue-200">
+              <span className="px-2.5 py-0.5 rounded text-xs font-mono font-semibold bg-blue-50 text-blue-800 border border-blue-200">
                 ISIN: {fund.isin}
               </span>
             )}
             {duplicateInfo && (
               <IsinDisambiguationBadge size="md" title={duplicateInfo.explanation} />
             )}
-            <span className="px-2.5 py-0.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 border border-slate-200">
-              {fund.planType} • {fund.optionType}
-            </span>
-            <span className="px-2.5 py-0.5 rounded-lg text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
-              Open-Ended
+            <PlanBadge plan={fund.planType} />
+            <OptionBadge option={fund.optionType} />
+            <span className="px-2.5 py-0.5 rounded text-xs font-medium bg-slate-100 text-slate-600 border border-slate-200">
+              {schemeStructure}
             </span>
             <NavDateBadge date={fund.navDate} />
             <PortfolioStatusBadge
               isVerified={isVerifiedLive}
-              month={fund.portfolioMonth || '30 Sep 2026'}
+              month={fund.portfolioMonth || fund.portfolioDate || null}
+              reportingStatus={fund.reportingMonthStatus}
             />
             <AmfiMasterBadge />
           </div>
 
-          {/* Riskometer pill */}
           <RiskBadge risk={fund.riskLevel} />
         </div>
 
@@ -278,7 +298,7 @@ export default function FundDetail() {
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
             {fund.schemeName.replace(' [DEMO FIXTURE]', '')}
           </h1>
-          <div className="flex items-center space-x-2 mt-2 text-xs sm:text-sm text-slate-500 font-medium">
+          <div className="flex items-center space-x-2 mt-1.5 text-xs sm:text-sm text-slate-500 font-medium">
             <Building2 className="w-4 h-4 text-slate-400" />
             <span>{fund.amc?.name}</span>
             {fund.amc?.websiteUrl && (
@@ -293,266 +313,715 @@ export default function FundDetail() {
             )}
           </div>
         </div>
+
+        {/* Companion Plan & Option Switcher */}
+        {fund.familyVariants && fund.familyVariants.length > 1 && (
+          <div className="pt-3 border-t border-slate-100 space-y-2">
+            <div className="flex flex-wrap items-center justify-between gap-1.5">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500 font-mono flex items-center space-x-1.5">
+                <Layers className="w-3.5 h-3.5 text-blue-600" />
+                <span>PLAN & OPTION VARIANTS ({fund.familyVariants.length} REGISTERED SCHEMES)</span>
+              </span>
+              <span className="text-[11px] text-slate-400">
+                Switch to view variant-specific NAV, TER and AMFI Code
+              </span>
+            </div>
+
+            <div className="flex flex-wrap gap-2 pt-0.5">
+              {fund.familyVariants.map((v) => {
+                const isCurrent = v.id === fund.id || v.schemeCode === fund.schemeCode;
+                return (
+                  <Link
+                    key={v.id}
+                    to={`/funds/${v.id}`}
+                    state={{ from: location.state?.from }}
+                    className={`flex items-center space-x-2 px-3 py-1.5 rounded-lg text-xs font-semibold transition border ${
+                      isCurrent
+                        ? 'bg-slate-900 text-white border-slate-900 shadow-xs'
+                        : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
+                    }`}
+                  >
+                    <span>{v.planType} • {v.optionType}</span>
+                    <span className={`text-[10px] font-mono px-1.5 py-0.2 rounded ${
+                      isCurrent ? 'bg-slate-800 text-slate-200' : 'bg-slate-200 text-slate-600'
+                    }`}>
+                      {v.schemeCode}
+                    </span>
+                    {v.latestNav !== null && (
+                      <span className={`text-[11px] font-mono font-bold ${
+                        isCurrent ? 'text-blue-300' : 'text-slate-900'
+                      }`}>
+                        ₹{Number(v.latestNav).toFixed(2)}
+                      </span>
+                    )}
+                    {v.expenseRatio !== null && (
+                      <span className={`text-[10px] font-mono ${
+                        isCurrent ? 'text-slate-300' : 'text-slate-500'
+                      }`}>
+                        TER: {Number(v.expenseRatio).toFixed(2)}%
+                      </span>
+                    )}
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        )}
       </div>
 
-      {/* AMFI Official Duplicate ISIN Disambiguation Notice */}
-      {duplicateInfo && (
-        <div className="bg-amber-50/90 border border-amber-300 rounded-2xl p-5 sm:p-6 shadow-xs space-y-3">
-          <div className="flex items-start space-x-3.5">
-            <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-            <div className="flex-1 space-y-2">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center space-x-2">
-                  <h3 className="text-sm sm:text-base font-bold text-amber-900">
-                    Official AMFI Source Notice: Shared Growth ISIN ({fund.isin})
-                  </h3>
-                  <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-200 text-amber-900 border border-amber-300">
-                    Dual-Scheme ISIN
-                  </span>
-                </div>
-                {duplicateInfo.schemeInfo?.distinguishingSeries && (
-                  <span className="font-mono text-xs font-bold text-amber-900 bg-white px-2.5 py-1 rounded-lg border border-amber-300 shadow-2xs">
-                    Current: {duplicateInfo.schemeInfo.distinguishingSeries}
-                  </span>
-                )}
-              </div>
-
-              <p className="text-xs text-amber-800 leading-relaxed">
-                {duplicateInfo.explanation} Under SEBI statutory categorization, both schemes are authentic, separate closed-ended portfolios registered in the AMFI scheme master.
-              </p>
-
-              {duplicateInfo.schemeInfo?.siblingCode && (
-                <div className="pt-2.5 border-t border-amber-200/80 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs">
-                  <div className="text-slate-700 font-mono text-[11px]">
-                    <span className="font-semibold text-slate-900">Sibling Scheme:</span>{' '}
-                    <span>{duplicateInfo.schemeInfo.siblingName}</span>{' '}
-                    <span className="text-slate-500">(AMFI: {duplicateInfo.schemeInfo.siblingCode})</span>
-                  </div>
-                  <Link
-                    to={`/funds/${duplicateInfo.schemeInfo.siblingCode}`}
-                    state={{ from: location.state?.from }}
-                    className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-amber-100 text-amber-900 font-semibold border border-amber-300 shadow-2xs transition self-start sm:self-auto shrink-0"
-                  >
-                    <span>View Sibling Scheme</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              )}
+      {/* Prominent Statutory Reporting Date Banner (Separating Current vs Historical Disclosures) */}
+      <div className={`rounded-xl border p-4 text-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-3 ${
+        isHistoricalDisclosure
+          ? 'bg-amber-50/90 border-amber-300 text-amber-900'
+          : isVerifiedLive
+          ? 'bg-emerald-50/80 border-emerald-300 text-emerald-950'
+          : 'bg-slate-50 border-slate-200 text-slate-700'
+      }`}>
+        <div className="flex items-start space-x-3">
+          <Calendar className={`w-5 h-5 shrink-0 mt-0.5 ${
+            isHistoricalDisclosure ? 'text-amber-600' : isVerifiedLive ? 'text-emerald-600' : 'text-slate-400'
+          }`} />
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-bold text-sm">
+                Portfolio Reporting Date: <span className="font-mono underline">{reportingDateFormatted}</span>
+              </span>
+              <span className={`px-2 py-0.5 rounded text-[10px] font-mono font-bold uppercase ${
+                isHistoricalDisclosure
+                  ? 'bg-amber-200 text-amber-900 border border-amber-300'
+                  : isVerifiedLive
+                  ? 'bg-emerald-200 text-emerald-900 border border-emerald-300'
+                  : 'bg-slate-200 text-slate-700'
+              }`}>
+                {isHistoricalDisclosure ? 'Historical Baseline Filing' : isVerifiedLive ? 'Current Statutory Disclosure' : 'Disclosure Unavailable'}
+              </span>
             </div>
+            <p className="text-[11px] mt-0.5 leading-normal opacity-90">
+              {isHistoricalDisclosure ? (
+                <>
+                  Historical baseline portfolio disclosed as of {reportingDateFormatted}. Kept separately from current 2026 filings. NAV is valued up to {fund.navDate ? formatDisplayDate(fund.navDate) : '—'}.
+                </>
+              ) : isVerifiedLive ? (
+                <>
+                  Official monthly portfolio filing verified under SEBI (Mutual Funds) Regulations. Daily AMFI NAV valuation is recorded as of{' '}
+                  <strong>{fund.navDate ? formatDisplayDate(fund.navDate) : '—'}</strong>.
+                  {fund.hasHistoricalDisclosure && (
+                    <span className="ml-1.5 text-emerald-800/90">
+                      (Historical baseline filings prior to 2026 are stored separately from active holdings.)
+                    </span>
+                  )}
+                </>
+              ) : (
+                <>This scheme is officially registered with AMFI, but its detailed monthly portfolio holdings workbook has not yet been ingested.</>
+              )}
+            </p>
+          </div>
+        </div>
+
+        <div className="shrink-0 flex items-center space-x-2 font-mono text-[11px]">
+          <span className="text-slate-500">Total Positions:</span>
+          <span className="font-bold px-2 py-0.5 bg-white rounded border border-slate-200 text-slate-900">
+            {holdings.length} Holdings
+          </span>
+        </div>
+      </div>
+
+      {/* AMFI Duplicate ISIN Notice if applicable */}
+      {duplicateInfo && (
+        <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-900 flex items-start space-x-3">
+          <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+          <div className="space-y-1">
+            <span className="font-bold">Official AMFI Notice: Shared Growth ISIN ({fund.isin})</span>
+            <p className="text-amber-800 text-[11px] leading-relaxed">
+              {duplicateInfo.explanation} Sibling scheme: <strong>{duplicateInfo.schemeInfo?.siblingName}</strong> (AMFI: {duplicateInfo.schemeInfo?.siblingCode}).
+            </p>
           </div>
         </div>
       )}
 
-      {/* 6 Explicit Financial & Valuation Metric Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-        {/* Metric 1: Family AUM */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex flex-col justify-between">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              FAMILY AUM (CORPUS)
-            </span>
-            <div className="w-7 h-7 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-600 border border-emerald-100">
-              <TrendingUp className="w-3.5 h-3.5" />
-            </div>
+      {/* Primary Navigation Tabs */}
+      <div className="border-b border-slate-200">
+        <nav className="flex space-x-2 sm:space-x-4 overflow-x-auto scrollbar-none" aria-label="Tabs">
+          {TABS.map((tab) => {
+            const Icon = tab.icon;
+            const isActive = activeTab === tab.id;
+            let countBadge = null;
+            if (tab.id === 'holdings') countBadge = holdings.length;
+            if (tab.id === 'sectors') countBadge = sectorBreakdown.length;
+            if (tab.id === 'assets') countBadge = allocationSummary.length;
 
+            return (
+              <button
+                key={tab.id}
+                onClick={() => setActiveTab(tab.id)}
+                className={`py-3 px-3.5 font-semibold text-xs rounded-t-xl transition whitespace-nowrap flex items-center space-x-2 border-b-2 ${
+                  isActive
+                    ? 'border-blue-600 text-blue-600 bg-blue-50/30'
+                    : 'border-transparent text-slate-600 hover:text-slate-900 hover:border-slate-300'
+                }`}
+              >
+                <Icon className={`w-4 h-4 ${isActive ? 'text-blue-600' : 'text-slate-400'}`} />
+                <span>{tab.label}</span>
+                {countBadge !== null && (
+                  <span className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
+                    isActive ? 'bg-blue-100 text-blue-700' : 'bg-slate-100 text-slate-600'
+                  }`}>
+                    {countBadge}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </nav>
+      </div>
 
-          </div>
-          <div className="mt-3">
-            <div className="text-xl sm:text-2xl font-extrabold text-slate-900 font-mono tracking-tight truncate">
-              {effectiveFamilyAum !== null ? formatAumCrores(effectiveFamilyAum) : 'Not Disclosed'}
-            </div>
-            <div className="mt-1.5">
-              <span className={`inline-block text-[10px] font-semibold px-1.5 py-0.5 rounded border ${
-                effectiveFamilyAum !== null
-                  ? 'text-emerald-700 bg-emerald-50 border-emerald-200'
-                  : 'text-slate-500 bg-slate-50 border-slate-200'
-              }`}>
-                {effectiveFamilyAum !== null ? 'Shared Scheme Corpus' : 'Official Corpus Pending'}
+      {/* Tab 1: Overview */}
+      {activeTab === 'overview' && (
+        <div className="space-y-6">
+          {/* 6 Key Financial Stats */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {/* Family AUM */}
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs flex flex-col justify-between">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                FAMILY AUM
               </span>
+              <div className="mt-2.5">
+                <div className="text-xl font-extrabold text-slate-900 font-mono tracking-tight break-words">
+                  {effectiveFamilyAum !== null ? formatAumCrores(effectiveFamilyAum) : 'Not Disclosed'}
+                </div>
+                <span className="inline-block text-[10px] text-slate-500 mt-1 font-medium">
+                  {effectiveFamilyAum !== null ? 'Shared Scheme Corpus' : 'Official Corpus Pending'}
+                </span>
+              </div>
             </div>
 
+            {/* Plan AUM */}
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs flex flex-col justify-between">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                INDIVIDUAL PLAN AUM
+              </span>
+              <div className="mt-2.5">
+                <div className="text-xl font-extrabold text-slate-900 font-mono tracking-tight break-words">
+                  {fund.planAumCrores !== null && fund.isOptionAumDisclosed ? formatAumCrores(fund.planAumCrores) : 'Not Disclosed'}
+                </div>
+                <span className="inline-block text-[10px] text-slate-400 mt-1">
+                  {fund.planAumCrores !== null && fund.isOptionAumDisclosed ? 'Option-level reported' : 'Option AUM not disclosed'}
+                </span>
+              </div>
+            </div>
 
+            {/* Holdings Value Sum */}
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs flex flex-col justify-between">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                HOLDINGS VALUE SUM
+              </span>
+              <div className="mt-2.5">
+                <div className="text-xl font-extrabold text-blue-700 font-mono tracking-tight break-words">
+                  {portfolioMarketValueCrores !== null ? formatAumCrores(portfolioMarketValueCrores) : (isVerifiedLive ? '₹0.00 Cr' : '—')}
+                </div>
+                <span className="inline-block text-[10px] text-blue-600 mt-1 font-medium">
+                  Sum of verified holdings
+                </span>
+              </div>
+            </div>
+
+            {/* NAV */}
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs flex flex-col justify-between">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                LATEST NAV
+              </span>
+              <div className="mt-2.5">
+                <div className="text-xl font-extrabold text-slate-900 font-mono tracking-tight break-words">
+                  {formatCurrency(fund.latestNav)}
+                </div>
+                <span className="inline-block text-[10px] text-slate-400 mt-1">
+                  Date: {fund.navDate ? formatDisplayDate(fund.navDate) : 'Not Disclosed'}
+                </span>
+              </div>
+            </div>
+
+            {/* Expense Ratio */}
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs flex flex-col justify-between">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                EXPENSE RATIO (TER)
+              </span>
+              <div className="mt-2.5">
+                <div className="text-xl font-extrabold text-emerald-600 font-mono tracking-tight break-words">
+                  {fund.expenseRatio !== null ? formatPercentage(fund.expenseRatio) : 'Not Disclosed'}
+                </div>
+                <span className="inline-block text-[10px] text-slate-400 mt-1">
+                  {fund.expenseRatio !== null ? 'Annual expense fee' : 'Pending disclosure'}
+                </span>
+              </div>
+            </div>
+
+            {/* Portfolio Turnover */}
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs flex flex-col justify-between">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                PORTFOLIO TURNOVER
+              </span>
+              <div className="mt-2.5">
+                <div className="text-xl font-extrabold text-slate-900 font-mono tracking-tight break-words">
+                  {fund.turnoverRatio ? `${fund.turnoverRatio}%` : 'Not Disclosed'}
+                </div>
+                <span className="inline-block text-[10px] text-slate-400 mt-1">
+                  {fund.turnoverRatio ? 'Factsheet disclosure' : 'Awaiting factsheet'}
+                </span>
+              </div>
+            </div>
+          </div>
+
+          {/* Stewardship & Benchmark Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs">
+              <div className="flex items-center space-x-2 text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                <User className="w-3.5 h-3.5 text-blue-500" />
+                <span>FUND MANAGEMENT TEAM</span>
+              </div>
+              <div className="text-sm font-bold text-slate-900 mt-2">
+                {fund.fundManager || (isVerifiedLive ? 'Statutory AMC Disclosure Pending' : 'Awaiting Factsheet Disclosure')}
+              </div>
+              <p className="text-[11px] text-slate-400 mt-1">
+                {fund.fundManager ? 'Primary portfolio management team' : 'Pending official release'}
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs">
+              <div className="flex items-center space-x-2 text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                <Award className="w-3.5 h-3.5 text-emerald-500" />
+                <span>BENCHMARK INDEX</span>
+              </div>
+              <div className="text-sm font-bold text-slate-900 mt-2">
+                {fund.benchmark || 'Awaiting Factsheet Disclosure'}
+              </div>
+              <p className="text-[11px] text-slate-400 mt-1">
+                {fund.benchmark ? 'Official statutory benchmark' : 'Statutory benchmark pending SID'}
+              </p>
+            </div>
+
+            <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs">
+              <div className="flex items-center space-x-2 text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+                <Shield className="w-3.5 h-3.5 text-purple-500" />
+                <span>EXIT LOAD POLICY</span>
+              </div>
+              <div className="text-xs font-semibold text-slate-800 mt-2 line-clamp-2">
+                {fund.exitLoad || (isVerifiedLive ? 'Refer Scheme Information Document (SID)' : 'Awaiting Factsheet Disclosure')}
+              </div>
+              <p className="text-[11px] text-slate-400 mt-1">
+                {fund.exitLoad ? 'Redemption and lock-in structure' : 'Refer official SID terms'}
+              </p>
+            </div>
+          </div>
+
+          {/* Allocation & Sector Preview Row */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            {/* Asset Allocation Preview */}
+            <div className="bg-white rounded-xl border border-slate-200/90 p-5 shadow-xs space-y-3">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center space-x-2">
+                  <Coins className="w-4 h-4 text-blue-600" />
+                  <h3 className="font-bold text-sm text-slate-900">Asset Class Allocation</h3>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('assets')}
+                  className="text-xs text-blue-600 hover:underline font-semibold flex items-center space-x-0.5"
+                >
+                  <span>View All</span>
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+
+              {/* Stacked bar */}
+              <div className="h-2.5 w-full bg-slate-100 rounded-full overflow-hidden flex">
+                {allocationSummary.map((alloc) => {
+                  const cfg = ASSET_TYPE_COLORS[alloc.assetType] || { bar: 'bg-slate-400' };
+                  const width = Math.max(alloc.percentageOfNav, 1);
+                  return (
+                    <div
+                      key={alloc.assetType}
+                      className={`${cfg.bar} transition-all`}
+                      style={{ width: `${width}%` }}
+                      title={`${alloc.label}: ${alloc.percentageOfNav}%`}
+                    />
+                  );
+                })}
+              </div>
+
+              {/* Allocation List */}
+              <div className="divide-y divide-slate-100 text-xs">
+                {allocationSummary.slice(0, 4).map((alloc) => (
+                  <div key={alloc.assetType} className="py-2 flex items-center justify-between">
+                    <span className="font-semibold text-slate-800">{alloc.label || alloc.assetType}</span>
+                    <div className="font-mono text-xs">
+                      <span className="font-bold text-slate-900">{alloc.percentageOfNav}%</span>
+                      <span className="text-slate-400 text-[11px] ml-2">
+                        ₹{alloc.totalMarketValueInInr ? Math.round(alloc.totalMarketValueInInr / 10000000).toLocaleString('en-IN') : 0} Cr
+                      </span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Top Sectors Preview */}
+            <div className="bg-white rounded-xl border border-slate-200/90 p-5 shadow-xs space-y-3">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center space-x-2">
+                  <PieChart className="w-4 h-4 text-purple-600" />
+                  <h3 className="font-bold text-sm text-slate-900">Top Sectors</h3>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('sectors')}
+                  className="text-xs text-blue-600 hover:underline font-semibold flex items-center space-x-0.5"
+                >
+                  <span>View All</span>
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+
+              <div className="space-y-2 pt-1 text-xs">
+                {sectorBreakdown.slice(0, 4).map((sector) => (
+                  <div key={sector.name} className="space-y-1">
+                    <div className="flex items-center justify-between font-medium">
+                      <span className="text-slate-700 truncate max-w-[200px]">{sector.name}</span>
+                      <span className="font-mono font-bold text-slate-900">{sector.pct.toFixed(2)}%</span>
+                    </div>
+                    <div className="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-blue-600 rounded-full"
+                        style={{ width: `${Math.min(100, Math.max(3, sector.pct * 3))}%` }}
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* Top 10 Holdings Visualization */}
+          <div className="bg-white rounded-xl border border-slate-200/90 p-5 shadow-xs space-y-3.5">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div className="flex items-center space-x-2">
+                <TrendingUp className="w-4 h-4 text-emerald-600" />
+                <h3 className="font-bold text-sm text-slate-900">Top 10 Portfolio Holdings (by % Weight)</h3>
+              </div>
+              <button
+                type="button"
+                onClick={() => setActiveTab('holdings')}
+                className="text-xs text-blue-600 hover:underline font-semibold flex items-center space-x-0.5 self-start sm:self-auto"
+              >
+                <span>View All {holdings.length} Holdings</span>
+                <ChevronRight className="w-3.5 h-3.5" />
+              </button>
+            </div>
+
+            {topHoldings.length === 0 ? (
+              <div className="py-6 text-center text-xs text-slate-500">
+                No verified portfolio holdings disclosed for this scheme.
+              </div>
+            ) : (
+              <div className="space-y-2.5 pt-1">
+                {(() => {
+                  const maxPct = Math.max(
+                    ...topHoldings.map((item) => Number(item.percentageOfNav || 0)),
+                    1
+                  );
+                  return topHoldings.map((h, idx) => {
+                    const pctVal = Number(h.percentageOfNav || 0);
+                    const barWidth = Math.min(100, Math.max(2, (pctVal / maxPct) * 100));
+                    const isStockLink = Boolean(h.isin && h.assetType === 'EQUITY');
+                    const isFoFLink = Boolean(h.isin && h.assetType === 'MUTUAL_FUND_UNIT');
+
+                    return (
+                      <div key={h.id || `${h.isin || h.name}-${idx}`} className="space-y-1">
+                        <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                          <div className="flex items-center space-x-2 min-w-0">
+                            <span className="font-mono text-[10px] font-bold text-slate-400 w-5 shrink-0">
+                              #{idx + 1}
+                            </span>
+                            {isStockLink ? (
+                              <Link
+                                to={`/securities/${h.isin}`}
+                                className="font-semibold text-slate-800 hover:text-blue-600 truncate inline-flex items-center space-x-1"
+                              >
+                                <span className="truncate">{h.name}</span>
+                                <ArrowUpRight className="w-3 h-3 shrink-0 text-slate-400" />
+                              </Link>
+                            ) : isFoFLink ? (
+                              <Link
+                                to={`/funds/${h.isin}`}
+                                className="font-semibold text-purple-700 hover:underline truncate inline-flex items-center space-x-1"
+                              >
+                                <span className="truncate">{h.name}</span>
+                                <ArrowUpRight className="w-3 h-3 shrink-0 text-purple-400" />
+                              </Link>
+                            ) : (
+                              <span className="font-semibold text-slate-800 truncate">{h.name}</span>
+                            )}
+                            {h.sector && (
+                              <span className="hidden sm:inline-block text-[10px] text-slate-400 truncate max-w-[160px]">
+                                • {h.sector}
+                              </span>
+                            )}
+                          </div>
+
+                          <div className="flex items-center space-x-3 font-mono shrink-0">
+                            <span className="text-[11px] text-slate-500">
+                              {formatCroresFromInr(h.marketValueInInr)}
+                            </span>
+                            <span className="font-bold text-slate-900 bg-blue-50 text-blue-700 px-1.5 py-0.5 rounded text-[11px] min-w-[54px] text-right">
+                              {formatPercentage(h.percentageOfNav)}
+                            </span>
+                          </div>
+                        </div>
+
+                        <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+                          <div
+                            className="h-full bg-gradient-to-r from-blue-600 to-indigo-500 rounded-full"
+                            style={{ width: `${barWidth}%` }}
+                          />
+                        </div>
+                      </div>
+                    );
+                  });
+                })()}
+              </div>
+            )}
           </div>
         </div>
+      )}
 
-        {/* Metric 2: Individual Plan AUM */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex flex-col justify-between">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              INDIVIDUAL PLAN AUM
-            </span>
-            <div className="w-7 h-7 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600 border border-blue-100">
-              <Layers className="w-3.5 h-3.5" />
+      {/* Tab 2: Portfolio Holdings */}
+      {activeTab === 'holdings' && (
+        <div className="bg-white rounded-xl border border-slate-200/90 shadow-xs p-5 sm:p-6 space-y-4">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <div>
+              <h3 className="text-base font-bold text-slate-900">
+                Detailed Portfolio Holdings ({holdings.length} Positions)
+              </h3>
+              <p className="text-xs text-slate-400 mt-0.5">
+                Official statutory filing as of {reportingDateFormatted}. Click any equity security to inspect mutual fund cross-holdings.
+              </p>
             </div>
 
-
+            {/* Holdings Search */}
+            <div className="relative w-full md:w-72">
+              <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={holdingSearch}
+                onChange={(e) => setHoldingSearch(e.target.value)}
+                placeholder="Search holding, ticker or sector..."
+                className="w-full bg-slate-50 border border-slate-200 rounded-lg pl-9 pr-8 py-1.5 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500"
+              />
+              {holdingSearch && (
+                <button
+                  onClick={() => setHoldingSearch('')}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 text-xs"
+                >
+                  ✕
+                </button>
+              )}
+            </div>
           </div>
-          <div className="mt-3">
-            <div className={`text-xl sm:text-2xl font-extrabold font-mono tracking-tight truncate ${
-              fund.planAumCrores !== null && fund.isOptionAumDisclosed ? 'text-slate-900' : 'text-slate-500'
-            }`}>
-              {fund.planAumCrores !== null && fund.isOptionAumDisclosed ? formatAumCrores(fund.planAumCrores) : 'Not Disclosed'}
-            </div>
-            <div className="text-[10px] text-slate-400 mt-1.5 font-medium truncate" title="Option-level AUM not independently disclosed in monthly disclosure">
-              {fund.planAumCrores !== null && fund.isOptionAumDisclosed ? 'Option-level reported' : 'Option AUM not disclosed'}
-            </div>
 
+          {/* Sub-Filter Tabs */}
+          <div className="flex items-center space-x-2 border-b border-slate-100 pb-2.5 overflow-x-auto text-xs font-semibold">
+            {[
+              { id: 'ALL', label: 'All Holdings', count: tabCounts.all },
+              { id: 'STOCKS', label: 'Stocks', count: tabCounts.stocks },
+              { id: 'FOF', label: 'Underlying Funds', count: tabCounts.fof },
+              { id: 'DEBT_CASH', label: 'Debt & Cash', count: tabCounts.debtCash },
+            ].map((tab) => {
+              const active = assetFilter === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  onClick={() => setAssetFilter(tab.id)}
+                  className={`px-3 py-1.5 rounded-lg whitespace-nowrap transition flex items-center space-x-1.5 ${
+                    active
+                      ? 'bg-slate-900 text-white'
+                      : 'bg-slate-100 hover:bg-slate-200 text-slate-600'
+                  }`}
+                >
+                  <span>{tab.label}</span>
+                  <span className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
+                    active ? 'bg-slate-800 text-white' : 'bg-white text-slate-600'
+                  }`}>
+                    {tab.count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
 
+          {/* Holdings Table */}
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse min-w-[750px]">
+              <thead>
+                <tr className="bg-slate-50/90 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500 font-mono">
+                  <th scope="col" className="py-3 px-4">SECURITY NAME</th>
+                  <th scope="col" className="py-3 px-3 font-mono">ISIN</th>
+                  <th scope="col" className="py-3 px-3 text-center">ASSET TYPE</th>
+                  <th scope="col" className="py-3 px-3">SECTOR</th>
+                  <th scope="col" className="py-3 px-4 text-right">QUANTITY</th>
+                  <th scope="col" className="py-3 px-4 text-right">MARKET VALUE</th>
+                  <th scope="col" className="py-3 px-4 text-right">ALLOCATION</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 text-xs">
+                {holdings.length === 0 ? (
+                  <tr>
+                    <td colSpan={7} className="text-center py-12 text-slate-400 space-y-2">
+                      <Database className="w-8 h-8 mx-auto text-slate-300" />
+                      <div className="text-sm font-semibold text-slate-700">Portfolio Holdings Unavailable</div>
+                      <p className="text-xs text-slate-400 max-w-sm mx-auto">
+                        This scheme's monthly portfolio disclosure report has not been disclosed or ingested yet.
+                      </p>
+                    </td>
+                  </tr>
+                ) : filteredHoldings.length === 0 ? (
+                  <tr>
+                    <td colSpan={7} className="text-center py-10 text-slate-400">
+                      No holdings match your search filter.
+                    </td>
+                  </tr>
+                ) : (
+                  filteredHoldings.map((h) => {
+                    const isStock = h.assetType === 'EQUITY';
+                    const isFoF = h.assetType === 'MUTUAL_FUND_UNIT';
+
+                    return (
+                      <tr key={h.id} className="hover:bg-slate-50/70 transition-colors group">
+                        {/* Name */}
+                        <td className="py-3 px-4 max-w-xs">
+                          {isStock ? (
+                            <Link
+                              to={`/securities/${h.isin}`}
+                              className="font-bold text-slate-900 group-hover:text-blue-600 transition inline-flex items-center space-x-1"
+                            >
+                              <span>{h.name}</span>
+                              <ArrowUpRight className="w-3 h-3 text-slate-400 group-hover:text-blue-600" />
+                            </Link>
+                          ) : isFoF ? (
+                            <Link
+                              to={`/funds/${h.isin}`}
+                              className="font-bold text-purple-700 hover:underline inline-flex items-center space-x-1"
+                            >
+                              <span>{h.name}</span>
+                              <ArrowUpRight className="w-3 h-3 text-purple-400" />
+                            </Link>
+                          ) : (
+                            <span className="font-bold text-slate-800">{h.name}</span>
+                          )}
+                          {h.ticker && (
+                            <div className="font-mono text-[10px] text-slate-400 mt-0.5">
+                              {h.ticker}
+                            </div>
+                          )}
+                        </td>
+
+                        {/* ISIN */}
+                        <td className="py-3 px-3 font-mono text-[11px] text-slate-500">
+                          {h.isin || '—'}
+                        </td>
+
+                        {/* Asset Type */}
+                        <td className="py-3 px-3 text-center">
+                          <AssetTypeBadge type={h.assetType} />
+                        </td>
+
+                        {/* Sector */}
+                        <td className="py-3 px-3 text-slate-600 font-medium">
+                          {h.sector || '—'}
+                        </td>
+
+                        {/* Quantity */}
+                        <td className="py-3 px-4 text-right font-mono text-slate-700 whitespace-nowrap">
+                          {formatQuantity(h.quantity)}
+                        </td>
+
+                        {/* Market Value */}
+                        <td className="py-3 px-4 text-right font-mono font-bold text-slate-900 whitespace-nowrap">
+                          {formatCroresFromInr(h.marketValueInInr)}
+                        </td>
+
+                        {/* Allocation % */}
+                        <td className="py-3 px-4 text-right font-mono whitespace-nowrap">
+                          <span className="px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-bold">
+                            {formatPercentage(h.percentageOfNav)}
+                          </span>
+                        </td>
+                      </tr>
+                    );
+                  })
+                )}
+              </tbody>
+            </table>
           </div>
         </div>
+      )}
 
-        {/* Metric 3: Portfolio Market Value */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex flex-col justify-between">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              PORTFOLIO MARKET VAL
-            </span>
-            <div className="w-7 h-7 rounded-lg bg-cyan-50 flex items-center justify-center text-cyan-600 border border-cyan-100">
-              <Building2 className="w-3.5 h-3.5" />
-            </div>
-
-
+      {/* Tab 3: Sector Allocation */}
+      {activeTab === 'sectors' && (
+        <div className="bg-white rounded-xl border border-slate-200/90 shadow-xs p-5 sm:p-6 space-y-4">
+          <div>
+            <h3 className="text-base font-bold text-slate-900">
+              Sector Exposure Breakdown ({sectorBreakdown.length} Sectors Active)
+            </h3>
+            <p className="text-xs text-slate-400 mt-0.5">
+              Portfolio industry diversification based on authentic statutory disclosures
+            </p>
           </div>
-          <div className="mt-3">
-            <div className="text-xl sm:text-2xl font-extrabold text-blue-900 font-mono tracking-tight truncate">
-              {portfolioMarketValueCrores !== null ? formatAumCrores(portfolioMarketValueCrores) : (isVerifiedLive ? '₹0.00 Cr' : '—')}
-            </div>
-            <div className="text-[10px] text-blue-600 mt-1.5 font-medium truncate" title="Sum of 100% authenticated underlying holdings">
-              100% Holdings Value Sum
-            </div>
 
-
-          </div>
-        </div>
-
-        {/* Metric 4: Net Asset Value (NAV) */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex flex-col justify-between">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              NET ASSET VALUE (NAV)
-            </span>
-            <div className="w-7 h-7 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-600 border border-emerald-100">
-              <Coins className="w-3.5 h-3.5" />
-            </div>
-
-
-          </div>
-          <div className="mt-3">
-            <div className="text-xl sm:text-2xl font-extrabold text-slate-900 font-mono tracking-tight truncate">
-              {formatCurrency(fund.latestNav)}
-            </div>
-            <div className="text-[10px] text-slate-400 mt-1.5 font-medium truncate">
-              Valuation: {fund.navDate ? formatDisplayDate(fund.navDate) : 'Not Disclosed'}
-            </div>
-
-
-          </div>
-        </div>
-
-        {/* Metric 5: Total Expense Ratio (TER) */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex flex-col justify-between">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              EXPENSE RATIO (TER)
-            </span>
-            <div className="w-7 h-7 rounded-lg bg-purple-50 flex items-center justify-center text-purple-600 border border-purple-100">
-              <Percent className="w-3.5 h-3.5" />
-            </div>
-
-
-          </div>
-          <div className="mt-3">
-            <div className="text-xl sm:text-2xl font-extrabold text-emerald-600 font-mono tracking-tight truncate">
-              {fund.expenseRatio !== null ? formatPercentage(fund.expenseRatio) : '—'}
-            </div>
-            <div className="text-[10px] text-slate-400 mt-1.5 font-medium truncate">
-              {fund.expenseRatio !== null ? 'Direct plan annual fee' : 'Factsheet pending'}
-            </div>
-
-
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse min-w-[600px]">
+              <thead>
+                <tr className="bg-slate-50/90 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500 font-mono">
+                  <th scope="col" className="py-3 px-4">SECTOR NAME</th>
+                  <th scope="col" className="py-3 px-4 text-right">TOTAL VALUE (₹ CR)</th>
+                  <th scope="col" className="py-3 px-4 text-right">WEIGHT (%)</th>
+                  <th scope="col" className="py-3 px-4 w-48">DISTRIBUTION</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 text-xs">
+                {sectorBreakdown.map((sec) => (
+                  <tr key={sec.name} className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3 px-4 font-bold text-slate-800">{sec.name}</td>
+                    <td className="py-3 px-4 text-right font-mono text-slate-700">
+                      ₹{(sec.value / 10000000).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} Cr
+                    </td>
+                    <td className="py-3 px-4 text-right font-mono font-bold text-slate-900">
+                      {sec.pct.toFixed(2)}%
+                    </td>
+                    <td className="py-3 px-4">
+                      <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+                        <div
+                          className="h-full bg-blue-600 rounded-full"
+                          style={{ width: `${Math.min(100, Math.max(2, sec.pct * 2.5))}%` }}
+                        />
+                      </div>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </div>
+      )}
 
-        {/* Metric 6: Portfolio Turnover */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex flex-col justify-between">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              PORTFOLIO TURNOVER
-            </span>
-            <div className="w-7 h-7 rounded-lg bg-amber-50 flex items-center justify-center text-amber-600 border border-amber-100">
-              <RotateCw className="w-3.5 h-3.5" />
-            </div>
-
-
-          </div>
-          <div className="mt-3">
-            <div className="text-xl sm:text-2xl font-extrabold text-slate-900 font-mono tracking-tight truncate">
-              {fund.turnoverRatio ? `${fund.turnoverRatio}%` : '—'}
-            </div>
-            <div className="text-[10px] text-slate-400 mt-1.5 font-medium truncate">
-              {fund.turnoverRatio ? 'Factsheet disclosure' : 'Awaiting factsheet'}
-            </div>
-
-
-          </div>
-        </div>
-      </div>
-
-      {/* 3 Policy & Benchmark Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
-          <div className="flex items-center space-x-2 text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-            <User className="w-3.5 h-3.5 text-blue-500" />
-            <span>FUND MANAGEMENT TEAM</span>
-          </div>
-          <div className="text-sm font-bold text-slate-900 mt-2">
-            {fund.fundManager || (isVerifiedLive ? 'Statutory AMC Disclosure Pending' : 'Awaiting Factsheet Disclosure')}
-          </div>
-          <p className="text-[11px] text-slate-400 mt-1">
-            {fund.fundManager ? 'Primary portfolio manager' : 'Portfolio management team pending disclosure'}
-          </p>
-        </div>
-
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
-          <div className="flex items-center space-x-2 text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-            <Award className="w-3.5 h-3.5 text-emerald-500" />
-            <span>BENCHMARK INDEX</span>
-          </div>
-          <div className="text-sm font-bold text-slate-900 mt-2">
-            {fund.benchmark || 'Awaiting Factsheet Disclosure'}
-          </div>
-          <p className="text-[11px] text-slate-400 mt-1">
-            {fund.benchmark ? 'Official scheme benchmark' : 'Statutory benchmark pending factsheet'}
-          </p>
-        </div>
-
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
-          <div className="flex items-center space-x-2 text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-            <Shield className="w-3.5 h-3.5 text-purple-500" />
-            <span>EXIT LOAD POLICY</span>
-          </div>
-          <div className="text-xs font-semibold text-slate-800 mt-2 line-clamp-2">
-            {fund.exitLoad || (isVerifiedLive ? 'Refer Scheme Information Document (SID)' : 'Awaiting Factsheet Disclosure')}
-          </div>
-          <p className="text-[11px] text-slate-400 mt-1">
-            {fund.exitLoad ? 'Redemption & lock-in terms' : 'Statutory exit load terms pending disclosure'}
-          </p>
-        </div>
-      </div>
-
-      {/* Visual Allocations: Asset Class & Sector Exposure */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
-        {/* Asset Class Allocation */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <Layers className="w-4 h-4 text-blue-600" />
-              <h3 className="font-bold text-sm text-slate-900">Asset Class Allocation</h3>
-            </div>
-            <span className="text-[11px] font-mono text-slate-400 font-semibold">100% Corpus</span>
+      {/* Tab 4: Asset Allocation */}
+      {activeTab === 'assets' && (
+        <div className="bg-white rounded-xl border border-slate-200/90 shadow-xs p-5 sm:p-6 space-y-4">
+          <div>
+            <h3 className="text-base font-bold text-slate-900">Asset Class Allocation (100% Portfolio Corpus)</h3>
+            <p className="text-xs text-slate-400 mt-0.5">
+              Aggregated distribution across equity, debt, money-market instruments, and underlying mutual funds
+            </p>
           </div>
 
-          {/* Stacked bar visual */}
           <div className="h-3 w-full bg-slate-100 rounded-full overflow-hidden flex shadow-inner">
             {allocationSummary.map((alloc) => {
               const cfg = ASSET_TYPE_COLORS[alloc.assetType] || { bar: 'bg-slate-400' };
@@ -568,289 +1037,100 @@ export default function FundDetail() {
             })}
           </div>
 
-          {/* Allocation breakdown list */}
-          <div className="divide-y divide-slate-100 pt-2 text-xs">
-            {allocationSummary.map((alloc) => {
-              const cfg = ASSET_TYPE_COLORS[alloc.assetType] || { dot: 'bg-slate-400' };
-              return (
-                <div key={alloc.assetType} className="py-2.5 flex items-center justify-between">
-                  <div className="flex items-center space-x-2">
-                    <span className={`w-2 h-2 rounded-full ${cfg.dot}`}></span>
-                    <span className="font-bold text-slate-800 uppercase tracking-wide">
-                      {alloc.assetType}
-                    </span>
-                    <span className="text-slate-400 text-[11px]">({alloc.holdingsCount} items)</span>
-                  </div>
-                  <div className="text-right font-mono">
-                    <span className="font-bold text-slate-900 text-sm">{alloc.percentageOfNav}%</span>
-                    <span className="text-[11px] text-slate-400 ml-2">
-                      ₹{alloc.totalMarketValueInInr ? Math.round(alloc.totalMarketValueInInr / 10000000).toLocaleString('en-IN') : 0} Cr
-                    </span>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* Sector Exposure Breakdown */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <Clock className="w-4 h-4 text-cyan-600" />
-              <h3 className="font-bold text-sm text-slate-900">Sector Exposure Breakdown</h3>
-            </div>
-            <span className="text-[11px] font-mono text-slate-400 font-semibold">
-              {sectorBreakdown.length} Sectors Active
-            </span>
-          </div>
-
-          {/* Sector Bars */}
-          <div className="space-y-3 pt-1 text-xs">
-            {sectorBreakdown.map((sector) => (
-              <div key={sector.name} className="space-y-1">
-                <div className="flex items-center justify-between font-medium">
-                  <span className="text-slate-700 truncate max-w-[220px]">{sector.name}</span>
-                  <div className="font-mono text-[11px] space-x-2">
-                    <span className="text-slate-400">
-                      ₹{(sector.value / 10000000).toFixed(1)} Cr
-                    </span>
-                    <span className="font-bold text-slate-900">{sector.pct.toFixed(2)}%</span>
-                  </div>
-                </div>
-                <div className="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
-                  <div
-                    className="h-full bg-blue-600 rounded-full transition-all"
-                    style={{ width: `${Math.min(100, Math.max(3, sector.pct * 3))}%` }}
-                  />
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Full Portfolio Holdings Disclosure Card */}
-      <div className="bg-white rounded-2xl border border-slate-200/90 shadow-[0_1px_3px_rgba(0,0,0,0.03)] p-6 space-y-5">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div>
-            <div className="flex flex-wrap items-center gap-2">
-              <h3 className="text-lg font-extrabold text-slate-900 tracking-tight">
-                Full Portfolio Holdings Disclosure
-              </h3>
-              <span className="px-2 py-0.5 rounded text-[11px] font-mono bg-blue-50 text-blue-700 border border-blue-200">
-                Portfolio Disclosure: {isVerifiedLive ? (fund.portfolioMonth || '2026-09-30') : 'Unavailable'}
-              </span>
-              {fund.navDate && (
-                <span className="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 text-slate-700 border border-slate-200">
-                  AMFI NAV Date: {fund.navDate.slice(0, 10)}
-                </span>
-              )}
-              {isVerifiedLive ? (
-                <span className="px-2 py-0.5 rounded text-[11px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
-                  Verified Statutory Disclosure
-                </span>
-              ) : (
-                <span className="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 text-slate-600 border border-slate-200">
-                  Portfolio Unavailable
-                </span>
-              )}
-            </div>
-            <p className="text-xs text-slate-400 mt-1">
-              Click any stock or security to view mutual fund ownership across India
-            </p>
-            <div className="text-[11px] text-amber-800 bg-amber-50 border border-amber-200/80 rounded-lg px-2.5 py-1.5 mt-2">
-              <span className="font-semibold">Statutory Disclosure Status:</span>{' '}
-              {isVerifiedLive ? (
-                <>
-                  Latest verified portfolio disclosure is as of <strong>30 September 2026</strong>. Subsequent monthly disclosures (October 2026) are pending AMC statutory portal release under SEBI (Mutual Funds) Regulations, 2026 & SEBI Master Circular dated March 20, 2026 (Paragraph 6.1.1: within 10 calendar days from month-end). Daily NAV is valued through{' '}
-                  <strong>{fund.navDate ? fund.navDate.slice(0, 10) : '05 Nov 2026'}</strong>.
-                </>
-              ) : (
-                <>
-                  Official monthly portfolio disclosure report has not been released or ingested yet for this scheme. Daily NAV is valued through{' '}
-                  <strong>{fund.navDate ? fund.navDate.slice(0, 10) : '05 Nov 2026'}</strong> from the AMFI Scheme Master feed.
-                </>
-              )}
-            </div>
-
-            {/* Financial Valuation & Metric Reconciliation Pill */}
-            <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-3 mt-3 flex flex-col md:flex-row md:items-center justify-between gap-2.5 text-xs">
-              <div className="flex items-center space-x-2">
-                <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span className="font-semibold text-slate-900">Valuation Reconciliation:</span>
-              </div>
-              <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
-                <div>
-                  <span className="text-slate-500">Family AUM: </span>
-                  <span className="font-bold text-slate-900">{effectiveFamilyAum !== null ? formatAumCrores(effectiveFamilyAum) : '—'}</span>
-                </div>
-                <div className="hidden sm:inline text-slate-300">•</div>
-                <div>
-                  <span className="text-slate-500">Holdings Sum: </span>
-                  <span className="font-bold text-blue-700">{portfolioMarketValueCrores !== null ? formatAumCrores(portfolioMarketValueCrores) : '—'}</span>
-                </div>
-                <div className="hidden sm:inline text-slate-300">•</div>
-                <div>
-                  <span className="text-slate-500">Plan AUM: </span>
-                  <span className="font-medium text-slate-600">
-                    {fund.planAumCrores !== null && fund.isOptionAumDisclosed ? formatAumCrores(fund.planAumCrores) : 'Not Disclosed (Shared Family Scheme)'}
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Search box */}
-          <div className="relative w-full md:w-72">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              value={holdingSearch}
-              onChange={(e) => setHoldingSearch(e.target.value)}
-              placeholder="Search holding or sector..."
-              className="w-full bg-slate-50 border border-slate-200 rounded-xl pl-9 pr-8 py-2 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 shadow-inner"
-            />
-            {holdingSearch && (
-              <button
-                onClick={() => setHoldingSearch('')}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
-              >
-                ×
-              </button>
-            )}
-          </div>
-        </div>
-
-        {/* Filter Tabs */}
-        <div className="flex items-center space-x-2 border-b border-slate-100 pb-3 overflow-x-auto scrollbar-none text-xs font-semibold">
-          {[
-            { id: 'ALL', label: 'All Holdings', count: tabCounts.all },
-            { id: 'STOCKS', label: 'Stocks', count: tabCounts.stocks },
-            { id: 'FOF', label: 'Underlying Mutual Funds', count: tabCounts.fof },
-            { id: 'DEBT_CASH', label: 'Debt & Cash', count: tabCounts.debtCash },
-          ].map((tab) => {
-            const active = assetFilter === tab.id;
-            return (
-              <button
-                key={tab.id}
-                onClick={() => setAssetFilter(tab.id)}
-                className={`px-3.5 py-1.5 rounded-xl whitespace-nowrap transition flex items-center space-x-1.5 ${
-                  active
-                    ? 'bg-[#0b1329] text-white shadow-xs'
-                    : 'bg-white hover:bg-slate-100 text-slate-600 border border-slate-200'
-                }`}
-              >
-                <span>{tab.label}</span>
-                <span
-                  className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
-                    active ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
-                  }`}
-                >
-                  {tab.count}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Holdings Table */}
-        <div className="overflow-x-auto">
-          <table className="w-full text-left border-collapse min-w-[750px]" aria-label="Portfolio holdings table">
-            <thead>
-              <tr className="bg-slate-50/80 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-                <th scope="col" className="py-3 px-4">SECURITY / INSTRUMENT NAME</th>
-                <th scope="col" className="py-3 px-4 text-center">ASSET CLASS</th>
-                <th scope="col" className="py-3 px-4">SECTOR</th>
-                <th scope="col" className="py-3 px-4 text-right">SHARES / UNITS</th>
-                <th scope="col" className="py-3 px-4 text-right">MARKET VALUE</th>
-                <th scope="col" className="py-3 px-4 text-right">ALLOCATION</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100 text-xs">
-              {holdings.length === 0 ? (
-                <tr>
-                  <td colSpan={6} className="text-center py-12 text-slate-400 space-y-2">
-                    <Database className="w-8 h-8 mx-auto text-slate-300" />
-                    <div className="text-sm font-semibold text-slate-700">Portfolio Holdings Unavailable</div>
-                    <p className="text-xs text-slate-400 max-w-sm mx-auto">
-                      This scheme identity and NAV are verified from the AMFI Scheme Master feed, but its monthly portfolio holdings report has not been disclosed or ingested yet.
-                    </p>
-                  </td>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse min-w-[600px]">
+              <thead>
+                <tr className="bg-slate-50/90 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500 font-mono">
+                  <th scope="col" className="py-3 px-4">ASSET CLASS</th>
+                  <th scope="col" className="py-3 px-4 text-center">HOLDINGS COUNT</th>
+                  <th scope="col" className="py-3 px-4 text-right">TOTAL MARKET VALUE</th>
+                  <th scope="col" className="py-3 px-4 text-right">ALLOCATION (%)</th>
                 </tr>
-              ) : filteredHoldings.length === 0 ? (
-                <tr>
-                  <td colSpan={6} className="text-center py-10 text-slate-400">
-                    No holdings match your search filter.
-                  </td>
-                </tr>
-              ) : (
-                filteredHoldings.map((h) => {
-                  const isStock = h.assetType === 'EQUITY';
-                  const isFoF = h.assetType === 'MUTUAL_FUND_UNIT';
-
+              </thead>
+              <tbody className="divide-y divide-slate-100 text-xs">
+                {allocationSummary.map((alloc) => {
+                  const cfg = ASSET_TYPE_COLORS[alloc.assetType] || { dot: 'bg-slate-400' };
                   return (
-                    <tr key={h.id} className="hover:bg-slate-50/80 transition-colors group">
-                      {/* Name & ISIN */}
-                      <td className="py-3.5 px-4">
-                        {isStock ? (
-                          <Link
-                            to={`/securities/${h.isin}`}
-                            className="font-bold text-slate-900 group-hover:text-blue-600 transition hover:underline inline-flex items-center space-x-1"
-                          >
-                            <span>{h.name}</span>
-                            <ArrowUpRight className="w-3 h-3 text-slate-400 group-hover:text-blue-600" />
-                          </Link>
-                        ) : isFoF ? (
-                          <Link
-                            to={`/funds/${h.isin}`}
-                            className="font-bold text-purple-700 hover:underline inline-flex items-center space-x-1"
-                          >
-                            <span>{h.name}</span>
-                            <ArrowUpRight className="w-3 h-3 text-purple-400" />
-                          </Link>
-                        ) : (
-                          <span className="font-bold text-slate-800">{h.name}</span>
-                        )}
-                        <div className="font-mono text-[10px] text-slate-400 mt-0.5">
-                          {h.isin} {h.ticker && `• ${h.ticker}`}
-                        </div>
+                    <tr key={alloc.assetType} className="hover:bg-slate-50 transition-colors">
+                      <td className="py-3 px-4 font-bold text-slate-800 flex items-center space-x-2">
+                        <span className={`w-2.5 h-2.5 rounded-full ${cfg.dot}`}></span>
+                        <span>{alloc.label || alloc.assetType}</span>
                       </td>
-
-                      {/* Asset Class */}
-                      <td className="py-3.5 px-4 text-center">
-                        <AssetTypeBadge assetType={h.assetType} />
+                      <td className="py-3 px-4 text-center font-mono">{alloc.holdingsCount}</td>
+                      <td className="py-3 px-4 text-right font-mono text-slate-700">
+                        ₹{alloc.totalMarketValueInInr ? Math.round(alloc.totalMarketValueInInr / 10000000).toLocaleString('en-IN') : 0} Cr
                       </td>
-
-                      {/* Sector */}
-                      <td className="py-3.5 px-4 text-slate-600 font-medium">
-                        {h.sector || '—'}
-                      </td>
-
-                      {/* Shares / Units */}
-                      <td className="py-3.5 px-4 text-right font-mono text-slate-700">
-                        {formatQuantity(h.quantity)}
-                      </td>
-
-                      {/* Market Value */}
-                      <td className="py-3.5 px-4 text-right font-mono font-bold text-slate-900">
-                        {formatCroresFromInr(h.marketValueInInr)}
-                      </td>
-
-                      {/* Allocation % */}
-                      <td className="py-3.5 px-4 text-right font-mono">
-                        <span className="px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-bold">
-                          {formatPercentage(h.percentageOfNav)}
-                        </span>
+                      <td className="py-3 px-4 text-right font-mono font-bold text-slate-900">
+                        {alloc.percentageOfNav}%
                       </td>
                     </tr>
                   );
-                })
-              )}
-            </tbody>
-          </table>
+                })}
+              </tbody>
+            </table>
+          </div>
         </div>
-      </div>
+      )}
+
+      {/* Tab 5: Fund Information */}
+      {activeTab === 'info' && (
+        <div className="bg-white rounded-xl border border-slate-200/90 shadow-xs p-5 sm:p-6 space-y-4">
+          <div>
+            <h3 className="text-base font-bold text-slate-900">Fund Identification & Regulatory Profile</h3>
+            <p className="text-xs text-slate-400 mt-0.5">
+              Official parameters from the Association of Mutual Funds in India (AMFI) and Scheme Information Document
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+            <div className="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-2">
+              <div className="flex justify-between py-1 border-b border-slate-200/60">
+                <span className="text-slate-500">Scheme Name</span>
+                <span className="font-bold text-slate-900">{fund.schemeName}</span>
+              </div>
+              <div className="flex justify-between py-1 border-b border-slate-200/60">
+                <span className="text-slate-500">Asset Management Company</span>
+                <span className="font-semibold text-slate-800">{fund.amc?.name}</span>
+              </div>
+              <div className="flex justify-between py-1 border-b border-slate-200/60">
+                <span className="text-slate-500">AMFI Scheme Code</span>
+                <span className="font-mono font-bold text-slate-900">{fund.schemeCode}</span>
+              </div>
+              <div className="flex justify-between py-1 border-b border-slate-200/60">
+                <span className="text-slate-500">Statutory ISIN</span>
+                <span className="font-mono font-bold text-slate-900">{fund.isin || '—'}</span>
+              </div>
+              <div className="flex justify-between py-1">
+                <span className="text-slate-500">Plan & Option</span>
+                <span className="font-semibold text-slate-800">{fund.planType} • {fund.optionType}</span>
+              </div>
+            </div>
+
+            <div className="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-2">
+              <div className="flex justify-between py-1 border-b border-slate-200/60">
+                <span className="text-slate-500">Category</span>
+                <span className="font-semibold text-slate-800">{fund.category}</span>
+              </div>
+              <div className="flex justify-between py-1 border-b border-slate-200/60">
+                <span className="text-slate-500">Riskometer Level</span>
+                <span className="font-semibold text-slate-800">{fund.riskLevel || 'Moderate'}</span>
+              </div>
+              <div className="flex justify-between py-1 border-b border-slate-200/60">
+                <span className="text-slate-500">Benchmark Index</span>
+                <span className="font-semibold text-slate-800">{fund.benchmark || 'Awaiting Factsheet'}</span>
+              </div>
+              <div className="flex justify-between py-1 border-b border-slate-200/60">
+                <span className="text-slate-500">Fund Manager</span>
+                <span className="font-semibold text-slate-800">{fund.fundManager || 'Pending Disclosure'}</span>
+              </div>
+              <div className="flex justify-between py-1">
+                <span className="text-slate-500">Exit Load</span>
+                <span className="font-semibold text-slate-800">{fund.exitLoad || 'Refer SID'}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

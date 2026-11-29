@@ -56,6 +56,80 @@ export function formatIstTimestamp(date) {
 }
 
 /**
+ * Formats a Date object in IST timezone (Asia/Kolkata) as YYYY-MM-DD.
+ */
+export function formatIstDate(date = new Date()) {
+  if (!date) return null;
+  const d = new Date(date);
+  if (isNaN(d.getTime())) return null;
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(d);
+}
+
+/**
+ * Formats a Date object in IST timezone (Asia/Kolkata) as DD MMM YYYY (e.g. 19 Nov 2026).
+ */
+export function formatIstDisplayDate(date = new Date()) {
+  if (!date) return null;
+  const d = new Date(date);
+  if (isNaN(d.getTime())) return null;
+  const parts = new Intl.DateTimeFormat('en-IN', {
+    timeZone: 'Asia/Kolkata',
+    day: '2-digit',
+    month: 'short',
+    year: 'numeric',
+  }).formatToParts(d);
+  const day = parts.find((p) => p.type === 'day')?.value;
+  const month = parts.find((p) => p.type === 'month')?.value;
+  const year = parts.find((p) => p.type === 'year')?.value;
+  return `${day} ${month} ${year}`;
+}
+
+/**
+ * Computes the previous completed calendar month as of a given reference date (defaults to current date in IST Asia/Kolkata).
+ *
+ * Rules:
+ * - November 2026 -> October 31, 2026 ('2026-10-31', '31 Oct 2026')
+ * - December 2026 -> November 30, 2026 ('2026-11-30', '30 Nov 2026')
+ * - January 2027  -> December 31, 2026 ('2026-12-31', '31 Dec 2026')
+ *
+ * Automatically handles month rollovers, year transitions, leap years, and 30/31-day months.
+ *
+ * @param {Date|string|number} refDate
+ * @returns {{ date: string, display: string, year: number, month: number, monthName: string, label: string }}
+ */
+export function getPreviousCompletedMonth(refDate = new Date()) {
+  const d = new Date(refDate);
+  const istDateStr = formatIstDate(d);
+  const [yearStr, monthStr] = (istDateStr || '2026-11-20').split('-');
+  const currentYear = parseInt(yearStr, 10);
+  const currentMonth = parseInt(monthStr, 10); // 1-12
+
+  // In JavaScript Date.UTC(year, monthIndex, 0) gives the last day of monthIndex - 1.
+  // For month = 11 (Nov), month - 1 is 10. Date.UTC(year, 10, 0) gives last day of month 10 (Oct 31).
+  // For month = 12 (Dec), month - 1 is 11. Date.UTC(year, 11, 0) gives last day of month 11 (Nov 30).
+  // For month = 1  (Jan), month - 1 is 0.  Date.UTC(year, 0, 0) gives last day of previous year's Dec (Dec 31).
+  const prevMonthLastDay = new Date(Date.UTC(currentYear, currentMonth - 1, 0));
+  const date = prevMonthLastDay.toISOString().slice(0, 10);
+  const display = formatDisplayDate(prevMonthLastDay);
+  const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const monthName = months[prevMonthLastDay.getUTCMonth()];
+
+  return {
+    date,
+    display,
+    year: prevMonthLastDay.getUTCFullYear(),
+    month: prevMonthLastDay.getUTCMonth() + 1,
+    monthName,
+    label: `${monthName} ${prevMonthLastDay.getUTCFullYear()}`,
+  };
+}
+
+/**
  * Checks whether an item or name indicates demonstration / sample data.
  */
 export function isDemoRecord(record) {
@@ -71,21 +145,72 @@ export function isDemoRecord(record) {
 export function formatFund(fund) {
   if (!fund) return null;
   const aum = toNumber(fund.aumCrores);
-  const isVerified = fund.portfolioStatus === 'PORTFOLIO_VERIFIED';
+  const isVerifiedInDb = fund.portfolioStatus === 'PORTFOLIO_VERIFIED' || fund.portfolioStatus === 'HISTORICAL_DISCLOSURE_ONLY';
+  const hasHoldings = isVerifiedInDb || (fund.holdings && fund.holdings.length > 0);
+
+  // Derive portfolioDate strictly from that scheme's verified holdings data.
+  // Never assign a global date to every scheme. Never infer/fabricate dates for unverified schemes.
+  let portfolioDate = null;
+  if (hasHoldings) {
+    const rawDate = fund.portfolioDate || fund.portfolioMonth || fund.holdings?.[0]?.portfolioMonth;
+    if (rawDate) {
+      portfolioDate = formatDate(rawDate);
+    }
+  }
+
+  // Exact separation of historical baseline data (e.g. 2024-09-30) vs current operational period (2026)
+  const isHistoricalOnly = fund.portfolioStatus === 'HISTORICAL_DISCLOSURE_ONLY' || (Boolean(portfolioDate) && portfolioDate < '2026-01-01');
+  const isCurrentPeriod = hasHoldings && !isHistoricalOnly && Boolean(portfolioDate) && portfolioDate >= '2026-01-01';
+  const isVerified = isCurrentPeriod;
 
   // Task 23B Requirement 2: Do not expose shared family corpus as planAumCrores.
   // Set planAumCrores only when the official source independently discloses individual plan AUM.
-  // For portfolio-verified funds, statutory disclosures publish the shared family corpus, not individual plan AUM.
   const planAumCrores = (fund.planAumCrores !== undefined && fund.planAumCrores !== null)
     ? toNumber(fund.planAumCrores)
-    : (isVerified ? null : aum);
+    : null;
 
   const isOptionAumDisclosed = Boolean(planAumCrores !== null);
 
   // Official family AUM: only when established, never fallback to portfolio market value
-  const familyAumCrores = isVerified
+  const familyAumCrores = hasHoldings
     ? (fund.familyAumCrores !== undefined ? toNumber(fund.familyAumCrores) : aum)
     : null;
+
+  // Monthly reporting status relative to previous completed calendar month (e.g. 2026-10-31 for Nov 2026)
+  let reportingPeriodClassification = 'DISCLOSURE_UNAVAILABLE';
+  let reportingMonthStatus = 'PORTFOLIO_UNAVAILABLE';
+  let effectivePortfolioStatus = fund.portfolioStatus || 'PORTFOLIO_UNAVAILABLE';
+
+  if (hasHoldings && isHistoricalOnly) {
+    reportingPeriodClassification = 'HISTORICAL_DISCLOSURE_ONLY';
+    reportingMonthStatus = 'HISTORICAL_DISCLOSURE_ONLY';
+    effectivePortfolioStatus = 'HISTORICAL_DISCLOSURE_ONLY';
+  } else if (hasHoldings && isCurrentPeriod) {
+    reportingPeriodClassification = 'CURRENT_PERIOD_VERIFIED';
+    const prevCompletedMonth = getPreviousCompletedMonth().date;
+    if (portfolioDate === prevCompletedMonth) {
+      reportingMonthStatus = 'PORTFOLIO_VERIFIED';
+    } else {
+      reportingMonthStatus = 'PENDING_VERIFICATION';
+    }
+    effectivePortfolioStatus = 'PORTFOLIO_VERIFIED';
+  }
+
+  // Complete 8/9-stage disclosure lifecycle tracking
+  const disclosureLifecycle = {
+    officialSourceLocated: Boolean(fund.amc?.websiteUrl),
+    disclosurePublished: Boolean(hasHoldings),
+    fileDownloaded: Boolean(hasHoldings),
+    fileParsed: Boolean(hasHoldings),
+    schemeIdentityMatched: Boolean(fund.schemeCode && fund.isin),
+    holdingsVerified: Boolean(hasHoldings),
+    currentReportingPeriodVerified: Boolean(isCurrentPeriod),
+    historicalDisclosureOnly: Boolean(isHistoricalOnly),
+    disclosureUnavailable: !hasHoldings,
+    lifecycleStage: hasHoldings
+      ? (isCurrentPeriod ? 'CURRENT_PERIOD_VERIFIED' : 'HISTORICAL_DISCLOSURE_ONLY')
+      : (fund.amc?.websiteUrl ? 'OFFICIAL_SOURCE_LOCATED' : 'DISCLOSURE_UNAVAILABLE'),
+  };
 
   return {
     id: fund.id,
@@ -98,7 +223,7 @@ export function formatFund(fund) {
     aumCrores: aum,
     planAumCrores,
     familyAumCrores,
-    isFamilyAum: isVerified,
+    isFamilyAum: hasHoldings,
     isOptionAumDisclosed,
     expenseRatio: toNumber(fund.expenseRatio),
     latestNav: toNumber(fund.latestNav),
@@ -110,8 +235,14 @@ export function formatFund(fund) {
     turnoverRatio: toNumber(fund.turnoverRatio),
     isFoF: fund.isFoF,
     amfiStatus: fund.amfiStatus || 'AMFI_MASTER_VERIFIED',
-    portfolioStatus: fund.portfolioStatus || 'PORTFOLIO_UNAVAILABLE',
-    portfolioDate: isVerified ? '2026-09-30' : null,
+    portfolioStatus: effectivePortfolioStatus,
+    portfolioDate,
+    reportingMonthStatus,
+    reportingPeriodClassification,
+    disclosureLifecycle,
+    isCurrentPeriodVerified: Boolean(isCurrentPeriod),
+    isHistoricalOnly: Boolean(isHistoricalOnly),
+    hasHistoricalDisclosure: Boolean(fund.hasHistoricalDisclosure || isHistoricalOnly),
     isDemoData: isDemoRecord(fund),
     createdAt: fund.createdAt,
     updatedAt: fund.updatedAt,

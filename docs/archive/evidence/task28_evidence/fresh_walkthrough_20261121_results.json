@@ -1,0 +1,39 @@
+{
+  "auditDate": "2026-11-21T14:27:31.323Z",
+  "testedScreens": [
+    {
+      "screen": "Screen 1 (/funds)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\fresh_20261121_s1_funds.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\c40ffc02-8372-4a3d-a5ba-1dbf48083299\\screenshots\\fresh_20261121_s1_funds.png",
+      "size": 194552,
+      "rows": 25
+    },
+    {
+      "screen": "Screen 2 (/funds/:id)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\fresh_20261121_s2_fund_detail.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\c40ffc02-8372-4a3d-a5ba-1dbf48083299\\screenshots\\fresh_20261121_s2_fund_detail.png",
+      "size": 170743,
+      "fund": "Parag Parikh Flexi Cap Fund",
+      "holdings": 102
+    },
+    {
+      "screen": "Screen 3 (/securities/:isin)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\fresh_20261121_s3_security_detail.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\c40ffc02-8372-4a3d-a5ba-1dbf48083299\\screenshots\\fresh_20261121_s3_security_detail.png",
+      "size": 165029,
+      "security": "HDFC Bank Limited",
+      "holdingFundsCount": 560
+    },
+    {
+      "screen": "Screen 4 (/admin/sync-logs)",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\fresh_20261121_s4_sync_logs.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\c40ffc02-8372-4a3d-a5ba-1dbf48083299\\screenshots\\fresh_20261121_s4_sync_logs.png",
+      "size": 189801,
+      "kpis": 6,
+      "logs": 100
+    }
+  ],
+  "consoleErrorsCount": 0,
+  "failedRequestsCount": 0,
+  "zeroWriteSafetyConfirmed": true
+}

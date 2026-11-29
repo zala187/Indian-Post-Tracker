@@ -1,0 +1,661 @@
+{
+  "baselineMetrics": {
+    "capturedAt": "2026-11-19T08:59:53.905Z",
+    "database": "mf_tracker_task4_isolated",
+    "holdingsCount": 106548,
+    "mutualFundsCount": 14430,
+    "verifiedFundsCount": 1809,
+    "unavailableFundsCount": 12621,
+    "securitiesCount": 3838,
+    "batchSyncLogsCount": 2276,
+    "metadataAuditLogsCount": 31
+  },
+  "barodaFundsSnapshot": [
+    {
+      "id": 3928,
+      "schemeCode": "153552",
+      "name": "Baroda BNP Paribas Multi Asset Active Fund of Funds",
+      "portfolioStatus": "PORTFOLIO_VERIFIED",
+      "navDate": "2026-09-30T00:00:00.000Z",
+      "holdingsCount": 6,
+      "holdings": [
+        {
+          "id": 119430,
+          "isin": "INF251K01SU9",
+          "quantity": "1529032",
+          "marketValue": "217199000",
+          "weight": "19.64",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119431,
+          "isin": "INF955L01BD5",
+          "quantity": "16970492.911",
+          "marketValue": "576696000",
+          "weight": "52.14",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119432,
+          "isin": "INF251K01HN7",
+          "quantity": "897545.791",
+          "marketValue": "220771000",
+          "weight": "19.96",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119433,
+          "isin": "INF251K01GW0",
+          "quantity": "1649238.923",
+          "marketValue": "86358000",
+          "weight": "7.81",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119434,
+          "isin": "SYN-TREPS-MKT",
+          "quantity": "0",
+          "marketValue": "6892000",
+          "weight": "0.62",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119435,
+          "isin": "SYN-NET-RECEIVABLES",
+          "quantity": "0",
+          "marketValue": "-1832000",
+          "weight": "-0.17",
+          "month": "2026-09-30T00:00:00.000Z"
+        }
+      ],
+      "syncLogs": [
+        {
+          "id": 2286,
+          "status": "SUCCESS",
+          "source": "69_baroda_bnpparibas_2024_09.xls::T0ME44 (SHA256: 831e707bbb35d19c)",
+          "recordsProcessed": 6
+        }
+      ]
+    },
+    {
+      "id": 7841,
+      "schemeCode": "153536",
+      "name": "Baroda BNP Paribas Income Plus Arbitrage Active Fund of Funds",
+      "portfolioStatus": "PORTFOLIO_VERIFIED",
+      "navDate": "2026-09-30T00:00:00.000Z",
+      "holdingsCount": 4,
+      "holdings": [
+        {
+          "id": 119426,
+          "isin": "INF251K01GP4",
+          "quantity": "15888568.099",
+          "marketValue": "499177000",
+          "weight": "61.25",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119427,
+          "isin": "INF251K01OT0",
+          "quantity": "16277113.55",
+          "marketValue": "297953000",
+          "weight": "36.56",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119428,
+          "isin": "SYN-TREPS-MKT",
+          "quantity": "0",
+          "marketValue": "17503000",
+          "weight": "2.15",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119429,
+          "isin": "SYN-NET-RECEIVABLES",
+          "quantity": "0",
+          "marketValue": "297000",
+          "weight": "0.04",
+          "month": "2026-09-30T00:00:00.000Z"
+        }
+      ],
+      "syncLogs": [
+        {
+          "id": 2285,
+          "status": "SUCCESS",
+          "source": "69_baroda_bnpparibas_2024_09.xls::T0ME43 (SHA256: 831e707bbb35d19c)",
+          "recordsProcessed": 4
+        }
+      ]
+    },
+    {
+      "id": 9577,
+      "schemeCode": "153171",
+      "name": "Baroda BNP Paribas Children's Fund",
+      "portfolioStatus": "PORTFOLIO_VERIFIED",
+      "navDate": "2026-09-30T00:00:00.000Z",
+      "holdingsCount": 64,
+      "holdings": [
+        {
+          "id": 119436,
+          "isin": "INE002A01018",
+          "quantity": "30000",
+          "marketValue": "35610000",
+          "weight": "2.89",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119437,
+          "isin": "INE062A01020",
+          "quantity": "35000",
+          "marketValue": "33583000",
+          "weight": "2.72",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119438,
+          "isin": "INE048G01026",
+          "quantity": "3902",
+          "marketValue": "32172000",
+          "weight": "2.61",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119439,
+          "isin": "INE280A01028",
+          "quantity": "7000",
+          "marketValue": "32109000",
+          "weight": "2.6",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119440,
+          "isin": "INE018A01030",
+          "quantity": "7750",
+          "marketValue": "29140000",
+          "weight": "2.36",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119441,
+          "isin": "INE036D01028",
+          "quantity": "87600",
+          "marketValue": "28452000",
+          "weight": "2.31",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119442,
+          "isin": "INE745G01043",
+          "quantity": "8500",
+          "marketValue": "28053000",
+          "weight": "2.27",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119443,
+          "isin": "INE361B01024",
+          "quantity": "3000",
+          "marketValue": "27875000",
+          "weight": "2.26",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119444,
+          "isin": "INE296A01032",
+          "quantity": "28500",
+          "marketValue": "27343000",
+          "weight": "2.22",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119445,
+          "isin": "INE090A01021",
+          "quantity": "20000",
+          "marketValue": "26434000",
+          "weight": "2.14",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119446,
+          "isin": "INE397D01024",
+          "quantity": "15000",
+          "marketValue": "26355000",
+          "weight": "2.14",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119447,
+          "isin": "INE257A01026",
+          "quantity": "63173",
+          "marketValue": "26248000",
+          "weight": "2.13",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119448,
+          "isin": "INE171A01029",
+          "quantity": "80000",
+          "marketValue": "25392000",
+          "weight": "2.06",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119449,
+          "isin": "INE094A01015",
+          "quantity": "70000",
+          "marketValue": "24525000",
+          "weight": "1.99",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119450,
+          "isin": "INE238A01034",
+          "quantity": "20000",
+          "marketValue": "24520000",
+          "weight": "1.99",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119451,
+          "isin": "INE733E01010",
+          "quantity": "75000",
+          "marketValue": "24206000",
+          "weight": "1.96",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119452,
+          "isin": "INE455K01017",
+          "quantity": "3000",
+          "marketValue": "24078000",
+          "weight": "1.95",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119453,
+          "isin": "INE101A01026",
+          "quantity": "8000",
+          "marketValue": "23600000",
+          "weight": "1.91",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119454,
+          "isin": "INE123W01016",
+          "quantity": "13555",
+          "marketValue": "22995000",
+          "weight": "1.86",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119455,
+          "isin": "INE326A01037",
+          "quantity": "11000",
+          "marketValue": "22332000",
+          "weight": "1.81",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119456,
+          "isin": "INE263A01024",
+          "quantity": "57500",
+          "marketValue": "22327000",
+          "weight": "1.81",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119457,
+          "isin": "INE551W01018",
+          "quantity": "306255",
+          "marketValue": "20672000",
+          "weight": "1.68",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119458,
+          "isin": "INE158A01026",
+          "quantity": "3700",
+          "marketValue": "19392000",
+          "weight": "1.57",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119459,
+          "isin": "INE669C01036",
+          "quantity": "12668",
+          "marketValue": "19306000",
+          "weight": "1.57",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119460,
+          "isin": "INE685A01028",
+          "quantity": "4000",
+          "marketValue": "19200000",
+          "weight": "1.56",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119461,
+          "isin": "INE216A01030",
+          "quantity": "3950",
+          "marketValue": "19079000",
+          "weight": "1.55",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119462,
+          "isin": "INE180A01020",
+          "quantity": "13874",
+          "marketValue": "19055000",
+          "weight": "1.54",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119463,
+          "isin": "INE298A01020",
+          "quantity": "4000",
+          "marketValue": "19040000",
+          "weight": "1.54",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119464,
+          "isin": "INE473A01011",
+          "quantity": "3000",
+          "marketValue": "18969000",
+          "weight": "1.54",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119465,
+          "isin": "INE634S01028",
+          "quantity": "7500",
+          "marketValue": "18779000",
+          "weight": "1.52",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119466,
+          "isin": "INE237A01036",
+          "quantity": "45000",
+          "marketValue": "18765000",
+          "weight": "1.52",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119467,
+          "isin": "INE982J01020",
+          "quantity": "11000",
+          "marketValue": "18458000",
+          "weight": "1.5",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119468,
+          "isin": "INE07Y701011",
+          "quantity": "600",
+          "marketValue": "18378000",
+          "weight": "1.49",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119469,
+          "isin": "INE585B01010",
+          "quantity": "1500",
+          "marketValue": "17951000",
+          "weight": "1.46",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119470,
+          "isin": "INE944F01028",
+          "quantity": "4011",
+          "marketValue": "17512000",
+          "weight": "1.42",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119471,
+          "isin": "INE298J01013",
+          "quantity": "16000",
+          "marketValue": "17120000",
+          "weight": "1.39",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119472,
+          "isin": "INE1TAE01010",
+          "quantity": "40000",
+          "marketValue": "16866000",
+          "weight": "1.37",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119473,
+          "isin": "INE103V01028",
+          "quantity": "13941",
+          "marketValue": "16733000",
+          "weight": "1.36",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119474,
+          "isin": "INE0AQ201015",
+          "quantity": "29000",
+          "marketValue": "16640000",
+          "weight": "1.35",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119475,
+          "isin": "INE848E01016",
+          "quantity": "225000",
+          "marketValue": "16382000",
+          "weight": "1.33",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119476,
+          "isin": "INE112L01020",
+          "quantity": "30000",
+          "marketValue": "16251000",
+          "weight": "1.32",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119477,
+          "isin": "INE121A01024",
+          "quantity": "10000",
+          "marketValue": "16200000",
+          "weight": "1.31",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119478,
+          "isin": "INE262H01021",
+          "quantity": "3000",
+          "marketValue": "15837000",
+          "weight": "1.28",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119479,
+          "isin": "INE494B01023",
+          "quantity": "3675",
+          "marketValue": "15090000",
+          "weight": "1.22",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119480,
+          "isin": "INE318A01026",
+          "quantity": "10000",
+          "marketValue": "14651000",
+          "weight": "1.19",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119481,
+          "isin": "INE01EA01019",
+          "quantity": "128333",
+          "marketValue": "12962000",
+          "weight": "1.05",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119482,
+          "isin": "INE545U01014",
+          "quantity": "70000",
+          "marketValue": "12476000",
+          "weight": "1.01",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119483,
+          "isin": "INE0W2G01015",
+          "quantity": "292180",
+          "marketValue": "12441000",
+          "weight": "1.01",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119484,
+          "isin": "INE0LP301011",
+          "quantity": "97000",
+          "marketValue": "11978000",
+          "weight": "0.97",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119485,
+          "isin": "INE196A01026",
+          "quantity": "15000",
+          "marketValue": "11790000",
+          "weight": "0.96",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119486,
+          "isin": "INE481G01011",
+          "quantity": "1000",
+          "marketValue": "10956000",
+          "weight": "0.89",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119487,
+          "isin": "INE044A01036",
+          "quantity": "6000",
+          "marketValue": "10900000",
+          "weight": "0.88",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119488,
+          "isin": "INE301O01023",
+          "quantity": "14000",
+          "marketValue": "10604000",
+          "weight": "0.86",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119489,
+          "isin": "INE061F01013",
+          "quantity": "13000",
+          "marketValue": "10010000",
+          "weight": "0.81",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119490,
+          "isin": "INE009A01021",
+          "quantity": "10000",
+          "marketValue": "9941000",
+          "weight": "0.81",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119491,
+          "isin": "INE949L01017",
+          "quantity": "9500",
+          "marketValue": "9598000",
+          "weight": "0.78",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119492,
+          "isin": "INE038A01020",
+          "quantity": "10000",
+          "marketValue": "9418000",
+          "weight": "0.76",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119493,
+          "isin": "INE0LXG01040",
+          "quantity": "254795",
+          "marketValue": "9407000",
+          "weight": "0.76",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119494,
+          "isin": "INE0J1Y01017",
+          "quantity": "19225",
+          "marketValue": "7598000",
+          "weight": "0.62",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119495,
+          "isin": "INE040A01034",
+          "quantity": "10000",
+          "marketValue": "7087000",
+          "weight": "0.57",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119496,
+          "isin": "INE899I01028",
+          "quantity": "418",
+          "marketValue": "492000",
+          "weight": "0.04",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119497,
+          "isin": "IN0020230085",
+          "quantity": "200000",
+          "marketValue": "20066000",
+          "weight": "1.63",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119498,
+          "isin": "SYN-TREPS-MKT",
+          "quantity": "0",
+          "marketValue": "62100000",
+          "weight": "5.03",
+          "month": "2026-09-30T00:00:00.000Z"
+        },
+        {
+          "id": 119499,
+          "isin": "SYN-NET-RECEIVABLES",
+          "quantity": "0",
+          "marketValue": "-83000",
+          "weight": "-0.01",
+          "month": "2026-09-30T00:00:00.000Z"
+        }
+      ],
+      "syncLogs": [
+        {
+          "id": 2287,
+          "status": "SUCCESS",
+          "source": "69_baroda_bnpparibas_2024_09.xls::T0ME41 (SHA256: 831e707bbb35d19c)",
+          "recordsProcessed": 64
+        }
+      ]
+    }
+  ]
+}

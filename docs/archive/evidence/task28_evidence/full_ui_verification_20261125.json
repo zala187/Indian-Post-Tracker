@@ -1,0 +1,63 @@
+{
+  "auditDate": "2026-11-25T16:43:53.410Z",
+  "testedScreens": [
+    {
+      "screen": "Screen 1: /funds",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen1_funds_explorer_20261125.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\2c610053-792a-4f41-9645-0c79fa028235\\screenshots\\screen1_funds_explorer_20261125.png",
+      "path3": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\2c610053-792a-4f41-9645-0c79fa028235\\screen1_funds_explorer_20261125.png",
+      "size": 185278,
+      "rows": 25,
+      "drawerOpen": true,
+      "kpis": [
+        "TOTAL FUND FAMILIES - 3,385 - Distinct Families -  - Unique underlying mutual fund portfolios",
+        "TOTAL AMFI SCHEMES - 14,430 - Registered Variants -  - Direct & Regular plans across Growth and IDCW",
+        "PORTFOLIO COVERAGE - 1,314 - Current (+491 Hist) -  - 1,805 statutory filings (412 distinct families)",
+        "FAMILY AUM CORPUS - ₹23.24 Lakh Cr -  - Deduplicated underlying corpus across all plans"
+      ]
+    },
+    {
+      "screen": "Screen 2: /funds/:id",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen2_fund_detail_20261125.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\2c610053-792a-4f41-9645-0c79fa028235\\screenshots\\screen2_fund_detail_20261125.png",
+      "path3": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\2c610053-792a-4f41-9645-0c79fa028235\\screen2_fund_detail_20261125.png",
+      "size": 183837,
+      "fund": "Parag Parikh Flexi Cap Fund",
+      "holdings": 102,
+      "plansToolbar": true
+    },
+    {
+      "screen": "Screen 3: /securities/:isin",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen3_security_cross_holding_20261125.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\2c610053-792a-4f41-9645-0c79fa028235\\screenshots\\screen3_security_cross_holding_20261125.png",
+      "path3": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\2c610053-792a-4f41-9645-0c79fa028235\\screen3_security_cross_holding_20261125.png",
+      "size": 180417,
+      "security": "HDFC Bank Limited",
+      "holdingFamiliesCount": 133,
+      "kpis": [
+        "DISTINCT FUND FAMILIES - 133 - Families -  - Deduplicated underlying fund portfolios",
+        "INDIVIDUAL SCHEMES / PLANS - 566 - Plans -  - Direct & Regular companion scheme filings",
+        "COMBINED VALUE (ALL-PERIOD) - ₹1,14,591.66 Cr - Current 2026 Value: - ₹58,542.76 Cr - Historical Baseline: - ₹56,048.90 Cr",
+        "TOTAL SHARES / UNITS HELD - 1,14,97,07,317 - Units -  - Aggregate quantity disclosed by holding funds"
+      ]
+    },
+    {
+      "screen": "Screen 4: /admin/sync-logs",
+      "path1": "C:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\task28_evidence\\screen4_sync_logs_20261125.png",
+      "path2": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\2c610053-792a-4f41-9645-0c79fa028235\\screenshots\\screen4_sync_logs_20261125.png",
+      "path3": "C:\\Users\\zalam\\.gemini\\antigravity\\brain\\2c610053-792a-4f41-9645-0c79fa028235\\screen4_sync_logs_20261125.png",
+      "size": 187159,
+      "logs": 100,
+      "retryModal": true
+    }
+  ],
+  "consoleErrorsCount": 0,
+  "failedRequestsCount": 0,
+  "zeroWriteSafetyConfirmed": false,
+  "productionRowCountsUnchanged": true,
+  "statementLevelAuditEvidenceUnavailable": true,
+  "productionSafetyStatement": "Production table row counts remained unchanged during the reported checks. Statement-level audit evidence was unavailable, so zero database writes cannot be independently established.",
+  "isolatedDatabaseUsed": true,
+  "isolatedDatabaseUrl": "postgresql://mf_isolated_dev:***@localhost:5432/mf_tracker_task4_isolated?schema=public",
+  "allInteractionsVerified": true
+}

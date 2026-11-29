@@ -3,9 +3,10 @@
 
 const assert = require('assert');
 const path = require('path');
+require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
 const { PrismaClient } = require('../node_modules/@prisma/client');
 
-const DATABASE_URL = process.env.DATABASE_URL || 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public';
+const DATABASE_URL = process.env.DATABASE_URL;
 
 async function runTestSuite() {
   console.log('================================================================');
@@ -177,10 +178,12 @@ async function runTestSuite() {
     // TEST 6: Application Role Permission Verification (mf_app_user)
     // -------------------------------------------------------------------------
     console.log('\n--- 4. APPLICATION ROLE PERMISSION VERIFICATION (mf_app_user) ---');
+    const appDbUrl = process.env.APP_DATABASE_URL;
+    if (!appDbUrl) throw new Error('Missing APP_DATABASE_URL in test environment');
     const appPrisma = new PrismaClient({
       datasources: {
         db: {
-          url: 'postgresql://mf_app_user:mf_app_password_2026@localhost:5432/mf_tracker?schema=public',
+          url: appDbUrl,
         },
       },
     });

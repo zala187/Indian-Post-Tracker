@@ -2,6 +2,8 @@
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
+const dotenv = require('dotenv');
+dotenv.config({ path: path.resolve(__dirname, '../.env') });
 const { PrismaClient } = require('../node_modules/@prisma/client');
 
 const backupPath = path.resolve(__dirname, '../data/backup/mf_tracker_backup_pre_task17b.sql');
@@ -31,8 +33,10 @@ async function testBackup() {
 
   // 3. Create isolated temporary database for restoration test
   console.log(`\nCreating isolated test database "${TEST_DB}"...`);
+  const adminUrl = new URL(process.env.DATABASE_URL || 'postgresql://localhost:5432/postgres');
+  adminUrl.pathname = '/postgres';
   const adminPrisma = new PrismaClient({
-    datasources: { db: { url: 'postgresql://postgres:7043@localhost:5432/postgres' } },
+    datasources: { db: { url: adminUrl.toString() } },
   });
 
   try {
@@ -43,15 +47,19 @@ async function testBackup() {
 
     // 4. Restore backup into isolated test database using psql
     console.log(`Restoring backup into "${TEST_DB}" via psql.exe...`);
-    const env = { ...process.env, PGPASSWORD: '7043' };
-    const cmd = `"${PSQL}" -U postgres -h localhost -p 5432 -d ${TEST_DB} -f "${backupPath}"`;
+    const dbPass = decodeURIComponent(adminUrl.password || '7043');
+    const dbUser = adminUrl.username || 'postgres';
+    const dbHost = adminUrl.hostname || 'localhost';
+    const dbPort = adminUrl.port || '5432';
+    const env = { ...process.env, PGPASSWORD: dbPass };
+    const cmd = `"${PSQL}" -U ${dbUser} -h ${dbHost} -p ${dbPort} -d ${TEST_DB} -f "${backupPath}"`;
     
     const output = execSync(cmd, { env, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] });
     console.log('✓ Restoration into isolated test database completed.');
 
     // 5. Connect to restored database and verify counts
     const testDbPrisma = new PrismaClient({
-      datasources: { db: { url: `postgresql://postgres:7043@localhost:5432/${TEST_DB}` } },
+      datasources: { db: { url: `postgresql://${dbUser}:${encodeURIComponent(dbPass)}@${dbHost}:${dbPort}/${TEST_DB}` } },
     });
 
     try {

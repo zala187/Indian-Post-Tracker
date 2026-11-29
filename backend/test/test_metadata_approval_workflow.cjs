@@ -3,7 +3,7 @@
 
 const assert = require('assert');
 const path = require('path');
-process.env.DATABASE_URL = 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public';
+require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
 
 async function runTestSuite() {
   console.log('================================================================');

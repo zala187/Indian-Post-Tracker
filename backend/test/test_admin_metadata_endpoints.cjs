@@ -1,10 +1,8 @@
 // Targeted API Security Test Suite for Task 17A
 // Tests all 4 administrative metadata endpoints individually for authentication, authorization, and gate enforcement.
 
-process.env.DATABASE_URL = 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public';
-
-const assert = require('assert');
 const path = require('path');
+require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
 const Fastify = require('../node_modules/fastify');
 
 async function testEndpoints() {

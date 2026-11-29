@@ -85,8 +85,8 @@ export const api = {
   // GET /api/sync-logs/summary
   getSyncSummary: () => fetchJson('/sync-logs/summary'),
 
-  // POST /api/sync-logs/retry
-  retrySync: () => fetchJson('/sync-logs/retry', { method: 'POST', body: JSON.stringify({}) }),
+  // POST /api/sync-logs/retry (Protected by Compliance/Admin Auth)
+  retrySync: (headers = {}) => fetchJson('/sync-logs/retry', { method: 'POST', body: JSON.stringify({}), headers }),
 
   // GET /api/amcs
   getAmcs: () => fetchJson('/amcs'),

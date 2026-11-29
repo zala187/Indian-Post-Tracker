@@ -1,26 +1,29 @@
-import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import {
   Search,
-  RotateCcw,
-  SlidersHorizontal,
-  Layers,
+  Filter,
+  ArrowUpDown,
+  Building2,
   TrendingUp,
   Percent,
-  Calendar,
-  X,
-  ArrowRight,
-  Building2,
   CheckCircle2,
-  HelpCircle,
+  AlertCircle,
+  Coins,
+  Layers,
+  ChevronDown,
+  ChevronRight,
   ShieldCheck,
-  Info,
-  AlertTriangle,
+  Calendar,
+  RotateCcw,
+  ExternalLink,
+  SlidersHorizontal,
+  X,
+  PieChart,
+  HelpCircle,
 } from 'lucide-react';
 import api from '../api/client';
-import { useFreshness } from '../context/FreshnessContext';
-import Pagination from '../components/Pagination';
-import { TableSkeleton } from '../components/LoadingSkeleton';
+import { CardSkeleton, TableSkeleton } from '../components/LoadingSkeleton';
 import ErrorMessage from '../components/ErrorMessage';
 import {
   PortfolioStatusBadge,
@@ -29,54 +32,48 @@ import {
   RiskBadge,
   PlanBadge,
   OptionBadge,
-  IsinDisambiguationBadge,
 } from '../components/StatusBadge';
-import {
-  getIsinDisambiguation,
-  isDuplicateIsin,
-} from '../utils/isinDisambiguation';
 import {
   formatCurrency,
   formatAumCrores,
   formatPercentage,
-  formatIndianNumber,
+  formatDisplayDate,
 } from '../utils/formatters';
+import { useFreshness } from '../context/FreshnessContext';
 
 const CATEGORY_TABS = [
-  { id: 'all', label: 'All Funds' },
-  { id: 'equity', label: 'Equity Funds' },
-  { id: 'debt', label: 'Debt Funds' },
-  { id: 'hybrid', label: 'Hybrid Funds' },
+  { id: 'all', label: 'All Categories' },
+  { id: 'Equity', label: 'Equity Funds' },
+  { id: 'Debt', label: 'Debt Funds' },
+  { id: 'Hybrid', label: 'Hybrid Funds' },
   { id: 'fof', label: 'Fund of Funds' },
 ];
 
 const SORT_FIELD_OPTIONS = [
-  { value: 'family_aum', label: 'AUM (Family Scheme Corpus)' },
-  { value: 'aum', label: 'Individual Plan AUM' },
+  { value: 'family_aum', label: 'Family AUM (Corpus)' },
+  { value: 'name', label: 'Scheme Name' },
   { value: 'expense_ratio', label: 'Expense Ratio (TER)' },
   { value: 'nav', label: 'Latest NAV' },
-  { value: 'name', label: 'Scheme Name' },
-];
-
-const SORT_ORDER_OPTIONS = [
-  { value: 'desc', label: 'High to Low (Desc)' },
-  { value: 'asc', label: 'Low to High (Asc)' },
 ];
 
 const PORTFOLIO_STATUS_OPTIONS = [
   { value: '', label: 'All Portfolio Statuses' },
-  { value: 'PORTFOLIO_VERIFIED', label: 'Portfolio Verified Only (Has Holdings)' },
-  { value: 'PORTFOLIO_UNAVAILABLE', label: 'Portfolio Unavailable (Master Only)' },
+  { value: 'CURRENT_PERIOD_VERIFIED', label: 'Current 2026 Verified' },
+  { value: 'HISTORICAL_DISCLOSURE_ONLY', label: 'Historical Baseline Only' },
+  { value: 'PORTFOLIO_VERIFIED', label: 'All Filings (Current + Hist)' },
+  { value: 'PORTFOLIO_UNAVAILABLE', label: 'Portfolio Unavailable' },
 ];
 
 export default function FundExplorer() {
   const { freshness } = useFreshness();
   const [searchParams, setSearchParams] = useSearchParams();
 
-  // URL search parameters
+  // URL parameters
   const searchParam = searchParams.get('search') || '';
   const amcParam = searchParams.get('amc') || '';
   const categoryTabParam = searchParams.get('tab') || 'all';
+  const planTypeParam = searchParams.get('plan') || 'all'; // 'all', 'Direct', 'Regular'
+  const optionTypeParam = searchParams.get('option') || 'all'; // 'all', 'Growth', 'IDCW'
   const portfolioStatusParam = searchParams.get('portfolio_status') || '';
   const minAumParam = searchParams.get('min_aum') || '';
   const maxAumParam = searchParams.get('max_aum') || '';
@@ -85,40 +82,83 @@ export default function FundExplorer() {
   const sortByParam = searchParams.get('sort_by') || 'family_aum';
   const sortOrderParam = searchParams.get('sort_order') || 'desc';
   const pageParam = parseInt(searchParams.get('page') || '1', 10);
+  const groupByParam = searchParams.get('group_by') || 'family'; // 'family' (default) or 'scheme'
 
-  // Local search input
+  // Local state
   const [searchInput, setSearchInput] = useState(searchParam);
   useEffect(() => {
     setSearchInput(searchParam);
   }, [searchParam]);
+
   const [showFiltersDrawer, setShowFiltersDrawer] = useState(
-    Boolean(amcParam || portfolioStatusParam || minAumParam || maxAumParam || minTerParam || maxTerParam)
+    Boolean(
+      amcParam ||
+      portfolioStatusParam ||
+      planTypeParam !== 'all' ||
+      optionTypeParam !== 'all' ||
+      minAumParam ||
+      maxAumParam ||
+      minTerParam ||
+      maxTerParam
+    )
   );
 
-  // Raw data from API
   const [allFetchedFunds, setAllFetchedFunds] = useState([]);
-  const [amcList, setAmcList] = useState([]);
-  const [categoryCounts, setCategoryCounts] = useState({
-    all: 14430,
-    equity: 2861,
-    debt: 3441,
-    hybrid: 1049,
-    fof: 779,
-  });
   const [pagination, setPagination] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [amcs, setAmcs] = useState([]);
+  const [categoryCounts, setCategoryCounts] = useState(null);
+  const [verifiedFamiliesCount, setVerifiedFamiliesCount] = useState(null);
 
-  // Load dynamic AMC list
+  // Expanded fund families
+  const [expandedFamilies, setExpandedFamilies] = useState(new Set());
+
+  const toggleFamilyExpand = (familyKey) => {
+    setExpandedFamilies((prev) => {
+      const next = new Set(prev);
+      if (next.has(familyKey)) {
+        next.delete(familyKey);
+      } else {
+        next.add(familyKey);
+      }
+      return next;
+    });
+  };
+
+  // Synchronize URL search params
+  const updateQuery = useCallback(
+    (newParams) => {
+      const current = Object.fromEntries(searchParams.entries());
+      const updated = { ...current, ...newParams };
+      Object.keys(updated).forEach((key) => {
+        if (!updated[key] || updated[key] === 'all') delete updated[key];
+      });
+      setSearchParams(updated, { replace: true });
+    },
+    [searchParams, setSearchParams]
+  );
+
+  // Load AMCs and verified family count
   useEffect(() => {
     api.getAmcs().then((res) => {
       if (res?.data) {
-        setAmcList(res.data);
+        setAmcs(res.data);
       }
     }).catch(() => {});
+
+    api
+      .getFunds({ group_by: 'family', portfolio_status: 'PORTFOLIO_VERIFIED', limit: 1 })
+      .then((res) => {
+        const count = res?.pagination?.totalFamilies ?? res?.pagination?.total;
+        if (count !== undefined && count !== null) {
+          setVerifiedFamiliesCount(Number(count));
+        }
+      })
+      .catch(() => {});
   }, []);
 
-  // Load dynamic category counts
+  // Load category counts
   useEffect(() => {
     api.getCategories().then((res) => {
       if (res?.data) {
@@ -127,40 +167,31 @@ export default function FundExplorer() {
     }).catch(() => {});
   }, []);
 
-  // Active filters count badge
-  const activeFiltersCount = useMemo(() => {
-    let count = 0;
-    if (amcParam) count++;
-    if (portfolioStatusParam) count++;
-    if (minAumParam || maxAumParam) count++;
-    if (minTerParam || maxTerParam) count++;
-    return count;
-  }, [amcParam, portfolioStatusParam, minAumParam, maxAumParam, minTerParam, maxTerParam]);
-
-  // Synchronize URL search params
-  const updateQuery = useCallback(
-    (newParams) => {
-      const current = Object.fromEntries(searchParams.entries());
-      const updated = { ...current, ...newParams };
-      Object.keys(updated).forEach((key) => {
-        if (!updated[key]) delete updated[key];
-      });
-      setSearchParams(updated, { replace: true });
-    },
-    [searchParams, setSearchParams]
-  );
+  const isAumRangeInvalid =
+    minAumParam !== '' && maxAumParam !== '' && Number(minAumParam) > Number(maxAumParam);
+  const isTerRangeInvalid =
+    minTerParam !== '' && maxTerParam !== '' && Number(minTerParam) > Number(maxTerParam);
 
   // Load funds from backend
   const loadFunds = useCallback(async () => {
+    if (isAumRangeInvalid || isTerRangeInvalid) {
+      return;
+    }
     setLoading(true);
     setError(null);
     try {
-      const categoryFilter = categoryTabParam !== 'all' ? (categoryTabParam === 'fof' ? 'fof' : categoryTabParam) : undefined;
+      const categoryFilter = categoryTabParam !== 'all'
+        ? (categoryTabParam === 'fof' ? 'fof' : categoryTabParam)
+        : undefined;
+
       const res = await api.getFunds({
         search: searchParam,
         amc: amcParam,
         category: categoryFilter,
+        plan_type: planTypeParam !== 'all' ? planTypeParam : undefined,
+        option_type: optionTypeParam !== 'all' ? optionTypeParam : undefined,
         portfolio_status: portfolioStatusParam || undefined,
+        group_by: groupByParam,
         min_aum: minAumParam,
         max_aum: maxAumParam,
         min_expense_ratio: minTerParam,
@@ -178,10 +209,15 @@ export default function FundExplorer() {
       setLoading(false);
     }
   }, [
+    isAumRangeInvalid,
+    isTerRangeInvalid,
     searchParam,
     amcParam,
     categoryTabParam,
+    planTypeParam,
+    optionTypeParam,
     portfolioStatusParam,
+    groupByParam,
     minAumParam,
     maxAumParam,
     minTerParam,
@@ -204,250 +240,231 @@ export default function FundExplorer() {
   // Reset all filters
   const handleResetFilters = () => {
     setSearchInput('');
-    setSearchParams({ page: '1', sort_by: 'family_aum', sort_order: 'desc' });
+    setSearchParams({ page: '1', sort_by: 'family_aum', sort_order: 'desc', group_by: 'family' });
   };
 
+  // Active filters count
+  const activeFiltersCount = useMemo(() => {
+    let count = 0;
+    if (amcParam) count++;
+    if (planTypeParam !== 'all') count++;
+    if (optionTypeParam !== 'all') count++;
+    if (portfolioStatusParam) count++;
+    if (minAumParam || maxAumParam) count++;
+    if (minTerParam || maxTerParam) count++;
+    return count;
+  }, [amcParam, planTypeParam, optionTypeParam, portfolioStatusParam, minAumParam, maxAumParam, minTerParam, maxTerParam]);
+
+  // Backend already filters across the complete fund database by plan_type and option_type
   const displayedFunds = allFetchedFunds;
 
-  // Compute 4 Top Summary Metrics
-  const totalSchemes = pagination ? pagination.total : displayedFunds.length;
+  // Total summary metrics
+  const totalFamiliesDisplay =
+    pagination?.totalFamilies !== undefined && pagination?.totalFamilies !== null
+      ? pagination.totalFamilies
+      : groupByParam === 'family' && pagination?.total !== undefined
+      ? pagination.total
+      : null;
 
-  const viewedAumSum = useMemo(() => {
-    const seenFamilies = new Set();
-    return displayedFunds.reduce((acc, f) => {
-      // Group variants only when reliable verified family relationship exists (amcId + schemeName)
-      // Unverified relationships are never grouped
-      if (f.portfolioStatus === 'PORTFOLIO_VERIFIED') {
-        const famKey = `${f.amc?.id || f.amcId || ''}:::${f.schemeName}`;
-        if (seenFamilies.has(famKey)) return acc;
-        seenFamilies.add(famKey);
+  const totalSchemesDisplay =
+    pagination?.totalSchemes !== undefined && pagination?.totalSchemes !== null
+      ? pagination.totalSchemes
+      : freshness.totalSchemesCount !== null && freshness.totalSchemesCount !== undefined
+      ? freshness.totalSchemesCount
+      : groupByParam === 'scheme' && pagination?.total !== undefined
+      ? pagination.total
+      : null;
+
+  // Formatted Family AUM sum
+  const familyAumFormatted = useMemo(() => {
+    if (pagination?.totalFamilyAumCrores !== undefined && pagination?.totalFamilyAumCrores !== null) {
+      const val = Number(pagination.totalFamilyAumCrores);
+      if (val >= 100000) {
+        return `₹${(val / 100000).toFixed(2)} Lakh Cr`;
       }
-      const val = typeof f.familyAumCrores === 'number' ? f.familyAumCrores : (typeof f.aumCrores === 'number' ? f.aumCrores : parseFloat(f.aumCrores));
-      return acc + (isNaN(val) ? 0 : val);
-    }, 0);
-  }, [displayedFunds]);
-
-  const filteredFamilyAum = useMemo(() => {
-    if (
-      pagination &&
-      pagination.totalFamilyAumCrores !== undefined &&
-      pagination.totalFamilyAumCrores !== null
-    ) {
-      return pagination.totalFamilyAumCrores;
+      return `₹${val.toLocaleString('en-IN', { maximumFractionDigits: 1 })} Cr`;
     }
-    return viewedAumSum;
-  }, [pagination, viewedAumSum]);
-
-  const avgExpenseRatio = useMemo(() => {
-    const valid = displayedFunds.filter((f) => f.expenseRatio !== null && !isNaN(f.expenseRatio));
-    if (valid.length === 0) return null;
-    const sum = valid.reduce((acc, f) => acc + Number(f.expenseRatio), 0);
-    return (sum / valid.length).toFixed(2);
-  }, [displayedFunds]);
-
-  // Detect if current search query matches an official AMFI duplicate ISIN
-  const activeDuplicateSearch = useMemo(() => {
-    if (!searchParam) return null;
-    const trimmed = searchParam.trim().toUpperCase();
-    if (isDuplicateIsin(trimmed)) {
-      return getIsinDisambiguation(trimmed);
-    }
-    return null;
-  }, [searchParam]);
+    return '—';
+  }, [pagination]);
 
   return (
-    <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-6">
-      {/* 1. Header with Kicker, Title, Subtitle and Filters Toggle Button */}
-      <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
+    <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+      {/* 1. Header Section */}
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-slate-200/90 pb-5">
         <div>
-          <div className="text-[11px] font-bold uppercase tracking-wider text-blue-600 font-mono mb-1">
-            PORTFOLIO INTELLIGENCE • INDIAN AMCS
+          <div className="flex items-center space-x-2.5">
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+              Mutual Fund Explorer
+            </h1>
+            <span className="bg-blue-50 text-blue-700 text-[10px] font-bold px-2 py-0.5 rounded-md border border-blue-200 uppercase font-mono tracking-wider">
+              SEBI Statutory Data
+            </span>
           </div>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-            Mutual Fund Directory
-          </h1>
-          <p className="text-xs sm:text-sm text-slate-500 mt-1">
-            Official AMFI scheme master directory with verified AMC portfolio disclosures and holdings
+          <p className="text-xs sm:text-sm text-slate-500 font-normal mt-1">
+            Search and analyze mutual fund families, official AMFI scheme masters, expense ratios, NAVs, and underlying holdings.
           </p>
         </div>
 
-        {/* Filters Toggle Button */}
-        <div className="flex items-center space-x-3 shrink-0">
-          <button
-            type="button"
-            onClick={() => setShowFiltersDrawer(!showFiltersDrawer)}
-            className={`inline-flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-semibold transition shadow-xs ${
-              showFiltersDrawer || activeFiltersCount > 0
-                ? 'bg-[#0b1329] text-white hover:bg-slate-800'
-                : 'bg-white text-slate-700 hover:bg-slate-50 border border-slate-200'
-            }`}
-          >
-            <SlidersHorizontal className="w-3.5 h-3.5" />
-            <span>Filters</span>
-            {activeFiltersCount > 0 && (
-              <span className="w-5 h-5 rounded-full bg-blue-500 text-white text-[10px] font-bold flex items-center justify-center ml-0.5">
-                {activeFiltersCount}
+        {/* View Mode Toggle: Fund Family Grouping vs Flat AMFI Master */}
+        <div className="flex flex-wrap items-center gap-2.5">
+          <div className="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200/90">
+            <button
+              type="button"
+              onClick={() => updateQuery({ group_by: 'family', page: 1 })}
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center space-x-1.5 ${
+                groupByParam === 'family'
+                  ? 'bg-white text-slate-900 shadow-xs border border-slate-200/80'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <Layers className="w-3.5 h-3.5 text-blue-600" />
+              <span>Fund Families ({totalFamiliesDisplay ? totalFamiliesDisplay.toLocaleString('en-IN') : '...'})</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => updateQuery({ group_by: 'scheme', page: 1 })}
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center space-x-1.5 ${
+                groupByParam === 'scheme'
+                  ? 'bg-white text-slate-900 shadow-xs border border-slate-200/80'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <Building2 className="w-3.5 h-3.5 text-slate-500" />
+              <span>
+                All AMFI Variants (
+                {totalSchemesDisplay !== null && totalSchemesDisplay !== undefined
+                  ? totalSchemesDisplay.toLocaleString('en-IN')
+                  : '...'}
+                )
               </span>
-            )}
+            </button>
+          </div>
+
+          {/* Quick Refresh Button */}
+          <button
+            onClick={loadFunds}
+            className="p-2 text-slate-500 hover:text-slate-800 rounded-xl hover:bg-slate-100 transition border border-slate-200 bg-white"
+            title="Refresh mutual fund data"
+          >
+            <RotateCcw className="w-4 h-4" />
           </button>
         </div>
       </div>
 
-      {/* Statutory Freshness Alert Banner */}
-      <div className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 flex flex-col md:flex-row md:items-center justify-between gap-3 text-xs text-slate-600">
-        <div className="flex items-start md:items-center space-x-2.5">
-          <Info className="w-4 h-4 text-blue-600 shrink-0 mt-0.5 md:mt-0" />
-          <div className="leading-relaxed">
-            <span className="font-semibold text-slate-900">Current Statutory Status:</span>{' '}
-            Latest verified AMC portfolio disclosures reflect official filings as of{' '}
-            <span className="font-bold text-slate-900 underline decoration-emerald-500/50">
-              {freshness.latestPortfolioMonthFormatted || '30 Sep 2026'}
-            </span>{' '}
-            ({freshness.verifiedSchemesCount || 57} verified schemes). Subsequent October 2026 statutory portfolio disclosures are pending AMC portal releases under SEBI (Mutual Funds) Regulations, 2026 and SEBI Master Circular dated March 20, 2026 (Paragraph 6.1.1: 10 calendar days from month-end). Daily NAV valuations reflect AMFI filings through{' '}
-            <span className="font-bold text-slate-900">
-              {freshness.latestNavDateFormatted || '05 Nov 2026'}
-            </span>.
-          </div>
-        </div>
-        <div className="flex items-center space-x-2 shrink-0 self-end md:self-auto font-mono text-[11px] text-slate-500 bg-white px-2.5 py-1 rounded-lg border border-slate-200">
-          <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-          <span>Application Date: {freshness.currentDateFormatted || '07 Nov 2026'}</span>
-        </div>
-      </div>
-
-      {/* 2. Four Premium Summary Cards in One Row */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-        {/* Card 1: TOTAL SCHEMES */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+      {/* 2. Top Metric Cards: Clean Institutional Financial Dashboard Style */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {/* Metric 1: Total Fund Families */}
+        <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              TOTAL SCHEMES
+              TOTAL FUND FAMILIES
             </span>
-            <div className="w-8 h-8 rounded-lg bg-cyan-50 flex items-center justify-center text-cyan-600 border border-cyan-100">
-              <Layers className="w-4 h-4" />
-            </div>
+            <Layers className="w-4 h-4 text-blue-600" />
           </div>
-          <div className="flex items-baseline space-x-2 mt-3">
-            <span className="text-3xl font-extrabold text-slate-900 font-mono tracking-tight">
-              {totalSchemes.toLocaleString('en-IN')}
-            </span>
-            <span className="text-xs text-slate-500 font-medium">Schemes</span>
-          </div>
-          <p className="text-[11px] text-slate-400 mt-1.5 font-medium">
-            Official AMFI Master Registry
-          </p>
-        </div>
-
-        {/* Card 2: FILTERED FAMILY AUM */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
-          <div className="flex items-center justify-between">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              FILTERED FAMILY AUM
-            </span>
-            <div className="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-600 border border-emerald-100">
-              <TrendingUp className="w-4 h-4" />
-            </div>
-          </div>
-          <div className="flex items-baseline space-x-1.5 mt-3">
+          <div className="flex items-baseline space-x-1.5 mt-2.5">
             <span className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-mono tracking-tight">
-              {filteredFamilyAum > 0 ? `₹${Math.round(filteredFamilyAum).toLocaleString('en-IN')}` : '—'}
+              {totalFamiliesDisplay !== null && totalFamiliesDisplay !== undefined
+                ? totalFamiliesDisplay.toLocaleString('en-IN')
+                : '—'}
             </span>
-            {filteredFamilyAum > 0 && <span className="text-xs text-slate-500 font-medium">Cr</span>}
+            <span className="text-xs text-slate-500 font-medium">Distinct Families</span>
           </div>
-          <p className="text-[11px] text-slate-400 mt-1.5 font-medium">
-            {filteredFamilyAum > 0
-              ? `Deduplicated scheme corpus (${pagination?.totalVerifiedFamilies ?? '—'} families)`
-              : 'AUM pending disclosure'}
+          <p className="text-[11px] text-slate-400 mt-1">
+            Unique underlying mutual fund portfolios
           </p>
         </div>
 
-        {/* Card 3: AVG. EXPENSE RATIO */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+        {/* Metric 2: Total AMFI Schemes */}
+        <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              AVG. EXPENSE RATIO
+              TOTAL AMFI SCHEMES
             </span>
-            <div className="w-8 h-8 rounded-lg bg-purple-50 flex items-center justify-center text-purple-600 border border-purple-100">
-              <Percent className="w-4 h-4" />
-            </div>
+            <Building2 className="w-4 h-4 text-indigo-600" />
           </div>
-          <div className="flex items-baseline space-x-1 mt-3">
+          <div className="flex items-baseline space-x-1.5 mt-2.5">
+            <span className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-mono tracking-tight">
+              {totalSchemesDisplay ? totalSchemesDisplay.toLocaleString('en-IN') : '—'}
+            </span>
+            <span className="text-xs text-slate-500 font-medium">Registered Variants</span>
+          </div>
+          <p className="text-[11px] text-slate-400 mt-1">
+            Direct & Regular plans across Growth and IDCW
+          </p>
+        </div>
+
+        {/* Metric 3: Verified Portfolios (Current 2026 + Historical Segregation) */}
+        <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs">
+          <div className="flex items-center justify-between">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
+              PORTFOLIO COVERAGE
+            </span>
+            <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+          </div>
+          <div className="flex items-baseline space-x-2 mt-2.5">
             <span className="text-2xl sm:text-3xl font-extrabold text-emerald-600 font-mono tracking-tight">
-              {avgExpenseRatio !== null ? `${avgExpenseRatio}%` : '—'}
+              {freshness.verifiedSchemesCount !== null && freshness.verifiedSchemesCount !== undefined
+                ? Number(freshness.verifiedSchemesCount).toLocaleString('en-IN')
+                : '—'}
+            </span>
+            <span className="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
+              Current Verified
             </span>
           </div>
-          <p className="text-[11px] text-slate-400 mt-1.5 font-medium">
-            {avgExpenseRatio !== null ? 'Disclosed direct TER average' : 'TER pending disclosure'}
+          <div className="mt-1 flex items-center space-x-1.5 text-xs text-slate-500 font-medium">
+            <span>+</span>
+            <span className="font-semibold text-amber-600">
+              {freshness.historicalSchemesCount !== null && freshness.historicalSchemesCount !== undefined
+                ? `${Number(freshness.historicalSchemesCount).toLocaleString('en-IN')} Historical`
+                : '— Historical'}
+            </span>
+            <span className="text-slate-400">
+              (
+              {freshness.totalVerifiedUniverse !== null && freshness.totalVerifiedUniverse !== undefined
+                ? `${Number(freshness.totalVerifiedUniverse).toLocaleString('en-IN')} Combined`
+                : '—'}
+              )
+            </span>
+          </div>
+          <p className="text-[11px] text-slate-400 mt-1">
+            {freshness.verifiedSchemesCount !== null && freshness.verifiedSchemesCount !== undefined
+              ? `${Number(freshness.verifiedSchemesCount).toLocaleString('en-IN')} current • ${Number(freshness.historicalSchemesCount ?? 0).toLocaleString('en-IN')} historical`
+              : 'Statutory AMC disclosures'}
+            {verifiedFamiliesCount !== null ? ` • ${verifiedFamiliesCount.toLocaleString('en-IN')} Families` : ''}
           </p>
         </div>
 
-        {/* Card 4: PORTFOLIO AS-OF */}
-        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+        {/* Metric 4: Family AUM Corpus */}
+        <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs">
           <div className="flex items-center justify-between">
             <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-              PORTFOLIO AS-OF
+              FAMILY AUM CORPUS
             </span>
-            <div className="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center text-amber-600 border border-amber-100">
-              <Calendar className="w-4 h-4" />
-            </div>
+            <Coins className="w-4 h-4 text-purple-600" />
           </div>
-          <div className="flex items-baseline space-x-1.5 mt-3">
-            <span className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-mono tracking-tight">
-              {freshness.latestPortfolioMonthFormatted || '30 Sep 2026'}
+          <div className="flex items-baseline space-x-1.5 mt-2.5">
+            <span className="text-2xl sm:text-3xl font-extrabold text-blue-600 font-mono tracking-tight">
+              {familyAumFormatted}
             </span>
           </div>
-          <p className="text-[11px] text-slate-500 mt-1.5 font-medium">
-            Latest verified disclosure • Oct 2026 pending
+          <p className="text-[11px] text-slate-400 mt-1">
+            Deduplicated underlying corpus across all plans
           </p>
         </div>
       </div>
 
-      {/* 3. Category Tabs */}
-      <div className="flex items-center space-x-2 overflow-x-auto pb-1 scrollbar-none">
-        {CATEGORY_TABS.map((tab) => {
-          const isActive = categoryTabParam === tab.id;
-          const count = categoryCounts[tab.id];
-          return (
-            <button
-              key={tab.id}
-              onClick={() => {
-                updateQuery({ tab: tab.id, page: 1 });
-              }}
-              className={`inline-flex items-center px-4 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all shadow-xs ${
-                isActive
-                  ? 'bg-[#0b1329] text-white shadow-sm ring-1 ring-slate-900'
-                  : 'bg-white hover:bg-slate-50 text-slate-600 border border-slate-200/80'
-              }`}
-            >
-              <span>{tab.label}</span>
-              {count !== undefined && (
-                <span
-                  className={`ml-2 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full ${
-                    isActive
-                      ? 'bg-white/20 text-white'
-                      : 'bg-slate-100 text-slate-500'
-                  }`}
-                >
-                  {count.toLocaleString('en-IN')}
-                </span>
-              )}
-            </button>
-          );
-        })}
-      </div>
-
-      {/* 4. Large Search Bar & Sort Controls */}
-      <div className="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] space-y-4">
-        {/* Search Row */}
-        <form onSubmit={handleSearchSubmit} className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
-          <div className="relative flex-1">
-            <Search className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
+      {/* 3. Search Bar, AMC Filter & Category Pills */}
+      <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs space-y-3.5">
+        <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3">
+          {/* Search Input */}
+          <form onSubmit={handleSearchSubmit} className="flex-1 relative">
+            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               type="text"
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
-              placeholder="Search by scheme name, AMFI code (e.g. 122639), or ISIN (e.g. INF200K01123)..."
-              className="w-full bg-slate-50/70 border border-slate-200 rounded-xl pl-11 pr-10 py-2.5 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100 transition shadow-inner"
+              placeholder="Search by fund family, AMFI code (e.g. 122639), ISIN, or AMC house..."
+              className="w-full pl-9 pr-8 py-2 bg-slate-50 border border-slate-200 rounded-lg text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:bg-white transition"
             />
             {searchInput && (
               <button
@@ -456,85 +473,143 @@ export default function FundExplorer() {
                   setSearchInput('');
                   updateQuery({ search: '', page: 1 });
                 }}
-                className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 text-xs font-semibold"
               >
-                <X className="w-4 h-4" />
+                ✕
               </button>
             )}
+          </form>
+
+          {/* AMC Selector */}
+          <div className="w-full md:w-64">
+            <select
+              value={amcParam}
+              onChange={(e) => updateQuery({ amc: e.target.value, page: 1 })}
+              className="w-full bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-blue-500 font-medium transition"
+            >
+              <option value="">All {amcs.length > 0 ? `${amcs.length} ` : ''}Registered AMCs</option>
+              {amcs.map((a) => (
+                <option key={a.code} value={a.code}>
+                  {a.name} ({a.schemeCount})
+                </option>
+              ))}
+            </select>
           </div>
 
-          <button
-            type="submit"
-            className="px-6 py-2.5 rounded-xl bg-[#0b1329] hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold shadow-xs transition flex items-center justify-center shrink-0"
-          >
-            Search
-          </button>
-
-          <button
-            type="button"
-            onClick={handleResetFilters}
-            className="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-600 border border-slate-200 text-xs sm:text-sm font-semibold transition flex items-center justify-center space-x-1.5 shrink-0"
-          >
-            <RotateCcw className="w-3.5 h-3.5" />
-            <span>Reset</span>
-          </button>
-        </form>
-
-        {/* Sort Controls & Count Row */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pt-3 border-t border-slate-100 text-xs">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="font-semibold text-slate-500 mr-1">Sort By:</span>
+          {/* Sort By Field */}
+          <div className="flex items-center space-x-2">
             <select
               value={sortByParam}
               onChange={(e) => updateQuery({ sort_by: e.target.value, page: 1 })}
-              className="bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-xs font-medium text-slate-700 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 shadow-xs"
+              className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-800 focus:outline-none focus:border-blue-500 font-medium"
             >
               {SORT_FIELD_OPTIONS.map((opt) => (
                 <option key={opt.value} value={opt.value}>
-                  {opt.label}
+                  Sort: {opt.label}
                 </option>
               ))}
             </select>
 
-            <select
-              value={sortOrderParam}
-              onChange={(e) => updateQuery({ sort_order: e.target.value, page: 1 })}
-              className="bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-xs font-medium text-slate-700 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 shadow-xs"
+            <button
+              type="button"
+              onClick={() => updateQuery({ sort_order: sortOrderParam === 'asc' ? 'desc' : 'asc', page: 1 })}
+              className="p-2 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition"
+              title={`Switch to ${sortOrderParam === 'asc' ? 'Descending' : 'Ascending'}`}
             >
-              {SORT_ORDER_OPTIONS.map((opt) => (
-                <option key={opt.value} value={opt.value}>
-                  {opt.label}
-                </option>
-              ))}
-            </select>
-          </div>
+              <ArrowUpDown className="w-4 h-4" />
+            </button>
 
-          <div className="text-xs text-slate-500 font-mono">
-            Showing page {pageParam} of {pagination ? pagination.totalPages.toLocaleString('en-IN') : 1} ({totalSchemes.toLocaleString('en-IN')} total schemes)
+            {/* Filter Drawer Toggle */}
+            <button
+              type="button"
+              onClick={() => setShowFiltersDrawer((prev) => !prev)}
+              className={`flex items-center space-x-1.5 px-3 py-2 rounded-lg border text-xs font-semibold transition ${
+                showFiltersDrawer || activeFiltersCount > 0
+                  ? 'bg-blue-50 border-blue-300 text-blue-700'
+                  : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100'
+              }`}
+            >
+              <SlidersHorizontal className="w-3.5 h-3.5" />
+              <span>Filters</span>
+              {activeFiltersCount > 0 && (
+                <span className="w-4 h-4 rounded-full bg-blue-600 text-white text-[10px] flex items-center justify-center font-mono">
+                  {activeFiltersCount}
+                </span>
+              )}
+            </button>
           </div>
         </div>
 
-        {/* Expandable Filters Drawer */}
+        {/* Category Tabs */}
+        <div className="flex items-center space-x-1 border-t border-slate-100 pt-3 overflow-x-auto">
+          {CATEGORY_TABS.map((tab) => {
+            const isActive = categoryTabParam === tab.id;
+            const count = categoryCounts
+              ? (tab.id === 'all' ? categoryCounts.all : categoryCounts[tab.id.toLowerCase()])
+              : null;
+
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => updateQuery({ tab: tab.id, page: 1 })}
+                className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition whitespace-nowrap flex items-center space-x-1.5 ${
+                  isActive
+                    ? 'bg-slate-900 text-white shadow-xs'
+                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
+                }`}
+              >
+                <span>{tab.label}</span>
+                {count !== null && count !== undefined && (
+                  <span
+                    className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
+                      isActive ? 'bg-slate-800 text-slate-200' : 'bg-slate-200 text-slate-600'
+                    }`}
+                  >
+                    {count.toLocaleString('en-IN')}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* 4. Complete Filter Section: Plan, Option, Status, AUM & TER Range */}
         {showFiltersDrawer && (
-          <div className="pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 bg-slate-50/60 p-4 rounded-xl border border-slate-100">
+          <div className="pt-3 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-3 bg-slate-50/80 p-3.5 rounded-xl border border-slate-200/90 text-xs">
+            {/* Direct / Regular Plan Filter */}
             <div>
               <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono">
-                Asset Management Company (AMC)
+                Plan Type
               </label>
               <select
-                value={amcParam}
-                onChange={(e) => updateQuery({ amc: e.target.value, page: 1 })}
-                className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-700 focus:outline-none focus:border-blue-500 shadow-xs"
+                value={planTypeParam}
+                onChange={(e) => updateQuery({ plan: e.target.value, page: 1 })}
+                className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-800 focus:outline-none focus:border-blue-500"
               >
-                <option value="">All AMCs ({amcList.length || 56})</option>
-                {amcList.map((amc) => (
-                  <option key={amc.code || amc.id} value={amc.code}>
-                    {amc.name} ({amc.schemeCount})
-                  </option>
-                ))}
+                <option value="all">All Plans (Direct & Regular)</option>
+                <option value="Direct">Direct Plans Only</option>
+                <option value="Regular">Regular Plans Only</option>
               </select>
             </div>
 
+            {/* Growth / IDCW Option Filter */}
+            <div>
+              <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono">
+                Option Type
+              </label>
+              <select
+                value={optionTypeParam}
+                onChange={(e) => updateQuery({ option: e.target.value, page: 1 })}
+                className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-800 focus:outline-none focus:border-blue-500"
+              >
+                <option value="all">All Options (Growth & IDCW)</option>
+                <option value="Growth">Growth Option</option>
+                <option value="IDCW">IDCW (Dividend) Option</option>
+              </select>
+            </div>
+
+            {/* Verification Status */}
             <div>
               <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono">
                 Portfolio Status
@@ -542,7 +617,7 @@ export default function FundExplorer() {
               <select
                 value={portfolioStatusParam}
                 onChange={(e) => updateQuery({ portfolio_status: e.target.value, page: 1 })}
-                className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-700 focus:outline-none focus:border-blue-500 shadow-xs"
+                className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-800 focus:outline-none focus:border-blue-500"
               >
                 {PORTFOLIO_STATUS_OPTIONS.map((opt) => (
                   <option key={opt.value} value={opt.value}>
@@ -552,6 +627,7 @@ export default function FundExplorer() {
               </select>
             </div>
 
+            {/* Min AUM (₹ Cr) */}
             <div>
               <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono">
                 Min AUM (₹ Cr)
@@ -560,11 +636,12 @@ export default function FundExplorer() {
                 type="number"
                 value={minAumParam}
                 onChange={(e) => updateQuery({ min_aum: e.target.value, page: 1 })}
-                placeholder="e.g. 1000"
-                className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 shadow-xs"
+                placeholder="e.g. 500"
+                className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500"
               />
             </div>
 
+            {/* Max AUM (₹ Cr) */}
             <div>
               <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono">
                 Max AUM (₹ Cr)
@@ -574,282 +651,372 @@ export default function FundExplorer() {
                 value={maxAumParam}
                 onChange={(e) => updateQuery({ max_aum: e.target.value, page: 1 })}
                 placeholder="e.g. 50000"
-                className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 shadow-xs"
+                className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500"
               />
             </div>
 
-            <div>
-              <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono">
-                Min TER (%)
-              </label>
-              <input
-                type="number"
-                step="0.01"
-                value={minTerParam}
-                onChange={(e) => updateQuery({ min_expense_ratio: e.target.value, page: 1 })}
-                placeholder="e.g. 0.20"
-                className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 shadow-xs"
-              />
-            </div>
-
-            <div>
-              <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono">
-                Max TER (%)
-              </label>
-              <input
-                type="number"
-                step="0.01"
-                value={maxTerParam}
-                onChange={(e) => updateQuery({ max_expense_ratio: e.target.value, page: 1 })}
-                placeholder="e.g. 1.50"
-                className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 shadow-xs"
-              />
-            </div>
-
-            <div className="flex items-end sm:col-span-2 md:col-span-3 lg:col-span-4">
-              <button
-                type="button"
-                onClick={() => {
-                  updateQuery({
-                    amc: '',
-                    portfolio_status: '',
-                    min_aum: '',
-                    max_aum: '',
-                    min_expense_ratio: '',
-                    max_expense_ratio: '',
-                    page: 1,
-                  });
-                }}
-                className="w-full sm:w-auto py-2 px-4 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-semibold transition text-center"
-              >
-                Clear Advanced Filters
-              </button>
+            {/* Expense Ratio Range & Reset */}
+            <div className="sm:col-span-2 lg:col-span-2 flex flex-col justify-end">
+              <div className="flex items-end gap-2">
+                <div className="flex-1 min-w-0">
+                  <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono whitespace-nowrap">
+                    Min TER (%)
+                  </label>
+                  <input
+                    type="number"
+                    step="0.05"
+                    min="0"
+                    value={minTerParam}
+                    onChange={(e) => updateQuery({ min_expense_ratio: e.target.value, page: 1 })}
+                    placeholder="0.00"
+                    className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500"
+                  />
+                </div>
+                <div className="flex-1 min-w-0">
+                  <label className="block text-[11px] font-bold text-slate-600 mb-1 font-mono whitespace-nowrap">
+                    Max TER (%)
+                  </label>
+                  <input
+                    type="number"
+                    step="0.05"
+                    min="0"
+                    value={maxTerParam}
+                    onChange={(e) => updateQuery({ max_expense_ratio: e.target.value, page: 1 })}
+                    placeholder="1.25"
+                    className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500"
+                  />
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    updateQuery({
+                      amc: '',
+                      plan: 'all',
+                      option: 'all',
+                      portfolio_status: '',
+                      min_aum: '',
+                      max_aum: '',
+                      min_expense_ratio: '',
+                      max_expense_ratio: '',
+                      page: 1,
+                    });
+                  }}
+                  className="py-1.5 px-3 rounded-lg bg-slate-200 hover:bg-rose-50 hover:text-rose-700 text-slate-700 font-semibold text-xs transition shrink-0"
+                  title="Reset all filters"
+                >
+                  Clear
+                </button>
+              </div>
+              {(isAumRangeInvalid || isTerRangeInvalid) && (
+                <p className="text-[10px] text-amber-700 font-mono mt-1">
+                  Min value exceeds Max value — adjust range to apply.
+                </p>
+              )}
             </div>
           </div>
         )}
       </div>
 
-      {/* 5. Error state */}
-      {error && <ErrorMessage title="Failed to load funds" message={error} onRetry={loadFunds} />}
+      {/* 5. Error Banner */}
+      {error && <ErrorMessage title="Failed to load mutual funds" message={error} onRetry={loadFunds} />}
 
-      {/* AMFI Duplicate ISIN Search Disambiguation Banner */}
-      {activeDuplicateSearch && (
-        <div className="bg-amber-50/90 border border-amber-300 rounded-2xl p-4 sm:p-5 shadow-xs space-y-2">
-          <div className="flex items-start space-x-3">
-            <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-            <div className="flex-1">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h4 className="text-sm font-bold text-amber-900">
-                  AMFI Official Source Disambiguation: Shared ISIN {activeDuplicateSearch.isin}
-                </h4>
-                <span className="text-[11px] font-mono font-semibold px-2 py-0.5 rounded bg-amber-100 text-amber-800 border border-amber-300">
-                  {activeDuplicateSearch.allSchemes.length} Distinct AMFI Schemes
-                </span>
-              </div>
-              <p className="text-xs text-amber-800 mt-1 leading-relaxed">
-                {activeDuplicateSearch.explanation} Both schemes are preserved as authentic, separate statutory records below with distinct scheme codes and NAV valuations.
-              </p>
-              <div className="mt-2.5 flex flex-wrap gap-2 text-xs font-mono">
-                {activeDuplicateSearch.allSchemes.map((s) => (
-                  <span
-                    key={s.schemeCode}
-                    className="px-2.5 py-1 rounded-lg bg-white border border-amber-200 text-slate-800 shadow-2xs"
-                  >
-                    <span className="font-bold text-amber-900">{s.distinguishingSeries}:</span> AMFI {s.schemeCode} ({s.planType} {s.optionType}) • Historic NAV: ₹{s.historicNav}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* 6. Premium Fund Directory Table */}
-      <div className="bg-white rounded-2xl border border-slate-200/90 shadow-[0_1px_3px_rgba(0,0,0,0.03)] overflow-hidden">
+      {/* 6. Main Professional Table */}
+      <div className="bg-white rounded-xl border border-slate-200/90 shadow-xs overflow-hidden">
         {loading ? (
-          <TableSkeleton rows={8} cols={7} />
+          <TableSkeleton rows={8} cols={8} />
         ) : displayedFunds.length === 0 ? (
           <div className="text-center py-16 px-4">
-            <Building2 className="w-12 h-12 text-slate-300 mx-auto mb-3" />
-            <h3 className="text-base font-bold text-slate-800">No mutual funds match criteria</h3>
+            <Building2 className="w-10 h-10 text-slate-300 mx-auto mb-3" />
+            <h3 className="text-sm font-bold text-slate-800">No mutual funds match criteria</h3>
             <p className="text-xs text-slate-400 mt-1 max-w-sm mx-auto">
-              Try adjusting your search keywords, category tab, or clearing the active filters.
+              Try adjusting your search terms, category tabs, or clearing your active filters.
             </p>
             <button
               onClick={handleResetFilters}
-              className="mt-4 px-4 py-2 bg-[#0b1329] hover:bg-slate-800 text-white rounded-xl text-xs font-semibold shadow-xs"
+              className="mt-4 px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-semibold shadow-xs transition"
             >
-              Reset All Filters
+              Reset Filters
             </button>
           </div>
         ) : (
           <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse min-w-[850px]">
+            <table className="w-full text-left border-collapse min-w-[820px] xl:min-w-0">
               <thead>
-                <tr className="bg-slate-50/95 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500 font-mono sticky top-0 z-10">
-                  <th scope="col" className="py-3.5 px-5 min-w-[300px]">SCHEME & AMC</th>
-                  <th scope="col" className="py-3.5 px-4 min-w-[160px]">CATEGORY</th>
-                  <th scope="col" className="py-3.5 px-4 text-right min-w-[110px]">LATEST NAV</th>
-                  <th scope="col" className="py-3.5 px-4 text-center min-w-[120px]">EXPENSE RATIO</th>
-                  <th scope="col" className="py-3.5 px-4 text-right min-w-[140px]">AUM (₹ CR)</th>
-                  <th scope="col" className="py-3.5 px-4 text-center min-w-[130px]">RISKOMETER</th>
-                  <th scope="col" className="py-3.5 px-5 text-right min-w-[110px]">ACTION</th>
+                <tr className="bg-slate-50/90 border-b border-slate-200 text-[10px] font-bold uppercase tracking-wider text-slate-500 font-mono sticky top-0 z-10">
+                  {groupByParam === 'family' && (
+                    <th scope="col" className="w-8 py-3 pl-2.5 pr-1 text-center"></th>
+                  )}
+                  <th scope="col" className="py-3 px-2.5 min-w-[190px]">
+                    {groupByParam === 'family' ? 'FUND FAMILY' : 'SCHEME & AMC'}
+                  </th>
+                  <th scope="col" className="py-3 px-2.5 max-w-[140px]">AMC</th>
+                  <th scope="col" className="py-3 px-2">CATEGORY</th>
+                  <th scope="col" className="py-3 px-2.5 text-right whitespace-nowrap">AUM (₹ CR)</th>
+                  <th scope="col" className="py-3 px-2 text-center whitespace-nowrap">TER</th>
+                  <th scope="col" className="py-3 px-2 text-right whitespace-nowrap">NAV</th>
+                  <th scope="col" className="py-3 px-2 text-center whitespace-nowrap">PLANS</th>
+                  <th scope="col" className="py-3 px-2 text-center whitespace-nowrap">PORTFOLIO STATUS</th>
+                  <th scope="col" className="py-3 px-2.5 text-right whitespace-nowrap">ACTION</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100 text-xs">
                 {displayedFunds.map((fund) => {
-                  const isPortfolioVerified = fund.portfolioStatus === 'PORTFOLIO_VERIFIED';
-                  const duplicateInfo = fund.isin ? getIsinDisambiguation(fund.isin, fund.schemeCode) : null;
+                  const isFamily = Boolean(fund.isFamilyGroup && fund.variants);
+                  const isExpanded = expandedFamilies.has(fund.familyKey);
+                  const isPortfolioVerified = fund.portfolioStatus === 'PORTFOLIO_VERIFIED' || fund.portfolioStatus === 'HISTORICAL_DISCLOSURE_ONLY';
+                  const variantsToDisplay = fund.filteredVariants || fund.variants || [];
+
+                  // Determine available plans summary
+                  const hasDirect = variantsToDisplay.some((v) => v.planType?.toLowerCase() === 'direct') || fund.planType === 'Direct';
+                  const hasRegular = variantsToDisplay.some((v) => v.planType?.toLowerCase() === 'regular') || fund.planType === 'Regular';
+                  const hasGrowth = variantsToDisplay.some((v) => v.optionType?.toLowerCase().includes('growth')) || fund.optionType === 'Growth';
+                  const hasIdcw = variantsToDisplay.some((v) => v.optionType?.toLowerCase().includes('idcw')) || fund.optionType === 'IDCW';
 
                   return (
-                    <tr
-                      key={fund.id}
-                      className="hover:bg-slate-50/80 transition-colors group"
-                    >
-                      {/* Column 1: SCHEME & AMC */}
-                      <td className="py-4 px-5 max-w-md">
-                        <div className="flex flex-wrap items-center gap-1.5">
+                    <React.Fragment key={fund.id || fund.familyKey}>
+                      <tr className={`hover:bg-slate-50/70 transition-colors group ${isExpanded ? 'bg-blue-50/20' : ''}`}>
+                        {/* Family Expand Chevron */}
+                        {groupByParam === 'family' && (
+                          <td className="py-3 pl-2.5 pr-1 text-center">
+                            {variantsToDisplay.length > 1 ? (
+                              <button
+                                type="button"
+                                onClick={() => toggleFamilyExpand(fund.familyKey)}
+                                className="p-1 rounded-md text-slate-400 hover:text-blue-600 hover:bg-blue-100 transition"
+                                title={`${isExpanded ? 'Collapse' : 'Expand'} ${variantsToDisplay.length} variants`}
+                              >
+                                {isExpanded ? (
+                                  <ChevronDown className="w-4 h-4 text-blue-600" />
+                                ) : (
+                                  <ChevronRight className="w-4 h-4" />
+                                )}
+                              </button>
+                            ) : (
+                              <span className="w-4 h-4 inline-block text-slate-300">•</span>
+                            )}
+                          </td>
+                        )}
+
+                        {/* Column 1: Fund Family Name */}
+                        <td className="py-3 px-2.5 max-w-[230px]">
                           <Link
                             to={`/funds/${fund.id}`}
                             state={{ from: searchParams.toString() }}
-                            className="font-bold text-sm text-slate-900 group-hover:text-blue-600 transition-colors inline-block"
+                            className="font-bold text-slate-900 group-hover:text-blue-600 transition-colors block text-[13px] leading-snug"
                           >
                             {fund.schemeName}
                           </Link>
-                          {fund.planType && <PlanBadge plan={fund.planType} />}
-                          {fund.optionType && <OptionBadge option={fund.optionType} />}
-                          {duplicateInfo?.schemeInfo?.distinguishingSeries && (
-                            <span
-                              className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300 shadow-2xs"
-                              title="Distinguishing Series / Tranche in AMFI Master"
-                            >
-                              {duplicateInfo.schemeInfo.distinguishingSeries}
-                            </span>
-                          )}
-                        </div>
 
-                        {/* AMC & Identifiers */}
-                        <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
-                          <span className="text-xs text-slate-500 font-medium">
-                            {fund.amc?.name || 'Asset Management'}
-                          </span>
-                          <span className="text-[10px] font-mono font-medium px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">
-                            AMFI: {fund.schemeCode}
-                          </span>
-                          {fund.isin && (
-                            <span className="text-[10px] font-mono font-medium px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 border border-slate-200">
-                              ISIN: {fund.isin}
-                            </span>
-                          )}
-                          {duplicateInfo && (
-                            <IsinDisambiguationBadge size="sm" title={duplicateInfo.explanation} />
-                          )}
-                        </div>
-
-                        {/* Verification & As-Of Badges */}
-                        <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
-                          <AmfiMasterBadge />
-                          <PortfolioStatusBadge isVerified={isPortfolioVerified} month="30 Sep 2026" />
-                          <NavDateBadge date={fund.navDate} />
-                        </div>
-
-                        {/* Duplicate ISIN Disambiguation Detail Strip */}
-                        {duplicateInfo && (
-                          <div className="mt-2.5 p-2.5 rounded-lg bg-amber-50/80 border border-amber-200/90 text-[11px] text-amber-900 leading-snug space-y-1">
-                            <div className="flex items-center space-x-1.5 font-bold text-amber-800">
-                              <AlertTriangle className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-                              <span>AMFI Dual-Scheme ISIN Disambiguation</span>
+                          {/* Flat mode badges or AMFI code */}
+                          {!isFamily && (
+                            <div className="flex items-center space-x-1.5 mt-1 font-mono text-[10px] text-slate-500">
+                              <span>AMFI: {fund.schemeCode}</span>
+                              {fund.isin && <span>• ISIN: {fund.isin}</span>}
                             </div>
-                            <div className="pl-5 space-y-0.5 text-slate-700">
-                              <div>
-                                <span className="font-semibold text-slate-800">Distinguishing Series / Tranche:</span>{' '}
-                                <span className="font-mono font-bold text-amber-900 bg-amber-100/90 px-1.5 py-0.5 rounded">
-                                  {duplicateInfo.schemeInfo?.distinguishingSeries || 'Distinguished in AMFI Master'}
-                                </span>
-                              </div>
-                              {duplicateInfo.schemeInfo?.siblingCode && (
-                                <div className="text-[10px] text-slate-500 font-mono">
-                                  Shares ISIN with AMFI Code{' '}
-                                  <Link
-                                    to={`/funds/${duplicateInfo.schemeInfo.siblingCode}`}
-                                    state={{ from: searchParams.toString() }}
-                                    className="font-semibold text-blue-600 hover:text-blue-800 underline"
-                                  >
-                                    {duplicateInfo.schemeInfo.siblingCode}
-                                  </Link>{' '}
-                                  ({duplicateInfo.schemeInfo.siblingName})
+                          )}
+                        </td>
+
+                        {/* Column 2: AMC */}
+                        <td className="py-3 px-2.5 text-slate-600 text-[11px] font-medium max-w-[140px]">
+                          {fund.amc?.name || 'Asset Management House'}
+                        </td>
+
+                        {/* Column 3: Category */}
+                        <td className="py-3 px-2 max-w-[130px]">
+                          <span className="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium bg-slate-100 text-slate-700 border border-slate-200 leading-tight">
+                            {fund.category}
+                          </span>
+                        </td>
+
+                        {/* Column 4: AUM (₹ Cr) */}
+                        <td className="py-3 px-2.5 text-right font-mono whitespace-nowrap">
+                          {fund.familyAumCrores !== null && fund.familyAumCrores !== undefined ? (
+                            <span className="font-bold text-slate-900 text-xs">
+                              ₹{Number(fund.familyAumCrores).toLocaleString('en-IN', { maximumFractionDigits: 1 })}
+                            </span>
+                          ) : (
+                            <span className="text-slate-400 italic text-[11px]">Not disclosed</span>
+                          )}
+                        </td>
+
+                        {/* Column 5: Expense Ratio */}
+                        <td className="py-3 px-2 text-center font-mono whitespace-nowrap">
+                          {fund.expenseRatio !== null && fund.expenseRatio !== undefined ? (
+                            <div>
+                              <span className="font-bold text-slate-800 bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200 text-[11px]">
+                                {Number(fund.expenseRatio).toFixed(2)}%
+                              </span>
+                              {isFamily && fund.minExpenseRatio !== null && fund.maxExpenseRatio !== null && fund.minExpenseRatio !== fund.maxExpenseRatio && (
+                                <div className="text-[9px] text-slate-400 mt-0.5 font-sans">
+                                  {fund.minExpenseRatio}%–{fund.maxExpenseRatio}%
                                 </div>
                               )}
                             </div>
-                          </div>
-                        )}
-                      </td>
+                          ) : (
+                            <span className="text-slate-400 italic text-[11px]">Not disclosed</span>
+                          )}
+                        </td>
 
-                      {/* Column 2: CATEGORY */}
-                      <td className="py-4 px-4">
-                        <span className="text-xs text-slate-600 font-medium leading-relaxed block max-w-xs">
-                          {fund.category}
-                        </span>
-                      </td>
-
-                      {/* Column 3: LATEST NAV */}
-                      <td className="py-4 px-4 text-right font-mono font-bold text-slate-900 text-sm">
-                        {formatCurrency(fund.latestNav)}
-                      </td>
-
-                      {/* Column 4: EXPENSE RATIO */}
-                      <td className="py-4 px-4 text-center">
-                        {fund.expenseRatio !== null ? (
-                          <span className="inline-block px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 font-mono text-xs font-bold">
-                            {formatPercentage(fund.expenseRatio)}
-                          </span>
-                        ) : (
-                          <span className="text-slate-400 font-mono text-xs">—</span>
-                        )}
-                      </td>
-
-                      {/* Column 5: AUM (₹ CR) */}
-                      <td className="py-4 px-4 text-right font-mono text-slate-900 text-sm">
-                        {(fund.familyAumCrores !== null || fund.aumCrores !== null) ? (
-                          <div className="flex flex-col items-end">
-                            <span className="font-bold">{formatAumCrores(fund.familyAumCrores ?? fund.aumCrores)}</span>
-                            {isPortfolioVerified && (
-                              <span
-                                className="text-[10px] font-sans font-medium text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded border border-emerald-200 mt-0.5"
-                                title="Verified scheme-family corpus (shared across Direct/Regular & Growth/IDCW options)"
-                              >
-                                Scheme Corpus
+                        {/* Column 6: NAV */}
+                        <td className="py-3 px-2 text-right font-mono whitespace-nowrap">
+                          {fund.latestNav !== null && fund.latestNav !== undefined ? (
+                            <div>
+                              <span className="font-extrabold text-slate-900 text-xs">
+                                ₹{Number(fund.latestNav).toFixed(2)}
                               </span>
-                            )}
-                          </div>
-                        ) : (
-                          <span
-                            className="text-xs font-normal text-slate-400 font-sans italic"
-                            title="Monthly portfolio disclosure pending statutory AMC ingestion"
+                              {fund.navDate && (
+                                <div className="text-[9px] text-slate-400 font-sans">
+                                  {fund.navDate.slice(0, 10)}
+                                </div>
+                              )}
+                            </div>
+                          ) : (
+                            <span className="text-slate-400 italic text-[11px]">Not disclosed</span>
+                          )}
+                        </td>
+
+                        {/* Column 7: Available Plans */}
+                        <td className="py-3 px-2 text-center whitespace-nowrap">
+                          {isFamily ? (
+                            <div className="flex flex-col items-center gap-1">
+                              <div className="flex items-center justify-center gap-1">
+                                {hasDirect && (
+                                  <span className="text-[9px] font-bold font-mono px-1.5 py-0.2 rounded bg-slate-900 text-white">
+                                    Direct
+                                  </span>
+                                )}
+                                {hasRegular && (
+                                  <span className="text-[9px] font-bold font-mono px-1.5 py-0.2 rounded bg-slate-100 text-slate-600 border border-slate-200">
+                                    Regular
+                                  </span>
+                                )}
+                              </div>
+                              <button
+                                type="button"
+                                onClick={() => toggleFamilyExpand(fund.familyKey)}
+                                className="text-[10px] font-mono text-blue-600 hover:underline"
+                              >
+                                {variantsToDisplay.length} {variantsToDisplay.length === 1 ? 'Variant' : 'Variants'}
+                              </button>
+                            </div>
+                          ) : (
+                            <div className="flex flex-wrap items-center justify-center gap-1">
+                              {fund.planType && <PlanBadge plan={fund.planType} />}
+                              {fund.optionType && <OptionBadge option={fund.optionType} />}
+                            </div>
+                          )}
+                        </td>
+
+                        {/* Column 8: Portfolio Status */}
+                        <td className="py-3 px-2 text-center">
+                          <PortfolioStatusBadge
+                            isVerified={isPortfolioVerified}
+                            month={fund.portfolioDate || fund.portfolioMonth || fund.primaryFund?.portfolioDate || null}
+                            reportingStatus={
+                              fund.reportingMonthStatus ||
+                              fund.primaryFund?.reportingMonthStatus ||
+                              (fund.isHistoricalOnly ? 'HISTORICAL_DISCLOSURE_ONLY' : fund.portfolioStatus)
+                            }
+                          />
+                        </td>
+
+                        {/* Column 9: Action Link */}
+                        <td className="py-3 px-2.5 text-right whitespace-nowrap">
+                          <Link
+                            to={`/funds/${fund.id}`}
+                            state={{ from: searchParams.toString() }}
+                            className="inline-flex items-center space-x-1 px-2 py-1 rounded-lg bg-slate-900 hover:bg-blue-600 text-white font-semibold text-[11px] transition shadow-2xs"
                           >
-                            Awaiting Disclosure
-                          </span>
-                        )}
-                      </td>
+                            <span>Holdings</span>
+                            <ChevronRight className="w-3 h-3" />
+                          </Link>
+                        </td>
+                      </tr>
 
-                      {/* Column 6: RISKOMETER */}
-                      <td className="py-4 px-4 text-center">
-                        <RiskBadge risk={fund.riskLevel || 'Very High'} />
-                      </td>
+                      {/* Expandable Section for Fund Family Variants */}
+                      {isFamily && isExpanded && (
+                        <tr className="bg-slate-50/70 border-b border-slate-200">
+                          <td colSpan={10} className="py-3 px-4 lg:pl-10">
+                            <div className="bg-white rounded-xl border border-slate-200 p-3.5 shadow-2xs space-y-2.5">
+                              <div className="flex items-center justify-between border-b border-slate-100 pb-2">
+                                <div className="flex items-center space-x-2">
+                                  <Layers className="w-4 h-4 text-blue-600" />
+                                  <h4 className="text-xs font-bold text-slate-900 uppercase font-mono tracking-wider">
+                                    All Plan & Option Variants: {fund.schemeName}
+                                  </h4>
+                                </div>
+                                <span className="text-[11px] font-mono text-slate-500 font-medium">
+                                  {variantsToDisplay.length} Registered AMFI Schemes
+                                </span>
+                              </div>
 
-                      {/* Column 7: ACTION */}
-                      <td className="py-4 px-5 text-right">
-                        <Link
-                          to={`/funds/${fund.id}`}
-                          state={{ from: searchParams.toString() }}
-                          aria-label={`View ${isPortfolioVerified ? 'Portfolio' : 'Scheme'} for ${fund.schemeName}`}
-                          className="inline-flex items-center space-x-1 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-blue-400 bg-white hover:bg-blue-50/60 text-slate-700 hover:text-blue-600 text-xs font-semibold shadow-2xs transition"
-                        >
-                          <span>{isPortfolioVerified ? 'View Portfolio' : 'View Scheme'}</span>
-                          <ArrowRight className="w-3.5 h-3.5" />
-                        </Link>
-                      </td>
-                    </tr>
+                              <div className="overflow-x-auto">
+                                <table className="w-full text-left border-collapse text-xs">
+                                  <thead>
+                                    <tr className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400 border-b border-slate-100">
+                                      <th className="py-2 px-3">PLAN & OPTION</th>
+                                      <th className="py-2 px-3">AMFI CODE</th>
+                                      <th className="py-2 px-3">ISIN</th>
+                                      <th className="py-2 px-3 text-right">LATEST NAV</th>
+                                      <th className="py-2 px-3 text-center">EXPENSE RATIO (TER)</th>
+                                      <th className="py-2 px-3 text-right">ACTION</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody className="divide-y divide-slate-100">
+                                    {variantsToDisplay.map((v) => (
+                                      <tr key={v.id} className="hover:bg-slate-50 transition-colors">
+                                        <td className="py-2 px-3 font-semibold text-slate-800 flex items-center space-x-2">
+                                          <PlanBadge plan={v.planType} />
+                                          <OptionBadge option={v.optionType} />
+                                          {v.isCurrentPlan && (
+                                            <span className="text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-800 border border-emerald-200 font-mono">
+                                              Primary
+                                            </span>
+                                          )}
+                                        </td>
+                                        <td className="py-2 px-3 font-mono font-bold text-slate-900">
+                                          {v.schemeCode}
+                                        </td>
+                                        <td className="py-2 px-3 font-mono text-slate-500">
+                                          {v.isin || '—'}
+                                        </td>
+                                        <td className="py-2 px-3 text-right font-mono font-bold text-slate-900">
+                                          {v.latestNav !== null ? `₹${Number(v.latestNav).toFixed(2)}` : 'Not disclosed'}
+                                          {v.navDate && (
+                                            <span className="block text-[10px] text-slate-400 font-sans font-normal">
+                                              {v.navDate}
+                                            </span>
+                                          )}
+                                        </td>
+                                        <td className="py-2 px-3 text-center font-mono">
+                                          {v.expenseRatio !== null ? (
+                                            <span className="font-bold text-slate-800 bg-slate-100 px-2 py-0.5 rounded border border-slate-200">
+                                              {Number(v.expenseRatio).toFixed(2)}%
+                                            </span>
+                                          ) : (
+                                            'Not disclosed'
+                                          )}
+                                        </td>
+                                        <td className="py-2 px-3 text-right">
+                                          <Link
+                                            to={`/funds/${v.id}`}
+                                            state={{ from: searchParams.toString() }}
+                                            className="inline-flex items-center space-x-1 px-2.5 py-1 rounded-md bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold text-[11px] transition"
+                                          >
+                                            <span>Inspect</span>
+                                            <ExternalLink className="w-3 h-3" />
+                                          </Link>
+                                        </td>
+                                      </tr>
+                                    ))}
+                                  </tbody>
+                                </table>
+                              </div>
+                            </div>
+                          </td>
+                        </tr>
+                      )}
+                    </React.Fragment>
                   );
                 })}
               </tbody>
@@ -857,13 +1024,39 @@ export default function FundExplorer() {
           </div>
         )}
 
-        {/* Pagination */}
-        {!loading && pagination && (
-          <div className="border-t border-slate-100 p-4 bg-slate-50/50">
-            <Pagination
-              pagination={pagination}
-              onPageChange={(p) => updateQuery({ page: p })}
-            />
+        {/* 7. Pagination Bar */}
+        {pagination && pagination.totalPages > 1 && (
+          <div className="py-3 px-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs bg-slate-50/60">
+            <span className="text-slate-500 font-medium">
+              Showing page <strong className="text-slate-800">{pagination.page}</strong> of{' '}
+              <strong className="text-slate-800">{pagination.totalPages}</strong> (
+              <strong className="text-slate-800 font-mono">{pagination.total?.toLocaleString('en-IN')}</strong>{' '}
+              {groupByParam === 'family' ? 'Fund Families' : 'AMFI Master Schemes'})
+            </span>
+
+            <div className="flex items-center space-x-2">
+              <button
+                type="button"
+                disabled={!pagination.hasPrev}
+                onClick={() => updateQuery({ page: pagination.page - 1 })}
+                className="px-3 py-1.5 rounded-lg border border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed transition shadow-2xs"
+              >
+                Previous
+              </button>
+
+              <span className="px-3 py-1.5 rounded-lg bg-slate-900 text-white font-bold font-mono">
+                {pagination.page}
+              </span>
+
+              <button
+                type="button"
+                disabled={!pagination.hasNext}
+                onClick={() => updateQuery({ page: pagination.page + 1 })}
+                className="px-3 py-1.5 rounded-lg border border-slate-200 bg-white font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed transition shadow-2xs"
+              >
+                Next
+              </button>
+            </div>
           </div>
         )}
       </div>

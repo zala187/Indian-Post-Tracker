@@ -1,5 +1,6 @@
 // Sync Logs Router: Ingestion and Audit Trail Endpoints
 import { listSyncLogs, getSyncSummary, retryFailedSync } from '../services/syncLogService.js';
+import { requirePrivilegedRole } from '../utils/rbac.js';
 import { sendBadRequest, sendSuccess } from '../utils/response.js';
 
 export default async function syncLogsRoutes(fastify) {
@@ -26,8 +27,9 @@ export default async function syncLogsRoutes(fastify) {
   /**
    * POST /api/sync-logs/retry
    * Action to attempt retry of failed schemes
+   * Protected: Requires server-side verified COMPLIANCE_OFFICER or ADMIN credentials.
    */
-  fastify.post('/sync-logs/retry', async (request, reply) => {
+  fastify.post('/sync-logs/retry', { preHandler: requirePrivilegedRole }, async (request, reply) => {
     try {
       const result = await retryFailedSync();
       // Returns 200 with honest status explaining why auto-retry is safely blocked
@@ -52,12 +54,19 @@ export default async function syncLogsRoutes(fastify) {
    * Retrieve ingestion and monthly disclosure sync history
    */
   fastify.get('/sync-logs', async (request, reply) => {
-    const { limit, status, fund_id } = request.query;
+    const { limit, page, status, fund_id, amc, search, execution_type } = request.query;
 
     if (limit !== undefined) {
       const parsedLimit = Number(limit);
       if (!Number.isInteger(parsedLimit) || parsedLimit < 1 || parsedLimit > 200) {
         return sendBadRequest(reply, "Query parameter 'limit' must be an integer between 1 and 200");
+      }
+    }
+
+    if (page !== undefined) {
+      const parsedPage = Number(page);
+      if (!Number.isInteger(parsedPage) || parsedPage < 1) {
+        return sendBadRequest(reply, "Query parameter 'page' must be a positive integer");
       }
     }
 
@@ -69,13 +78,17 @@ export default async function syncLogsRoutes(fastify) {
     }
 
     try {
-      const result = await listSyncLogs({ limit, status, fund_id });
+      const result = await listSyncLogs({ limit, page, status, fund_id, amc, search, execution_type });
 
       return reply.code(200).send({
         success: true,
         data: result.logs,
         total: result.total,
+        page: result.page,
         limit: result.limit,
+        totalPages: result.totalPages,
+        hasPrev: result.hasPrev,
+        hasNext: result.hasNext,
       });
     } catch (err) {
       request.log.error(err, 'Failed to retrieve sync logs');

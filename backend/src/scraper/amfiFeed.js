@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import axios from 'axios';
+import prisma from '../prisma.js';
 import { parseAmfiDate } from './dateUtils.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -154,4 +155,88 @@ export async function getAmfiMasterMap(options = {}) {
   }
   console.log(`[AMFI Feed] Parsed ${map.size} total schemes from AMFI.`);
   return map;
+}
+
+/**
+ * Downloads live AMFI feed, parses all dynamic schemes (without hardcoding),
+ * updates latestNav and navDate in isolated database, and creates a batchSyncLog.
+ *
+ * @param {object} [options]
+ * @param {number} [options.timeout=30000] - Download timeout in ms
+ * @param {number} [options.chunkSize=250] - Database update batch size
+ * @returns {Promise<object>} Sync summary containing dynamic scheme counts and update metrics
+ */
+export async function syncAmfiFeedToDatabase(options = {}) {
+  const startTime = Date.now();
+  console.log('[AMFI Daily Sync] Initiating live AMFI master feed update...');
+  const rawText = await downloadAmfiFeed(options);
+  const records = parseAmfiFeed(rawText);
+  const dynamicCount = records.length;
+  console.log(`[AMFI Daily Sync] Dynamically parsed ${dynamicCount} schemes from live AMFI source.`);
+
+  // Filter records with valid numeric NAV and date
+  const validNavRecords = records.filter(
+    (r) => r.schemeCode && r.latestNav !== null && !isNaN(r.latestNav) && r.navDate
+  );
+
+  // Read existing schemes in the active (isolated) database
+  const dbFunds = await prisma.mutualFund.findMany({
+    select: { id: true, schemeCode: true },
+  });
+  const dbFundMap = new Map(dbFunds.map((f) => [f.schemeCode, f.id]));
+
+  let updatedCount = 0;
+  const chunkSize = options.chunkSize || 250;
+
+  for (let i = 0; i < validNavRecords.length; i += chunkSize) {
+    const chunk = validNavRecords.slice(i, i + chunkSize);
+    const updates = [];
+
+    for (const r of chunk) {
+      const fundId = dbFundMap.get(r.schemeCode);
+      if (fundId) {
+        updates.push(
+          prisma.mutualFund.update({
+            where: { id: fundId },
+            data: {
+              latestNav: r.latestNav,
+              navDate: new Date(`${r.navDate}T00:00:00.000Z`),
+            },
+          })
+        );
+      }
+    }
+
+    if (updates.length > 0) {
+      await prisma.$transaction(updates);
+      updatedCount += updates.length;
+    }
+  }
+
+  const durationMs = Date.now() - startTime;
+
+  // Record audit execution in batch_sync_logs table
+  const syncLog = await prisma.batchSyncLog.create({
+    data: {
+      syncType: 'DAILY_NAV',
+      status: 'SUCCESS',
+      recordsProcessed: updatedCount,
+      source: AMFI_NAV_URL,
+      executionTimeMs: durationMs,
+      completedAt: new Date(),
+    },
+  });
+
+  console.log(
+    `[AMFI Daily Sync] Completed in ${(durationMs / 1000).toFixed(2)}s: ${dynamicCount} downloaded, ${updatedCount} updated in database (Log ID: ${syncLog.id}).`
+  );
+
+  return {
+    success: true,
+    totalDownloadedSchemes: dynamicCount,
+    validNavRecordsCount: validNavRecords.length,
+    updatedInDb: updatedCount,
+    executionTimeMs: durationMs,
+    logId: syncLog.id,
+  };
 }
