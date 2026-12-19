@@ -1,0 +1,22 @@
+{
+  "backup_type": "POSTGRESQL_PRODUCTION_FULL_DUMP",
+  "source_database": "mf_tracker",
+  "postgres_version": "PostgreSQL 18.6",
+  "timestamp": "2026-11-21T13:50:37.456Z",
+  "sql_backup_file": "production_mf_tracker_final_backup_20261121_191500.sql",
+  "sql_file_size_bytes": 13169254,
+  "sql_sha256": "0814af3303acd1fb79e378ea66865d7c6501f10e9966d6b353b2694a4704c14b",
+  "verified_tables": [
+    "amcs",
+    "mutual_funds",
+    "fund_holdings",
+    "securities",
+    "batch_sync_logs",
+    "metadata_audit_logs"
+  ],
+  "safety_guarantees": {
+    "zero_production_writes": true,
+    "read_only_access": true,
+    "isolated_restore_only": true
+  }
+}
