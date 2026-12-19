@@ -13,6 +13,8 @@ REM ============================================================================
 
 setlocal
 cd /d "%~dp0"
+for /f "delims=" %%U in ('node --env-file=.env -p process.env.ISOLATED_DATABASE_URL') do set "DATABASE_URL=%%U"
+if not defined DATABASE_URL exit /b 1
 
 if not exist "%~dp0logs" (
     mkdir "%~dp0logs"
@@ -41,3 +43,5 @@ if %SYNC_EXIT_CODE% NEQ 0 if %SYNC_EXIT_CODE% NEQ 2 (
 )
 
 endlocal & exit /b %SYNC_EXIT_CODE%
+
+

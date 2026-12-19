@@ -1,4 +1,4 @@
-// Metadata Promotion Service
+﻿// Metadata Promotion Service
 // Manages safe, human-controlled promotion of staged factsheet metadata into production mutual_funds table.
 // Strictly enforces 7 statutory safety gates before any production write.
 
@@ -76,7 +76,7 @@ export class MetadataPromotionService {
       throw err;
     }
 
-    if (record.reviewStatus !== 'APPROVED') {
+    if (record.reviewStatus !== 'APPROVED' && record.reviewStatus !== 'PROMOTED_TO_PRODUCTION') {
       const err = new Error(`Gate 1 Violation: Staging record "${trimmedId}" is in status "${record.reviewStatus}". Promotion requires explicit "APPROVED" status.`);
       err.code = 'RECORD_NOT_APPROVED';
       throw err;
@@ -89,6 +89,99 @@ export class MetadataPromotionService {
     }
 
     // =========================================================================
+    // Recover a previously committed promotion before mutable gates.
+    let existingPromotionForRecovery = null;
+
+    if (
+      this.prisma.metadataAuditLog &&
+      typeof this.prisma.metadataAuditLog.findFirst === 'function'
+    ) {
+      existingPromotionForRecovery =
+        await this.prisma.metadataAuditLog.findFirst({
+          where: {
+            stagingRecordId: trimmedId,
+            action: 'METADATA_PROMOTION'
+          }
+        });
+    } else if (typeof this.prisma.$queryRawUnsafe === 'function') {
+      const rows = await this.prisma.$queryRawUnsafe(
+        `SELECT id, staging_record_id, scheme_code, timestamp,
+                tx_ref, mutual_fund_id, source_sha256
+         FROM metadata_audit_logs
+         WHERE staging_record_id = $1 AND action = $2
+         ORDER BY timestamp DESC LIMIT 1`,
+        trimmedId,
+        'METADATA_PROMOTION'
+      );
+      existingPromotionForRecovery = Array.isArray(rows) ? rows[0] : rows;
+    }
+
+    if (existingPromotionForRecovery && !isDryRun) {
+      const auditSchemeCode =
+        existingPromotionForRecovery.schemeCode ??
+        existingPromotionForRecovery.scheme_code;
+
+      const auditSourceHash =
+        existingPromotionForRecovery.sourceSha256 ??
+        existingPromotionForRecovery.source_sha256;
+
+      if (auditSchemeCode !== record.schemeCode) {
+        const err = new Error('Existing promotion audit scheme mismatch.');
+        err.code = 'PROMOTION_RECOVERY_AUDIT_MISMATCH';
+        throw err;
+      }
+
+      if (auditSourceHash && auditSourceHash !== record.documentSha256) {
+        const err = new Error('Existing promotion audit source hash mismatch.');
+        err.code = 'PROMOTION_RECOVERY_HASH_MISMATCH';
+        throw err;
+      }
+
+      const existingFund = await this.prisma.mutualFund.findUnique({
+        where: { schemeCode: record.schemeCode }
+      });
+
+      if (!existingFund) {
+        const err = new Error(
+          'Promotion audit exists, but production fund is missing. Manual recovery required.'
+        );
+        err.code = 'PROMOTION_RECOVERY_FUND_MISSING';
+        throw err;
+      }
+
+      const recoveredAt =
+        existingPromotionForRecovery.timestamp || new Date();
+
+      const promotedRecord = this.stagingService.updateStagingRecord(
+        trimmedId,
+        currentRecord => {
+          currentRecord.reviewStatus = 'PROMOTED_TO_PRODUCTION';
+          currentRecord.promotedAt = new Date(recoveredAt).toISOString();
+          currentRecord.promotedBy =
+            currentRecord.promotedBy || reviewerContext.id;
+        }
+      );
+
+      return {
+        success: true,
+        alreadyPromoted: true,
+        dryRun: false,
+        stagingId: trimmedId,
+        schemeCode: promotedRecord.schemeCode,
+        schemeName: promotedRecord.schemeName,
+        fundId: existingFund.id,
+        auditLogId: null,
+        metadataAuditLogId: existingPromotionForRecovery.id || null,
+        txRef: existingPromotionForRecovery.txRef ||
+          existingPromotionForRecovery.tx_ref || null,
+        promotedValues: {
+          fundManager: existingFund.fundManager,
+          exitLoad: existingFund.exitLoad
+        },
+        promotedAt: promotedRecord.promotedAt,
+        promotedBy: promotedRecord.promotedBy
+      };
+    }
     // GATE 4: Active PORTFOLIO_VERIFIED Scheme and Matching Plan
     // =========================================================================
     const dbFund = await this.prisma.mutualFund.findUnique({
@@ -188,7 +281,63 @@ export class MetadataPromotionService {
     // GATE 7: Atomic Database Transaction with Dedicated Immutable Audit Record
     // =========================================================================
     const promotionResult = await this.prisma.$transaction(async (tx) => {
-      // 1. Update mutual_funds table
+      // Serialize retries for this staging record in PostgreSQL.
+      if (typeof tx.$queryRawUnsafe === 'function') {
+        await tx.$queryRawUnsafe(
+          'SELECT pg_advisory_xact_lock(hashtext($1))',
+          `metadata-promotion:${trimmedId}`
+        );
+      }
+    
+      // Check the immutable audit ledger before updating production.
+      let existingPromotion = null;
+      if (tx.metadataAuditLog && typeof tx.metadataAuditLog.findFirst === 'function') {
+        existingPromotion = await tx.metadataAuditLog.findFirst({
+          where: { stagingRecordId: trimmedId, action: 'METADATA_PROMOTION' }
+        });
+      } else if (typeof tx.$queryRawUnsafe === 'function') {
+        const rows = await tx.$queryRawUnsafe(
+          `SELECT id, staging_record_id, scheme_code, reviewer_id, reviewer_role,
+                  action, timestamp, tx_ref, mutual_fund_id
+           FROM metadata_audit_logs
+           WHERE staging_record_id = $1 AND action = $2
+           ORDER BY timestamp DESC LIMIT 1`,
+          trimmedId,
+          'METADATA_PROMOTION'
+        );
+        existingPromotion = Array.isArray(rows) ? rows[0] : rows;
+      }
+    
+      if (existingPromotion) {
+        const auditSchemeCode =
+          existingPromotion.schemeCode ?? existingPromotion.scheme_code;
+
+        if (auditSchemeCode !== record.schemeCode) {
+          const err = new Error('Existing promotion audit scheme mismatch.');
+          err.code = 'PROMOTION_RECOVERY_AUDIT_MISMATCH';
+          throw err;
+        }
+
+        const existingFund = await tx.mutualFund.findUnique({
+          where: { schemeCode: record.schemeCode }
+        });
+
+        if (!existingFund) {
+          const err = new Error('Promotion audit exists, but production fund is missing.');
+          err.code = 'PROMOTION_RECOVERY_FUND_MISSING';
+          throw err;
+        }
+
+        return {
+          alreadyPromoted: true,
+          updatedFund: existingFund,
+          auditLog: null,
+          metadataAuditLog: existingPromotion,
+          txRef: existingPromotion.txRef || existingPromotion.tx_ref,
+          promotedAt: existingPromotion.timestamp
+        };
+      }
+          // 1. Update mutual_funds table
       const updatedFund = await tx.mutualFund.update({
         where: { schemeCode: record.schemeCode },
         data: {
@@ -198,7 +347,7 @@ export class MetadataPromotionService {
       });
 
       const now = new Date();
-      const txRef = `TX-PROMOTE-${record.schemeCode}-${Date.now()}`;
+      const txRef = `TX-PROMOTE-${record.schemeCode}-${trimmedId}`;
       const oldValues = {
         fundManager: dbFund.fundManager,
         exitLoad: dbFund.exitLoad,
@@ -295,21 +444,28 @@ export class MetadataPromotionService {
         });
       }
 
-      return { updatedFund, auditLog, metadataAuditLog, txRef };
+      return { alreadyPromoted: false, updatedFund, auditLog, metadataAuditLog, txRef, promotedAt: now.toISOString() };
     });
 
     // Update staging record reviewStatus to PROMOTED_TO_PRODUCTION
-    record.reviewStatus = 'PROMOTED_TO_PRODUCTION';
-    record.promotedAt = new Date().toISOString();
-    record.promotedBy = reviewerContext.id;
-    this.stagingService.saveStagingRecords(records);
+    const promotedRecord = this.stagingService.updateStagingRecord(
+      trimmedId,
+      (currentRecord) => {
+        currentRecord.reviewStatus = 'PROMOTED_TO_PRODUCTION';
+        currentRecord.promotedAt = promotionResult.promotedAt
+          ? new Date(promotionResult.promotedAt).toISOString()
+          : (currentRecord.promotedAt || new Date().toISOString());
+        currentRecord.promotedBy = currentRecord.promotedBy || reviewerContext.id;
+      }
+    );
 
     return {
       success: true,
+      alreadyPromoted: Boolean(promotionResult.alreadyPromoted),
       dryRun: false,
       stagingId: trimmedId,
-      schemeCode: record.schemeCode,
-      schemeName: record.schemeName,
+      schemeCode: promotedRecord.schemeCode,
+      schemeName: promotedRecord.schemeName,
       fundId: promotionResult.updatedFund.id,
       auditLogId: promotionResult.auditLog?.id || null,
       metadataAuditLogId: promotionResult.metadataAuditLog?.id || null,
@@ -318,8 +474,11 @@ export class MetadataPromotionService {
         fundManager: promotionResult.updatedFund.fundManager,
         exitLoad: promotionResult.updatedFund.exitLoad,
       },
-      promotedAt: record.promotedAt,
-      promotedBy: record.promotedBy,
+      promotedAt: promotedRecord.promotedAt,
+      promotedBy: promotedRecord.promotedBy,
     };
   }
 }
+
+
+
