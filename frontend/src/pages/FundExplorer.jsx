@@ -110,6 +110,7 @@ export default function FundExplorer() {
   const [amcs, setAmcs] = useState([]);
   const [categoryCounts, setCategoryCounts] = useState(null);
   const [verifiedFamiliesCount, setVerifiedFamiliesCount] = useState(null);
+  const [metadataError, setMetadataError] = useState(null);
 
   // Expanded fund families
   const [expandedFamilies, setExpandedFamilies] = useState(new Set());
@@ -139,33 +140,48 @@ export default function FundExplorer() {
     [searchParams, setSearchParams]
   );
 
-  // Load AMCs and verified family count
-  useEffect(() => {
-    api.getAmcs().then((res) => {
-      if (res?.data) {
-        setAmcs(res.data);
-      }
-    }).catch(() => {});
-
-    api
-      .getFunds({ group_by: 'family', portfolio_status: 'PORTFOLIO_VERIFIED', limit: 1 })
-      .then((res) => {
-        const count = res?.pagination?.totalFamilies ?? res?.pagination?.total;
-        if (count !== undefined && count !== null) {
-          setVerifiedFamiliesCount(Number(count));
-        }
-      })
-      .catch(() => {});
+  // Load dynamic AMC list, category counts, and verified family count (surface errors cleanly instead of swallowing)
+  const loadFilterMetadata = useCallback(async () => {
+    setMetadataError(null);
+    const errors = [];
+    const [amcsResult, catsResult, verifiedResult] = await Promise.allSettled([
+      api.getAmcs(),
+      api.getCategories(),
+      api.getFunds({ group_by: 'family', portfolio_status: 'PORTFOLIO_VERIFIED', limit: 1 }),
+    ]);
+    if (amcsResult.status === 'fulfilled' && amcsResult.value?.data) {
+      setAmcs(amcsResult.value.data);
+    } else {
+      errors.push('AMC list');
+    }
+    if (catsResult.status === 'fulfilled' && catsResult.value?.data) {
+      setCategoryCounts(catsResult.value.data);
+    } else {
+      setCategoryCounts(null);
+      errors.push('category counts');
+    }
+    const verifiedCount =
+      verifiedResult.status === 'fulfilled'
+        ? verifiedResult.value?.pagination?.totalFamilies ?? verifiedResult.value?.pagination?.total
+        : undefined;
+    if (verifiedCount !== undefined && verifiedCount !== null) {
+      setVerifiedFamiliesCount(Number(verifiedCount));
+    } else {
+      setVerifiedFamiliesCount(null);
+      errors.push('verified family count');
+    }
+    if (errors.length > 0) {
+      const summary =
+        errors.length === 1
+          ? errors[0]
+          : `${errors.slice(0, -1).join(', ')} and ${errors[errors.length - 1]}`;
+      setMetadataError(`Failed to load ${summary}.`);
+    }
   }, []);
 
-  // Load category counts
   useEffect(() => {
-    api.getCategories().then((res) => {
-      if (res?.data) {
-        setCategoryCounts(res.data);
-      }
-    }).catch(() => {});
-  }, []);
+    loadFilterMetadata();
+  }, [loadFilterMetadata]);
 
   const isAumRangeInvalid =
     minAumParam !== '' && maxAumParam !== '' && Number(minAumParam) > Number(maxAumParam);
@@ -717,7 +733,14 @@ export default function FundExplorer() {
         )}
       </div>
 
-      {/* 5. Error Banner */}
+      {/* 5. Error Banners */}
+      {metadataError && (
+        <ErrorMessage
+          title="Filter metadata unavailable"
+          message={metadataError}
+          onRetry={loadFilterMetadata}
+        />
+      )}
       {error && <ErrorMessage title="Failed to load mutual funds" message={error} onRetry={loadFunds} />}
 
       {/* 6. Main Professional Table */}
