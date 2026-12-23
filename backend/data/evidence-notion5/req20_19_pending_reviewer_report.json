@@ -1,0 +1,681 @@
+{
+  "generatedAt": "2026-12-20T12:10:43.618Z",
+  "totalPending": 19,
+  "bucketCounts": {
+    "VERIFIED_AWAITING_HUMAN_APPROVAL": 18,
+    "HOLD_SOURCE_CONFLICT": 1
+  },
+  "allHaveEvidence": true,
+  "records": [
+    {
+      "id": "STG-119421-1",
+      "schemeCode": "119421",
+      "schemeName": "Tata Money Market Fund",
+      "amcCode": "tata-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://www.tatamutualfund.com/system/files/2025-12/Tata%20Money%20Market%20Fund-SID.pdf",
+      "documentSha256": "d3e1340a912626b6548436debd8247991264fa9e60967491b03cbf2ffc3ebd5b",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2025-12-01",
+      "effectiveDate": "2026-10-01",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": "Amit Somani",
+        "exitLoad": "Nil",
+        "benchmark": "CRISIL Money Market A-I Index"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-148475-5",
+      "schemeCode": "148475",
+      "schemeName": "Baroda BNP Paribas Large and Mid Cap fund",
+      "amcCode": "baroda-bnp-paribas-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://www.barodabnpparibasmf.in/assets/download_documents/Baroda_BNP_Paribas_Large_and_Mid_Cap_Fund_20636.pdf",
+      "documentSha256": "4566d17439d9da44f70eb892c480749ef151995c3ca26acf215ea93f322580cf",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2025-09-01",
+      "effectiveDate": "2026-10-01",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": "Jitendra Sriram, Kirtan Mehta",
+        "exitLoad": "Up to 10% of units within 365 days: Nil | Over 10% limit within 365 days: 1.00% | After 365 days: Nil",
+        "benchmark": "NIFTY LargeMidcap 250 TRI"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-152137-7",
+      "schemeCode": "152137",
+      "schemeName": "Helios Flexi Cap Fund",
+      "amcCode": "helios-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://www.heliosmf.in/wp-content/uploads/2024/05/SID-Helios-Flexi-Cap-Fund.pdf",
+      "documentSha256": "a0cf952f50e7077dd26af62a110247689512123a15729d55924131b4be3a5475",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2024-05-01",
+      "effectiveDate": "2026-10-01",
+      "bucket": "HOLD_SOURCE_CONFLICT",
+      "bucketReason": "Source conflict or version review required",
+      "decisionEligibility": "HOLD_BLOCKED_FROM_APPROVAL_UNTIL_CONFLICT_RESOLVED",
+      "proposedValues": {
+        "fundManager": "Alok Bahl, Pratik Singh",
+        "exitLoad": "Up to 10% of units within 3 months: Nil | Over 10% limit within 3 months: 1.00% | After 3 months: Nil",
+        "benchmark": "CRISIL 500 TRI"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "HOLD_OR_REJECT_AFTER_CONFLICT_REVIEW"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-103491-13",
+      "schemeCode": "103491",
+      "schemeName": "Quantum Value Fund",
+      "amcCode": "quantum-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://www.quantumamc.com/regulatory-document/Scheme-Information-Document/102",
+      "documentSha256": "06eb8d2c2675dcd7129d0e10c6b3343ed87cf042770807cab02da33c4a23fb75",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2025-10-01",
+      "effectiveDate": "2026-10-01",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": "George Thomas, Christy Mathai",
+        "exitLoad": "Up to 10% of units within 730 days: Nil | Over 10% limit within 365 days: 2.00% | Between 366 and 730 days: 1.00% | After 730 days: Nil",
+        "benchmark": "BSE 500 TRI"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-151753-15",
+      "schemeCode": "151753",
+      "schemeName": "Samco Active Momentum Fund",
+      "amcCode": "samco-mf",
+      "documentType": "KIM + Notice-cum-Addendum",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://media.samcomf.com/scomamc/amc_documents/49Noticecumaddendum_ChangeinexitloadofSamcoActiveMomentumFund_1789030746.pdf",
+      "documentSha256": "55061afcc49df4db1d15e413da241a9e8bdc80819a26cf24494741cc59764d40",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-09-01",
+      "effectiveDate": "2026-09-10",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": "Umeshkumar Mehta, Nirali Bhansali, Dhawal Ghanshyam Dhanani, Vishal Shinde",
+        "exitLoad": "1.00% on or before 30 days from allotment | Nil after 30 days (w.e.f. September 10, 2026 via Addendum 49/2026)",
+        "benchmark": "NIFTY 500 TRI"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-152327-17",
+      "schemeCode": "152327",
+      "schemeName": "Zerodha CASE Nifty 1D Rate Liquid ETF",
+      "amcCode": "zerodha-case-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://assets.zerodhafundhouse.com/offer-documents/sid/Zerodha%20Nifty%201D%20Rate%20Liquid%20ETF%20-%20SID.pdf",
+      "documentSha256": "a6fecb45b1fad8080c6cdac03c3eb75c24bfd2077a442e2c71389f0581311786",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2025-01-01",
+      "effectiveDate": "2025-01-17",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": "Kedarnath Mirajkar",
+        "exitLoad": "Nil (0.00%)",
+        "benchmark": "Nifty 1D Rate Index"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-153739-19",
+      "schemeCode": "153739",
+      "schemeName": "Capitalmind Flexi Cap Fund",
+      "amcCode": "capitalmind-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://capitalmindmf.com/img/docs/SID_Capitalmind_Flexi_Cap_Fund.pdf",
+      "documentSha256": "14164b4758cf38664449219acd1f1d5f335a396c563d60c8899de43c48a5d639",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-04-01",
+      "effectiveDate": "2026-04-01",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": "Anoop Vijaykumar",
+        "exitLoad": "1.00% within 12 months from allotment | Nil after 12 months",
+        "benchmark": "NIFTY 500 TRI"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-154705-21",
+      "schemeCode": "154705",
+      "schemeName": "Monarch Overnight Fund",
+      "amcCode": "monarch-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://www.monarchamc.in/uploads/SID_Monarch_Overnight_Fund_268532c8f1.pdf",
+      "documentSha256": "78d9cc8857003c5d3002d0bfb0da8c4c52ba5e3b102eb192b7060c78a209cbba",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-09-01",
+      "effectiveDate": "2026-09-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": "Sanjay Motta",
+        "exitLoad": "Nil",
+        "benchmark": "CRISIL Liquid Overnight Index"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-109472-23",
+      "schemeCode": "109472",
+      "schemeName": "Nippon India Corporate Bond Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDDebt/NipponIndia-Corporate-Bond-Fund-SID.pdf",
+      "documentSha256": "7c5a365a27ded48393370e01b2aa443f340404fc0d782d3227b429772b7c7a88",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": "Vivek Sharma",
+        "exitLoad": "NIL",
+        "benchmark": "NIFTY Corporate Bond Index A-II"
+      },
+      "extractedFieldsPresent": [
+        "fundManager",
+        "exitLoad",
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118741-24",
+      "schemeCode": "118741",
+      "schemeName": "Nippon India Index Fund - Nifty 50 Plan",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Index-Fund-Nifty-50-Plan.pdf",
+      "documentSha256": "a26fddb8647d7f923c1d2faea747d02903a1d8b40cd764a1a19978e5cf1e099c",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": "Nil",
+        "benchmark": null
+      },
+      "extractedFieldsPresent": [
+        "exitLoad"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-148721-25",
+      "schemeCode": "148721",
+      "schemeName": "Nippon India Nifty 50 Value 20 Index Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Nifty-50-Value-20-Index-Fund.pdf",
+      "documentSha256": "5ad4e6c1c73d545566d78877cfa8b9af8428a9e1b4c54997e0badb066ef82266",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": "Nil",
+        "benchmark": null
+      },
+      "extractedFieldsPresent": [
+        "exitLoad"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118736-26",
+      "schemeCode": "118736",
+      "schemeName": "Nippon India Balanced Advantage Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Balanced-Advantage-Fund.pdf",
+      "documentSha256": "8793bec965f2572aaef4503ab4c52117cb7b177327e0ebd4c4aab17f24634169",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": null,
+        "benchmark": "CRISIL Hybrid 50+50 - Moderate Index"
+      },
+      "extractedFieldsPresent": [
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118769-27",
+      "schemeCode": "118769",
+      "schemeName": "Nippon India Quant Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Quant-Fund.pdf",
+      "documentSha256": "4dc0383793bfebb233ad9c4eb0fc444654e9230d9f98dbd62ec45d0c9e1df549",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": null,
+        "benchmark": null
+      },
+      "extractedFieldsPresent": [],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118759-28",
+      "schemeCode": "118759",
+      "schemeName": "Nippon India Pharma Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Pharma-Fund.pdf",
+      "documentSha256": "908f796de7f58185b72d38cb42ee35fa70de7bd4c5f228d1b4ec7c38cca1a441",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": null,
+        "benchmark": null
+      },
+      "extractedFieldsPresent": [],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118784-29",
+      "schemeCode": "118784",
+      "schemeName": "Nippon India Value Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Value-Fund.pdf",
+      "documentSha256": "61aef1ff551d423078ff4ae76c50f0225ba97552e21c1d96d9cf534e5cf27bda",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": null,
+        "benchmark": null
+      },
+      "extractedFieldsPresent": [],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118650-30",
+      "schemeCode": "118650",
+      "schemeName": "Nippon India Multi Cap Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Multi-Cap-Fund.pdf",
+      "documentSha256": "1c21b1a69c882be7f20a3deea0f9e01790a6a4b923a3834d300066692c5184f7",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": null,
+        "benchmark": null
+      },
+      "extractedFieldsPresent": [],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118632-31",
+      "schemeCode": "118632",
+      "schemeName": "Nippon India Large Cap Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Large-Cap-Fund.pdf",
+      "documentSha256": "caf5e2626fdbfbb790ead8b9565df1ad8f01c40d7b0a61db01dbc8bc50e679f1",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": null,
+        "benchmark": null
+      },
+      "extractedFieldsPresent": [],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118585-32",
+      "schemeCode": "118585",
+      "schemeName": "Nippon India Arbitrage Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Arbitrage-Fund.pdf",
+      "documentSha256": "808f2fd6df3b07215c7d1094b29f6ad413a9b217e0dc36dcfff9d77dacf65e94",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": null,
+        "benchmark": "NIFTY 50 Arbitrage Index"
+      },
+      "extractedFieldsPresent": [
+        "benchmark"
+      ],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    },
+    {
+      "id": "STG-118668-33",
+      "schemeCode": "118668",
+      "schemeName": "Nippon India Growth Mid Cap Fund",
+      "amcCode": "nippon-mf",
+      "documentType": "SID",
+      "evidenceType": "PRIMARY_SID",
+      "sourceUrl": "https://mf.nipponindiaim.com/InvestorServices/SIDEquity/NipponIndia-Growth-Mid-Cap-Fund.pdf",
+      "documentSha256": "427776e37332aca79f4113151e43c308e8288fe378fabacf48f427bf1fcbd92a",
+      "hasSha256": true,
+      "hasSourceUrlOrPath": true,
+      "hasEvidence": true,
+      "publicationDate": "2026-11-30",
+      "effectiveDate": "2026-11-30",
+      "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+      "bucketReason": "Verified primary statutory evidence awaiting human approval",
+      "decisionEligibility": "ELIGIBLE_FOR_HUMAN_APPROVE_OR_REJECT",
+      "proposedValues": {
+        "fundManager": null,
+        "exitLoad": null,
+        "benchmark": null
+      },
+      "extractedFieldsPresent": [],
+      "requiredReviewerFields": {
+        "reviewerIdentity": "Derived server-side from COMPLIANCE_OFFICER_ID / verified COMPLIANCE_API_KEY",
+        "decision": [
+          "APPROVED",
+          "REJECTED"
+        ],
+        "rationaleRequired": true,
+        "decisionTimestamp": "Recorded server-side ISO-8601 UTC on submission"
+      }
+    }
+  ]
+}

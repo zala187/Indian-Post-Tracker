@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-20T12:35:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "technicalHandoffStatus": "COMPLETED",
+  "req20RequirementStatus": "PARTIAL",
+  "reviewerPackage": {
+    "path": "backend/data/evidence-notion5/req20_19_pending_reviewer_report.json",
+    "totalPending": 19,
+    "verifiedAwaitingHumanApproval": 18,
+    "holdSourceConflict": 1,
+    "holdRecordId": "STG-152137-7",
+    "allHaveProvenance": true,
+    "autoApprovedCount": 0
+  },
+  "runtimeAuthStatus": {
+    "COMPLIANCE_API_KEY": "UNSET (server fails closed with HTTP 403 SERVER_AUTH_NOT_CONFIGURED)",
+    "COMPLIANCE_OFFICER_ID": "UNSET",
+    "COMPLIANCE_OFFICER_NAME": "UNSET",
+    "startupValidation": "backend/src/server.js calls getComplianceConfigStatus() and logs non-secret warning when unset",
+    "provisioningGuide": "backend/data/evidence-notion5/REQ20_COMPLIANCE_API_KEY_PROVISIONING.md"
+  },
+  "administratorProvisioningChecklist": [
+    "Generate >=32-byte random COMPLIANCE_API_KEY in approved secret manager (never commit to Git).",
+    "Configure COMPLIANCE_API_KEY, COMPLIANCE_OFFICER_ID, and COMPLIANCE_OFFICER_NAME in runtime env or untracked backend/.env.",
+    "Restart API server and confirm GET /api/admin/metadata/pending rejects anonymous (401) and invalid (403) requests.",
+    "Hand off to authorized COMPLIANCE_OFFICER to review 18 approval-ready records and resolve STG-152137-7."
+  ],
+  "productionWrites": 0
+}

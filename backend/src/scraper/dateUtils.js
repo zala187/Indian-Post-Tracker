@@ -100,8 +100,8 @@ export function parsePortfolioDate(text) {
     }
   }
 
-  // "September 30, 2026" or "Sep 30, 2026"
-  const mdyMatch = str.match(/\b([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b/i);
+  // "September 30, 2026", "Sep 30, 2026", or "Sep 30,2026"
+  const mdyMatch = str.match(/\b([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?(?:\s*,\s*|\s+)(\d{4})\b/i);
   if (mdyMatch) {
     const monthKey = mdyMatch[1].toLowerCase();
     const month = MONTH_MAP[monthKey];

@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-20T12:07:29.883Z",
+  "productionWrites": 0,
+  "totalSchemes": 14430,
+  "portfolioVerified": 5977,
+  "historicalDisclosureOnly": 292,
+  "portfolioUnavailable": 8161,
+  "amcsInvestigated": 17,
+  "summaryByClass": {
+    "NETWORK_ERROR": 3,
+    "HTTP_404_NOT_FOUND": 6,
+    "WAF_OR_BOT_CHALLENGE": 5,
+    "SPA_OR_DYNAMIC_NO_STATIC_XLSX_LINKS": 3
+  },
+  "task3Status": "PARTIAL"
+}

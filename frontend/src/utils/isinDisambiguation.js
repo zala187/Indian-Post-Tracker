@@ -182,7 +182,7 @@ export function getIsinDisambiguation(isin, schemeCode) {
   if (!entry) return null;
 
   const codeKey = schemeCode ? String(schemeCode).trim() : null;
-  const schemeSpecific = codeKey && entry.schemes ? entry.schemes[codeKey] : null;
+  const schemeSpecific = codeKey && entry.schemes ? (entry.schemes[codeKey] ?? null) : null;
 
   return {
     isin: entry.isin,

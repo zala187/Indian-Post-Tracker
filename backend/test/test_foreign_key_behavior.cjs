@@ -1,6 +1,12 @@
 // Task 17C: Foreign Key Behavior and Cascading Action Analysis
+const path = require('path');
+require('dotenv').config({ path: path.join(__dirname, '../.env') });
 const { PrismaClient } = require('../node_modules/@prisma/client');
-const prisma = new PrismaClient();
+const isolatedUrl = process.env.ISOLATED_DATABASE_URL || process.env.APP_DATABASE_URL;
+if (!isolatedUrl || /\/mf_tracker(\?|$)/i.test(isolatedUrl)) {
+  throw new Error('ISOLATED_DATABASE_URL must be configured and must not target production mf_tracker.');
+}
+const prisma = new PrismaClient({ datasources: { db: { url: isolatedUrl } } });
 
 async function testFkBehavior() {
   console.log('================================================================');

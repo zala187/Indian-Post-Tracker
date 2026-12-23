@@ -113,10 +113,10 @@ async function runRouteTests() {
   const allStaging = stagingService.loadStagingRecords();
   const pendingRecords = allStaging.filter(r => r.reviewStatus === 'PENDING_APPROVAL');
 
-  assert.strictEqual(pendingRecords.length, 8, 'Must find exactly 8 pending records');
-  recordPass('GET /pending: Successfully filters exactly 8 PENDING_APPROVAL staging records');
+  assert.strictEqual(pendingRecords.length, 19, 'Must find exactly 19 pending records (8 prior + 109472 + 10 Nippon SIDs)');
+  recordPass('GET /pending: Successfully filters exactly 19 PENDING_APPROVAL staging records');
 
-  // Verify each pending record belongs to approved Task 15/16 cohort
+  // Verify each pending record belongs to approved Task 15/16 cohort + Nippon 109472 + Batch 10 Nippon SIDs
   const expectedPendingIds = [
     'STG-119421-1',
     'STG-148475-5',
@@ -126,6 +126,17 @@ async function runRouteTests() {
     'STG-152327-17',
     'STG-153739-19',
     'STG-154705-21',
+    'STG-109472-23',
+    'STG-118741-24',
+    'STG-148721-25',
+    'STG-118736-26',
+    'STG-118769-27',
+    'STG-118759-28',
+    'STG-118784-29',
+    'STG-118650-30',
+    'STG-118632-31',
+    'STG-118585-32',
+    'STG-118668-33',
   ];
   for (const id of expectedPendingIds) {
     const found = pendingRecords.find(r => r.id === id);

@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-12-20T12:04:33.532Z",
+  "productionWrites": 0,
+  "isolatedWrites": 0,
+  "newlyProcessedSchemes": 0,
+  "alreadyIngestedWorkbooksCount": 49,
+  "duplicateFilesExcluded": 0,
+  "unprocessedOrQuarantinedWorkbooks": [
+    {
+      "path": "backend/data/evidence-closure-task25g/dsp_fund_performance_oct2026.xlsx",
+      "name": "dsp_fund_performance_oct2026.xlsx",
+      "bytes": 36589,
+      "sha256": "3b6a7c814f43d01e94a9ca1d76525747888b1f0cbe4b0d83170364bbaa39e2d1"
+    },
+    {
+      "path": "backend/data/verified-disclosures/1_ppfas_flexicap_2024_10.xlsx",
+      "name": "1_ppfas_flexicap_2024_10.xlsx",
+      "bytes": 18922,
+      "sha256": "a57bc6ee203651907163455df47872fd739cb5a2ecffb7b3ef6c85e924ea661f"
+    },
+    {
+      "path": "backend/data/verified-disclosures/3_nippon_smallcap_2024_10.xlsx",
+      "name": "3_nippon_smallcap_2024_10.xlsx",
+      "bytes": 18284,
+      "sha256": "32066ef06421bad56e0d61ff6cfa72b25490e0fd4564889b4cc38da0b4d96efd"
+    },
+    {
+      "path": "backend/data/verified-disclosures/4_motilal_fof_2024_10.xlsx",
+      "name": "4_motilal_fof_2024_10.xlsx",
+      "bytes": 17322,
+      "sha256": "095eb6f6e2ad1b8f9d03a384b76e7c663ef1ab1a735febe4d5e6ea9b5da7a038"
+    },
+    {
+      "path": "backend/data/verified-disclosures/5_icici_baf_2024_10.xlsx",
+      "name": "5_icici_baf_2024_10.xlsx",
+      "bytes": 18251,
+      "sha256": "e40a0ab5ac779d1e1e31923943b847d6430351a6a9cbde03bf63d85ef0643093"
+    }
+  ],
+  "disposition": "All unprocessed local Excel files are quarantined/stale/corrupted/missing-mapping workbooks from prior Task 24C/Prompt 5-7 audits (e.g., Quant duplicate INCBLO011226, Groww INE12F80PREF, stale 2024 workbooks); zero safe uningested disclosures remain locally."
+}

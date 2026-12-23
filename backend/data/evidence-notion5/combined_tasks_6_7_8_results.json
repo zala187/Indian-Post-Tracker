@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-20T12:46:15.000Z",
+  "branch": "backup-before-prisma-fix",
+  "productionWrites": 0,
+  "tasks": [
+    {
+      "taskNumber": 6,
+      "title": "REQ-20 — Human Compliance Review Preparation / Factsheet Feasibility Pilot",
+      "previousStatus": "PARTIAL",
+      "finalStatus": "PARTIAL",
+      "completedWork": "19/19 pending records verified with complete provenance (18 VERIFIED_AWAITING_HUMAN_APPROVAL + 1 HOLD_SOURCE_CONFLICT STG-152137-7); batch2_req20_reviewer_package.json & batch2_admin_provisioning_guide.md ready; 0 auto-approvals.",
+      "remainingBlockers": [
+        "Administrator provisioning of COMPLIANCE_API_KEY, COMPLIANCE_OFFICER_ID, COMPLIANCE_OFFICER_NAME",
+        "Authorized COMPLIANCE_OFFICER adjudication of 18 approve-ready records and STG-152137-7"
+      ],
+      "evidence": [
+        "backend/data/evidence-notion5/batch2_req20_reviewer_package.json",
+        "backend/data/evidence-notion5/batch2_admin_provisioning_guide.md"
+      ]
+    },
+    {
+      "taskNumber": 7,
+      "title": "REQ-20 — Factsheet Adapter Implementation Plan & 10-Scheme Pilot Cohort",
+      "previousStatus": "ACTIVE (9/10 prior; 109472 unblocked in Prompt 4)",
+      "finalStatus": "COMPLETED",
+      "completedWork": "All 10/10 pilot AMC adapters ACTIVE in FactsheetAdapterRegistry (incl. Nippon 109472 Vivek Sharma / NIL). Master cumulative suite passed 117/117 (exit 0).",
+      "remainingBlockers": [],
+      "testCommand": "node backend/test/test_all_factsheet_suites.cjs",
+      "testResult": "117/117 PASSED (exit 0)"
+    },
+    {
+      "taskNumber": 8,
+      "title": "Tata Factsheet Adapter Pilot (AMFI: 119421)",
+      "previousStatus": "PASS (8/8)",
+      "finalStatus": "COMPLETED",
+      "completedWork": "Verified zero regression in TataFactsheetAdapter.js (Amit Somani / Nil, SHA-256 d3e1340a9126...): 8/8 tests passed in test_tata_adapter.cjs via master runner.",
+      "remainingBlockers": [],
+      "testCommand": "node backend/test/test_all_factsheet_suites.cjs (includes test_tata_adapter.cjs)",
+      "testResult": "8/8 PASSED (exit 0)"
+    }
+  ],
+  "combinedSummary": {
+    "completedCount": 2,
+    "partialCount": 1,
+    "blockedCount": 0
+  }
+}

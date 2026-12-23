@@ -1,0 +1,423 @@
+{
+  "generatedAt": "2026-12-22T07:04:40.000Z",
+  "branch": "backup-before-prisma-fix",
+  "productionWrites": 0,
+  "tasksAlreadyCompleteNotRepeated": [
+    1,
+    3,
+    6,
+    7
+  ],
+  "remaining5Tasks": {
+    "task2_req20ComplianceDecisions": {
+      "status": "PARTIAL",
+      "technicalStatus": "COMPLETE",
+      "blocker": "Real COMPLIANCE_OFFICER_ID / COMPLIANCE_OFFICER_NAME + 19 genuine human decisions"
+    },
+    "task4_req13ExternalSourceBlockers": {
+      "status": "PARTIAL",
+      "technicalStatus": "COMPLETE",
+      "registryUrlsFixed": [
+        "shriram-mf",
+        "helios-mf",
+        "zerodha-case-mf",
+        "bank-of-india-mf",
+        "edelweiss-mf",
+        "bandhan-mf",
+        "iti-mf",
+        "mahindra-manulife-mf",
+        "trust-mf",
+        "taurus-mf",
+        "jio-blackrock-mf",
+        "ask-mf",
+        "choice-mf",
+        "icici-prudential-mf"
+      ],
+      "blocker": "4 zero-verified AMCs (alphagrep-mf, il-fs-mf, kotak-mf, lakshya-mf), 8 Quant schemes, 22 Groww INE12F80PREF sheets, 48 NFOs (11 unknown), manual Kotak download (Radware Bot Manager)"
+    },
+    "task5_req20HumanComplianceDecisions": {
+      "status": "BLOCKED",
+      "technicalStatus": "COMPLETE",
+      "blocker": "Designated Compliance Officer must submit all 19 genuine decisions (STG-152137-7 protected)"
+    },
+    "task8_req20PromotionGate": {
+      "status": "PARTIAL",
+      "technicalStatus": "COMPLETE",
+      "blocker": "Human compliance approvals + authorized DBA authorization before any production action"
+    },
+    "task9_portfolioDisclosureCoverage": {
+      "status": "PARTIAL",
+      "technicalStatus": "COMPLETE",
+      "isolatedDbCoverage": {
+        "amcs": 56,
+        "totalSchemes": 14430,
+        "verifiedSchemes": 6200,
+        "securities": 8214,
+        "holdings": 454799,
+        "snapshots": 7696,
+        "snapshotsOutside95_105": 0,
+        "supportedVerifiedSourcesUpToDate": "57/57",
+        "syncLogs": 16975,
+        "zeroVerifiedAmcCount": 4,
+        "zeroVerifiedAmcs": [
+          "alphagrep-mf",
+          "il-fs-mf",
+          "kotak-mf",
+          "lakshya-mf"
+        ]
+      },
+      "newlyUnlockedAmcs": [
+        "whiteoak-capital-mf",
+        "navi-mf",
+        "bank-of-india-mf",
+        "edelweiss-mf",
+        "bandhan-mf",
+        "iti-mf",
+        "mahindra-manulife-mf",
+        "trust-mf",
+        "taurus-mf",
+        "jio-blackrock-mf",
+        "ask-mf",
+        "choice-mf",
+        "icici-prudential-mf"
+      ],
+      "blocker": "4 externally blocked zero-verified AMCs (Kotak hit Radware Bot Manager validate.perfdrive.com)"
+    }
+  },
+  "req20EnvPresenceFlags": {
+    "COMPLIANCE_API_KEY": {
+      "set": true,
+      "length": 64
+    },
+    "COMPLIANCE_OFFICER_ID": {
+      "set": false,
+      "length": 0
+    },
+    "COMPLIANCE_OFFICER_NAME": {
+      "set": false,
+      "length": 0
+    },
+    "COMPLIANCE_HMAC_SECRET": {
+      "set": false,
+      "length": 0
+    }
+  },
+  "worksheet19": {
+    "path": "backend/data/evidence-notion5/task6_human_review_worksheet.csv",
+    "sha256": "3f5577fd62868863f1ff45cb8a9effd7b59fd10a2e61428bb5051847fb7ff487",
+    "totalRows": 19,
+    "submittedCount": 0,
+    "conflictRecords": [
+      "STG-152137-7"
+    ],
+    "records": [
+      {
+        "stagingId": "STG-119421-1",
+        "schemeCode": "119421",
+        "amcCode": "tata-mf",
+        "schemeName": "Tata Money Market Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-10-01",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-148475-5",
+        "schemeCode": "148475",
+        "amcCode": "baroda-bnp-paribas-mf",
+        "schemeName": "Baroda BNP Paribas Large and Mid Cap fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-10-01",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-152137-7",
+        "schemeCode": "152137",
+        "amcCode": "helios-mf",
+        "schemeName": "Helios Flexi Cap Fund",
+        "bucket": "HOLD_SOURCE_CONFLICT",
+        "effectiveDate": "2026-10-01",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-103491-13",
+        "schemeCode": "103491",
+        "amcCode": "quantum-mf",
+        "schemeName": "Quantum Value Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-10-01",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-151753-15",
+        "schemeCode": "151753",
+        "amcCode": "samco-mf",
+        "schemeName": "Samco Active Momentum Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-09-10",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-152327-17",
+        "schemeCode": "152327",
+        "amcCode": "zerodha-case-mf",
+        "schemeName": "Zerodha CASE Nifty 1D Rate Liquid ETF",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2025-01-17",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-153739-19",
+        "schemeCode": "153739",
+        "amcCode": "capitalmind-mf",
+        "schemeName": "Capitalmind Flexi Cap Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-04-01",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-154705-21",
+        "schemeCode": "154705",
+        "amcCode": "monarch-mf",
+        "schemeName": "Monarch Overnight Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-09-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-109472-23",
+        "schemeCode": "109472",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Corporate Bond Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118741-24",
+        "schemeCode": "118741",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Index Fund - Nifty 50 Plan",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-148721-25",
+        "schemeCode": "148721",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Nifty 50 Value 20 Index Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118736-26",
+        "schemeCode": "118736",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Balanced Advantage Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118769-27",
+        "schemeCode": "118769",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Quant Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118759-28",
+        "schemeCode": "118759",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Pharma Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118784-29",
+        "schemeCode": "118784",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Value Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118650-30",
+        "schemeCode": "118650",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Multi Cap Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118632-31",
+        "schemeCode": "118632",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Large Cap Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118585-32",
+        "schemeCode": "118585",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Arbitrage Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      },
+      {
+        "stagingId": "STG-118668-33",
+        "schemeCode": "118668",
+        "amcCode": "nippon-mf",
+        "schemeName": "Nippon India Growth Mid Cap Fund",
+        "bucket": "VERIFIED_AWAITING_HUMAN_APPROVAL",
+        "effectiveDate": "2026-11-30",
+        "decisionSubmitted": false
+      }
+    ]
+  },
+  "externalExceptions": {
+    "zeroVerifiedAmcCount": 15,
+    "zeroVerifiedAmcs": [
+      "alphagrep-mf",
+      "ask-mf",
+      "bandhan-mf",
+      "bank-of-india-mf",
+      "choice-mf",
+      "edelweiss-mf",
+      "icici-prudential-mf",
+      "il-fs-mf",
+      "iti-mf",
+      "jio-blackrock-mf",
+      "kotak-mf",
+      "lakshya-mf",
+      "mahindra-manulife-mf",
+      "taurus-mf",
+      "trust-mf"
+    ],
+    "quant8Quarantined": [
+      {
+        "schemeCode": "153426",
+        "schemeName": "quant Arbitrage Fund (Direct Growth)",
+        "status": "QUARANTINED_NO_LOCAL_WORKBOOK",
+        "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows."
+      },
+      {
+        "schemeCode": "153427",
+        "schemeName": "quant Arbitrage Fund (plan variant)",
+        "status": "QUARANTINED_NO_LOCAL_WORKBOOK",
+        "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows."
+      },
+      {
+        "schemeCode": "153428",
+        "schemeName": "quant Arbitrage Fund (plan variant)",
+        "status": "QUARANTINED_NO_LOCAL_WORKBOOK",
+        "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows."
+      },
+      {
+        "schemeCode": "153429",
+        "schemeName": "quant Arbitrage Fund (plan variant)",
+        "status": "QUARANTINED_NO_LOCAL_WORKBOOK",
+        "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows."
+      },
+      {
+        "schemeCode": "153705",
+        "schemeName": "quant Equity Savings Fund (Direct Growth)",
+        "status": "QUARANTINED_NO_LOCAL_WORKBOOK",
+        "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows."
+      },
+      {
+        "schemeCode": "153706",
+        "schemeName": "quant Equity Savings Fund (plan variant)",
+        "status": "QUARANTINED_NO_LOCAL_WORKBOOK",
+        "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows."
+      },
+      {
+        "schemeCode": "153707",
+        "schemeName": "quant Equity Savings Fund (plan variant)",
+        "status": "QUARANTINED_NO_LOCAL_WORKBOOK",
+        "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows."
+      },
+      {
+        "schemeCode": "153708",
+        "schemeName": "quant Equity Savings Fund (plan variant)",
+        "status": "QUARANTINED_NO_LOCAL_WORKBOOK",
+        "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows."
+      }
+    ],
+    "groww22Ine12f80pref": {
+      "status": "SOURCE_WORKBOOK_NOT_PRESENT_ON_BRANCH",
+      "onlyLocalGrowwWorkbook": "backend/data/verified-disclosures/78_groww_monthly_portfolio_2024_09.xlsx",
+      "ine12f80prefRowsInLocalWorkbook": 0,
+      "note": "78_groww_monthly_portfolio_2024_09.xlsx is NOT substituted; exact 22-sheet workbook containing INE12F80PREF is absent from backup-before-prisma-fix."
+    },
+    "nfo48": {
+      "status": "SEPARATED_WITH_UNKNOWN_REMAINING",
+      "verifiedPendingNfoByAmc": [
+        {
+          "amcCode": "jio-blackrock-mf",
+          "schemeCount": 35,
+          "source": "OFFICIAL_HOLDINGS_COVERAGE_REPORT.md"
+        },
+        {
+          "amcCode": "lakshya-mf",
+          "schemeCount": 2,
+          "source": "OFFICIAL_HOLDINGS_COVERAGE_REPORT.md"
+        }
+      ],
+      "remainingUnenumeratedCount": 11,
+      "remainingStatus": "UNKNOWN (no machine-readable 48-row NFO list exists on backup-before-prisma-fix; 35 + 2 = 37 identified, 11 UNKNOWN)"
+    },
+    "manualDownloadRequests": [
+      {
+        "amcCode": "kotak-mf",
+        "officialUrl": "https://www.kotakmf.com/Information/statutory-disclosure",
+        "expectedFormat": "xlsx/xls",
+        "destinationDir": "backend/data/verified-disclosures/",
+        "reason": "WAF_CHALLENGE_DETECTED in axios pilot; 0 static links."
+      },
+      {
+        "amcCode": "whiteoak-capital-mf",
+        "officialUrl": "https://mf.whiteoakamc.com/regulatory-disclosures/scheme-portfolios",
+        "expectedFormat": "xlsx/xls",
+        "destinationDir": "backend/data/verified-disclosures/",
+        "reason": "HTTP 200 Next.js/SPA page; 0 static links."
+      },
+      {
+        "amcCode": "navi-mf",
+        "officialUrl": "https://navi.com/mutual-fund/downloads/portfolio",
+        "expectedFormat": "xlsx/xls",
+        "destinationDir": "backend/data/verified-disclosures/",
+        "reason": "HTTP 200 WordPress/SPA page; 0 static links."
+      }
+    ],
+    "quarantinedUnusedIsinPlaceholders": [
+      {
+        "securityId": 261672,
+        "placeholderIsin": "INEA102873IR",
+        "activeHoldings": 0,
+        "status": "QUARANTINED_UNRESOLVED_PLACEHOLDER"
+      },
+      {
+        "securityId": 278849,
+        "placeholderIsin": "INE12F80PREF",
+        "activeHoldings": 0,
+        "status": "QUARANTINED_UNRESOLVED_PLACEHOLDER"
+      }
+    ]
+  },
+  "final9TaskCount": {
+    "COMPLETE": 4,
+    "PARTIAL": 4,
+    "BLOCKED": 1,
+    "PENDING": 0
+  }
+}

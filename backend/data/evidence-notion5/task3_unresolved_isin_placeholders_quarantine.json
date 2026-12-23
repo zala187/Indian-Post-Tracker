@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-12-21T13:58:00.000Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "recordsDeleted": 0,
+  "holdingsModified": 0,
+  "policy": "Preserve unused non-ISO placeholders intact without fabricating ISINs or deleting master rows. Authoritative equity ISINs already exist as separate rows in public.securities.",
+  "quarantinedPlaceholders": [
+    {
+      "securityId": 261672,
+      "placeholderIsin": "INEA102873IR",
+      "originalName": "Inox Renewable Solutions Ltd. A**",
+      "assetType": "EQUITY",
+      "activeHoldingsBefore": 0,
+      "activeHoldingsAfter": 0,
+      "status": "QUARANTINED_UNRESOLVED_PLACEHOLDER",
+      "authoritativeEquityCounterpart": {
+        "securityId": 27642,
+        "isin": "INE0CJZ01014",
+        "name": "Inox Renewable Solutions Limited",
+        "activeHoldings": 9
+      },
+      "reason": "The A** suffix indicates a possible distinct/restricted share class line item from a disclosure. Authoritative equity ISIN INE0CJZ01014 already exists on security id 27642 (9 active holdings). Cannot merge or overwrite without official depository confirmation."
+    },
+    {
+      "securityId": 278849,
+      "placeholderIsin": "INE12F80PREF",
+      "originalName": "OnEMI Technology Solutions Limited",
+      "assetType": "EQUITY",
+      "activeHoldingsBefore": 0,
+      "activeHoldingsAfter": 0,
+      "status": "QUARANTINED_UNRESOLVED_PLACEHOLDER",
+      "authoritativeEquityCounterpart": {
+        "securityId": 7824,
+        "isin": "INE12F801023",
+        "ticker": "KISSHT",
+        "name": "OnEMI Technology Solutions Limited",
+        "activeHoldings": 91,
+        "localEvidence": "backend/data/EQUITY_L.csv: KISSHT,OnEMI Technology Solutions Limited,EQ,08-MAY-2026,1,1,INE12F801023,1"
+      },
+      "reason": "PREF placeholder represents pre-IPO preference shares, distinct from listed equity ISIN INE12F801023 (already on security id 7824 with 91 active holdings). No standalone preference-share ISIN confirmed."
+    }
+  ]
+}

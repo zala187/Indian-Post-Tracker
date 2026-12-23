@@ -8,9 +8,11 @@ import assert from 'node:assert';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 dotenv.config({ path: path.join(__dirname, '../.env') });
-if (!process.env.DATABASE_URL) {
-  process.env.DATABASE_URL = 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public';
+const isolatedDbUrl = process.env.ISOLATED_DATABASE_URL || process.env.APP_DATABASE_URL;
+if (!isolatedDbUrl || /\/mf_tracker(\?|$)/i.test(isolatedDbUrl)) {
+  throw new Error('ISOLATED_DATABASE_URL must be configured and must not target production mf_tracker.');
 }
+process.env.DATABASE_URL = isolatedDbUrl;
 
 import Fastify from 'fastify';
 import adminMetadataRoutes from '../src/routes/adminMetadata.js';
@@ -65,9 +67,9 @@ async function testEndpoints() {
   assert.strictEqual(res1c.statusCode, 200, 'Valid credentials must return 200');
   const body1c = JSON.parse(res1c.body);
   assert.strictEqual(body1c.success, true);
-  assert.strictEqual(body1c.data.totalPending, 8);
+  assert.strictEqual(body1c.data.totalPending, 19);
   assert.strictEqual(body1c.data.reviewer.role, COMPLIANCE_ROLES.COMPLIANCE_OFFICER);
-  recordPass('GET /pending: Authorized access succeeds, returning 8 pending records and server-bound reviewer');
+  recordPass('GET /pending: Authorized access succeeds, returning 19 pending records and server-bound reviewer');
 
   // ---------------------------------------------------------------------------
   // 2. GET /api/admin/metadata/review/:id

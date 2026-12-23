@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-20T17:18:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "fullRepoExcelScanCompleted": true,
+  "databaseWrites": 0,
+  "verifiedWorkbooksModified": 0,
+  "blockers": {
+    "icici_120377_sep2026": {
+      "resolved": true,
+      "status": "RECOVERED_LOCALLY_OUTSIDE_VERIFIED_DISCLOSURES",
+      "locationsFound": [
+        "ICICI Prudential Balanced Advantage Fund.xlsx",
+        "scratch/ICICI Prudential Balanced Advantage Fund.xlsx",
+        "task24c1c_final_evidence/ICICI Prudential Balanced Advantage Fund.xlsx",
+        "task24c1e_final_handover/ICICI Prudential Balanced Advantage Fund.xlsx"
+      ],
+      "sizeBytes": 216671,
+      "sha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "statementDate": "Portfolio as on Sep 30,2026",
+      "sheets": [
+        { "name": "BAF", "rows": 366 },
+        { "name": "Derivative", "rows": 100 }
+      ],
+      "note": "Four byte-identical copies recovered outside backend/data/verified-disclosures/. No DB writes performed; backend/data/verified-disclosures/5_icici_baf_2024_10.xlsx remains untouched (Oct 31, 2024)."
+    },
+    "quant_8_quarantined_workbooks": {
+      "resolved": false,
+      "schemeCodes": ["153426", "153427", "153428", "153429", "153705", "153706", "153707", "153708"],
+      "quantWorkbooksFoundInEntireRepo": 0,
+      "distinctionNote": "scratch/quantum_test.xlsx and 21_quantum_all_schemes_*.xlsx belong to Quantum Mutual Fund, NOT quant Mutual Fund.",
+      "historicalEvidenceFound": [
+        "task4_source_availability_report.csv (153426 quant Arbitrage Fund, 153705 quant Equity Savings Fund)",
+        "backend/data/backups/req20_final_impl_20261209/OFFICIAL_HOLDINGS_COVERAGE_REPORT.md (quant-mf: 145 schemes, 0 verified, WAF/PDF/mislabeled HDFC SchemeDashboard.xls)"
+      ],
+      "remainingExternalAction": "Acquire revised official quant Mutual Fund workbooks from quant AMC resolving duplicate TREPS/NCA rows."
+    },
+    "groww_22_ine12f80pref_sheets": {
+      "resolved": false,
+      "growwWorkbooksFoundInEntireRepo": 1,
+      "onlyWorkbookPath": "backend/data/verified-disclosures/78_groww_monthly_portfolio_2024_09.xlsx",
+      "sha256": "1dc551d757df0b8d13e84e5d4e473312ef349635d1aae3a8d7e400191a4fb505",
+      "ine12f80prefRowsFound": 0,
+      "manifestStatus": "task3_groww_actual_ingestion.json shows groww-mf 217 total / 187 verified / 30 unavailable (downloads: []).",
+      "remainingExternalAction": "Obtain the exact Groww workbook containing INE12F80PREF sheets and official ISIN mapping evidence."
+    },
+    "kotak_whiteoak_navi": {
+      "resolved": false,
+      "kotak": {
+        "url": "https://www.kotakmf.com/Information/statutory-disclosure",
+        "expectedFormat": "xlsx/xls",
+        "status": "BLOCKED_WAF_OR_FORBIDDEN",
+        "note": "HTTP 200 SPA shell / WAF_CHALLENGE_DETECTED in axios pilot; 0 static workbook links."
+      },
+      "whiteoak": {
+        "url": "https://mf.whiteoakamc.com/regulatory-disclosures/scheme-portfolios",
+        "expectedFormat": "xlsx/xls",
+        "status": "NO_WORKBOOK_LINK_FOUND",
+        "note": "False-positive WAF fixed; HTTP 200 Next.js/SPA page with 0 static workbook links."
+      },
+      "navi": {
+        "url": "https://navi.com/mutual-fund/downloads/portfolio",
+        "expectedFormat": "xlsx/xls",
+        "status": "NO_WORKBOOK_LINK_FOUND",
+        "note": "False-positive WAF fixed; HTTP 200 WordPress/SPA page with 0 static workbook links."
+      }
+    },
+    "unpublished_48_nfos": {
+      "resolved": false,
+      "status": "PUBLICATION_STATUS_UNVERIFIED_OR_NOT_YET_PUBLISHED",
+      "note": "No separate machine-readable 48-NFO scheme list exists in task4_source_availability_report.csv or backend/data/evidence-notion5/ on backup-before-prisma-fix; OFFICIAL_HOLDINGS_COVERAGE_REPORT.md notes jio-blackrock-mf (35) and lakshya-mf (2) as PENDING_NFO.",
+      "remainingExternalAction": "Verify first monthly portfolio publication once AMCs release statutory disclosures."
+    }
+  }
+}

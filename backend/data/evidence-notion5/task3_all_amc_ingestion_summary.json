@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-20T12:11:34.392Z",
+  "amcsTargeted": [
+    "groww-mf",
+    "dsp-mf",
+    "shriram-mf"
+  ],
+  "verifiedDownloads": 1,
+  "downloadedFiles": [
+    "backend/data/evidence-notion5/downloads/dsp_mar_2026.zip"
+  ],
+  "isolatedWrites": 0,
+  "productionWrites": 0,
+  "schemesNewlyPromoted": 0,
+  "note": "dsp_mar_2026.zip verified (983,636 bytes) as historical 2026-03-31 archive; not promoted over newer verified 2026-09-30/2026-10-31 disclosures. shriram-mf already 39/39 verified (0 unavailable). groww-mf CDN base path requires resolution."
+}

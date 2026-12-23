@@ -15,22 +15,30 @@ export async function getFreshnessMetadata() {
   const portfolioMonthRaw = maxPortfolio._max.portfolioMonth;
   const syncDateRaw = latestSync?.startedAt;
 
+  const now = new Date();
+  const currentDate = formatDate(now);
+  const currentDateFormatted = formatDisplayDate(now);
+  const latestPortfolioMonth = formatDate(portfolioMonthRaw);
+  const latestPortfolioMonthFormatted = formatDisplayDate(portfolioMonthRaw);
+
   return {
-    currentDate: '2026-11-07',
-    currentDateFormatted: '07 Nov 2026',
-    applicationTimestamp: new Date().toISOString(),
+    currentDate,
+    currentDateFormatted,
+    applicationTimestamp: now.toISOString(),
     latestNavDate: formatDate(navDateRaw),
     latestNavDateFormatted: formatDisplayDate(navDateRaw),
-    latestPortfolioMonth: formatDate(portfolioMonthRaw),
-    latestPortfolioMonthFormatted: formatDisplayDate(portfolioMonthRaw),
+    latestPortfolioMonth,
+    latestPortfolioMonthFormatted,
     lastSyncTimestamp: syncDateRaw ? syncDateRaw.toISOString() : null,
     lastSyncTimestampFormatted: formatIstTimestamp(syncDateRaw),
-    portfolioVerificationNotice: 'Latest verified portfolio disclosure: 30 September 2026',
+    portfolioVerificationNotice: latestPortfolioMonthFormatted
+      ? `Latest verified portfolio disclosure: ${latestPortfolioMonthFormatted}`
+      : 'No verified portfolio disclosure available yet',
     subsequentDisclosureStatus:
-      'October 2026 statutory portfolio disclosures pending AMC publication under SEBI (Mutual Funds) Regulations, 2026 & Master Circular dated March 20, 2026 (Para 6.1.1: 10 calendar days deadline: 10 Nov 2026)',
+      'Subsequent monthly statutory portfolio disclosures are published by AMCs under SEBI Master Circular timelines.',
     verifiedSchemesCount: verifiedCount,
     totalSchemesCount: totalCount,
-    isCurrentPortfolioVerified: true,
+    isCurrentPortfolioVerified: verifiedCount > 0 && Boolean(portfolioMonthRaw),
   };
 }
 
@@ -60,7 +68,7 @@ export default async function healthRoutes(fastify) {
         timestamp: new Date().toISOString(),
         database: {
           status: 'disconnected',
-          error: err.message,
+          error: 'Database connectivity check failed',
         },
         uptimeSeconds: Math.floor(process.uptime()),
       });

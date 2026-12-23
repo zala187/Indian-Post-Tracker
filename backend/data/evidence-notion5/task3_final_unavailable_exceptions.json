@@ -1,0 +1,398 @@
+{
+  "generatedAt": "2026-12-20T12:09:18.834Z",
+  "totalUnavailableSchemes": 8161,
+  "distinctAmcs": 39,
+  "countsByAmc": {
+    "aditya-birla-sun-life-mf": 17,
+    "alphagrep-mf": 12,
+    "angel-one-mf": 2,
+    "ask-mf": 8,
+    "axis-mf": 5,
+    "bandhan-mf": 435,
+    "bank-of-india-mf": 144,
+    "baroda-bnp-paribas-mf": 4,
+    "choice-mf": 10,
+    "dsp-mf": 16,
+    "edelweiss-mf": 312,
+    "franklin-templeton-mf": 124,
+    "groww-mf": 30,
+    "hdfc-mf": 220,
+    "hsbc-mf": 50,
+    "icici-prudential-mf": 2511,
+    "il-fs-mf": 12,
+    "iti-mf": 114,
+    "jio-blackrock-mf": 35,
+    "jm-financial-mf": 23,
+    "kotak-mf": 943,
+    "lakshya-mf": 2,
+    "mahindra-manulife-mf": 122,
+    "mirae-mf": 9,
+    "motilal-oswal-mf": 218,
+    "navi-mf": 76,
+    "nippon-mf": 1277,
+    "pgim-india-mf": 4,
+    "quant-mf": 12,
+    "sbi-mf": 217,
+    "sundaram-mf": 14,
+    "tata-mf": 36,
+    "taurus-mf": 36,
+    "trust-mf": 48,
+    "unifi-mf": 2,
+    "union-mf": 3,
+    "uti-mf": 976,
+    "whiteoak-capital-mf": 80,
+    "zerodha-case-mf": 2
+  },
+  "sampleSchemes": [
+    {
+      "schemeCode": "149015",
+      "schemeName": "Aditya Birla Sun Life Fixed Term Plan - Series TI (1837 days)",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149016",
+      "schemeName": "Aditya Birla Sun Life Fixed Term Plan - Series TI (1837 days)",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149017",
+      "schemeName": "Aditya Birla Sun Life Fixed Term Plan - Series TI (1837 days)",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149018",
+      "schemeName": "Aditya Birla Sun Life Fixed Term Plan - Series TI (1837 days)",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149062",
+      "schemeName": "Aditya Birla Sun Life Fixed Term Plan - Series TJ (1838 days)",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149063",
+      "schemeName": "Aditya Birla Sun Life Fixed Term Plan - Series TJ (1838 days)",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149064",
+      "schemeName": "Aditya Birla Sun Life Fixed Term Plan - Series TJ (1838 days)",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149065",
+      "schemeName": "Aditya Birla Sun Life Fixed Term Plan - Series TJ (1838 days)",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149198",
+      "schemeName": "Aditya Birla Sun Life Nifty SDL Plus PSU Bond SEP 2026 60:40 Index Fund",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149199",
+      "schemeName": "Aditya Birla Sun Life Nifty SDL Plus PSU Bond SEP 2026 60:40 Index Fund",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149200",
+      "schemeName": "Aditya Birla Sun Life Nifty SDL Plus PSU Bond SEP 2026 60:40 Index Fund",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "149201",
+      "schemeName": "Aditya Birla Sun Life Nifty SDL Plus PSU Bond SEP 2026 60:40 Index Fund",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "152945",
+      "schemeName": "Aditya Birla Sun Life Crisil-IBX AAA NBFC-HFC INDEX-Sep 2026 Fund",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "152946",
+      "schemeName": "Aditya Birla Sun Life Crisil-IBX AAA NBFC-HFC INDEX-Sep 2026 Fund",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "152947",
+      "schemeName": "Aditya Birla Sun Life Crisil-IBX AAA NBFC-HFC INDEX-Sep 2026 Fund",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "152948",
+      "schemeName": "Aditya Birla Sun Life Crisil-IBX AAA NBFC-HFC INDEX-Sep 2026 Fund",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154774",
+      "schemeName": "Aditya Birla Sun Life BSE Total Market ETF",
+      "amcCode": "aditya-birla-sun-life-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154438",
+      "schemeName": "AlphaGrep Multi Asset Allocation Fund",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154440",
+      "schemeName": "AlphaGrep Multi Asset Allocation Fund",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154442",
+      "schemeName": "AlphaGrep Multi Asset Allocation Fund",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154443",
+      "schemeName": "AlphaGrep Multi Asset Allocation Fund",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154517",
+      "schemeName": "AlphaGrep Flexi Cap Fund",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154518",
+      "schemeName": "AlphaGrep Flexi Cap Fund",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154519",
+      "schemeName": "AlphaGrep Flexi Cap Fund",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154520",
+      "schemeName": "AlphaGrep Flexi Cap Fund",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154565",
+      "schemeName": "ALPHAGREP LIQUID OMNI FOF",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154566",
+      "schemeName": "ALPHAGREP LIQUID OMNI FOF",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154567",
+      "schemeName": "ALPHAGREP LIQUID OMNI FOF",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154568",
+      "schemeName": "ALPHAGREP LIQUID OMNI FOF",
+      "amcCode": "alphagrep-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "153330",
+      "schemeName": "ANGEL ONE NIFTY TOTAL MARKET INDEX FUND",
+      "amcCode": "angel-one-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "153331",
+      "schemeName": "ANGEL ONE NIFTY TOTAL MARKET INDEX FUND",
+      "amcCode": "angel-one-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154581",
+      "schemeName": "ASK Liquid Fund",
+      "amcCode": "ask-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154583",
+      "schemeName": "ASK Liquid Fund",
+      "amcCode": "ask-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154586",
+      "schemeName": "ASK Liquid Fund",
+      "amcCode": "ask-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154587",
+      "schemeName": "ASK Liquid Fund",
+      "amcCode": "ask-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154589",
+      "schemeName": "ASK Liquid Fund",
+      "amcCode": "ask-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154590",
+      "schemeName": "ASK Liquid Fund",
+      "amcCode": "ask-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154591",
+      "schemeName": "ASK Liquid Fund",
+      "amcCode": "ask-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "154592",
+      "schemeName": "ASK Liquid Fund",
+      "amcCode": "ask-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "151586",
+      "schemeName": "Axis Fixed Term Plan - Series 113 (1228 Days)",
+      "amcCode": "axis-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "151587",
+      "schemeName": "Axis Fixed Term Plan - Series 113 (1228 Days)",
+      "amcCode": "axis-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "151588",
+      "schemeName": "Axis Fixed Term Plan - Series 113 (1228 Days)",
+      "amcCode": "axis-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "151589",
+      "schemeName": "Axis Fixed Term Plan - Series 113 (1228 Days)",
+      "amcCode": "axis-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "151629",
+      "schemeName": "Axis Fixed Term Plan - Series 113 (1228 Days)",
+      "amcCode": "axis-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "108544",
+      "schemeName": "Bandhan Income Plus Arbitrage Active FOF",
+      "amcCode": "bandhan-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "108545",
+      "schemeName": "Bandhan Income Plus Arbitrage Active FOF",
+      "amcCode": "bandhan-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "108546",
+      "schemeName": "Bandhan Income Plus Arbitrage Active FOF",
+      "amcCode": "bandhan-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "108547",
+      "schemeName": "Bandhan Income Plus Arbitrage Active FOF",
+      "amcCode": "bandhan-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "108557",
+      "schemeName": "Bandhan Gilt    Fund",
+      "amcCode": "bandhan-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    },
+    {
+      "schemeCode": "108558",
+      "schemeName": "Bandhan Gilt Fund",
+      "amcCode": "bandhan-mf",
+      "residualHoldings": 0,
+      "lastPortfolioMonth": null
+    }
+  ]
+}

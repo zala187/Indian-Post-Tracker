@@ -232,7 +232,7 @@ export default function FundDetail() {
           className="inline-flex items-center space-x-2 text-xs font-semibold text-slate-500 hover:text-slate-900 transition"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>Back to Schemes Directory</span>
+          <span>Back to All Funds</span>
         </button>
       </div>
 
@@ -344,7 +344,7 @@ export default function FundDetail() {
       )}
 
       {/* 6 Explicit Financial & Valuation Metric Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-4">
         {/* Metric 1: Family AUM */}
         <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] flex flex-col justify-between">
           <div className="flex items-center justify-between">
@@ -660,16 +660,16 @@ export default function FundDetail() {
               Click any stock or security to view mutual fund ownership across India
             </p>
             <div className="text-[11px] text-amber-800 bg-amber-50 border border-amber-200/80 rounded-lg px-2.5 py-1.5 mt-2">
-              <span className="font-semibold">Statutory Disclosure Status:</span>{' '}
+              <span className="font-semibold">Portfolio Reporting Date:</span>{' '}
               {isVerifiedLive ? (
                 <>
-                  Latest verified portfolio disclosure is as of <strong>30 September 2026</strong>. Subsequent monthly disclosures (October 2026) are pending AMC statutory portal release under SEBI (Mutual Funds) Regulations, 2026 & SEBI Master Circular dated March 20, 2026 (Paragraph 6.1.1: within 10 calendar days from month-end). Daily NAV is valued through{' '}
-                  <strong>{fund.navDate ? fund.navDate.slice(0, 10) : '05 Nov 2026'}</strong>.
+                  Latest verified portfolio disclosure as of <strong>{fund.portfolioMonth || 'Not Disclosed'}</strong>
+                  {fund.navDate ? <> • NAV Date: <strong>{fund.navDate.slice(0, 10)}</strong></> : null}.
                 </>
               ) : (
                 <>
-                  Official monthly portfolio disclosure report has not been released or ingested yet for this scheme. Daily NAV is valued through{' '}
-                  <strong>{fund.navDate ? fund.navDate.slice(0, 10) : '05 Nov 2026'}</strong> from the AMFI Scheme Master feed.
+                  Official monthly portfolio disclosure is not yet available for this scheme
+                  {fund.navDate ? <> • NAV Date: <strong>{fund.navDate.slice(0, 10)}</strong></> : null}.
                 </>
               )}
             </div>
@@ -795,20 +795,31 @@ export default function FundDetail() {
                       <td className="py-3.5 px-4">
                         {isStock ? (
                           <Link
-                            to={`/securities/${h.isin}`}
+                            to={`/securities/${h.isin}?from_fund=${encodeURIComponent(id)}`}
+                            state={{ fromFundId: id, fromFundName: fund.schemeName, from: location.state?.from || '' }}
                             className="font-bold text-slate-900 group-hover:text-blue-600 transition hover:underline inline-flex items-center space-x-1"
                           >
                             <span>{h.name}</span>
                             <ArrowUpRight className="w-3 h-3 text-slate-400 group-hover:text-blue-600" />
                           </Link>
                         ) : isFoF ? (
-                          <Link
-                            to={`/funds/${h.isin}`}
-                            className="font-bold text-purple-700 hover:underline inline-flex items-center space-x-1"
-                          >
-                            <span>{h.name}</span>
-                            <ArrowUpRight className="w-3 h-3 text-purple-400" />
-                          </Link>
+                          h.linkedSchemeCode ? (
+                            <Link
+                              to={`/funds/${h.linkedSchemeCode}`}
+                              state={{ from: location.state?.from || '', fromFundId: id, fromFundName: fund.schemeName }}
+                              className="font-bold text-purple-700 hover:underline inline-flex items-center space-x-1"
+                            >
+                              <span>{h.name}</span>
+                              <ArrowUpRight className="w-3 h-3 text-purple-400" />
+                            </Link>
+                          ) : (
+                            <div className="inline-flex flex-wrap items-center gap-1.5">
+                              <span className="font-bold text-slate-800">{h.name}</span>
+                              <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-100 text-slate-500 border border-slate-200">
+                                No internal scheme
+                              </span>
+                            </div>
+                          )
                         ) : (
                           <span className="font-bold text-slate-800">{h.name}</span>
                         )}

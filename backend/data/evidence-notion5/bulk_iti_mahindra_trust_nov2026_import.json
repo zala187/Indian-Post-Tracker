@@ -1,0 +1,684 @@
+{
+  "generatedAt": "2026-12-21T17:57:36.034Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "portfolioMonth": "2026-11-30",
+  "before": {
+    "verifiedSchemes": 6086,
+    "securities": 7201,
+    "holdings": 448739,
+    "syncLogs": 16861
+  },
+  "after": {
+    "verifiedSchemes": 6141,
+    "securities": 7239,
+    "holdings": 451523,
+    "syncLogs": 16916
+  },
+  "delta": {
+    "verifiedSchemes": 55,
+    "securities": 38,
+    "holdings": 2784,
+    "syncLogs": 55
+  },
+  "byAmc": {
+    "iti-mf": {
+      "imported": 20,
+      "holdings": 1033,
+      "other": {
+        "UNMATCHED_SCHEME": 1
+      }
+    },
+    "mahindra-manulife-mf": {
+      "imported": 25,
+      "holdings": 1347,
+      "other": {
+        "WEIGHT_OR_EMPTY_REJECTED": 2
+      }
+    },
+    "trust-mf": {
+      "imported": 10,
+      "holdings": 404,
+      "other": {
+        "UNMATCHED_SCHEME": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIAF",
+      "schemeCode": "147617",
+      "schemeName": "ITI Arbitrage Fund",
+      "importedRows": 34,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16922,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIBAF",
+      "schemeCode": "147789",
+      "schemeName": "ITI Balanced Advantage Fund",
+      "importedRows": 66,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16923,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIBCF",
+      "schemeCode": "153260",
+      "schemeName": "ITI Bharat Consumption Fund",
+      "importedRows": 58,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16924,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIBCL",
+      "schemeCode": "154157",
+      "schemeName": "ITI Business Cycle Fund",
+      "importedRows": 67,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16925,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIBFS",
+      "schemeCode": "149321",
+      "schemeName": "ITI Banking and Financial Services Fund",
+      "importedRows": 32,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16926,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIBPSU",
+      "schemeCode": "148534",
+      "schemeName": "ITI Banking & PSU Debt Fund",
+      "importedRows": 11,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16927,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIDYBF",
+      "schemeCode": "149029",
+      "schemeName": "ITI Dynamic Term Fund",
+      "importedRows": 6,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16928,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIFCF",
+      "schemeCode": "151379",
+      "schemeName": "ITI Flexi Cap Fund",
+      "importedRows": 81,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16929,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIFEF",
+      "schemeTitle": "ITI Focused Equity Fund",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITILCF",
+      "schemeCode": "148353",
+      "schemeName": "ITI Large Cap Fund",
+      "importedRows": 49,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16930,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITILF",
+      "schemeCode": "147157",
+      "schemeName": "ITI Liquid Fund",
+      "importedRows": 17,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16931,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITILMF",
+      "schemeCode": "152821",
+      "schemeName": "ITI Large & Mid Cap Fund",
+      "importedRows": 91,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16932,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITILTE",
+      "schemeCode": "147541",
+      "schemeName": "ITI ELSS Tax Saver Fund",
+      "importedRows": 67,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16933,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIMAF",
+      "schemeCode": "154498",
+      "schemeName": "ITI Multi Asset Allocation Fund",
+      "importedRows": 63,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16934,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIMCF",
+      "schemeCode": "147183",
+      "schemeName": "ITI Multi Cap Fund",
+      "importedRows": 76,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16935,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIMID",
+      "schemeCode": "148733",
+      "schemeName": "ITI Mid Cap Fund",
+      "importedRows": 95,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16936,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIONF",
+      "schemeCode": "147713",
+      "schemeName": "ITI Overnight Fund",
+      "importedRows": 2,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16937,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIPHF",
+      "schemeCode": "149268",
+      "schemeName": "ITI Pharma and Healthcare Fund",
+      "importedRows": 38,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16938,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITISCF",
+      "schemeCode": "147919",
+      "schemeName": "ITI Small Cap Fund",
+      "importedRows": 86,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16939,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIUSDF",
+      "schemeCode": "148913",
+      "schemeName": "ITI Ultra Short Term Fund",
+      "importedRows": 28,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16940,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "iti-mf",
+      "sheetName": "ITIVF",
+      "schemeCode": "148972",
+      "schemeName": "ITI Value Fund",
+      "importedRows": 66,
+      "sumPct": 100,
+      "sha256": "6c024b65de8e3b1b90753f664f517dd83e34cc63377c6133d4c2e4251dd8cf21",
+      "syncLogId": 16941,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF01",
+      "schemeCode": "139538",
+      "schemeName": "Mahindra Manulife Liquid Fund",
+      "importedRows": 44,
+      "sumPct": 100.087,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16942,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF02",
+      "schemeCode": "139781",
+      "schemeName": "Mahindra Manulife ELSS Tax Saver Fund",
+      "importedRows": 67,
+      "sumPct": 100.622,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16943,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF03",
+      "schemeCode": "140444",
+      "schemeName": "Mahindra Manulife Equity Savings Fund",
+      "status": "WEIGHT_OR_EMPTY_REJECTED",
+      "validCount": 109,
+      "sumPct": 134.813
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF04",
+      "schemeCode": "140613",
+      "schemeName": "Mahindra Manulife Ultra Short to Short Term Fund",
+      "importedRows": 41,
+      "sumPct": 102.096,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16944,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF05",
+      "schemeCode": "141226",
+      "schemeName": "Mahindra Manulife Multi Cap Fund",
+      "importedRows": 78,
+      "sumPct": 101.489,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16945,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF07",
+      "schemeCode": "142110",
+      "schemeName": "Mahindra Manulife Mid Cap Fund",
+      "importedRows": 69,
+      "sumPct": 101.36,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16946,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF08",
+      "schemeCode": "144403",
+      "schemeName": "Mahindra Manulife Dynamic Term Fund",
+      "importedRows": 15,
+      "sumPct": 102.651,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16947,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF09",
+      "schemeCode": "145356",
+      "schemeName": "Mahindra Manulife Consumption Fund",
+      "importedRows": 51,
+      "sumPct": 100.75,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16948,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF10",
+      "schemeCode": "146549",
+      "schemeName": "Mahindra Manulife Large Cap Fund",
+      "importedRows": 56,
+      "sumPct": 100.765,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16949,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF11",
+      "schemeCode": "147446",
+      "schemeName": "Mahindra Manulife Aggressive Hybrid Fund",
+      "importedRows": 119,
+      "sumPct": 100.896,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16950,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF12",
+      "schemeCode": "147564",
+      "schemeName": "Mahindra Manulife Overnight Fund",
+      "importedRows": 6,
+      "sumPct": 99.908,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16951,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF13",
+      "schemeCode": "147731",
+      "schemeName": "Mahindra Manulife Ultra Short Term Fund",
+      "importedRows": 34,
+      "sumPct": 99.98,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16952,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF14",
+      "schemeCode": "147840",
+      "schemeName": "Mahindra Manulife Large & Mid Cap Fund",
+      "importedRows": 73,
+      "sumPct": 100.723,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16953,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF15",
+      "schemeCode": "148468",
+      "schemeName": "Mahindra Manulife Arbitrage Fund",
+      "status": "WEIGHT_OR_EMPTY_REJECTED",
+      "validCount": 80,
+      "sumPct": 167.05
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF16",
+      "schemeCode": "148567",
+      "schemeName": "Mahindra Manulife Focused Fund",
+      "importedRows": 33,
+      "sumPct": 100.9,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16954,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF17",
+      "schemeCode": "148729",
+      "schemeName": "Mahindra Manulife Short Term Fund",
+      "importedRows": 26,
+      "sumPct": 103.168,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16955,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF18",
+      "schemeCode": "149104",
+      "schemeName": "Mahindra Manulife Flexi Cap Fund",
+      "importedRows": 71,
+      "sumPct": 99.953,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16956,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF19",
+      "schemeCode": "149230",
+      "schemeName": "Mahindra Manulife Asia Pacific REITs FOF",
+      "importedRows": 4,
+      "sumPct": 99.795,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16957,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF20",
+      "schemeCode": "149406",
+      "schemeName": "Mahindra Manulife Balanced Advantage Fund",
+      "importedRows": 84,
+      "sumPct": 100.789,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16958,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF21",
+      "schemeCode": "150915",
+      "schemeName": "Mahindra Manulife Small Cap Fund",
+      "importedRows": 85,
+      "sumPct": 100.6,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16959,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF22",
+      "schemeCode": "152045",
+      "schemeName": "Mahindra Manulife Business Cycle Fund",
+      "importedRows": 72,
+      "sumPct": 100.822,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16960,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF23",
+      "schemeCode": "152443",
+      "schemeName": "Mahindra Manulife Multi Asset Allocation Fund",
+      "importedRows": 92,
+      "sumPct": 101.116,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16961,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF24",
+      "schemeCode": "152672",
+      "schemeName": "Mahindra Manulife Manufacturing Fund",
+      "importedRows": 59,
+      "sumPct": 100.682,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16962,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF25",
+      "schemeCode": "153303",
+      "schemeName": "Mahindra Manulife Value Fund",
+      "importedRows": 70,
+      "sumPct": 100.89,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16963,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF26",
+      "schemeCode": "153674",
+      "schemeName": "MahindraManulife Banking & Financial Services Fund",
+      "importedRows": 37,
+      "sumPct": 100.644,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16964,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF27",
+      "schemeCode": "154007",
+      "schemeName": "Mahindra Manulife Income Plus Arbitrage Active FOF",
+      "importedRows": 6,
+      "sumPct": 100.115,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16965,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "sheetName": "MMF28",
+      "schemeCode": "154121",
+      "schemeName": "Mahindra Manulife Innovation Opportunities Fund",
+      "importedRows": 55,
+      "sumPct": 100.452,
+      "sha256": "f97e18a8e11d5a2ed01dd5e8addfbb66fafa2985435a968b60512f0dbbed5820",
+      "syncLogId": 16966,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFLIQ",
+      "schemeCode": "148842",
+      "schemeName": "TRUSTMF Liquid Fund",
+      "importedRows": 35,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16967,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFST",
+      "schemeCode": "149076",
+      "schemeName": "TRUSTMF Short Term Fund",
+      "importedRows": 15,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16968,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFOF",
+      "schemeCode": "149797",
+      "schemeName": "TRUSTMF Overnight Fund",
+      "importedRows": 3,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16969,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFMM",
+      "schemeCode": "150513",
+      "schemeName": "TRUSTMF Money Market Fund",
+      "importedRows": 22,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16970,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFCB",
+      "schemeCode": "151320",
+      "schemeName": "TRUSTMF CORPORATE BOND FUND",
+      "importedRows": 15,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16971,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFFLEXI",
+      "schemeCode": "152584",
+      "schemeName": "TRUSTMF Flexi Cap Fund",
+      "importedRows": 61,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16972,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFSCAP",
+      "schemeCode": "152939",
+      "schemeName": "TRUSTMF SMALL CAP FUND",
+      "importedRows": 75,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16973,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFMCAP",
+      "schemeCode": "153644",
+      "schemeName": "TRUSTMF MULTI CAP FUND",
+      "importedRows": 71,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16974,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFARB",
+      "schemeCode": "153804",
+      "schemeName": "TRUSTMF ARBITRAGE FUND",
+      "importedRows": 49,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16975,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFMID",
+      "schemeCode": "154210",
+      "schemeName": "TRUSTMF MID CAP FUND",
+      "importedRows": 58,
+      "sumPct": 100,
+      "sha256": "f71469d38205a858912d8cefc9e3cf0581ba4c2d60713952cb7c70bb4947830e",
+      "syncLogId": 16976,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "trust-mf",
+      "sheetName": "TMFLRMCF",
+      "schemeTitle": "TRUSTMF Large & Mid Cap Fund",
+      "status": "UNMATCHED_SCHEME"
+    }
+  ]
+}

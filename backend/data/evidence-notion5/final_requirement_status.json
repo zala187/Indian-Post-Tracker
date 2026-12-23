@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-12-20T14:02:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "notionTasks": {
+    "Task 1": { "title": "REQ-20 Compliance Decisions and Promotion Gate", "status": "PARTIAL", "technicalStatus": "COMPLETE", "reconciliation": "593 historical vs 588 current (-5 net: 22 identical, 16 only in backup, 11 only in current)", "blocker": "Admin COMPLIANCE_API_KEY provisioning & human Compliance Officer decisions" },
+    "Task 2": { "title": "Durable WAL Recovery & Idempotent Ledger", "status": "COMPLETE" },
+    "Task 3": { "title": "REQ-13 AMC Portfolio Disclosure Coverage", "status": "PARTIAL", "technicalStatus": "COMPLETE", "probedInaccessibleAmcs": 17, "historicalBlockedAmcBaseline": 15, "probeBreakdown": { "NETWORK_ERROR": 3, "HTTP_404_NOT_FOUND": 6, "WAF_OR_BOT_CHALLENGE": 5, "SPA_OR_DYNAMIC_NO_STATIC_XLSX_LINKS": 3 }, "blocker": "17 probed inaccessible AMC portals, 48 NFOs, 8 Quant, ICICI 120377, prod promotion" },
+    "Task 4": { "title": "PostgreSQL Migration Readiness (20261206120000)", "status": "PARTIAL", "technicalStatus": "COMPLETE", "blocker": "Production DBA authorization & postgres table-owner credentials" },
+    "Task 5": { "title": "PostgreSQL Backup Restore Verification (mf_tracker_restore_fresh_20261220)", "status": "COMPLETE" },
+    "Task 6": { "title": "REQ-20 Human Compliance Review Preparation", "status": "PARTIAL", "technicalStatus": "COMPLETE", "blocker": "Admin provisioning & human Compliance Officer adjudication" },
+    "Task 7": { "title": "Production Isolation & Regression Safeguards", "status": "COMPLETE" },
+    "Task 8": { "title": "Factsheet & Statutory Adapter Pilot Verification", "status": "COMPLETE" }
+  },
+  "pdfRequirements48": {
+    "PASS": 44,
+    "PARTIAL": 2,
+    "PENDING": 1,
+    "UNVERIFIED": 1,
+    "total": 48
+  },
+  "databasesUntouched": ["mf_tracker", "mf_tracker_restore_fresh_20261220"]
+}

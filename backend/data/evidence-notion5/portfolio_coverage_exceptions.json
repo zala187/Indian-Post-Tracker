@@ -1,0 +1,400 @@
+{
+  "generatedAt": "2026-12-20T11:50:57.316Z",
+  "totalAmcs": 56,
+  "amcsWithVerifiedPortfolios": 39,
+  "amcsWithZeroVerifiedPortfolios": 17,
+  "amcCoverage": [
+    {
+      "amc_code": "icici-prudential-mf",
+      "total_schemes": 2511,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 2511
+    },
+    {
+      "amc_code": "nippon-mf",
+      "total_schemes": 1870,
+      "verified": 593,
+      "historical_only": 0,
+      "unavailable": 1277
+    },
+    {
+      "amc_code": "uti-mf",
+      "total_schemes": 1373,
+      "verified": 397,
+      "historical_only": 0,
+      "unavailable": 976
+    },
+    {
+      "amc_code": "kotak-mf",
+      "total_schemes": 943,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 943
+    },
+    {
+      "amc_code": "bandhan-mf",
+      "total_schemes": 435,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 435
+    },
+    {
+      "amc_code": "edelweiss-mf",
+      "total_schemes": 312,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 312
+    },
+    {
+      "amc_code": "hdfc-mf",
+      "total_schemes": 579,
+      "verified": 359,
+      "historical_only": 0,
+      "unavailable": 220
+    },
+    {
+      "amc_code": "motilal-oswal-mf",
+      "total_schemes": 220,
+      "verified": 2,
+      "historical_only": 0,
+      "unavailable": 218
+    },
+    {
+      "amc_code": "sbi-mf",
+      "total_schemes": 494,
+      "verified": 3,
+      "historical_only": 274,
+      "unavailable": 217
+    },
+    {
+      "amc_code": "bank-of-india-mf",
+      "total_schemes": 144,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 144
+    },
+    {
+      "amc_code": "franklin-templeton-mf",
+      "total_schemes": 321,
+      "verified": 197,
+      "historical_only": 0,
+      "unavailable": 124
+    },
+    {
+      "amc_code": "mahindra-manulife-mf",
+      "total_schemes": 122,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 122
+    },
+    {
+      "amc_code": "iti-mf",
+      "total_schemes": 114,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 114
+    },
+    {
+      "amc_code": "whiteoak-capital-mf",
+      "total_schemes": 80,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 80
+    },
+    {
+      "amc_code": "navi-mf",
+      "total_schemes": 76,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 76
+    },
+    {
+      "amc_code": "hsbc-mf",
+      "total_schemes": 282,
+      "verified": 232,
+      "historical_only": 0,
+      "unavailable": 50
+    },
+    {
+      "amc_code": "trust-mf",
+      "total_schemes": 48,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 48
+    },
+    {
+      "amc_code": "tata-mf",
+      "total_schemes": 407,
+      "verified": 353,
+      "historical_only": 18,
+      "unavailable": 36
+    },
+    {
+      "amc_code": "taurus-mf",
+      "total_schemes": 36,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 36
+    },
+    {
+      "amc_code": "jio-blackrock-mf",
+      "total_schemes": 35,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 35
+    },
+    {
+      "amc_code": "groww-mf",
+      "total_schemes": 217,
+      "verified": 187,
+      "historical_only": 0,
+      "unavailable": 30
+    },
+    {
+      "amc_code": "jm-financial-mf",
+      "total_schemes": 178,
+      "verified": 155,
+      "historical_only": 0,
+      "unavailable": 23
+    },
+    {
+      "amc_code": "aditya-birla-sun-life-mf",
+      "total_schemes": 421,
+      "verified": 404,
+      "historical_only": 0,
+      "unavailable": 17
+    },
+    {
+      "amc_code": "dsp-mf",
+      "total_schemes": 361,
+      "verified": 345,
+      "historical_only": 0,
+      "unavailable": 16
+    },
+    {
+      "amc_code": "sundaram-mf",
+      "total_schemes": 277,
+      "verified": 263,
+      "historical_only": 0,
+      "unavailable": 14
+    },
+    {
+      "amc_code": "quant-mf",
+      "total_schemes": 145,
+      "verified": 133,
+      "historical_only": 0,
+      "unavailable": 12
+    },
+    {
+      "amc_code": "il-fs-mf",
+      "total_schemes": 12,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 12
+    },
+    {
+      "amc_code": "alphagrep-mf",
+      "total_schemes": 12,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 12
+    },
+    {
+      "amc_code": "choice-mf",
+      "total_schemes": 10,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 10
+    },
+    {
+      "amc_code": "mirae-mf",
+      "total_schemes": 284,
+      "verified": 275,
+      "historical_only": 0,
+      "unavailable": 9
+    },
+    {
+      "amc_code": "ask-mf",
+      "total_schemes": 8,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 8
+    },
+    {
+      "amc_code": "axis-mf",
+      "total_schemes": 397,
+      "verified": 392,
+      "historical_only": 0,
+      "unavailable": 5
+    },
+    {
+      "amc_code": "baroda-bnp-paribas-mf",
+      "total_schemes": 255,
+      "verified": 251,
+      "historical_only": 0,
+      "unavailable": 4
+    },
+    {
+      "amc_code": "pgim-india-mf",
+      "total_schemes": 199,
+      "verified": 195,
+      "historical_only": 0,
+      "unavailable": 4
+    },
+    {
+      "amc_code": "union-mf",
+      "total_schemes": 151,
+      "verified": 148,
+      "historical_only": 0,
+      "unavailable": 3
+    },
+    {
+      "amc_code": "zerodha-case-mf",
+      "total_schemes": 25,
+      "verified": 23,
+      "historical_only": 0,
+      "unavailable": 2
+    },
+    {
+      "amc_code": "angel-one-mf",
+      "total_schemes": 16,
+      "verified": 14,
+      "historical_only": 0,
+      "unavailable": 2
+    },
+    {
+      "amc_code": "unifi-mf",
+      "total_schemes": 6,
+      "verified": 4,
+      "historical_only": 0,
+      "unavailable": 2
+    },
+    {
+      "amc_code": "lakshya-mf",
+      "total_schemes": 2,
+      "verified": 0,
+      "historical_only": 0,
+      "unavailable": 2
+    },
+    {
+      "amc_code": "invesco-mf",
+      "total_schemes": 249,
+      "verified": 249,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "lic-mf",
+      "total_schemes": 220,
+      "verified": 220,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "canara-robeco-mf",
+      "total_schemes": 130,
+      "verified": 130,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "bajaj-finserv-mf",
+      "total_schemes": 108,
+      "verified": 108,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "the-wealth-company-mf",
+      "total_schemes": 49,
+      "verified": 49,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "360-one-mf",
+      "total_schemes": 45,
+      "verified": 45,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "quantum-mf",
+      "total_schemes": 44,
+      "verified": 44,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "shriram-mf",
+      "total_schemes": 39,
+      "verified": 39,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "helios-mf",
+      "total_schemes": 34,
+      "verified": 34,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "samco-mf",
+      "total_schemes": 29,
+      "verified": 29,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "ppfas-mf",
+      "total_schemes": 28,
+      "verified": 28,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "nj-mf",
+      "total_schemes": 25,
+      "verified": 25,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "abakkus-mf",
+      "total_schemes": 19,
+      "verified": 19,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "capitalmind-mf",
+      "total_schemes": 12,
+      "verified": 12,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "old-bridge-mf",
+      "total_schemes": 12,
+      "verified": 12,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "carnelian-mf",
+      "total_schemes": 5,
+      "verified": 5,
+      "historical_only": 0,
+      "unavailable": 0
+    },
+    {
+      "amc_code": "monarch-mf",
+      "total_schemes": 4,
+      "verified": 4,
+      "historical_only": 0,
+      "unavailable": 0
+    }
+  ]
+}

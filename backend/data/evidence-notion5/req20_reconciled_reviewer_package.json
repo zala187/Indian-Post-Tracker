@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-20T13:50:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "note": "Reconciles the 19-record active staging queue with the 555-record Nippon SID expansion batch in backups/req20_final_impl_20261209. Pilot completion does not equal completion of the wider ledger.",
+  "activeStagingLedger": {
+    "path": "backend/data/staging/metadata_staging_records.json",
+    "total": 33,
+    "pendingApproval": 19,
+    "verifiedAwaitingHumanApproval": 18,
+    "holdSourceConflict": 1,
+    "holdIds": ["STG-152137-7"],
+    "approved": 1,
+    "rejected": 4,
+    "quarantinedDuplicate": 9,
+    "reviewerReportPath": "backend/data/evidence-notion5/req20_19_pending_reviewer_report.json"
+  },
+  "widerNipponExpansionBatch": {
+    "path": "backend/data/backups/req20_final_impl_20261209/nippon_sid_expansion_staging_batch.json",
+    "total": 555,
+    "pendingApproval": 555
+  },
+  "combinedBranchReconciliation": {
+    "totalRecords": 588,
+    "totalPending": 574,
+    "historicalBaselineTotal": 593,
+    "historicalBaselinePending": 579,
+    "delta": -5,
+    "deltaExplanation": "Historical baseline included 38 primary staging records + 555 Nippon expansion records (593 total); active branch metadata_staging_records.json holds 33 records (19 pending) + 555 backup expansion records (588 total)."
+  },
+  "autoApprovedCount": 0,
+  "requiredCredentials": ["COMPLIANCE_API_KEY", "COMPLIANCE_OFFICER_ID", "COMPLIANCE_OFFICER_NAME"]
+}

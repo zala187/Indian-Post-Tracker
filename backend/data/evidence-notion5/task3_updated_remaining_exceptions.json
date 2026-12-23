@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-12-20T12:07:29.881Z",
+  "stillUnavailableSchemes": 8161,
+  "historicalDisclosureOnlySchemes": 292,
+  "blockerBreakdownByProbeClass": {
+    "NETWORK_ERROR": 3,
+    "HTTP_404_NOT_FOUND": 6,
+    "WAF_OR_BOT_CHALLENGE": 5,
+    "SPA_OR_DYNAMIC_NO_STATIC_XLSX_LINKS": 3
+  }
+}

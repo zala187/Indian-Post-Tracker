@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-20T12:02:06.173Z",
+  "conditionalUpdateAbortVerified": true,
+  "conditionalAbortError": "CONDITIONAL_WRITE_ABORT: opId=req13-cond-test-140970 entity=140970 field=portfolio_status expected=\"PORTFOLIO_VERIFIED\" observed=\"PORTFOLIO_UNAVAILABLE\"",
+  "proposedAuditLedgerPath": "backend/data/evidence-notion5/task4_reconciliation_proposed_audit_ledger.jsonl",
+  "proposedAuditLedgerEntries": 6187,
+  "prodBefore": {
+    "mf": 14430,
+    "fh": 105511
+  },
+  "prodAfter": {
+    "mf": 14430,
+    "fh": 105511
+  },
+  "prodWritesExecuted": 0,
+  "isoBefore": {
+    "mf": 14430,
+    "fh": 441084
+  },
+  "isoAfter": {
+    "mf": 14430,
+    "fh": 441084
+  },
+  "isoWritesExecuted": 0
+}

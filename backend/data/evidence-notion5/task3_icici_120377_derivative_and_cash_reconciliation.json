@@ -1,0 +1,1227 @@
+{
+  "generatedAt": "2026-12-20T17:25:29.939Z",
+  "databaseWrites": 0,
+  "schemeCode": "120377",
+  "schemeName": "ICICI Prudential Balanced Advantage Fund",
+  "workbook": {
+    "path": "ICICI Prudential Balanced Advantage Fund.xlsx",
+    "sha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+    "statementDate": "Portfolio as on Sep 30,2026",
+    "derivativeSheetTotalRows": 100,
+    "derivativeSheetNonEmptyRows": 82,
+    "isinCellsAnywhereInDerivativeSheet": 0,
+    "totalDerivativePositionRows": 57,
+    "whyZeroIsinBearingDerivativeRows": "The ICICI Derivative disclosure sheet uses SEBI annexure format (Scheme code EQDWTO, Underlying Security Name, Long/(Short), prices, Margin/Notional/P&L in Rs. Lakhs) with NO ISIN column at all. All 100 rows contain 0 ISIN cells; the prior script checked ISIN regex in column index 2.",
+    "sections": [
+      {
+        "headerRow": 3,
+        "number": "1",
+        "title": "Hedging Positions through Futures as on  Sep 30, 2026",
+        "columns": [
+          "Scheme",
+          "Underlying Security Name",
+          "Long/(Short)",
+          "Future price when purchased (in Rs.)",
+          "Current price of the contract (in Rs.)",
+          "Margin Maintained (Rs. in Lakhs)"
+        ],
+        "positionRowCount": 9,
+        "rows": [
+          {
+            "excelRow": 5,
+            "cells": [
+              "EQDWTO",
+              "Asian Paints Ltd.",
+              "(Short)",
+              2678.41730002837,
+              2404.6,
+              753.9992625,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 6,
+            "cells": [
+              "EQDWTO",
+              "Bajaj Finance Ltd.",
+              "(Short)",
+              992.5648,
+              965.8,
+              1138.578,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 7,
+            "cells": [
+              "EQDWTO",
+              "ETERNAL LIMITED",
+              "(Short)",
+              336.3806,
+              319.65,
+              1735.0329375,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 8,
+            "cells": [
+              "EQDWTO",
+              "IndusInd Bank Ltd.",
+              "(Short)",
+              901.3626,
+              901.8,
+              3741.002454,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 9,
+            "cells": [
+              "EQDWTO",
+              "Info Edge (India) Ltd.",
+              "(Short)",
+              1257.0756,
+              1220.7,
+              1412.14975,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 10,
+            "cells": [
+              "EQDWTO",
+              "Kotak Mahindra Bank Ltd.",
+              "(Short)",
+              406.2853,
+              416.9,
+              1157.784,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 11,
+            "cells": [
+              "EQDWTO",
+              "SAMVARDHANA MOTHERSON INTERNATIONAL LTD",
+              "(Short)",
+              165.05750000065,
+              163.57,
+              2670.0773857,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 12,
+            "cells": [
+              "EQDWTO",
+              "TVS MOTOR COMPANY LIMITED",
+              "(Short)",
+              4122.23140000458,
+              4143.5,
+              8113.102641900001,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 13,
+            "cells": [
+              "EQDWTO",
+              "Vedanta Limited",
+              "(Short)",
+              262.2063,
+              257.75,
+              839.0515,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "headerRow": 15,
+        "number": "2",
+        "title": "Other than Hedging Positions through Futures as on  Sep 30, 2026",
+        "columns": [
+          "Scheme",
+          "Underlying Security Name",
+          "Long/(Short)",
+          "Future price when purchased (in Rs.)",
+          "Current price of the contract (in Rs.)",
+          "Margin Maintained (Rs. in Lakhs)"
+        ],
+        "positionRowCount": 2,
+        "rows": [
+          {
+            "excelRow": 17,
+            "cells": [
+              "EQDWTO",
+              "HDFC Life Insurance Company Ltd",
+              "Long",
+              532.450172920892,
+              519.45,
+              4036.479898,
+              null,
+              null
+            ]
+          },
+          {
+            "excelRow": 18,
+            "cells": [
+              "EQDWTO",
+              "NIFTY",
+              "(Short)",
+              23062.074726889896,
+              22707.3,
+              20921.5586788,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "headerRow": 21,
+        "number": "3",
+        "title": "Hedging Positions through Put Options as on Sep 30, 2026 is Nil.",
+        "columns": null,
+        "positionRowCount": 0,
+        "rows": []
+      },
+      {
+        "headerRow": 23,
+        "number": "4",
+        "title": "Positions through Covered Call Options as on Sep 30, 2026 is Nil.",
+        "columns": null,
+        "positionRowCount": 0,
+        "rows": []
+      },
+      {
+        "headerRow": 25,
+        "number": "5",
+        "title": "Other than Hedging Position through Options as on Sep 30, 2026 is Nil.",
+        "columns": null,
+        "positionRowCount": 0,
+        "rows": []
+      },
+      {
+        "headerRow": 29,
+        "number": null,
+        "title": "Hedging Transactions",
+        "columns": [
+          "Scheme",
+          "Hedging transactions Where futures were bought",
+          "Hedging transactions Where futures were Sold",
+          "Combined Hedged Net Profit/(Loss) (in Rs. in lakhs)",
+          "Total % of existing Assets hedged through Futures"
+        ],
+        "positionRowCount": 1,
+        "rows": [
+          {
+            "excelRow": 32,
+            "cells": [
+              "EQDWTO",
+              0,
+              0,
+              28599,
+              208394.88571849998,
+              10884.758882402375,
+              0.015156448691694514,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "headerRow": 37,
+        "number": null,
+        "title": "Other than hedging Transactions",
+        "columns": [
+          "Scheme",
+          "Other than Hedging transactions Where futures were bought",
+          "Other than Hedging transactions Where futures were Sold",
+          "Combined Unhedged Net Profit/(Loss) (in Rs. in lakhs)",
+          "Total exposure due to Futures (non hedging positions) as a % of Net Assets"
+        ],
+        "positionRowCount": 1,
+        "rows": [
+          {
+            "excelRow": 40,
+            "cells": [
+              "EQDWTO",
+              3444,
+              20884.682214,
+              23532,
+              372341.1269468999,
+              16498.633934397625,
+              0.028854811413214176,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "headerRow": 44,
+        "number": "7",
+        "title": "Transaction through Covered Call Options which have already been exercised/expired during the period ended Sep 30, 2026.",
+        "columns": [
+          "Scheme",
+          "Call/Put",
+          "Underlying Security Name",
+          "Strike price",
+          "Number of contracts *",
+          "Gross Notional Value (in Rs. in Lakhs)",
+          "Net Profit/(Loss) (in Rs.in Lakhs)"
+        ],
+        "positionRowCount": 41,
+        "rows": [
+          {
+            "excelRow": 47,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Adani Ports and Special Economic Zone Limited",
+              1740,
+              750,
+              99.1169438,
+              99.1169438,
+              null
+            ]
+          },
+          {
+            "excelRow": 48,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Axis Bank Ltd.",
+              1280,
+              1335,
+              155.4784313,
+              155.1876728,
+              null
+            ]
+          },
+          {
+            "excelRow": 49,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Bharti Airtel Ltd.",
+              1940,
+              550,
+              79.9720213,
+              79.9720213,
+              null
+            ]
+          },
+          {
+            "excelRow": 50,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Bharti Airtel Ltd.",
+              2000,
+              330,
+              35.3518275,
+              35.3518275,
+              null
+            ]
+          },
+          {
+            "excelRow": 51,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "ETERNAL LIMITED",
+              335,
+              800,
+              33.271,
+              33.0466217,
+              null
+            ]
+          },
+          {
+            "excelRow": 52,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "ETERNAL LIMITED",
+              340,
+              2610,
+              310.81940860000003,
+              181.57995749999998,
+              null
+            ]
+          },
+          {
+            "excelRow": 53,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "ETERNAL LIMITED",
+              330,
+              600,
+              83.62758,
+              33.1121213,
+              null
+            ]
+          },
+          {
+            "excelRow": 54,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "HCL Technologies Ltd.",
+              1360,
+              787,
+              78.5674692,
+              78.5674692,
+              null
+            ]
+          },
+          {
+            "excelRow": 55,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "HDFC Bank Ltd.",
+              750,
+              5160,
+              340.243046,
+              340.243046,
+              null
+            ]
+          },
+          {
+            "excelRow": 56,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "HDFC Bank Ltd.",
+              740,
+              1000,
+              22.2924,
+              22.04916,
+              null
+            ]
+          },
+          {
+            "excelRow": 57,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "HDFC Life Insurance Company Ltd",
+              560,
+              382,
+              20.135984,
+              20.020689,
+              null
+            ]
+          },
+          {
+            "excelRow": 58,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Infosys Ltd.",
+              1180,
+              2200,
+              154.22948,
+              154.22948,
+              null
+            ]
+          },
+          {
+            "excelRow": 59,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Infosys Ltd.",
+              1160,
+              1500,
+              166.7628,
+              166.7628,
+              null
+            ]
+          },
+          {
+            "excelRow": 60,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "INTERGLOBE AVIATION LTD.",
+              5300,
+              712,
+              96.10769880000001,
+              96.10769880000001,
+              null
+            ]
+          },
+          {
+            "excelRow": 61,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Maruti Suzuki India Ltd.",
+              13800,
+              1900,
+              210.87245,
+              210.87245,
+              null
+            ]
+          },
+          {
+            "excelRow": 62,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Maruti Suzuki India Ltd.",
+              14000,
+              1290,
+              119.02178550000001,
+              119.02178550000001,
+              null
+            ]
+          },
+          {
+            "excelRow": 63,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "NTPC Ltd.",
+              350,
+              848,
+              38.545416,
+              38.545416,
+              null
+            ]
+          },
+          {
+            "excelRow": 64,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "NTPC Ltd.",
+              345,
+              2100,
+              127.915575,
+              127.915575,
+              null
+            ]
+          },
+          {
+            "excelRow": 65,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Reliance Industries Ltd.",
+              1320,
+              850,
+              60.0202,
+              60.0202,
+              null
+            ]
+          },
+          {
+            "excelRow": 66,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Reliance Industries Ltd.",
+              1340,
+              850,
+              85.541875,
+              85.541875,
+              null
+            ]
+          },
+          {
+            "excelRow": 67,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Reliance Industries Ltd.",
+              1350,
+              900,
+              73.83465,
+              73.83465,
+              null
+            ]
+          },
+          {
+            "excelRow": 68,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "State Bank of India",
+              1060,
+              1360,
+              163.96536,
+              163.7060265,
+              null
+            ]
+          },
+          {
+            "excelRow": 69,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Tech Mahindra Ltd.",
+              1640,
+              430,
+              72.64583400000001,
+              72.64583400000001,
+              null
+            ]
+          },
+          {
+            "excelRow": 70,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Shriram Finance Ltd",
+              1160,
+              290,
+              51.5361248,
+              51.5361248,
+              null
+            ]
+          },
+          {
+            "excelRow": 71,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Bajaj Finance Ltd.",
+              1120,
+              790,
+              88.843005,
+              88.843005,
+              null
+            ]
+          },
+          {
+            "excelRow": 72,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Sun Pharmaceuticals Industries Ltd.",
+              1920,
+              510,
+              67.529595,
+              67.529595,
+              null
+            ]
+          },
+          {
+            "excelRow": 73,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Trent Ltd",
+              3000,
+              1940,
+              215.3982555,
+              215.3982555,
+              null
+            ]
+          },
+          {
+            "excelRow": 74,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Tata Consultancy Services Ltd.",
+              2200,
+              864,
+              101.8897056,
+              101.5246772,
+              null
+            ]
+          },
+          {
+            "excelRow": 75,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Tata Consultancy Services Ltd.",
+              2400,
+              575,
+              40.2181594,
+              30.9913486,
+              null
+            ]
+          },
+          {
+            "excelRow": 76,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Tata Consultancy Services Ltd.",
+              2380,
+              600,
+              61.50303,
+              48.7991866,
+              null
+            ]
+          },
+          {
+            "excelRow": 77,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Larsen & Toubro Ltd.",
+              4150,
+              2685,
+              224.4303661,
+              224.4303661,
+              null
+            ]
+          },
+          {
+            "excelRow": 78,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Larsen & Toubro Ltd.",
+              4100,
+              800,
+              47.27884,
+              47.027680000000004,
+              null
+            ]
+          },
+          {
+            "excelRow": 79,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Ultratech Cement Ltd.",
+              12000,
+              450,
+              25.629615,
+              25.629615,
+              null
+            ]
+          },
+          {
+            "excelRow": 80,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Ultratech Cement Ltd.",
+              11800,
+              800,
+              62.70157519999999,
+              62.70157519999999,
+              null
+            ]
+          },
+          {
+            "excelRow": 81,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Cipla Ltd.",
+              1480,
+              565,
+              36.0185095,
+              36.0185095,
+              null
+            ]
+          },
+          {
+            "excelRow": 82,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "Cipla Ltd.",
+              1440,
+              435,
+              34.4875069,
+              34.4875069,
+              null
+            ]
+          },
+          {
+            "excelRow": 83,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "SBI LIFE INSURANCE COMPANY LTD.",
+              1820,
+              750,
+              78.7302,
+              78.7302,
+              null
+            ]
+          },
+          {
+            "excelRow": 84,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "SBI LIFE INSURANCE COMPANY LTD.",
+              1840,
+              930,
+              71.3086875,
+              71.3086875,
+              null
+            ]
+          },
+          {
+            "excelRow": 85,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "BAJAJ FINSERV LIMITED",
+              2080,
+              700,
+              39.67089,
+              39.67089,
+              null
+            ]
+          },
+          {
+            "excelRow": 86,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "BAJAJ FINSERV LIMITED",
+              2020,
+              413,
+              25.478796000000003,
+              25.3470161,
+              null
+            ]
+          },
+          {
+            "excelRow": 87,
+            "cells": [
+              "EQDWTO",
+              "CALL",
+              "EICHER MOTORS LIMITED",
+              8200,
+              500,
+              63.8623412,
+              63.8623412,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "headerRow": 91,
+        "number": "8",
+        "title": "For the period ended September 30, 2026 with regard to hedging transactions through options which have already been exercised/expired is Nil.",
+        "columns": null,
+        "positionRowCount": 0,
+        "rows": []
+      },
+      {
+        "headerRow": 93,
+        "number": "8a.",
+        "title": "For the period ended Sep 30, 2026 with regard to non-hedging transactions through options which have already been exercised/expired is Nil.",
+        "columns": [
+          "Scheme",
+          "Call/Put",
+          "Underlying Security Name",
+          "Strike price",
+          "Number of contracts *",
+          "Gross Notional Value (in Rs. in Lakhs)",
+          "Net Profit/(Loss) (in Rs.in Lakhs)"
+        ],
+        "positionRowCount": 3,
+        "rows": [
+          {
+            "excelRow": 96,
+            "cells": [
+              "EQDWTO",
+              "PUT",
+              "NIFTY",
+              24200,
+              1913,
+              358.2902182,
+              167.0420493,
+              null
+            ]
+          },
+          {
+            "excelRow": 97,
+            "cells": [
+              "EQDWTO",
+              "PUT",
+              "NIFTY",
+              24500,
+              4500,
+              836.581446,
+              2697.364345,
+              null
+            ]
+          },
+          {
+            "excelRow": 98,
+            "cells": [
+              "EQDWTO",
+              "PUT",
+              "NIFTY",
+              23500,
+              11600,
+              2141.910381,
+              2179.2369412,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "headerRow": 100,
+        "number": "9",
+        "title": "Hedging Positions through Interest Rate Swap (IRS) as on Sep 30, 2026 is Nil.",
+        "columns": null,
+        "positionRowCount": 0,
+        "rows": []
+      }
+    ]
+  },
+  "isolatedDb": {
+    "totalSep2026Holdings": 217,
+    "assetTypeCounts": {
+      "EQUITY": 114,
+      "DEBT": 96,
+      "CASH_EQUIVALENT": 7
+    },
+    "derivativeRowsInDb": 1,
+    "derivativeRowsSample": [
+      {
+        "isin": "INE596I01020",
+        "name": "Computer Age Management Services Ltd.",
+        "assetType": "EQUITY",
+        "month": "2026-09-30",
+        "marketValueInInr": 841311000,
+        "pctNav": 0.117
+      }
+    ],
+    "cashEquivalentRowsInDb": [
+      {
+        "isin": "IN002026Y022",
+        "name": "182 Days Treasury Bills",
+        "assetType": "CASH_EQUIVALENT",
+        "month": "2026-09-30",
+        "marketValueInInr": 2994000000,
+        "marketValueInLakhs": 29940,
+        "pctNav": 0.416
+      },
+      {
+        "isin": "IN002025Z286",
+        "name": "364 Days Treasury Bills",
+        "assetType": "CASH_EQUIVALENT",
+        "month": "2026-09-30",
+        "marketValueInInr": 1248755000,
+        "marketValueInLakhs": 12487.55,
+        "pctNav": 0.174
+      },
+      {
+        "isin": "SYN-RBI-REV-REPO",
+        "name": "5.77% Reverse Repo",
+        "assetType": "CASH_EQUIVALENT",
+        "month": "2026-09-30",
+        "marketValueInInr": 4999971000,
+        "marketValueInLakhs": 49999.71,
+        "pctNav": 0.695
+      },
+      {
+        "isin": "INE2PB023011",
+        "name": "Raajmarg Infra Investment Trust  (InvIT)",
+        "assetType": "CASH_EQUIVALENT",
+        "month": "2026-09-30",
+        "marketValueInInr": 90801000,
+        "marketValueInLakhs": 908.01,
+        "pctNav": 0.013
+      },
+      {
+        "isin": "SYN-TREPS-MKT",
+        "name": "TREPS",
+        "assetType": "CASH_EQUIVALENT",
+        "month": "2026-09-30",
+        "marketValueInInr": 21071075000,
+        "marketValueInLakhs": 210710.75,
+        "pctNav": 2.93
+      },
+      {
+        "isin": "SYN-CASHMARGINDE",
+        "name": "Cash Margin - Derivatives",
+        "assetType": "CASH_EQUIVALENT",
+        "month": "2026-09-30",
+        "marketValueInInr": 2040374439.64,
+        "marketValueInLakhs": 20403.7444,
+        "pctNav": 0.284
+      },
+      {
+        "isin": "SYN-NET-RECEIVABLES",
+        "name": "Net Receivables / (Payables)",
+        "assetType": "CASH_EQUIVALENT",
+        "month": "2026-09-30",
+        "marketValueInInr": -1015757040.76,
+        "marketValueInLakhs": -10157.5704,
+        "pctNav": -0.141
+      }
+    ]
+  },
+  "syntheticCashEquivalentReconciliation": [
+    {
+      "dbIsin": "IN002026Y022",
+      "dbName": "182 Days Treasury Bills",
+      "dbMarketValueInLakhs": 29940,
+      "dbPctNav": 0.416,
+      "matchedWorkbookRow": null,
+      "workbookName": null,
+      "workbookMarketValueInLakhs": null,
+      "workbookPctNav": null,
+      "mvDiffLakhs": null,
+      "pctDiff": null
+    },
+    {
+      "dbIsin": "IN002025Z286",
+      "dbName": "364 Days Treasury Bills",
+      "dbMarketValueInLakhs": 12487.55,
+      "dbPctNav": 0.174,
+      "matchedWorkbookRow": null,
+      "workbookName": null,
+      "workbookMarketValueInLakhs": null,
+      "workbookPctNav": null,
+      "mvDiffLakhs": null,
+      "pctDiff": null
+    },
+    {
+      "dbIsin": "SYN-RBI-REV-REPO",
+      "dbName": "5.77% Reverse Repo",
+      "dbMarketValueInLakhs": 49999.71,
+      "dbPctNav": 0.695,
+      "matchedWorkbookRow": 252,
+      "workbookName": "Reverse Repo",
+      "workbookMarketValueInLakhs": 49999.71,
+      "workbookPctNav": 0.695276,
+      "mvDiffLakhs": 0,
+      "pctDiff": -0.0003
+    },
+    {
+      "dbIsin": "INE2PB023011",
+      "dbName": "Raajmarg Infra Investment Trust  (InvIT)",
+      "dbMarketValueInLakhs": 908.01,
+      "dbPctNav": 0.013,
+      "matchedWorkbookRow": null,
+      "workbookName": null,
+      "workbookMarketValueInLakhs": null,
+      "workbookPctNav": null,
+      "mvDiffLakhs": null,
+      "pctDiff": null
+    },
+    {
+      "dbIsin": "SYN-TREPS-MKT",
+      "dbName": "TREPS",
+      "dbMarketValueInLakhs": 210710.75,
+      "dbPctNav": 2.93,
+      "matchedWorkbookRow": 262,
+      "workbookName": "TREPS",
+      "workbookMarketValueInLakhs": 210710.75,
+      "workbookPctNav": 2.93006,
+      "mvDiffLakhs": 0,
+      "pctDiff": -0.0001
+    },
+    {
+      "dbIsin": "SYN-CASHMARGINDE",
+      "dbName": "Cash Margin - Derivatives",
+      "dbMarketValueInLakhs": 20403.7444,
+      "dbPctNav": 0.284,
+      "matchedWorkbookRow": 265,
+      "workbookName": "Cash Margin - Derivatives",
+      "workbookMarketValueInLakhs": 20403.7443964,
+      "workbookPctNav": 0.283726,
+      "mvDiffLakhs": 0,
+      "pctDiff": 0.0003
+    },
+    {
+      "dbIsin": "SYN-NET-RECEIVABLES",
+      "dbName": "Net Receivables / (Payables)",
+      "dbMarketValueInLakhs": -10157.5704,
+      "dbPctNav": -0.141,
+      "matchedWorkbookRow": 267,
+      "workbookName": "Net Current Assets",
+      "workbookMarketValueInLakhs": -10157.570407610052,
+      "workbookPctNav": -0.141247,
+      "mvDiffLakhs": 0,
+      "pctDiff": 0.0002
+    }
+  ],
+  "bafTailRows245To272": [
+    {
+      "excelRow": 245,
+      "name": "364 Days Treasury Bills",
+      "col2": "IN002025Z286",
+      "mvLakh": 12487.55,
+      "pctNavDecimal": 0.0017364689959,
+      "pctNavPercent": 0.173647
+    },
+    {
+      "excelRow": 246,
+      "name": "364 Days Treasury Bills",
+      "col2": "IN002025Z377",
+      "mvLakh": 11877.79,
+      "pctNavDecimal": 0.0016516781974,
+      "pctNavPercent": 0.165168
+    },
+    {
+      "excelRow": 247,
+      "name": "91 Days Treasury Bills",
+      "col2": "IN002026X222",
+      "mvLakh": 4359.63,
+      "pctNavDecimal": 0.0006062327941,
+      "pctNavPercent": 0.060623
+    },
+    {
+      "excelRow": 248,
+      "name": "364 Days Treasury Bills",
+      "col2": "IN002025Z294",
+      "mvLakh": 3692.6,
+      "pctNavDecimal": 0.0005134782574,
+      "pctNavPercent": 0.051348
+    },
+    {
+      "excelRow": 249,
+      "name": "91 Days Treasury Bills",
+      "col2": "IN002026X255",
+      "mvLakh": 3653.75,
+      "pctNavDecimal": 0.0005080759311,
+      "pctNavPercent": 0.050808
+    },
+    {
+      "excelRow": 250,
+      "name": "91 Days Treasury Bills",
+      "col2": "IN002026X230",
+      "mvLakh": 296.94,
+      "pctNavDecimal": "^",
+      "pctNavPercent": null
+    },
+    {
+      "excelRow": 252,
+      "name": "Reverse Repo",
+      "col2": "",
+      "mvLakh": 49999.71,
+      "pctNavDecimal": 0.0069527606472,
+      "pctNavPercent": 0.695276
+    },
+    {
+      "excelRow": 254,
+      "name": "Units of Infrastructure Investment Trusts (InvITs)",
+      "col2": "",
+      "mvLakh": 20425.879999999997,
+      "pctNavDecimal": 0.0028403415668000003,
+      "pctNavPercent": 0.284034
+    },
+    {
+      "excelRow": 255,
+      "name": "Altius Telecom Infrastructure Trust",
+      "col2": "INE0BWS23018",
+      "mvLakh": 14320,
+      "pctNavDecimal": 0.0019912821987,
+      "pctNavPercent": 0.199128
+    },
+    {
+      "excelRow": 256,
+      "name": "Indus Infra Trust",
+      "col2": "INE0NHL23019",
+      "mvLakh": 5197.87,
+      "pctNavDecimal": 0.0007227951119,
+      "pctNavPercent": 0.07228
+    },
+    {
+      "excelRow": 257,
+      "name": "Raajmarg Infra Investment Trust",
+      "col2": "INE2PB023011",
+      "mvLakh": 908.01,
+      "pctNavDecimal": 0.0001262642562,
+      "pctNavPercent": 0.012626
+    },
+    {
+      "excelRow": 260,
+      "name": "Units of an Alternative Investment Fund (AIF)",
+      "col2": "",
+      "mvLakh": "Nil",
+      "pctNavDecimal": "Nil",
+      "pctNavPercent": null
+    },
+    {
+      "excelRow": 262,
+      "name": "TREPS",
+      "col2": "",
+      "mvLakh": 210710.75,
+      "pctNavDecimal": 0.0293005981542,
+      "pctNavPercent": 2.93006
+    },
+    {
+      "excelRow": 264,
+      "name": "Others",
+      "col2": "",
+      "mvLakh": 20403.7443964,
+      "pctNavDecimal": 0.002837263478,
+      "pctNavPercent": 0.283726
+    },
+    {
+      "excelRow": 265,
+      "name": "Cash Margin - Derivatives",
+      "col2": null,
+      "mvLakh": 20403.7443964,
+      "pctNavDecimal": 0.002837263478,
+      "pctNavPercent": 0.283726
+    },
+    {
+      "excelRow": 267,
+      "name": "Net Current Assets",
+      "col2": "",
+      "mvLakh": -10157.570407610052,
+      "pctNavDecimal": -0.0014124713082960096,
+      "pctNavPercent": -0.141247
+    },
+    {
+      "excelRow": 268,
+      "name": "Total Net Assets",
+      "col2": "",
+      "mvLakh": 7191346.36398879,
+      "pctNavDecimal": 0.999999999989104,
+      "pctNavPercent": 100
+    },
+    {
+      "excelRow": 270,
+      "name": "INTEREST RATE SWAPS (At Notional Value)",
+      "col2": "",
+      "mvLakh": 225000,
+      "pctNavDecimal": 0.03128760438055167,
+      "pctNavPercent": 3.12876
+    },
+    {
+      "excelRow": 271,
+      "name": "Interest Rate Swaps- MD -27-Feb-2029 (Pay float/receive fixed)",
+      "col2": "",
+      "mvLakh": 10000,
+      "pctNavDecimal": 0.0013905601946911854,
+      "pctNavPercent": 0.139056
+    },
+    {
+      "excelRow": 272,
+      "name": "Interest Rate Swaps- MD -27-Feb-2029 (Pay float/receive fixed)",
+      "col2": "",
+      "mvLakh": 10000,
+      "pctNavDecimal": 0.0013905601946911854,
+      "pctNavPercent": 0.139056
+    }
+  ]
+}

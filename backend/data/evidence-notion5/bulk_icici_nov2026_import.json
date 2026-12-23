@@ -1,0 +1,1056 @@
+{
+  "generatedAt": "2026-12-22T07:03:47.662Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "zipSha256": "fb7c0a12e5245b823bd44dc1cb2ea82891be45fb37e80597ddce0842f24b4428",
+  "before": {
+    "verifiedSchemes": 6170,
+    "securities": 7275,
+    "holdings": 453315,
+    "syncLogs": 16945
+  },
+  "after": {
+    "verifiedSchemes": 6200,
+    "securities": 8214,
+    "holdings": 454799,
+    "syncLogs": 16975
+  },
+  "delta": {
+    "verifiedSchemes": 30,
+    "securities": 939,
+    "holdings": 1484,
+    "syncLogs": 30
+  },
+  "imported": 30,
+  "totalHoldings": 1484,
+  "statusBreakdown": {
+    "UNMATCHED_SCHEME": 38,
+    "PARSE_OR_WEIGHT_FAILED": 75,
+    "SKIPPED_DUPLICATE_MATCH": 9,
+    "IMPORTED": 30
+  },
+  "results": [
+    {
+      "file": "BHARAT 22 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential 10 year Constant Maturity Gilt Fund.xlsx",
+      "schemeCode": "131061",
+      "schemeName": "ICICI Prudential 10 year Constant Maturity Gilt Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "07ade2685b1d8604807e5247e7229556b2bcda1f7ca95e7863bc38e60b07c30f"
+    },
+    {
+      "file": "ICICI Prudential Active Momentum Fund.xlsx",
+      "schemeCode": "153684",
+      "schemeName": "ICICI Prudential Active Momentum Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "7c9aa455d041ccb820ffd283bf3bcdcdc9a2acdd40ac1b6bd68db42adfbc4be9"
+    },
+    {
+      "file": "ICICI Prudential Aggressive Hybrid Active FOF.xlsx",
+      "schemeCode": "120700",
+      "schemeName": "ICICI Prudential Aggressive Hybrid Active FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "9435bee4e9b47f7c2f69a5a7d1a1971d3c6dc57c60d441a81e5ee03091b6ab04"
+    },
+    {
+      "file": "ICICI Prudential Aggressive Hybrid Fund.xlsx",
+      "schemeCode": "120251",
+      "schemeName": "ICICI Prudential Aggressive Hybrid Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "29cda99b7895a179f7fa5a7d8c5a84b117b9dac8df3ec632b29610fd73605a3f"
+    },
+    {
+      "file": "ICICI Prudential Arbitrage Fund.xlsx",
+      "schemeCode": "120364",
+      "schemeName": "ICICI Prudential Arbitrage Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "240107ddb97834102a7fb1397bb2b474acb4a34a8cee7a38fb389d15a3f478b1"
+    },
+    {
+      "file": "ICICI Prudential Balanced Advantage Fund.xlsx",
+      "schemeCode": "120377",
+      "schemeName": "ICICI Prudential Balanced Advantage Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "865e1124c52801159a3d63ca660b68ec95dc08fbd7e65bc5102ca9f4470b19fb"
+    },
+    {
+      "file": "ICICI Prudential Balanced Hybrid Fund.xlsx",
+      "schemeCode": "154417",
+      "schemeName": "ICICI Prudential Balanced Hybrid Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "5c5402a284d76461dd3b1b69cce7a29d531bb843a2d1c264982960bdff821612"
+    },
+    {
+      "file": "ICICI Prudential Banking & Financial Services Fund.xlsx",
+      "schemeCode": "120244",
+      "schemeName": "ICICI Prudential Banking & Financial Services Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "841f25ee4a34c2d467fdaa0d058f78653f73204a4c157f895859dcd078215bdf"
+    },
+    {
+      "file": "ICICI Prudential Banking and PSU Debt Fund.xlsx",
+      "schemeCode": "120256",
+      "schemeName": "ICICI Prudential Banking and PSU Debt Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "52037c4da4a98926bf4751f6094964e649ba49f4b961e68e3d2afa6f82387dfe"
+    },
+    {
+      "file": "ICICI Prudential BHARAT 22 FOF.xlsx",
+      "schemeCode": "143903",
+      "schemeName": "ICICI Prudential BHARAT 22 FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "3f5d13bca69d1a5a451afa4d8cc9c4f4384f6d8ead37722f005a8b8502a84688"
+    },
+    {
+      "file": "ICICI Prudential Bharat Consumption Fund.xlsx",
+      "schemeCode": "146951",
+      "schemeName": "ICICI Prudential Bharat Consumption Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "d5365e8d404a145f44af74958fb6faaece6093571185278163ec1f58e09f8e9d"
+    },
+    {
+      "file": "ICICI Prudential BSE 500 ETF FOF.xlsx",
+      "schemeCode": "149331",
+      "schemeName": "ICICI Prudential BSE 500 ETF FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "6d939b1d4e00787cd55ee0f34fde3d5f513dd50e8451dfddf09e29a24864f1c4"
+    },
+    {
+      "file": "ICICI Prudential BSE 500 ETF.xlsx",
+      "schemeCode": "149331",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "file": "ICICI Prudential BSE Insurance ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential BSE Liquid Rate ETF - Growth.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential BSE Liquid Rate ETF - IDCW.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential BSE Midcap Select ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential BSE Power ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential BSE Sensex ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential BSE Sensex Index Fund.xlsx",
+      "schemeCode": "141841",
+      "schemeName": "ICICI Prudential BSE Sensex Index Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "55c0dcad191843942f16a4a0e761b06b2ff9f98035bf82b521edd7a04669a842"
+    },
+    {
+      "file": "ICICI Prudential Business Cycle Fund.xlsx",
+      "schemeCode": "148651",
+      "schemeName": "ICICI Prudential Business Cycle Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "5d0866cdd25d33e94cb69ff75a7b5d689eb3fa492bd8570e9dada494a3990d4c"
+    },
+    {
+      "file": "ICICI Prudential Children Fund.xlsx",
+      "schemeCode": "120579",
+      "schemeName": "ICICI Prudential Children's Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "744fa284637facee5310b4984604c704a68ec6679de33f749358db9f7a8fb927"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "147662",
+      "schemeName": "ICICI Prudential Commodities Fund",
+      "importedRows": 49,
+      "sumPct": 98.555,
+      "sha256": "7439c56f7d46e90da898bd8013d57e11d8e923d39b37743b25af7265de44688d",
+      "syncLogId": 17006,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "153867",
+      "schemeName": "ICICI Prudential Conglomerate Fund",
+      "importedRows": 40,
+      "sumPct": 96.579,
+      "sha256": "88fa9e6d687746a6162c5c7c0ac9836eb4a62995fe3535f234298cea68ae31ac",
+      "syncLogId": 17007,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Conservative Hybrid Fund.xlsx",
+      "schemeCode": "120616",
+      "schemeName": "ICICI Prudential Conservative Hybrid Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "674a2205ccadec520e8f4cb8bd7b4c57979c5f63d6037a31798bcbbaf5fc76fe"
+    },
+    {
+      "file": "ICICI Prudential Contra Fund.xlsx",
+      "schemeCode": "154740",
+      "schemeName": "ICICI Prudential Contra Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "49f4d7f8503680c5b6bc1bcbba1481b095212215f6ca4556becca4ef8e6542de"
+    },
+    {
+      "file": "ICICI Prudential Corporate Bond Fund.xlsx",
+      "schemeCode": "120692",
+      "schemeName": "ICICI Prudential Corporate Bond Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "e888e7c14ca8ca7391e9053e19c7ce2d0f880b9f56876bb286ccc1312d765b02"
+    },
+    {
+      "file": "ICICI Prudential Credit Risk Fund.xlsx",
+      "schemeCode": "120711",
+      "schemeName": "ICICI Prudential Credit Risk Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "7cdd0a57fd8f621cfb7825fd908e8412fd7a6b9a03e4df6d1de7dc85554e245b"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "153411",
+      "schemeName": "ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",
+      "importedRows": 20,
+      "sumPct": 98.808,
+      "sha256": "0ce2ef6228bad24e10ff9d45b0bab2509af4aa8bed6681bdca7276b7a3c924a0",
+      "syncLogId": 17008,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Diversified Debt Strategy Active FOF.xlsx",
+      "schemeCode": "120702",
+      "schemeName": "ICICI Prudential Diversified Debt Strategy Active FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "a1c1d47118e6c2ed431f9b0733828c7377ddb6dc47c99585cbc194639814c083"
+    },
+    {
+      "file": "ICICI Prudential Diversified Equity All Cap Active FOF.xlsx",
+      "schemeCode": "154266",
+      "schemeName": "ICICI Prudential Diversified Equity All Cap Active FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "eaca89d78b618700683d787190d421733a07a11402b1c64f8abceb1a15cc24e7"
+    },
+    {
+      "file": "ICICI Prudential Diversified Equity All Cap Omni FOF.xlsx",
+      "schemeCode": "148035",
+      "schemeName": "ICICI Prudential Diversified Equity All Cap Omni FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "a09d940fb9de173e0c2857d9ee2da47b34df843a55e7137612e5ded98adb8e68"
+    },
+    {
+      "file": "ICICI Prudential Dividend Yield Fund.xlsx",
+      "schemeCode": "129312",
+      "schemeName": "ICICI Prudential Dividend Yield Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "e550ac59e69fff7a7cc05da502f0c2282df02f9b723df8ab3f83bf889b16c290"
+    },
+    {
+      "file": "ICICI Prudential Dynamic Asset Allocation Active FOF.xlsx",
+      "schemeCode": "120679",
+      "schemeName": "ICICI Prudential Dynamic Asset Allocation Active FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "bde4fea26eb44c603aa08c1e42e74c67a8bfa280ac5f28ef2953361b37f4e1c5"
+    },
+    {
+      "file": "ICICI Prudential Dynamic Asset Allocation Passive FOF.xlsx",
+      "schemeCode": "120679",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "file": "ICICI Prudential Dynamic Term Fund.xlsx",
+      "schemeCode": "120603",
+      "schemeName": "ICICI Prudential Dynamic Term Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "65987fe254223f847d5f77fda0775786517028cb057e53b011f16aeac829207b"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "120592",
+      "schemeName": "ICICI Prudential ELSS - Tax Saver Fund",
+      "importedRows": 86,
+      "sumPct": 97.16,
+      "sha256": "8f58d8a73c481de0a1190b13cac53749c7dcfe656773fbdffcd42bdf3462b969",
+      "syncLogId": 17009,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Energy Opportunities Fund.xlsx",
+      "schemeCode": "152728",
+      "schemeName": "ICICI PRUDENTIAL ENERGY OPPORTUNITIES FUND",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "b29dc23f7ad81940ad1f904a308197234825cdd262ef48f150c619821a4a23d4"
+    },
+    {
+      "file": "ICICI Prudential Equity Minimum Variance Fund.xlsx",
+      "schemeCode": "153070",
+      "schemeName": "ICICI Prudential Equity Minimum Variance Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "8f9afd8bdf136693509e6c22c113a341c2d311172c08c67889024eaa882a0f34"
+    },
+    {
+      "file": "ICICI Prudential Equity Savings Fund.xlsx",
+      "schemeCode": "133054",
+      "schemeName": "ICICI Prudential Equity Savings Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "c634b3804d5cde5312e0385adfb7d31b3cd8f04ed6c77268903d0ff577a8b596"
+    },
+    {
+      "file": "ICICI Prudential ESG Exclusionary Strategy Fund.xlsx",
+      "schemeCode": "148516",
+      "schemeName": "ICICI Prudential ESG Exclusionary Strategy Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "128ac8ed20aa14cedef6826ca91c9ebb1fa12ce111f103a474b096ca5b0d41e6"
+    },
+    {
+      "file": "ICICI Prudential Exports and Services Fund.xlsx",
+      "schemeCode": "120688",
+      "schemeName": "ICICI Prudential Exports & Services Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "eb3d3827a29707fb9de0343f1bcd1e7f03e1fa3a1d6f56444883e8205d3b2c82"
+    },
+    {
+      "file": "ICICI Prudential Fixed Maturity Plan - Series 85 - 10 Years Plan I.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Flexi Cap Fund.xlsx",
+      "schemeCode": "148990",
+      "schemeName": "ICICI Prudential Flexi Cap fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "2a1a6d2e24abba0fa032e66cb4d9e0ec01c574e998911a83a842f53cd726b2ba"
+    },
+    {
+      "file": "ICICI Prudential Floating Interest Rates Fund.xlsx",
+      "schemeCode": "120425",
+      "schemeName": "ICICI Prudential Floating Interest Rates Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "8a163c153f833ed8c725b9c0d54a85961b5ffa827cc85147a4eef84198ba91e6"
+    },
+    {
+      "file": "ICICI Prudential FMCG Fund.xlsx",
+      "schemeCode": "120587",
+      "schemeName": "ICICI Prudential FMCG Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "c6e3ebd06a72e493161a8f410640892a7e6cd7db3aeca94cac603fab6e6cade6"
+    },
+    {
+      "file": "ICICI Prudential Focused Fund.xlsx",
+      "schemeCode": "120722",
+      "schemeName": "ICICI Prudential Focused Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "934a0365689b5062eeb586c17694ebba5dc64895e0d753de50760f158c2f37e9"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "120590",
+      "schemeName": "ICICI Prudential Gilt Fund",
+      "importedRows": 55,
+      "sumPct": 97.916,
+      "sha256": "661466bb69160d51438e99f4500f23de5541c800caa688f5daa9c49b877c41f0",
+      "syncLogId": 17010,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Global Advantage Fund (FOF).xlsx",
+      "schemeCode": "147648",
+      "schemeName": "ICICI Prudential Global Advantage Fund (FOF)",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "39066aa3260e4c7cfe373f421086c79be396634f7f0c791ecb3a5aa5a89c5faf"
+    },
+    {
+      "file": "ICICI Prudential Global Stable Equity Fund (FOF).xlsx",
+      "schemeCode": "123654",
+      "schemeName": "ICICI Prudential Global Stable Equity Fund (FOF)",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "a62fcdab2d13222518833fd034c434d65e0260631cd96a6e7e9d75aacefdb3ef"
+    },
+    {
+      "file": "ICICI Prudential Gold ETF FOF.xlsx",
+      "schemeCode": "120685",
+      "schemeName": "ICICI Prudential Gold ETF FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "a93baf4cabb1be1ff5347c9b42800f2f64ad6439bfa863e3887a2febbb0462c5"
+    },
+    {
+      "file": "ICICI Prudential Gold ETF.xlsx",
+      "schemeCode": "120685",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "143874",
+      "schemeName": "ICICI Prudential Healthcare Fund",
+      "importedRows": 37,
+      "sumPct": 96.72,
+      "sha256": "7d53317af355dc5445072441b10833a818f20015b6604100f958486e942ad950",
+      "syncLogId": 17011,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "150310",
+      "schemeName": "ICICI PRUDENTIAL HOUSING OPPORTUNITIES FUND",
+      "importedRows": 61,
+      "sumPct": 98.189,
+      "sha256": "9ffd4ff867bfaa5d76b20c3d3c5896bc2308bd99b10cee09fde991e843e21175",
+      "syncLogId": 17012,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Income plus Arbitrage Omni FOF.xlsx",
+      "schemeCode": "120313",
+      "schemeName": "ICICI Prudential Income plus Arbitrage Omni FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "d46f93fe6e8b8837586a6b505024e72def8835a52452474852496158fbd1145e"
+    },
+    {
+      "file": "ICICI Prudential India Opportunities Fund.xlsx",
+      "schemeCode": "145897",
+      "schemeName": "ICICI Prudential India Opportunities Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "8daa3ca7c81e9d9452e579b6970ea7200f2ff5624f0e9b1dad196f22f6435adf"
+    },
+    {
+      "file": "ICICI Prudential Infrastructure Fund.xlsx",
+      "schemeCode": "120621",
+      "schemeName": "ICICI Prudential Infrastructure Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "736ee148a922237d56d4dc1edc6ff05c0011ca828dafbd974f40276bcda8f3c6"
+    },
+    {
+      "file": "ICICI Prudential Innovation Fund.xlsx",
+      "schemeCode": "151580",
+      "schemeName": "ICICI Prudential Innovation Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "4b083aba9197659c27fcfe37b8ac90a2075e1940b91a267912a10fe9d5fcd356"
+    },
+    {
+      "file": "ICICI Prudential Large & Mid Cap Fund.xlsx",
+      "schemeCode": "120596",
+      "schemeName": "ICICI Prudential Large & Mid Cap Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "b6ecd63095f1b88e7f76e42a91337c1d1ce0e9909256fd9efc2f1b716b187a06"
+    },
+    {
+      "file": "ICICI Prudential Large Cap Fund.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Life Cycle Fund 2031.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Life Cycle Fund 2036.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Life Cycle Fund 2041.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Liquid Fund.xlsx",
+      "schemeCode": "120197",
+      "schemeName": "ICICI Prudential Liquid Fund -",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "bcab582c3dc18074d72dcb5927f75f4a68c4e1d5d964dbf2f556c5c4e19572fc"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "120743",
+      "schemeName": "ICICI Prudential Long Term Fund",
+      "importedRows": 23,
+      "sumPct": 97.835,
+      "sha256": "bd3ef2a8db73a2089f4893f68b144d693ef1ae0e4cd05221d3a500d4cfbd311b",
+      "syncLogId": 17013,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Long Term Wealth Enhancement Fund.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Manufacturing Fund.xlsx",
+      "schemeCode": "145075",
+      "schemeName": "ICICI Prudential Manufacturing Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "b839ef7caefd033cb60a16a07bf52aea4290d8a125a868e73fd61117200238ad"
+    },
+    {
+      "file": "ICICI Prudential Medium Term Fund.xlsx",
+      "schemeCode": "120670",
+      "schemeName": "ICICI Prudential Medium Term Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "cf0732aa7e4ce8a27f1f02b4239dbb13b2c2e1f855eadc11adcca737ddcacac6"
+    },
+    {
+      "file": "ICICI Prudential Medium to Long Term Fund.xlsx",
+      "schemeCode": "120619",
+      "schemeName": "ICICI Prudential Medium to Long Term Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "af3f3978c3e1dcfe11a3f24a74d1023e1a04160d7f30e58e0066ac0f671abc10"
+    },
+    {
+      "file": "ICICI Prudential Mid Cap Fund.xlsx",
+      "schemeCode": "120381",
+      "schemeName": "ICICI Prudential Mid Cap Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "e98f85ffe7cae8574b1eb0d3110d74b00eb1f6c5ee7b9c373cf9adde3ce1b323"
+    },
+    {
+      "file": "ICICI Prudential MNC Fund.xlsx",
+      "schemeCode": "147346",
+      "schemeName": "ICICI Prudential MNC Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "cf5a5d56184a28a6dfb96b72e6a02b1c85c6981178ca524e189581b71e0ad31d"
+    },
+    {
+      "file": "ICICI Prudential Money Market Fund.xlsx",
+      "schemeCode": "120211",
+      "schemeName": "ICICI Prudential Money Market Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "1fea1a5ab0b1df9c9e618fbe2f634ed03b01d0654eae493e499b687b9d106808"
+    },
+    {
+      "file": "ICICI Prudential Multi Asset Allocation Fund.xlsx",
+      "schemeCode": "120334",
+      "schemeName": "ICICI Prudential Multi Asset Allocation Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "76cc5a0d1eedced2b21f27d322f59fb8209580f5edb05f55ba92966ae80b56e0"
+    },
+    {
+      "file": "ICICI Prudential Multi Cap Fund.xlsx",
+      "schemeCode": "120599",
+      "schemeName": "ICICI Prudential Multi Cap Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "22e1eabc022d873b7c300f56cbb2ee0e4c26080bd3e43b2dee80b43fe470fd11"
+    },
+    {
+      "file": "ICICI Prudential Multi Sector Passive FOF.xlsx",
+      "schemeCode": "120242",
+      "schemeName": "ICICI Prudential Multi Sector Passive FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "7edd601db19e0f8250f3749f66fdb5b2f6edf9f2b505812fdee2a88506aca415"
+    },
+    {
+      "file": "ICICI Prudential Multi-Asset Active FOF.xlsx",
+      "schemeCode": "154449",
+      "schemeName": "ICICI Prudential Multi-Asset Active FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "cd6e3d610be2b51724ddb91bf0f02347fb596830f747d4c75a99d33dfeb7190c"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "149219",
+      "schemeName": "ICICI Prudential NASDAQ 100 Index Fund",
+      "importedRows": 101,
+      "sumPct": 99.906,
+      "sha256": "5f678512a76b8410623fe75ffd9905d2e427d2154ac5b7b7f5a0ce21087ce463",
+      "syncLogId": 17014,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty 10 yr Benchmark G-Sec ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty 100 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF.xlsx",
+      "schemeCode": "148822",
+      "schemeName": "ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "98399539262eb6572459e6255f2822da404d3b4f23ce7f34d619897db72a4cc8"
+    },
+    {
+      "file": "ICICI Prudential Nifty 100 Low Volatility 30 ETF.xlsx",
+      "schemeCode": "148822",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "150452",
+      "schemeName": "ICICI Prudential Nifty 200 Momentum 30 Index Fund",
+      "importedRows": 30,
+      "sumPct": 99.974,
+      "sha256": "6aaa1bd3f479e107bcfafe89ec1764beac65bf12252f0ddc1176b81ddf5e1505",
+      "syncLogId": 17015,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty 200 Momentum 30 Index Fund.xlsx",
+      "schemeCode": "150452",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "file": "ICICI Prudential Nifty 200 Quality 30 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty 5 yr Benchmark G-SEC ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty 50 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty 50 Index Fund.xlsx",
+      "schemeCode": "120620",
+      "schemeName": "ICICI Prudential Nifty 50 Index Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "26cab0dafb540848fab61f9cfac5edc9f1f715a3ed165a04e8bedbba6d0cc97a"
+    },
+    {
+      "file": "ICICI Prudential Nifty 500 Index Fund.xlsx",
+      "schemeCode": "153161",
+      "schemeName": "ICICI Prudential Nifty 500 Index Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "2d24fc73e817811c503184d3035d1972c65f901624c809ed69df612363a963b9"
+    },
+    {
+      "file": "ICICI Prudential Nifty Alpha Low - Volatility 30 ETF FOF.xlsx",
+      "schemeCode": "149158",
+      "schemeName": "ICICI Prudential Nifty Alpha Low - Volatility 30 ETF FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "6abea8c5bcc844c8639dcdc60b26388584daf51fc829bbc6534c563ea082a8d6"
+    },
+    {
+      "file": "ICICI Prudential Nifty Alpha Low- Volatility 30 ETF.xlsx",
+      "schemeCode": "149158",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "file": "ICICI Prudential Nifty Auto ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "150643",
+      "schemeName": "ICICI Prudential Nifty Auto Index Fund",
+      "importedRows": 15,
+      "sumPct": 99.976,
+      "sha256": "d22a896dd8ace32ec999fd3d68854f64a97b51839773699ea0242f4a19f5f8c9",
+      "syncLogId": 17016,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty Bank ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "149858",
+      "schemeName": "ICICI Prudential Nifty Bank Index Fund",
+      "importedRows": 14,
+      "sumPct": 99.95,
+      "sha256": "95293ab67d7859cb16882c97c7de032cae62533fa9f1b748aff0dfe45c54abdc",
+      "syncLogId": 17017,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty Commodities ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty EV & New Age Automotive ETF FOF.xlsx",
+      "schemeCode": "153394",
+      "schemeName": "ICICI Prudential Nifty EV & New Age Automotive ETF FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "2d11178a023330b078b73f92c1a9a806bf216238d17484c0e5cafc33aa905750"
+    },
+    {
+      "file": "ICICI Prudential Nifty EV & New Age Automotive ETF.xlsx",
+      "schemeCode": "153394",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "file": "ICICI Prudential Nifty Financial Services Ex-Bank ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty FMCG ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "150733",
+      "schemeName": "ICICI Prudential Nifty G-Sec Dec 2030 Index Fund",
+      "importedRows": 7,
+      "sumPct": 95.871,
+      "sha256": "d26fdee0150a1cb1debc2a66c4f64829c8e53443dd41f6a3dfc39a9c5781d018",
+      "syncLogId": 17018,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty Healthcare ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty India Consumption ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty Infrastructure ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty IT ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "150468",
+      "schemeName": "ICICI Prudential Nifty IT Index Fund",
+      "importedRows": 10,
+      "sumPct": 100.702,
+      "sha256": "3c1d410fbc074c87489990f010ec328bd625d65eb8963ac322d4a2ad1d936e4e",
+      "syncLogId": 17019,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty LargeMidcap 250 Index Fund.xlsx",
+      "schemeCode": "152482",
+      "schemeName": "ICICI Prudential Nifty LargeMidcap 250 Index Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "52dc6ecc568d7ca46116467a6c0080618a64e4a93b93771713a2ef322d09a11f"
+    },
+    {
+      "file": "ICICI Prudential Nifty Metal ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty Midcap 150 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "149389",
+      "schemeName": "ICICI Prudential Nifty Midcap 150 Index Fund",
+      "importedRows": 150,
+      "sumPct": 99.968,
+      "sha256": "6b5ce5b2bb70a60266029364b2df5550db65b365cc5d8dd62415c68a01f7463f",
+      "syncLogId": 17020,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty Next 50 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "120684",
+      "schemeName": "ICICI Prudential Nifty Next 50 Index Fund",
+      "importedRows": 50,
+      "sumPct": 99.977,
+      "sha256": "9a8d088b9f4b25c62e9e8e62b21204dd8327ddac507bfaf982f5df0aed1c7115",
+      "syncLogId": 17021,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty Oil & Gas ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "file": "ICICI Prudential Nifty Pharma ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "150930",
+      "schemeName": "ICICI Prudential Nifty Pharma Index Fund",
+      "importedRows": 20,
+      "sumPct": 100.091,
+      "sha256": "630ecc1873f93728b3a91581cdad8784e53b7d4e3a660cce14ac8b0d7cfa842b",
+      "syncLogId": 17022,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty Private Bank ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "153679",
+      "schemeName": "ICICI Prudential Nifty Private Bank Index Fund",
+      "importedRows": 10,
+      "sumPct": 96.491,
+      "sha256": "bb1462f259d87103375a530320bc5d6fce2bd90de4ace8530f21de29e71943b5",
+      "syncLogId": 17023,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty PSU Bank ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "149210",
+      "schemeName": "ICICI Prudential Nifty PSU Bond Plus SDL Sep 2027 40:60 Index Fund",
+      "importedRows": 85,
+      "sumPct": 97.145,
+      "sha256": "710de440cca7f00e954ac05399b373bf7d92186f7d7eb5093812053fb963a2b1",
+      "syncLogId": 17024,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "150729",
+      "schemeName": "ICICI Prudential Nifty SDL Dec 2028 Index Fund",
+      "importedRows": 37,
+      "sumPct": 96.385,
+      "sha256": "ea65475a4a95b502db44328354ca8cc2d43590d3d5f199676124cda443793a30",
+      "syncLogId": 17025,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "149999",
+      "schemeName": "ICICI Prudential Nifty SDL Sep 2027 Index Fund",
+      "importedRows": 41,
+      "sumPct": 97.756,
+      "sha256": "c9faed43eb7a01150cc2ab33d5d586d175688472e341b89bb87121c55dc4c43a",
+      "syncLogId": 17026,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty Smallcap 250 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "149283",
+      "schemeName": "ICICI Prudential Nifty Smallcap 250 Index Fund",
+      "importedRows": 251,
+      "sumPct": 99.975,
+      "sha256": "8b37b5653eb023beafbe2333b15280acef91cccb7b2b904cb23f310059951423",
+      "syncLogId": 17027,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "153614",
+      "schemeName": "ICICI Prudential Nifty Top 15 Equal Weight Index Fund",
+      "importedRows": 15,
+      "sumPct": 99.996,
+      "sha256": "e747c11614b613fee353aa6e7b769ef510f349d7a98b9f7faffb34f61c13961f",
+      "syncLogId": 17028,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty Top 15 Equal Weight Index Fund.xlsx",
+      "schemeCode": "153614",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "153546",
+      "schemeName": "ICICI Prudential Nifty200 Quality 30 Index Fund",
+      "importedRows": 30,
+      "sumPct": 99.991,
+      "sha256": "d4afb59e62d6808ec22d5ad7b11289bae2cb72452aa32aed2a733fbf4d77259b",
+      "syncLogId": 17029,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty200 Value 30 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "152936",
+      "schemeName": "ICICI Prudential Nifty200 Value 30 Index Fund",
+      "importedRows": 30,
+      "sumPct": 99.94,
+      "sha256": "0e9aaaf8c1cfbbe88751e0ebfce4979b6c14356674349e9131ef1d666d71606e",
+      "syncLogId": 17030,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "150639",
+      "schemeName": "ICICI Prudential Nifty50 Equal Weight Index Fund-",
+      "importedRows": 50,
+      "sumPct": 99.971,
+      "sha256": "f705d10d05e877e1c90f1d1511549fcd73813560dc80353cc86ad3cb4f73dc23",
+      "syncLogId": 17031,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Nifty50 Value 20 ETF.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "152365",
+      "schemeName": "ICICI Prudential Nifty50 Value 20 Index Fund",
+      "importedRows": 20,
+      "sumPct": 95.311,
+      "sha256": "9c5eec251814073b199c75ee53fc18c813127f3244fa63d1933ebc06f227e280",
+      "syncLogId": 17032,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Overnight Fund.xlsx",
+      "schemeCode": "145536",
+      "schemeName": "ICICI Prudential Overnight Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "b324f804679fd458882d43e427c0db91c384681aa3b2d26678bb0e6fa07ca8c3"
+    },
+    {
+      "file": "ICICI Prudential Passive Multi-Asset Fund of Funds.xlsx",
+      "schemeCode": "149441",
+      "schemeName": "ICICI Prudential Passive Multi-Asset Fund of Funds",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "00052de0f6f344abca0816c054041e6d9516c0d994bc79ec9df7b1a231e88630"
+    },
+    {
+      "file": "ICICI PRUDENTIAL PSU EQUITY FUND.xlsx",
+      "schemeCode": "150539",
+      "schemeName": "ICICI PRUDENTIAL PSU EQUITY FUND",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "9aa9fc83e44547fd3029d54aaaa62d4eac901dbaeba148a707c4b492f74fa8e3"
+    },
+    {
+      "file": "ICICI Prudential Quality Fund.xlsx",
+      "schemeCode": "153458",
+      "schemeName": "ICICI Prudential Quality Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "a226515d8d95db0eaa7e85e866331798b1484211837956f757dac8523fcf172d"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "148600",
+      "schemeName": "ICICI Prudential QUANT FUND",
+      "importedRows": 53,
+      "sumPct": 95.182,
+      "sha256": "f1d4f80c2f8fa7b0ad1c74d52641385948c833709836970ab0fcdb15f0d9fd8d",
+      "syncLogId": 17033,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Retirement Fund - Hybrid Aggressive Plan.xlsx",
+      "schemeCode": "146721",
+      "schemeName": "ICICI Prudential Retirement Fund Hybrid Aggressive Plan",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "e7b3bd67ff1045f5c7e78a7bcebc948940db90600ff01a4ca1a3df7aee1b18b4"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "146716",
+      "schemeName": "ICICI Prudential Retirement Fund Hybrid Conservative Plan",
+      "importedRows": 35,
+      "sumPct": 96.921,
+      "sha256": "bef5b4e1e7cfc723279af51e135b6aed9282965644362af22a6e6dfead51d61e",
+      "syncLogId": 17034,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Retirement Fund - Pure Debt Plan.xlsx",
+      "schemeCode": "146727",
+      "schemeName": "ICICI Prudential Retirement Fund Pure Debt Plan",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "70a413e6f7b713d76034bb2ea93d2b0549cea2b0b5e11b33015312718ea2f01d"
+    },
+    {
+      "file": "ICICI Prudential Retirement Fund - Pure Equity Plan.xlsx",
+      "schemeCode": "146349",
+      "schemeName": "ICICI Prudential Retirement Fund Pure Equity Plan",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "2c71cf482b818915a60cab392960b13403a42ddd33a1d72523dda47e1ff35067"
+    },
+    {
+      "file": "ICICI Prudential Rural Opportunities Fund.xlsx",
+      "schemeCode": "153184",
+      "schemeName": "ICICI Prudential Rural Opportunities Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "8229698298269b6977ca7ca030a9980eddf35a50ed670283a2c2c732a93976da"
+    },
+    {
+      "file": "ICICI Prudential Short Term Fund.xlsx",
+      "schemeCode": "120754",
+      "schemeName": "ICICI Prudential Short Term Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "c7a3efa576fee4a6523e8b477c9281d222a191468a2e6a069ff6f6f8ea989bce"
+    },
+    {
+      "file": "ICICI Prudential Silver ETF FOF.xlsx",
+      "schemeCode": "149775",
+      "schemeName": "ICICI Prudential Silver ETF FOF",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "711053294c67a9ebf945e7aaabed421ca9d2880b18879280c8b5bfb55d7b985f"
+    },
+    {
+      "file": "ICICI PRUDENTIAL SILVER ETF.xlsx",
+      "schemeCode": "149775",
+      "status": "SKIPPED_DUPLICATE_MATCH"
+    },
+    {
+      "file": "ICICI Prudential Small Cap Fund.xlsx",
+      "schemeCode": "120591",
+      "schemeName": "ICICI Prudential Small Cap Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "2236e9d0a8d79f3896d7a83036200d68132f18b68c2744e80d09d44a8313bdeb"
+    },
+    {
+      "file": "ICICI Prudential Strategic Metal and Energy Equity Fund of Fund.xlsx",
+      "schemeCode": "149455",
+      "schemeName": "ICICI Prudential Strategic Metal and Energy Equity Fund of Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "e9acdb201db2eccdef263c73390776310abada6b42ab2f913f5c7987789f4ad3"
+    },
+    {
+      "file": "ICICI Prudential Technology Fund.xlsx",
+      "schemeCode": "120594",
+      "schemeName": "ICICI Prudential Technology Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "b14f95649d639ed1c09a3a65f1e8a80d8646ae8aaf921059f04fbc3ab02aaed4"
+    },
+    {
+      "file": "ICICI Prudential Transportation and Logistics Fund.xlsx",
+      "schemeCode": "150685",
+      "schemeName": "ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "705379a50a88b13a5b220c2534b51ba635b79b517900f83632fa5d5f0359f4b0"
+    },
+    {
+      "file": "ICICI Prudential Ultra Short Term Fund.xlsx",
+      "schemeCode": "120676",
+      "schemeName": "ICICI Prudential Ultra Short term Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "da3bbff1b0feb0fc7994c814020c1ff9f6b43169f0c1f9848f4338b08c8b7304"
+    },
+    {
+      "file": "ICICI Prudential Ultra Short to Short Term Fund.xlsx",
+      "schemeCode": "120398",
+      "schemeName": "ICICI Prudential Ultra Short to Short Term Fund",
+      "status": "PARSE_OR_WEIGHT_FAILED",
+      "sha256": "2ab8fc16c85101c42ad2291883e86b1eda563054111155fe13882992c33b3e72"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "schemeCode": "120186",
+      "schemeName": "ICICI Prudential US Bluechip Equity Fund",
+      "importedRows": 59,
+      "sumPct": 95.737,
+      "sha256": "be2c08c21313be0d02f11830abe60ac803bd562fe7d9bfe6a03bf002577d494e",
+      "syncLogId": 17035,
+      "status": "IMPORTED"
+    },
+    {
+      "file": "ICICI Prudential Value Fund.xlsx",
+      "status": "UNMATCHED_SCHEME"
+    }
+  ]
+}

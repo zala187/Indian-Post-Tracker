@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-12-20T12:02:06.206Z",
+  "scannedRoot": "backend/data",
+  "fileCountsByExt": {
+    ".pdf": 40,
+    ".xlsx": 51,
+    ".xls": 3
+  },
+  "note": "Existing AMC Excel workbooks and official SID PDFs preserved without re-fetching; remaining 8,161 unavailable schemes require external AMC portal publication."
+}

@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-20T17:22:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "databaseWrites": 0,
+  "quant8AcquisitionRequests": [
+    { "schemeCode": "153426", "schemeName": "quant Arbitrage Fund (Direct Growth)", "status": "QUARANTINED_NO_LOCAL_WORKBOOK", "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows." },
+    { "schemeCode": "153427", "schemeName": "quant Arbitrage Fund (plan variant)", "status": "QUARANTINED_NO_LOCAL_WORKBOOK", "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows." },
+    { "schemeCode": "153428", "schemeName": "quant Arbitrage Fund (plan variant)", "status": "QUARANTINED_NO_LOCAL_WORKBOOK", "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows." },
+    { "schemeCode": "153429", "schemeName": "quant Arbitrage Fund (plan variant)", "status": "QUARANTINED_NO_LOCAL_WORKBOOK", "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows." },
+    { "schemeCode": "153705", "schemeName": "quant Equity Savings Fund (Direct Growth)", "status": "QUARANTINED_NO_LOCAL_WORKBOOK", "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows." },
+    { "schemeCode": "153706", "schemeName": "quant Equity Savings Fund (plan variant)", "status": "QUARANTINED_NO_LOCAL_WORKBOOK", "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows." },
+    { "schemeCode": "153707", "schemeName": "quant Equity Savings Fund (plan variant)", "status": "QUARANTINED_NO_LOCAL_WORKBOOK", "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows." },
+    { "schemeCode": "153708", "schemeName": "quant Equity Savings Fund (plan variant)", "status": "QUARANTINED_NO_LOCAL_WORKBOOK", "requestedAction": "Obtain revised official quant Mutual Fund workbook resolving duplicate TREPS/NCA rows." }
+  ],
+  "groww22Ine12f80prefStatus": {
+    "status": "SOURCE_WORKBOOK_NOT_PRESENT_ON_BRANCH",
+    "onlyLocalGrowwWorkbook": "backend/data/verified-disclosures/78_groww_monthly_portfolio_2024_09.xlsx",
+    "ine12f80prefRowsInLocalWorkbook": 0,
+    "note": "78_groww_monthly_portfolio_2024_09.xlsx is NOT substituted; exact 22-sheet workbook containing INE12F80PREF is absent from backup-before-prisma-fix."
+  },
+  "nfo48RegisterStatus": {
+    "status": "SEPARATED_WITH_UNKNOWN_REMAINING",
+    "verifiedPendingNfoByAmc": [
+      { "amcCode": "jio-blackrock-mf", "schemeCount": 35, "source": "OFFICIAL_HOLDINGS_COVERAGE_REPORT.md" },
+      { "amcCode": "lakshya-mf", "schemeCount": 2, "source": "OFFICIAL_HOLDINGS_COVERAGE_REPORT.md" }
+    ],
+    "remainingUnenumeratedCount": 11,
+    "remainingStatus": "UNKNOWN (no machine-readable 48-row NFO list exists on backup-before-prisma-fix; 35 + 2 = 37 identified, 11 UNKNOWN)"
+  },
+  "manualDownloadRequests": [
+    { "amcCode": "kotak-mf", "officialUrl": "https://www.kotakmf.com/Information/statutory-disclosure", "expectedFormat": "xlsx/xls", "destinationDir": "backend/data/verified-disclosures/", "reason": "WAF_CHALLENGE_DETECTED in axios pilot; 0 static links." },
+    { "amcCode": "whiteoak-capital-mf", "officialUrl": "https://mf.whiteoakamc.com/regulatory-disclosures/scheme-portfolios", "expectedFormat": "xlsx/xls", "destinationDir": "backend/data/verified-disclosures/", "reason": "HTTP 200 Next.js/SPA page; 0 static links." },
+    { "amcCode": "navi-mf", "officialUrl": "https://navi.com/mutual-fund/downloads/portfolio", "expectedFormat": "xlsx/xls", "destinationDir": "backend/data/verified-disclosures/", "reason": "HTTP 200 WordPress/SPA page; 0 static links." }
+  ]
+}

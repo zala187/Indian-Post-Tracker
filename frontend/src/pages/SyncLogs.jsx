@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import {
   RefreshCw,
   CheckCircle2,
@@ -32,6 +33,8 @@ export default function SyncLogs() {
   const [retryLoading, setRetryLoading] = useState(false);
   const [retryResult, setRetryResult] = useState(null);
   const [showRetryModal, setShowRetryModal] = useState(false);
+  const [showRetryConfirm, setShowRetryConfirm] = useState(false);
+  const retryInFlightRef = useRef(false);
 
   const loadData = async () => {
     setLoading(true);
@@ -60,7 +63,15 @@ export default function SyncLogs() {
     loadData();
   }, [statusFilter]);
 
-  const handleRetry = async () => {
+  const handleRetryRequest = () => {
+    if (retryInFlightRef.current) return;
+    setShowRetryConfirm(true);
+  };
+
+  const handleRetryConfirm = async () => {
+    if (retryInFlightRef.current) return;
+    retryInFlightRef.current = true;
+    setShowRetryConfirm(false);
     setRetryLoading(true);
     try {
       const res = await api.retrySync();
@@ -75,13 +86,14 @@ export default function SyncLogs() {
       });
       setShowRetryModal(true);
     } finally {
+      retryInFlightRef.current = false;
       setRetryLoading(false);
     }
   };
 
   // Aggregate metrics
-  const successCount = summary?.successfullyUpdatedFunds || logs.filter((l) => l.status === 'SUCCESS' || l.status === 'CORRECTED').length;
-  const failedCandidatesCount = summary?.failedFundsCount || 10;
+  const successCount = summary?.successfullyUpdatedFunds ?? logs.filter((l) => l.status === 'SUCCESS' || l.status === 'CORRECTED').length;
+  const failedCandidatesCount = summary?.failedFundsCount ?? null;
   const totalHoldingsProcessed = summary?.totalHoldingsProcessed || logs.reduce((acc, curr) => acc + (curr.recordsProcessed || 0), 0);
 
   const filteredLogs = logs.filter((l) => {
@@ -92,30 +104,37 @@ export default function SyncLogs() {
 
   return (
     <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-6">
+      {/* Back to Website Home */}
+      <div>
+        <Link
+          to="/funds"
+          className="inline-flex items-center space-x-1.5 text-xs font-semibold text-slate-500 hover:text-slate-900 transition"
+        >
+          <span>← Back to Website Home</span>
+        </Link>
+      </div>
+
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
         <div>
-          <div className="text-[11px] font-bold uppercase tracking-wider text-blue-600 font-mono mb-1">
-            AUDIT & COMPLIANCE • MONTHLY INGESTION HISTORY
-          </div>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-            Sync Disclosures & Logs
+            Monthly Batch Update Logs
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 mt-1">
-            Audit trail of statutory AMC portfolio disclosures, ingestion batches, and candidate reconciliation logs
+            Batch run dates, portfolio months, updated counts, failed/missing counts, and status
           </p>
         </div>
 
         {/* Action Buttons */}
         <div className="flex items-center space-x-2.5 shrink-0">
           <button
-            onClick={handleRetry}
+            onClick={handleRetryRequest}
             disabled={retryLoading}
-            className="inline-flex items-center space-x-1.5 px-4 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 text-xs font-semibold transition shadow-xs"
+            className="inline-flex items-center space-x-1.5 px-4 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 text-xs font-semibold transition shadow-xs disabled:opacity-60 disabled:cursor-not-allowed"
             title="Evaluate failed candidate funds against official source registry"
           >
             <RotateCw className={`w-3.5 h-3.5 ${retryLoading ? 'animate-spin' : ''}`} />
-            <span>Retry Failed Funds</span>
+            <span>Retry Failed Funds Now</span>
           </button>
 
           <button
@@ -139,15 +158,15 @@ export default function SyncLogs() {
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-sm font-bold text-white">Latest Batch Disclosure Run:</span>
               <span className="font-mono text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-semibold">
-                {summary?.latestBatchFormatted || '08 Nov 2026, 23:43 IST'}
+                {summary?.latestBatchFormatted || '—'}
               </span>
-              <span className="text-xs text-slate-400">• Reporting Month:</span>
+              <span className="text-xs text-slate-400">• Portfolio Month:</span>
               <span className="font-mono text-xs font-bold text-white underline decoration-blue-500">
-                {summary?.portfolioReportingMonthFormatted || '30 Sep 2026'}
+                {summary?.portfolioReportingMonthFormatted || '—'}
               </span>
             </div>
             <p className="text-xs text-slate-300 mt-1 leading-relaxed">
-              Batch processing finalized with <strong>57 portfolio-verified schemes</strong> fully reconciled (100.0000% weight integrity). 10 candidate schemes remain excluded under strict SEBI verification thresholds.
+              Showing actual batch sync logs recorded by the backend. Zero hardcoded summary counts.
             </p>
           </div>
         </div>
@@ -158,7 +177,7 @@ export default function SyncLogs() {
       </div>
 
       {/* 4 Summary Stat Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
         {/* TOTAL PROCESSED FUNDS */}
         <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
           <div className="flex items-center justify-between">
@@ -188,7 +207,7 @@ export default function SyncLogs() {
             <span className="text-3xl font-extrabold text-emerald-600 font-mono tracking-tight">
               {successCount}
             </span>
-            <span className="text-xs text-emerald-600 font-medium ml-1">/ 57</span>
+            <span className="text-xs text-emerald-600 font-medium ml-1">Funds</span>
           </div>
           <p className="text-[11px] text-emerald-700 mt-1 font-medium">
             100% statutory weight reconciliation
@@ -205,12 +224,14 @@ export default function SyncLogs() {
           </div>
           <div className="flex items-baseline space-x-1 mt-3">
             <span className="text-3xl font-extrabold text-rose-600 font-mono tracking-tight">
-              {failedCandidatesCount}
+              {failedCandidatesCount !== null ? failedCandidatesCount : '—'}
             </span>
-            <span className="text-xs text-rose-600 font-medium ml-1">Excluded</span>
+            {failedCandidatesCount !== null && (
+              <span className="text-xs text-rose-600 font-medium ml-1">Excluded</span>
+            )}
           </div>
           <p className="text-[11px] text-slate-400 mt-1 font-medium">
-            10 candidate schemes pending AMC update
+            Schemes excluded or pending disclosure
           </p>
         </div>
 
@@ -417,6 +438,46 @@ export default function SyncLogs() {
               </table>
             </div>
           )}
+        </div>
+      )}
+
+      {/* Retry Confirmation Modal */}
+      {showRetryConfirm && (
+        <div
+          className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4 z-50"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="retry-confirm-title"
+        >
+          <div className="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+            <div className="flex items-start space-x-3">
+              <ShieldAlert className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+              <div>
+                <h3 id="retry-confirm-title" className="font-bold text-base text-slate-900">
+                  Confirm Retry Failed Funds
+                </h3>
+                <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                  Are you sure you want to evaluate and retry failed candidate funds against the official source registry?
+                </p>
+              </div>
+            </div>
+            <div className="flex items-center justify-end gap-2 pt-2">
+              <button
+                type="button"
+                onClick={() => setShowRetryConfirm(false)}
+                className="px-4 py-2 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 text-xs font-semibold transition"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={handleRetryConfirm}
+                className="px-4 py-2 rounded-xl bg-[#0b1329] hover:bg-slate-800 text-white text-xs font-semibold transition"
+              >
+                Confirm Retry
+              </button>
+            </div>
+          </div>
         </div>
       )}
 

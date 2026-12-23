@@ -2,6 +2,8 @@
 import { listSyncLogs, getSyncSummary, retryFailedSync } from '../services/syncLogService.js';
 import { sendBadRequest, sendSuccess } from '../utils/response.js';
 
+const ALLOWED_SYNC_STATUSES = ['SUCCESS', 'FAILED', 'PARTIAL', 'SKIPPED'];
+
 export default async function syncLogsRoutes(fastify) {
   /**
    * GET /api/sync-logs/summary
@@ -52,12 +54,25 @@ export default async function syncLogsRoutes(fastify) {
    * Retrieve ingestion and monthly disclosure sync history
    */
   fastify.get('/sync-logs', async (request, reply) => {
-    const { limit, status, fund_id } = request.query;
+    const { limit, page, status, fund_id } = request.query || {};
 
     if (limit !== undefined) {
       const parsedLimit = Number(limit);
       if (!Number.isInteger(parsedLimit) || parsedLimit < 1 || parsedLimit > 200) {
         return sendBadRequest(reply, "Query parameter 'limit' must be an integer between 1 and 200");
+      }
+    }
+
+    if (page !== undefined) {
+      const parsedPage = Number(page);
+      if (!Number.isInteger(parsedPage) || parsedPage < 1) {
+        return sendBadRequest(reply, "Query parameter 'page' must be a positive integer >= 1");
+      }
+    }
+
+    if (status !== undefined) {
+      if (typeof status !== 'string' || !ALLOWED_SYNC_STATUSES.includes(status.trim().toUpperCase())) {
+        return sendBadRequest(reply, `Invalid 'status' parameter. Allowed values: ${ALLOWED_SYNC_STATUSES.join(', ')}`);
       }
     }
 
@@ -69,13 +84,14 @@ export default async function syncLogsRoutes(fastify) {
     }
 
     try {
-      const result = await listSyncLogs({ limit, status, fund_id });
+      const result = await listSyncLogs({ limit, page, status, fund_id });
 
       return reply.code(200).send({
         success: true,
         data: result.logs,
         total: result.total,
         limit: result.limit,
+        pagination: result.pagination,
       });
     } catch (err) {
       request.log.error(err, 'Failed to retrieve sync logs');

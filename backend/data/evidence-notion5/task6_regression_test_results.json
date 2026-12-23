@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-20T13:50:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "task": "Task 6 — REQ-20 Compliance Review",
+  "finalStatus": "PARTIAL",
+  "totalPassed": 35,
+  "totalFailed": 0,
+  "suites": [
+    { "command": "node backend/test/test_task6_offline_review.mjs", "passed": 6, "failed": 0, "exitCode": 0 },
+    { "command": "node backend/test/test_req20_promotion_gate_hardening.mjs", "passed": 7, "failed": 0, "exitCode": 0 },
+    { "command": "node backend/test/test_review_queue_buckets.mjs", "passed": 5, "failed": 0, "exitCode": 0 },
+    { "command": "node backend/test/test_admin_metadata_routes_unit.cjs", "passed": 17, "failed": 0, "exitCode": 0 }
+  ],
+  "productionWrites": 0
+}

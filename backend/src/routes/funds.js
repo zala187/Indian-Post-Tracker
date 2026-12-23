@@ -142,15 +142,25 @@ export default async function fundsRoutes(fastify) {
       return sendBadRequest(reply, "'min_expense_ratio' cannot be greater than 'max_expense_ratio'");
     }
 
+    const ALLOWED_PORTFOLIO_STATUSES = ['PORTFOLIO_VERIFIED', 'PORTFOLIO_UNAVAILABLE', 'HISTORICAL_DISCLOSURE_ONLY'];
+    if (portfolio_status !== undefined) {
+      if (typeof portfolio_status !== 'string' || !ALLOWED_PORTFOLIO_STATUSES.includes(portfolio_status.trim().toUpperCase())) {
+        return sendBadRequest(
+          reply,
+          `Invalid 'portfolio_status' parameter. Allowed values: ${ALLOWED_PORTFOLIO_STATUSES.join(', ')}`
+        );
+      }
+    }
+
     // Validate sort parameters
-    if (sort_by !== undefined && !ALLOWED_SORT_COLUMNS.includes(sort_by.toLowerCase())) {
+    if (sort_by !== undefined && (typeof sort_by !== 'string' || !ALLOWED_SORT_COLUMNS.includes(sort_by.toLowerCase()))) {
       return sendBadRequest(
         reply,
         `Invalid 'sort_by' parameter. Allowed values: ${ALLOWED_SORT_COLUMNS.join(', ')}`
       );
     }
 
-    if (sort_order !== undefined && !ALLOWED_SORT_ORDERS.includes(sort_order.toLowerCase())) {
+    if (sort_order !== undefined && (typeof sort_order !== 'string' || !ALLOWED_SORT_ORDERS.includes(sort_order.toLowerCase()))) {
       return sendBadRequest(
         reply,
         `Invalid 'sort_order' parameter. Allowed values: ${ALLOWED_SORT_ORDERS.join(', ')}`

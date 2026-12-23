@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-12-20T17:21:25.021Z",
+  "schemeCode": "120377",
+  "schemeName": "ICICI Prudential Balanced Advantage Fund",
+  "portfolioStatusInIsolatedDb": "PORTFOLIO_UNAVAILABLE",
+  "workbook": {
+    "path": "ICICI Prudential Balanced Advantage Fund.xlsx",
+    "sizeBytes": 216671,
+    "sha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+    "statementDate": "Portfolio as on Sep 30,2026",
+    "bafTotalRows": 366,
+    "bafIsinBearingRows": 213,
+    "bafUniqueIsins": 213,
+    "derivativeTotalRows": 100,
+    "derivativeIsinBearingRows": 0
+  },
+  "isolatedDb": {
+    "holdingCountsByMonth": {
+      "2026-09-30": 217
+    },
+    "sep2026HoldingsCount": 217,
+    "sep2026UniqueIsins": 217
+  },
+  "comparison": {
+    "matchedIsins": 213,
+    "onlyInWorkbookCount": 0,
+    "onlyInDbCount": 4,
+    "weightDiffsGt001Count": 0,
+    "quantityDiffsGt001Count": 0,
+    "onlyInWorkbookSample": [],
+    "onlyInDbSample": [
+      {
+        "isin": "SYN-RBI-REV-REPO",
+        "name": "5.77% Reverse Repo",
+        "assetType": "CASH_EQUIVALENT",
+        "qty": null,
+        "marketValueInInr": 4999971000,
+        "pctNav": 0.695
+      },
+      {
+        "isin": "SYN-TREPS-MKT",
+        "name": "TREPS",
+        "assetType": "CASH_EQUIVALENT",
+        "qty": null,
+        "marketValueInInr": 21071075000,
+        "pctNav": 2.93
+      },
+      {
+        "isin": "SYN-CASHMARGINDE",
+        "name": "Cash Margin - Derivatives",
+        "assetType": "CASH_EQUIVALENT",
+        "qty": null,
+        "marketValueInInr": 2040374439.64,
+        "pctNav": 0.284
+      },
+      {
+        "isin": "SYN-NET-RECEIVABLES",
+        "name": "Net Receivables / (Payables)",
+        "assetType": "CASH_EQUIVALENT",
+        "qty": null,
+        "marketValueInInr": -1015757040.76,
+        "pctNav": -0.141
+      }
+    ],
+    "weightDiffsSample": [],
+    "quantityDiffsSample": []
+  },
+  "resolvesMissingSourceBlocker": true,
+  "databaseWrites": 0
+}

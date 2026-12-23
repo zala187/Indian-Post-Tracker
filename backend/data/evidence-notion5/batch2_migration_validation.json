@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-20T12:26:20.559Z",
+  "migrationName": "20261206120000_reconcile_audit_fk_status_not_null_and_grants",
+  "appliedInIsolated": true,
+  "appliedInProduction": false,
+  "prodMigrationCount": 4,
+  "isoMigrationCount": 5,
+  "isoVerifiedColumns": [
+    {
+      "table_name": "metadata_audit_logs",
+      "column_name": "timestamp",
+      "data_type": "timestamp without time zone",
+      "is_nullable": "NO",
+      "column_default": "CURRENT_TIMESTAMP"
+    },
+    {
+      "table_name": "mutual_funds",
+      "column_name": "amfi_status",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "column_default": "'AMFI_MASTER_VERIFIED'::character varying"
+    },
+    {
+      "table_name": "mutual_funds",
+      "column_name": "portfolio_status",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "column_default": "'PORTFOLIO_UNAVAILABLE'::character varying"
+    }
+  ],
+  "isoVerifiedFk": [
+    {
+      "conname": "metadata_audit_logs_mutual_fund_id_fkey",
+      "def": "FOREIGN KEY (mutual_fund_id) REFERENCES mutual_funds(id) ON UPDATE CASCADE ON DELETE SET NULL"
+    }
+  ],
+  "isoAuditLogGrants": [
+    {
+      "grantee": "mf_isolated_dev",
+      "privilege_type": "INSERT"
+    },
+    {
+      "grantee": "mf_isolated_dev",
+      "privilege_type": "SELECT"
+    }
+  ],
+  "isoRole": {
+    "current_user": "mf_isolated_dev",
+    "rolsuper": false,
+    "rolcreatedb": false,
+    "rolcreaterole": false
+  },
+  "isoOwnerConnectionCheck": {
+    "ok": false,
+    "error": ""
+  },
+  "productionWritesExecuted": 0,
+  "blocker": "Production deployment intentionally held pending explicit production-owner authorization and postgres credentials."
+}

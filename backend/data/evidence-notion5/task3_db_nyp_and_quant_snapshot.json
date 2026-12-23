@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-20T17:25:29.941Z",
+  "databaseWrites": 0,
+  "nypCount": 0,
+  "nypByAmc": {},
+  "nyp": [],
+  "quantFunds": [
+    {
+      "schemeCode": "153426",
+      "schemeName": "quant Arbitrage Fund",
+      "amc": {
+        "name": "quant Mutual Fund"
+      },
+      "category": "Hybrid Scheme - Arbitrage Fund",
+      "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+      "amfiStatus": "AMFI_MASTER_VERIFIED",
+      "navDate": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "schemeCode": "153427",
+      "schemeName": "quant Arbitrage Fund",
+      "amc": {
+        "name": "quant Mutual Fund"
+      },
+      "category": "Hybrid Scheme - Arbitrage Fund",
+      "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+      "amfiStatus": "AMFI_MASTER_VERIFIED",
+      "navDate": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "schemeCode": "153428",
+      "schemeName": "quant Arbitrage Fund",
+      "amc": {
+        "name": "quant Mutual Fund"
+      },
+      "category": "Hybrid Scheme - Arbitrage Fund",
+      "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+      "amfiStatus": "AMFI_MASTER_VERIFIED",
+      "navDate": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "schemeCode": "153429",
+      "schemeName": "quant Arbitrage Fund",
+      "amc": {
+        "name": "quant Mutual Fund"
+      },
+      "category": "Hybrid Scheme - Arbitrage Fund",
+      "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+      "amfiStatus": "AMFI_MASTER_VERIFIED",
+      "navDate": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "schemeCode": "153705",
+      "schemeName": "quant Equity Savings Fund",
+      "amc": {
+        "name": "quant Mutual Fund"
+      },
+      "category": "Hybrid Scheme - Equity Savings",
+      "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+      "amfiStatus": "AMFI_MASTER_VERIFIED",
+      "navDate": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "schemeCode": "153706",
+      "schemeName": "quant Equity Savings Fund",
+      "amc": {
+        "name": "quant Mutual Fund"
+      },
+      "category": "Hybrid Scheme - Equity Savings",
+      "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+      "amfiStatus": "AMFI_MASTER_VERIFIED",
+      "navDate": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "schemeCode": "153707",
+      "schemeName": "quant Equity Savings Fund",
+      "amc": {
+        "name": "quant Mutual Fund"
+      },
+      "category": "Hybrid Scheme - Equity Savings",
+      "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+      "amfiStatus": "AMFI_MASTER_VERIFIED",
+      "navDate": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "schemeCode": "153708",
+      "schemeName": "quant Equity Savings Fund",
+      "amc": {
+        "name": "quant Mutual Fund"
+      },
+      "category": "Hybrid Scheme - Equity Savings",
+      "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+      "amfiStatus": "AMFI_MASTER_VERIFIED",
+      "navDate": "2026-12-04T00:00:00.000Z"
+    }
+  ]
+}

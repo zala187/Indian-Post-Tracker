@@ -1,16 +1,35 @@
-// Task 17C: Verification of Application Role (mf_app_user) Privilege Boundaries
+// Task 17C: Verification of Application Role (mf_isolated_dev) Privilege Boundaries
+const path = require('path');
+require('dotenv').config({ path: path.join(__dirname, '../.env') });
 const { PrismaClient } = require('../node_modules/@prisma/client');
+
+function resolveIsolatedUrl(candidate) {
+  if (!candidate || /\/mf_tracker(\?|$)/i.test(candidate)) {
+    throw new Error('ISOLATED_DATABASE_URL must be configured and must not target production mf_tracker.');
+  }
+  return candidate;
+}
 
 async function testAppUserBoundaries() {
   console.log('================================================================');
   console.log(' TASK 17C: APPLICATION ROLE PRIVILEGE BOUNDARY VERIFICATION   ');
-  console.log(' Testing whether mf_app_user can bypass or alter security controls');
+  console.log(' Testing whether isolated app role can bypass security controls ');
   console.log('================================================================\n');
 
+  // Verify production target rejection
+  let prodRejected = false;
+  try {
+    resolveIsolatedUrl('postgresql://mf_app_user:pass@localhost:5432/mf_tracker?schema=public');
+  } catch (e) {
+    prodRejected = e.message.includes('must not target production mf_tracker');
+  }
+  assert(prodRejected);
+
+  const isolatedUrl = resolveIsolatedUrl(process.env.ISOLATED_DATABASE_URL || process.env.APP_DATABASE_URL);
   const appPrisma = new PrismaClient({
     datasources: {
       db: {
-        url: 'postgresql://mf_app_user:mf_app_password_2026@localhost:5432/mf_tracker?schema=public',
+        url: isolatedUrl,
       },
     },
   });

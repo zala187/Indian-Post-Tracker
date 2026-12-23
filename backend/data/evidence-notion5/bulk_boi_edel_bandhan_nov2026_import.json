@@ -1,0 +1,1066 @@
+{
+  "generatedAt": "2026-12-21T17:52:11.429Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "portfolioMonth": "2026-11-30",
+  "before": {
+    "verifiedSchemes": 6009,
+    "securities": 6978,
+    "holdings": 444977,
+    "syncLogs": 16784
+  },
+  "after": {
+    "verifiedSchemes": 6086,
+    "securities": 7201,
+    "holdings": 448739,
+    "syncLogs": 16861
+  },
+  "delta": {
+    "verifiedSchemes": 77,
+    "securities": 223,
+    "holdings": 3762,
+    "syncLogs": 77
+  },
+  "byAmc": {
+    "bank-of-india-mf": {
+      "imported": 24,
+      "holdings": 1230,
+      "other": {
+        "WEIGHT_OR_EMPTY_REJECTED": 1
+      }
+    },
+    "edelweiss-mf": {
+      "imported": 52,
+      "holdings": 2501,
+      "other": {
+        "SKIPPED_DUPLICATE_SHEET_MATCH": 8,
+        "UNMATCHED_SCHEME": 14,
+        "WEIGHT_OR_EMPTY_REJECTED": 3
+      }
+    },
+    "bandhan-mf": {
+      "imported": 1,
+      "holdings": 31,
+      "other": {}
+    }
+  },
+  "importedCount": 77,
+  "totalResults": 103,
+  "results": [
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB01",
+      "schemeCode": "119369",
+      "schemeName": "BANK OF INDIA LIQUID FUND",
+      "importedRows": 45,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16845,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB02",
+      "schemeCode": "119379",
+      "schemeName": "BANK OF INDIA ULTRA SHORT TERM FUND",
+      "importedRows": 25,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16846,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB04",
+      "schemeCode": "119300",
+      "schemeName": "BANK OF INDIA LARGE & MID CAP FUND",
+      "importedRows": 49,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16847,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB06",
+      "schemeCode": "119382",
+      "schemeName": "BANK OF INDIA SHORT TERM FUND",
+      "importedRows": 24,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16848,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB07",
+      "schemeCode": "119393",
+      "schemeName": "BANK OF INDIA CONSERVATIVE HYBRID FUND",
+      "importedRows": 43,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16849,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB08",
+      "schemeCode": "119351",
+      "schemeName": "BANK OF INDIA ELSS TAX SAVER FUND",
+      "importedRows": 55,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16850,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB09",
+      "schemeCode": "119364",
+      "schemeName": "BANK OF INDIA MANUFACTURING & INFRASTRUCTURE FUND",
+      "importedRows": 63,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16851,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB21",
+      "schemeCode": "127850",
+      "schemeName": "BANK OF INDIA BALANCED ADVANTAGE FUND",
+      "importedRows": 89,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16852,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB26",
+      "schemeCode": "133868",
+      "schemeName": "BANK OF INDIA CREDIT RISK FUND",
+      "importedRows": 14,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16853,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB30",
+      "schemeCode": "139527",
+      "schemeName": "BANK OF INDIA AGGRESSIVE HYBRID FUND",
+      "importedRows": 110,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16854,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB31",
+      "schemeCode": "141950",
+      "schemeName": "BANK OF INDIA MID CAP TAX FUND SERIES 1",
+      "importedRows": 55,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16855,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB32",
+      "schemeCode": "143614",
+      "schemeName": "BANK OF INDIA ARBITRAGE FUND",
+      "status": "WEIGHT_OR_EMPTY_REJECTED",
+      "validCount": 70,
+      "sumPct": 118.42
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB33",
+      "schemeCode": "144315",
+      "schemeName": "BANK OF INDIA MID CAP TAX FUND Series 2",
+      "importedRows": 57,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16856,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB34",
+      "schemeCode": "145678",
+      "schemeName": "BANK OF INDIA SMALL CAP FUND",
+      "importedRows": 90,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16857,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB35",
+      "schemeCode": "147951",
+      "schemeName": "BANK OF INDIA OVERNIGHT FUND",
+      "importedRows": 4,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16858,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB36",
+      "schemeCode": "148404",
+      "schemeName": "BANK OF INDIA FLEXI CAP FUND",
+      "importedRows": 66,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16859,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB37",
+      "schemeCode": "148980",
+      "schemeName": "BANK OF INDIA LARGE CAP FUND",
+      "importedRows": 62,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16860,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB38",
+      "schemeCode": "151443",
+      "schemeName": "BANK OF INDIA MULTI CAP FUND",
+      "importedRows": 65,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16861,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB39",
+      "schemeCode": "152396",
+      "schemeName": "Bank of India Multi Asset Allocation Fund",
+      "importedRows": 64,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16862,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB40",
+      "schemeCode": "152789",
+      "schemeName": "Bank of India Business Cycle Fund",
+      "importedRows": 53,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16863,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB41",
+      "schemeCode": "153139",
+      "schemeName": "Bank of India Consumption Fund",
+      "importedRows": 38,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16864,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB42",
+      "schemeCode": "153294",
+      "schemeName": "Bank of India Money Market Fund",
+      "importedRows": 17,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16865,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB43",
+      "schemeCode": "153728",
+      "schemeName": "BANK OF INDIA MID CAP FUND",
+      "importedRows": 56,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16866,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB44",
+      "schemeCode": "154093",
+      "schemeName": "Bank of India Banking & Financial Services Fund",
+      "importedRows": 37,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16867,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "sheetName": "YB45",
+      "schemeCode": "154693",
+      "schemeName": "BANK OF INDIA VALUE FUND",
+      "importedRows": 49,
+      "sumPct": 100,
+      "sha256": "7450f649777cad123e8bb43baa72b986285c39dd934d76e3c5631eda1d529644",
+      "syncLogId": 16868,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDACBF",
+      "schemeCode": "140237",
+      "schemeName": "Edelweiss Money Market Fund",
+      "importedRows": 40,
+      "sumPct": 99.956,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16869,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDBE30",
+      "schemeCode": "147857",
+      "schemeName": "Bharat Bond FOF - April 2030",
+      "importedRows": 84,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16870,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDBE31",
+      "schemeCode": "148450",
+      "schemeName": "BHARAT Bond FOF- April 2031",
+      "importedRows": 55,
+      "sumPct": 100.001,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16871,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDBE32",
+      "schemeCode": "149401",
+      "schemeName": "BHARAT Bond ETF FOF - April 2032",
+      "importedRows": 38,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16872,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDBE33",
+      "schemeCode": "150989",
+      "schemeName": "BHARAT Bond ETF FOF - April 2033",
+      "importedRows": 27,
+      "sumPct": 100.001,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16873,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDBPDF",
+      "schemeCode": "140286",
+      "schemeName": "Edelweiss Banking and PSU Debt Fund",
+      "importedRows": 63,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16874,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDCF27",
+      "schemeCode": "153335",
+      "schemeName": "Edelweiss CRISIL IBX AAA Bond NBFC HFC Jun 2027 Index Fund",
+      "importedRows": 17,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16875,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDCF28",
+      "schemeCode": "153115",
+      "schemeName": "Edelweiss CRISIL IBX AAA Financial Services Bond - Jan 2028 Index Fund",
+      "importedRows": 17,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16876,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDCG27",
+      "schemeCode": "150727",
+      "schemeName": "Edelweiss CRISIL IBX 50:50 Gilt Plus SDL June 2027 Index Fund",
+      "importedRows": 10,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16877,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDCG28",
+      "schemeCode": "150807",
+      "schemeName": "Edelweiss CRISIL IBX 50:50 Gilt Plus SDL Sep 2028 Index Fund",
+      "importedRows": 8,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16878,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDCG37",
+      "schemeCode": "150671",
+      "schemeName": "Edelweiss CRISIL IBX 50:50 Gilt Plus SDL April 2037 Index Fund",
+      "importedRows": 17,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16879,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDCSDF",
+      "schemeCode": "151365",
+      "schemeName": "Edelweiss CRISIL IBX 50:50 Gilt Plus SDL Short Duration Index Fund",
+      "importedRows": 15,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16880,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDFF30",
+      "schemeCode": "147857",
+      "status": "SKIPPED_DUPLICATE_SHEET_MATCH"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDFF31",
+      "schemeCode": "148450",
+      "status": "SKIPPED_DUPLICATE_SHEET_MATCH"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDFF32",
+      "schemeCode": "149401",
+      "status": "SKIPPED_DUPLICATE_SHEET_MATCH"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDFF33",
+      "schemeCode": "150989",
+      "status": "SKIPPED_DUPLICATE_SHEET_MATCH"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDGSEC",
+      "schemeCode": "140298",
+      "schemeName": "Edelweiss Gilt Fund",
+      "importedRows": 12,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16881,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDLDUF",
+      "schemeCode": "153416",
+      "schemeName": "Edelweiss Ultra Short to Short Term Fund",
+      "importedRows": 23,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16882,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDN1LE",
+      "schemeTitle": "Edelweiss Nifty 1D Rate Liquid ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDNP27",
+      "schemeCode": "148795",
+      "schemeName": "Edelweiss Nifty PSU Bond Plus SDL Apr 2026 50:50 Index Fund",
+      "importedRows": 32,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16883,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDONTF",
+      "schemeCode": "147570",
+      "schemeName": "Edelweiss Overnight Fund",
+      "importedRows": 9,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16884,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EDUSTF",
+      "schemeCode": "154621",
+      "schemeName": "Edelweiss Ultra Short Term Fund",
+      "importedRows": 25,
+      "sumPct": 100.005,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16885,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "ELLIQF",
+      "schemeCode": "140194",
+      "schemeName": "Edelweiss Liquid Fund",
+      "importedRows": 111,
+      "sumPct": 99.996,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16886,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEELSS",
+      "schemeCode": "118620",
+      "schemeName": "Edelweiss ELSS Tax Saver Fund",
+      "importedRows": 96,
+      "sumPct": 100.001,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16887,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEFOCF",
+      "schemeCode": "150376",
+      "schemeName": "Edelweiss Focused Fund",
+      "importedRows": 32,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16888,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEMMQI",
+      "schemeCode": "152985",
+      "schemeName": "Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund",
+      "importedRows": 53,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16889,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EOEMOP",
+      "schemeCode": "140327",
+      "schemeName": "Edelweiss Emerging Markets Opportunities Equity Offshore Fund",
+      "importedRows": 4,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16890,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEBSDE",
+      "schemeTitle": "Edelweiss BSE LargeMid 60 40 Stable Dividend 50 ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEBTBE",
+      "schemeTitle": "Edelweiss BSE Top 10 Bank ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EECONF",
+      "schemeCode": "153214",
+      "schemeName": "Edelweiss Consumption Fund",
+      "importedRows": 42,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16891,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEESCF",
+      "schemeCode": "146196",
+      "schemeName": "Edelweiss Small Cap Fund",
+      "importedRows": 98,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16892,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EELMIF",
+      "schemeTitle": "Edelweiss NIFTY Large Mid Cap 250 Index Fund",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEMOFF",
+      "schemeCode": "153776",
+      "schemeName": "Edelweiss Multi Asset Omni Fund of Fund",
+      "importedRows": 13,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16893,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EENENE",
+      "schemeTitle": "Edelweiss Nifty Energy ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EGSFOF",
+      "schemeCode": "150581",
+      "schemeName": "Edelweiss Gold and Silver ETF FOF",
+      "importedRows": 5,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16894,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEFINS",
+      "schemeCode": "154108",
+      "schemeName": "Edelweiss Financial Services Fund",
+      "importedRows": 41,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16895,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEMAAF",
+      "schemeCode": "151792",
+      "schemeName": "Edelweiss Multi Asset Allocation Fund",
+      "status": "WEIGHT_OR_EMPTY_REJECTED",
+      "validCount": 150,
+      "sumPct": 62.472
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EENMET",
+      "schemeTitle": "Edelweiss Nifty Metal ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EENN50",
+      "schemeCode": "150899",
+      "schemeName": "Edelweiss Nifty Next 50 Index Fund",
+      "importedRows": 53,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16896,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EES250",
+      "schemeCode": "150892",
+      "schemeName": "Edelweiss Nifty Smallcap 250 Index Fund",
+      "importedRows": 254,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16897,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EGOLDE",
+      "schemeCode": "154208",
+      "schemeName": "Edelweiss Gold ETF Fund of Fund",
+      "importedRows": 4,
+      "sumPct": 99.997,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16898,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEIF30",
+      "schemeCode": "149254",
+      "schemeName": "Edelweiss Nifty 100 Quality 30 Index Fund",
+      "importedRows": 33,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16899,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EELMFE",
+      "schemeTitle": "Edelweiss Nifty LargeMidcap 250 ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEMOF1",
+      "schemeCode": "142388",
+      "schemeName": "Edelweiss Recently Listed IPO Fund",
+      "importedRows": 52,
+      "sumPct": 101.486,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16900,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEX50E",
+      "schemeCode": "150899",
+      "status": "SKIPPED_DUPLICATE_SHEET_MATCH"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EOCHIF",
+      "schemeCode": "140243",
+      "schemeName": "Edelweiss Greater China Equity Off-shore Fund",
+      "importedRows": 5,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16901,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EODWHF",
+      "schemeTitle": "Edelweiss MSCI (I) DM & WD HC 45 ID Fund",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEALVF",
+      "schemeCode": "152616",
+      "schemeName": "Edelweiss Nifty Alpha Low Volatility 30 Index Fund",
+      "importedRows": 33,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16902,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEARBF",
+      "schemeCode": "130206",
+      "schemeName": "Edelweiss Arbitrage Fund",
+      "status": "WEIGHT_OR_EMPTY_REJECTED",
+      "validCount": 364,
+      "sumPct": 35.407
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEARFD",
+      "schemeCode": "118615",
+      "schemeName": "Edelweiss Balanced Advantage Fund",
+      "importedRows": 143,
+      "sumPct": 100.859,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16903,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEBCIE",
+      "schemeTitle": "Edel BSE Capital Markets & Insurance ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEBIEF",
+      "schemeCode": "153497",
+      "schemeName": "Edelweiss BSE Internet Economy Index Fund",
+      "importedRows": 23,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16904,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEESSF",
+      "schemeCode": "140347",
+      "schemeName": "Edelweiss Equity Savings Fund",
+      "status": "WEIGHT_OR_EMPTY_REJECTED",
+      "validCount": 214,
+      "sumPct": 61.248
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEIAFF",
+      "schemeCode": "153712",
+      "schemeName": "Edelweiss Income Plus Arbitrage Omni Fund of Funds",
+      "importedRows": 8,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16905,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEMCPF",
+      "schemeCode": "152094",
+      "schemeName": "Edelweiss Multi Cap Fund",
+      "importedRows": 99,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16906,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEN50E",
+      "schemeTitle": "Edelweiss Nifty 50 ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EERRIF",
+      "schemeCode": "154548",
+      "schemeName": "Edelweiss Nifty REITs & Realty Index Fund",
+      "importedRows": 18,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16907,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EESMCF",
+      "schemeCode": "140228",
+      "schemeName": "Edelweiss Mid Cap Fund",
+      "importedRows": 105,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16908,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EOASEF",
+      "schemeCode": "140256",
+      "schemeName": "Edelweiss ASEAN Equity Off-shore Fund",
+      "importedRows": 4,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16909,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EOUSEF",
+      "schemeTitle": "Edelweiss US Value Equity Off-shore Fund",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "ESLVRE",
+      "schemeCode": "154072",
+      "schemeName": "Edelweiss Silver ETF Fund of Fund",
+      "importedRows": 4,
+      "sumPct": 100.003,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16910,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEBCYF",
+      "schemeCode": "152710",
+      "schemeName": "Edelweiss Business Cycle Fund",
+      "importedRows": 85,
+      "sumPct": 100.871,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16911,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEDGEF",
+      "schemeCode": "118617",
+      "schemeName": "Edelweiss Large Cap Fund",
+      "importedRows": 89,
+      "sumPct": 100.089,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16912,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEMMQE",
+      "schemeCode": "152985",
+      "status": "SKIPPED_DUPLICATE_SHEET_MATCH"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EOUSTF",
+      "schemeCode": "148063",
+      "schemeName": "Edelweiss US Technology Equity Fund of Fund",
+      "importedRows": 4,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16913,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "ESEFOF",
+      "schemeCode": "154072",
+      "status": "SKIPPED_DUPLICATE_SHEET_MATCH"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEECRF",
+      "schemeCode": "140353",
+      "schemeName": "Edelweiss Flexi Cap Fund",
+      "importedRows": 104,
+      "sumPct": 100.415,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16914,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEIF50",
+      "schemeCode": "149250",
+      "schemeName": "Edelweiss Nifty 50 Index Fund",
+      "importedRows": 53,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16915,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEM150",
+      "schemeCode": "150902",
+      "schemeName": "Edelweiss Nifty Midcap150 Momentum 50 Index Fund",
+      "importedRows": 52,
+      "sumPct": 99.4,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16916,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EENBEF",
+      "schemeTitle": "Edelweiss Nifty Bank ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEEQTF",
+      "schemeCode": "140175",
+      "schemeName": "Edelweiss Large & Mid Cap Fund",
+      "importedRows": 91,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16917,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EENLMG",
+      "schemeTitle": "Edel NY LMcap250 Pl 8 13 yr GS 70 30 IDX",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EEPRUA",
+      "schemeCode": "118624",
+      "schemeName": "Edelweiss Aggressive Hybrid Fund",
+      "importedRows": 114,
+      "sumPct": 100.09,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16918,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EES30E",
+      "schemeTitle": "Edelweiss BSE Sensex ETF",
+      "status": "UNMATCHED_SCHEME"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EETECF",
+      "schemeCode": "152437",
+      "schemeName": "Edelweiss Technology Fund",
+      "importedRows": 80,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16919,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EGEFOF",
+      "schemeCode": "150581",
+      "status": "SKIPPED_DUPLICATE_SHEET_MATCH"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "sheetName": "EOEDOF",
+      "schemeCode": "140296",
+      "schemeName": "Edelweiss Europe Dynamic Equity Offshore Fund",
+      "importedRows": 4,
+      "sumPct": 100,
+      "sha256": "227c2131c7a535f4d2536091b178a5bbca9a1171023025ad5ccd53f60c7c0988",
+      "syncLogId": 16920,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "bandhan-mf",
+      "sheetName": "IDF268",
+      "schemeCode": "146701",
+      "schemeName": "BANDHAN FIXED TERM PLAN SERIES - 179 (3652 DAYS)",
+      "importedRows": 31,
+      "sumPct": 100,
+      "sha256": "f042c6203f2d7f581d8e0be12426f93878d3bb4b298075dbb2281ec9a3471f32",
+      "syncLogId": 16921,
+      "status": "IMPORTED"
+    }
+  ]
+}

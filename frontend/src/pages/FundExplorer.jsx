@@ -43,17 +43,16 @@ import {
 } from '../utils/formatters';
 
 const CATEGORY_TABS = [
-  { id: 'all', label: 'All Funds' },
-  { id: 'equity', label: 'Equity Funds' },
-  { id: 'debt', label: 'Debt Funds' },
-  { id: 'hybrid', label: 'Hybrid Funds' },
+  { id: 'all', label: 'All' },
+  { id: 'equity', label: 'Equity' },
+  { id: 'debt', label: 'Debt' },
+  { id: 'hybrid', label: 'Hybrid' },
   { id: 'fof', label: 'Fund of Funds' },
 ];
 
 const SORT_FIELD_OPTIONS = [
-  { value: 'family_aum', label: 'AUM (Family Scheme Corpus)' },
-  { value: 'aum', label: 'Individual Plan AUM' },
-  { value: 'expense_ratio', label: 'Expense Ratio (TER)' },
+  { value: 'aum', label: 'AUM' },
+  { value: 'expense_ratio', label: 'Expense Ratio' },
   { value: 'nav', label: 'Latest NAV' },
   { value: 'name', label: 'Scheme Name' },
 ];
@@ -82,7 +81,7 @@ export default function FundExplorer() {
   const maxAumParam = searchParams.get('max_aum') || '';
   const minTerParam = searchParams.get('min_expense_ratio') || '';
   const maxTerParam = searchParams.get('max_expense_ratio') || '';
-  const sortByParam = searchParams.get('sort_by') || 'family_aum';
+  const sortByParam = searchParams.get('sort_by') || 'aum';
   const sortOrderParam = searchParams.get('sort_order') || 'desc';
   const pageParam = parseInt(searchParams.get('page') || '1', 10);
 
@@ -91,9 +90,7 @@ export default function FundExplorer() {
   useEffect(() => {
     setSearchInput(searchParam);
   }, [searchParam]);
-  const [showFiltersDrawer, setShowFiltersDrawer] = useState(
-    Boolean(amcParam || portfolioStatusParam || minAumParam || maxAumParam || minTerParam || maxTerParam)
-  );
+  const [showFiltersDrawer, setShowFiltersDrawer] = useState(true);
 
   // Raw data from API
   const [allFetchedFunds, setAllFetchedFunds] = useState([]);
@@ -204,7 +201,16 @@ export default function FundExplorer() {
   // Reset all filters
   const handleResetFilters = () => {
     setSearchInput('');
-    setSearchParams({ page: '1', sort_by: 'family_aum', sort_order: 'desc' });
+    setSearchParams({ page: '1', sort_by: 'aum', sort_order: 'desc' });
+  };
+
+  // Toggle sortable column header (AUM / Expense Ratio)
+  const handleSortColumn = (field) => {
+    if (sortByParam === field) {
+      updateQuery({ sort_order: sortOrderParam === 'desc' ? 'asc' : 'desc', page: 1 });
+    } else {
+      updateQuery({ sort_by: field, sort_order: 'desc', page: 1 });
+    }
   };
 
   const displayedFunds = allFetchedFunds;
@@ -257,17 +263,14 @@ export default function FundExplorer() {
 
   return (
     <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-6">
-      {/* 1. Header with Kicker, Title, Subtitle and Filters Toggle Button */}
+      {/* 1. Header with Title & Filters Toggle Button */}
       <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
         <div>
-          <div className="text-[11px] font-bold uppercase tracking-wider text-blue-600 font-mono mb-1">
-            PORTFOLIO INTELLIGENCE • INDIAN AMCS
-          </div>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-            Mutual Fund Directory
+            Mutual Fund Explorer
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 mt-1">
-            Official AMFI scheme master directory with verified AMC portfolio disclosures and holdings
+            Search and filter Indian mutual fund schemes and inspect their portfolio holdings
           </p>
         </div>
 
@@ -293,30 +296,8 @@ export default function FundExplorer() {
         </div>
       </div>
 
-      {/* Statutory Freshness Alert Banner */}
-      <div className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 flex flex-col md:flex-row md:items-center justify-between gap-3 text-xs text-slate-600">
-        <div className="flex items-start md:items-center space-x-2.5">
-          <Info className="w-4 h-4 text-blue-600 shrink-0 mt-0.5 md:mt-0" />
-          <div className="leading-relaxed">
-            <span className="font-semibold text-slate-900">Current Statutory Status:</span>{' '}
-            Latest verified AMC portfolio disclosures reflect official filings as of{' '}
-            <span className="font-bold text-slate-900 underline decoration-emerald-500/50">
-              {freshness.latestPortfolioMonthFormatted || '30 Sep 2026'}
-            </span>{' '}
-            ({freshness.verifiedSchemesCount || 57} verified schemes). Subsequent October 2026 statutory portfolio disclosures are pending AMC portal releases under SEBI (Mutual Funds) Regulations, 2026 and SEBI Master Circular dated March 20, 2026 (Paragraph 6.1.1: 10 calendar days from month-end). Daily NAV valuations reflect AMFI filings through{' '}
-            <span className="font-bold text-slate-900">
-              {freshness.latestNavDateFormatted || '05 Nov 2026'}
-            </span>.
-          </div>
-        </div>
-        <div className="flex items-center space-x-2 shrink-0 self-end md:self-auto font-mono text-[11px] text-slate-500 bg-white px-2.5 py-1 rounded-lg border border-slate-200">
-          <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-          <span>Application Date: {freshness.currentDateFormatted || '07 Nov 2026'}</span>
-        </div>
-      </div>
-
-      {/* 2. Four Premium Summary Cards in One Row */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+      {/* 2. Four Summary Cards in One Row */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
         {/* Card 1: TOTAL SCHEMES */}
         <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
           <div className="flex items-center justify-between">
@@ -397,7 +378,7 @@ export default function FundExplorer() {
             </span>
           </div>
           <p className="text-[11px] text-slate-500 mt-1.5 font-medium">
-            Latest verified disclosure • Oct 2026 pending
+            Latest verified portfolio disclosure
           </p>
         </div>
       </div>
@@ -446,7 +427,7 @@ export default function FundExplorer() {
               type="text"
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
-              placeholder="Search by scheme name, AMFI code (e.g. 122639), or ISIN (e.g. INF200K01123)..."
+              placeholder="Search Mutual Fund..."
               className="w-full bg-slate-50/70 border border-slate-200 rounded-xl pl-11 pr-10 py-2.5 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100 transition shadow-inner"
             />
             {searchInput && (
@@ -606,7 +587,14 @@ export default function FundExplorer() {
               />
             </div>
 
-            <div className="flex items-end sm:col-span-2 md:col-span-3 lg:col-span-4">
+            <div className="flex items-end gap-2 sm:col-span-2 md:col-span-3 lg:col-span-4">
+              <button
+                type="button"
+                onClick={() => updateQuery({ search: searchInput.trim(), page: 1 })}
+                className="w-full sm:w-auto py-2 px-4 rounded-lg bg-[#0b1329] hover:bg-slate-800 text-white text-xs font-semibold transition text-center"
+              >
+                Apply Filters
+              </button>
               <button
                 type="button"
                 onClick={() => {
@@ -622,7 +610,7 @@ export default function FundExplorer() {
                 }}
                 className="w-full sm:w-auto py-2 px-4 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-semibold transition text-center"
               >
-                Clear Advanced Filters
+                Clear Filters
               </button>
             </div>
           </div>
@@ -690,8 +678,22 @@ export default function FundExplorer() {
                   <th scope="col" className="py-3.5 px-5 min-w-[300px]">SCHEME & AMC</th>
                   <th scope="col" className="py-3.5 px-4 min-w-[160px]">CATEGORY</th>
                   <th scope="col" className="py-3.5 px-4 text-right min-w-[110px]">LATEST NAV</th>
-                  <th scope="col" className="py-3.5 px-4 text-center min-w-[120px]">EXPENSE RATIO</th>
-                  <th scope="col" className="py-3.5 px-4 text-right min-w-[140px]">AUM (₹ CR)</th>
+                  <th
+                    scope="col"
+                    onClick={() => handleSortColumn('expense_ratio')}
+                    className="py-3.5 px-4 text-center min-w-[120px] cursor-pointer hover:text-blue-600 select-none"
+                    title="Sort by Expense Ratio"
+                  >
+                    EXPENSE RATIO {sortByParam === 'expense_ratio' ? (sortOrderParam === 'asc' ? '↑' : '↓') : '↕'}
+                  </th>
+                  <th
+                    scope="col"
+                    onClick={() => handleSortColumn('aum')}
+                    className="py-3.5 px-4 text-right min-w-[140px] cursor-pointer hover:text-blue-600 select-none"
+                    title="Sort by AUM"
+                  >
+                    AUM (₹ CR) {sortByParam === 'aum' ? (sortOrderParam === 'asc' ? '↑' : '↓') : '↕'}
+                  </th>
                   <th scope="col" className="py-3.5 px-4 text-center min-w-[130px]">RISKOMETER</th>
                   <th scope="col" className="py-3.5 px-5 text-right min-w-[110px]">ACTION</th>
                 </tr>
@@ -749,7 +751,7 @@ export default function FundExplorer() {
                         {/* Verification & As-Of Badges */}
                         <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
                           <AmfiMasterBadge />
-                          <PortfolioStatusBadge isVerified={isPortfolioVerified} month="30 Sep 2026" />
+                          <PortfolioStatusBadge isVerified={isPortfolioVerified} month={fund.portfolioMonth || undefined} />
                           <NavDateBadge date={fund.navDate} />
                         </div>
 
@@ -842,10 +844,10 @@ export default function FundExplorer() {
                         <Link
                           to={`/funds/${fund.id}`}
                           state={{ from: searchParams.toString() }}
-                          aria-label={`View ${isPortfolioVerified ? 'Portfolio' : 'Scheme'} for ${fund.schemeName}`}
+                          aria-label={`View Stocks for ${fund.schemeName}`}
                           className="inline-flex items-center space-x-1 px-3 py-1.5 rounded-lg border border-slate-200 hover:border-blue-400 bg-white hover:bg-blue-50/60 text-slate-700 hover:text-blue-600 text-xs font-semibold shadow-2xs transition"
                         >
-                          <span>{isPortfolioVerified ? 'View Portfolio' : 'View Scheme'}</span>
+                          <span>View Stocks</span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                       </td>

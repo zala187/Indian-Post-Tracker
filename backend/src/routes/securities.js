@@ -2,6 +2,10 @@
 import { getSecurityByIsin, getSecurities } from '../services/securityService.js';
 import { sendSuccess, sendPaginated, sendBadRequest, sendNotFound } from '../utils/response.js';
 
+const ALLOWED_ASSET_TYPES = ['EQUITY', 'DEBT', 'CASH_EQUIVALENT', 'MUTUAL_FUND_UNIT'];
+const ALLOWED_SORT_BY = ['funds_count', 'market_value', 'name', 'isin'];
+const ALLOWED_SORT_ORDERS = ['asc', 'desc'];
+
 export default async function securitiesRoutes(fastify) {
   /**
    * GET /api/securities
@@ -18,14 +22,38 @@ export default async function securitiesRoutes(fastify) {
       sort_order,
     } = request.query || {};
 
+    if (page !== undefined) {
+      const parsedPage = Number(page);
+      if (!Number.isInteger(parsedPage) || parsedPage < 1) {
+        return sendBadRequest(reply, "Query parameter 'page' must be a positive integer >= 1");
+      }
+    }
+    if (limit !== undefined) {
+      const parsedLimit = Number(limit);
+      if (!Number.isInteger(parsedLimit) || parsedLimit < 1 || parsedLimit > 100) {
+        return sendBadRequest(reply, "Query parameter 'limit' must be an integer between 1 and 100");
+      }
+    }
+    if (asset_type !== undefined) {
+      if (typeof asset_type !== 'string' || !ALLOWED_ASSET_TYPES.includes(asset_type.trim().toUpperCase())) {
+        return sendBadRequest(reply, `Invalid 'asset_type' parameter. Allowed values: ${ALLOWED_ASSET_TYPES.join(', ')}`);
+      }
+    }
+    if (sort_by !== undefined && (typeof sort_by !== 'string' || !ALLOWED_SORT_BY.includes(sort_by.trim().toLowerCase()))) {
+      return sendBadRequest(reply, `Invalid 'sort_by' parameter. Allowed values: ${ALLOWED_SORT_BY.join(', ')}`);
+    }
+    if (sort_order !== undefined && (typeof sort_order !== 'string' || !ALLOWED_SORT_ORDERS.includes(sort_order.trim().toLowerCase()))) {
+      return sendBadRequest(reply, `Invalid 'sort_order' parameter. Allowed values: ${ALLOWED_SORT_ORDERS.join(', ')}`);
+    }
+
     try {
       const result = await getSecurities({
-        search: search || q || '',
-        assetType: asset_type ? asset_type.toUpperCase() : null,
+        search: typeof search === 'string' ? search : typeof q === 'string' ? q : '',
+        assetType: typeof asset_type === 'string' ? asset_type.trim().toUpperCase() : null,
         limit,
         page,
-        sortBy: sort_by || 'funds_count',
-        sortOrder: sort_order || 'desc',
+        sortBy: typeof sort_by === 'string' ? sort_by.trim().toLowerCase() : 'funds_count',
+        sortOrder: typeof sort_order === 'string' ? sort_order.trim().toLowerCase() : 'desc',
       });
 
       return sendPaginated(reply, result.securities, result.pagination);

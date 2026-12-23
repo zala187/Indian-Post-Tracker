@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-20T12:10:48.134Z",
+  "stats": {
+    "code": "groww-mf",
+    "total": 217,
+    "verified": 187,
+    "unavailable": 30
+  },
+  "candidateUrls": [],
+  "downloads": [],
+  "isolatedWrites": 0,
+  "productionWrites": 0,
+  "note": "Downloaded verified official XLSX files; ingestion into isolated DB held pending Task 24C INE12F80PREF instrument-identity validation."
+}

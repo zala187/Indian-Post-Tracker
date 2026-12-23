@@ -1,7 +1,7 @@
 // Sync Log Service: Business logic for Batch Sync Logs & Failed Candidate Retries
 // Database: mf_tracker_v2 (PostgreSQL)
 import prisma from '../prisma.js';
-import { formatDate, formatIstTimestamp } from '../utils/formatters.js';
+import { formatDate, formatDisplayDate, formatIstTimestamp } from '../utils/formatters.js';
 import {
   ALL_FAILED_CANDIDATES,
   INELIGIBLE_FAILED_CANDIDATES,
@@ -17,9 +17,11 @@ export { ALL_FAILED_CANDIDATES, INELIGIBLE_FAILED_CANDIDATES, ELIGIBLE_RETRY_CAN
 
 export async function listSyncLogs(query = {}) {
   const limit = Math.min(200, Math.max(1, parseInt(query.limit, 10) || 50));
+  const page = Math.max(1, parseInt(query.page, 10) || 1);
+  const skip = (page - 1) * limit;
   const where = {};
 
-  if (query.status && query.status.trim()) {
+  if (query.status && typeof query.status === 'string' && query.status.trim()) {
     where.status = query.status.trim().toUpperCase();
   }
 
@@ -46,6 +48,7 @@ export async function listSyncLogs(query = {}) {
       orderBy: {
         startedAt: 'desc',
       },
+      skip,
       take: limit,
     }),
   ]);
@@ -71,26 +74,39 @@ export async function listSyncLogs(query = {}) {
     logs: formattedLogs,
     total,
     limit,
+    pagination: {
+      total,
+      page,
+      limit,
+      totalPages: Math.ceil(total / limit) || 1,
+      hasNext: page * limit < total,
+      hasPrev: page > 1,
+    },
   };
 }
 
 export async function getSyncSummary() {
-  const [latestSync, verifiedFundsCount, totalHoldingsCount, totalMasterCount] = await Promise.all([
+  const [latestSync, maxPortfolio, verifiedFundsCount, totalHoldingsCount, totalMasterCount] = await Promise.all([
     prisma.batchSyncLog.findFirst({
       orderBy: { startedAt: 'desc' },
       include: { mutualFund: true },
     }),
+    prisma.fundHolding.aggregate({ _max: { portfolioMonth: true } }),
     prisma.mutualFund.count({ where: { portfolioStatus: 'PORTFOLIO_VERIFIED' } }),
     prisma.fundHolding.count(),
     prisma.mutualFund.count(),
   ]);
 
+  const maxPmRaw = maxPortfolio._max.portfolioMonth;
+  const reportingMonth = maxPmRaw ? formatDate(maxPmRaw) : null;
+  const reportingMonthFormatted = maxPmRaw ? formatDisplayDate(maxPmRaw) : 'N/A';
+
   return {
     latestBatchId: latestSync ? latestSync.id : null,
     latestBatchTimestamp: latestSync ? latestSync.startedAt : null,
-    latestBatchFormatted: latestSync ? formatIstTimestamp(latestSync.startedAt) : '08 Nov 2026, 23:43 IST',
-    portfolioReportingMonth: '2026-09-30',
-    portfolioReportingMonthFormatted: '30 Sep 2026',
+    latestBatchFormatted: latestSync ? formatIstTimestamp(latestSync.startedAt) : 'No sync recorded yet',
+    portfolioReportingMonth: reportingMonth,
+    portfolioReportingMonthFormatted: reportingMonthFormatted,
     totalFundsProcessed: verifiedFundsCount,
     successfullyUpdatedFunds: verifiedFundsCount,
     failedFundsCount: INELIGIBLE_FAILED_CANDIDATES.length,

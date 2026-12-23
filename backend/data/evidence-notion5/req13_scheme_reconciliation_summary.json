@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-20T11:50:57.305Z",
+  "productionWrites": 0,
+  "prodCounts": {
+    "mf_total": 14430,
+    "mf_ver": 1798,
+    "mf_hist": 0,
+    "mf_unavail": 12632,
+    "fh_total": 105511,
+    "sec_total": 3732,
+    "sync_total": 2246,
+    "audit_total": 0
+  },
+  "isoCounts": {
+    "mf_total": 14430,
+    "mf_ver": 5977,
+    "mf_hist": 292,
+    "mf_unavail": 8161,
+    "fh_total": 441084,
+    "sec_total": 6932,
+    "sync_total": 16732,
+    "audit_total": 35
+  },
+  "bucketSummary": {
+    "PROMOTE_STATUS": 4495,
+    "UPGRADE_MONTH": 1376,
+    "PRESERVE_DOWNGRADE_BLOCKED": 316,
+    "IDENTICAL_VERIFIED": 106,
+    "EXCLUDED_NON_VERIFIED": 8137
+  },
+  "candidateCount": 6187
+}

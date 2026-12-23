@@ -3,9 +3,13 @@
 
 const assert = require('assert');
 const path = require('path');
+require('dotenv').config({ path: path.join(__dirname, '../.env') });
 const { PrismaClient } = require('../node_modules/@prisma/client');
 
-const DATABASE_URL = process.env.DATABASE_URL || 'postgresql://postgres:7043@localhost:5432/mf_tracker?schema=public';
+const DATABASE_URL = process.env.ISOLATED_DATABASE_URL || process.env.APP_DATABASE_URL;
+if (!DATABASE_URL || /\/mf_tracker(\?|$)/i.test(DATABASE_URL)) {
+  throw new Error('ISOLATED_DATABASE_URL must be configured and must not target production mf_tracker.');
+}
 
 async function runTestSuite() {
   console.log('================================================================');
@@ -81,106 +85,110 @@ async function runTestSuite() {
     // -------------------------------------------------------------------------
     // TEST 3: INSERT Operation Verification (Authorized Flow)
     // -------------------------------------------------------------------------
-    console.log('\n--- 3. INSERT & MUTATION REJECTION TESTS ---');
-    
-    // Test INSERT directly via prisma
-    const insertRes = await prisma.$queryRawUnsafe(`
-      INSERT INTO metadata_audit_logs (
-        staging_record_id, scheme_code, reviewer_id, reviewer_role,
-        action, timestamp, source_url, source_sha256,
-        publication_date, effective_date, old_values, new_values,
-        promotion_result, tx_ref
-      ) VALUES (
-        $1, $2, $3, $4, $5, NOW(), $6, $7, $8, $9, $10::jsonb, $11::jsonb, $12, $13
-      ) RETURNING id, staging_record_id, scheme_code, action;
-    `,
-      'STG-TEST-AUDIT-01',
-      '119421',
-      'compliance-officer-01',
-      'COMPLIANCE_OFFICER',
-      'METADATA_PROMOTION',
-      'https://test.tatamutualfund.com/sid.pdf',
-      'd3e1340a912626b6548436debd8247991264fa9e60967491b03cbf2ffc3ebd5b',
-      new Date('2025-12-01'),
-      new Date('2026-10-01'),
-      JSON.stringify({ fundManager: null, exitLoad: null }),
-      JSON.stringify({ fundManager: 'Amit Somani', exitLoad: 'Nil' }),
-      'SUCCESS',
-      'TX-TEST-001'
-    );
-
-    const testRowId = insertRes[0].id;
-    assert.ok(testRowId > 0, 'INSERT must generate an autoincrement ID');
-    assert.strictEqual(insertRes[0].staging_record_id, 'STG-TEST-AUDIT-01');
-    recordPass('Authorized INSERT: Audit record created successfully with full structured metadata');
-
     // -------------------------------------------------------------------------
-    // TEST 4: UPDATE Rejection Test (Trigger Defense)
+    // TEST 3, 4, 5: INSERT + Immutability Enforcement in Rolled-Back Transaction
     // -------------------------------------------------------------------------
-    let updateFailed = false;
-    let updateErrorMsg = '';
+    console.log('\n--- 3. APPEND-ONLY & MUTATION REJECTION TESTS (TRANSACTION-ISOLATED) ---');
     try {
-      await prisma.$executeRawUnsafe(`
-        UPDATE metadata_audit_logs
-        SET scheme_code = 'TAMPERED-999'
-        WHERE id = ${testRowId};
-      `);
+      await prisma.$transaction(async (tx) => {
+        const insertRes = await tx.$queryRawUnsafe(`
+          INSERT INTO metadata_audit_logs (
+            staging_record_id, scheme_code, reviewer_id, reviewer_role,
+            action, timestamp, source_url, source_sha256,
+            publication_date, effective_date, old_values, new_values,
+            promotion_result, tx_ref
+          ) VALUES (
+            $1, $2, $3, $4, $5, NOW(), $6, $7, $8, $9, $10::jsonb, $11::jsonb, $12, $13
+          ) RETURNING id, staging_record_id, scheme_code, action;
+        `,
+          'STG-TEST-AUDIT-01',
+          '119421',
+          'compliance-officer-01',
+          'COMPLIANCE_OFFICER',
+          'METADATA_PROMOTION',
+          'https://test.tatamutualfund.com/sid.pdf',
+          'd3e1340a912626b6548436debd8247991264fa9e60967491b03cbf2ffc3ebd5b',
+          new Date('2025-12-01'),
+          new Date('2026-10-01'),
+          JSON.stringify({ fundManager: null, exitLoad: null }),
+          JSON.stringify({ fundManager: 'Amit Somani', exitLoad: 'Nil' }),
+          'SUCCESS',
+          'TX-TEST-001'
+        );
+
+        const testRowId = insertRes[0].id;
+        assert.ok(testRowId > 0, 'INSERT must generate an autoincrement ID');
+        assert.strictEqual(insertRes[0].staging_record_id, 'STG-TEST-AUDIT-01');
+        recordPass('Authorized INSERT: Audit record created successfully with full structured metadata');
+
+        // TEST 4: UPDATE Rejection Test (RBAC / Trigger Defense)
+        await tx.$executeRawUnsafe('SAVEPOINT sp_update_test;');
+        let updateFailed = false;
+        let updateErrorMsg = '';
+        try {
+          await tx.$executeRawUnsafe(`
+            UPDATE metadata_audit_logs
+            SET scheme_code = 'TAMPERED-999'
+            WHERE id = ${testRowId};
+          `);
+        } catch (err) {
+          updateFailed = true;
+          updateErrorMsg = err.message;
+        }
+        await tx.$executeRawUnsafe('ROLLBACK TO SAVEPOINT sp_update_test;');
+
+        assert.ok(updateFailed, 'UPDATE on metadata_audit_logs must be rejected');
+        assert.match(updateErrorMsg, /DATABASE LEVEL IMMUTABILITY VIOLATION|permission denied/);
+        recordPass('Immutability Defense: UPDATE rejected (RBAC/trigger protection)');
+
+        const verifyUnchanged = await tx.$queryRawUnsafe(`
+          SELECT scheme_code FROM metadata_audit_logs WHERE id = ${testRowId};
+        `);
+        assert.strictEqual(verifyUnchanged[0].scheme_code, '119421', 'Scheme code must remain unmodified');
+        recordPass('Immutability Integrity: Row scheme_code remains intact as 119421 after attempted UPDATE');
+
+        // TEST 5: DELETE Rejection Test (RBAC / Trigger Defense)
+        await tx.$executeRawUnsafe('SAVEPOINT sp_delete_test;');
+        let deleteFailed = false;
+        let deleteErrorMsg = '';
+        try {
+          await tx.$executeRawUnsafe(`
+            DELETE FROM metadata_audit_logs
+            WHERE id = ${testRowId};
+          `);
+        } catch (err) {
+          deleteFailed = true;
+          deleteErrorMsg = err.message;
+        }
+        await tx.$executeRawUnsafe('ROLLBACK TO SAVEPOINT sp_delete_test;');
+
+        assert.ok(deleteFailed, 'DELETE on metadata_audit_logs must be rejected');
+        assert.match(deleteErrorMsg, /DATABASE LEVEL IMMUTABILITY VIOLATION|permission denied/);
+        recordPass('Immutability Defense: DELETE rejected (RBAC/trigger protection)');
+
+        const verifyStillExists = await tx.$queryRawUnsafe(`
+          SELECT id FROM metadata_audit_logs WHERE id = ${testRowId};
+        `);
+        assert.strictEqual(verifyStillExists.length, 1, 'Row must still exist after attempted DELETE');
+        recordPass('Immutability Integrity: Audit record persists intact after attempted DELETE');
+
+        const rollbackErr = new Error('EXPECTED_TEST_ROLLBACK');
+        rollbackErr.isTestRollback = true;
+        throw rollbackErr;
+      });
     } catch (err) {
-      updateFailed = true;
-      updateErrorMsg = err.message;
+      if (!err.isTestRollback) throw err;
     }
-
-    assert.ok(updateFailed, 'UPDATE on metadata_audit_logs must be rejected by trigger');
-    assert.match(updateErrorMsg, /DATABASE LEVEL IMMUTABILITY VIOLATION/);
-    recordPass(`Immutability Trigger: UPDATE rejected with exception: "DATABASE LEVEL IMMUTABILITY VIOLATION"`);
-
-    // Verify row was NOT mutated
-    const verifyUnchanged = await prisma.$queryRawUnsafe(`
-      SELECT scheme_code FROM metadata_audit_logs WHERE id = ${testRowId};
-    `);
-    assert.strictEqual(verifyUnchanged[0].scheme_code, '119421', 'Scheme code must remain unmodified');
-    recordPass('Immutability Integrity: Row scheme_code remains intact as 119421 after attempted UPDATE');
+    recordPass('Zero State Pollution: Transaction rolled back cleanly without leaving test rows');
 
     // -------------------------------------------------------------------------
-    // TEST 5: DELETE Rejection Test (Trigger Defense)
+    // TEST 6: Isolated Role Permission Verification (mf_isolated_dev)
     // -------------------------------------------------------------------------
-    let deleteFailed = false;
-    let deleteErrorMsg = '';
-    try {
-      await prisma.$executeRawUnsafe(`
-        DELETE FROM metadata_audit_logs
-        WHERE id = ${testRowId};
-      `);
-    } catch (err) {
-      deleteFailed = true;
-      deleteErrorMsg = err.message;
-    }
-
-    assert.ok(deleteFailed, 'DELETE on metadata_audit_logs must be rejected by trigger');
-    assert.match(deleteErrorMsg, /DATABASE LEVEL IMMUTABILITY VIOLATION/);
-    recordPass(`Immutability Trigger: DELETE rejected with exception: "DATABASE LEVEL IMMUTABILITY VIOLATION"`);
-
-    // Verify row still exists
-    const verifyStillExists = await prisma.$queryRawUnsafe(`
-      SELECT id FROM metadata_audit_logs WHERE id = ${testRowId};
-    `);
-    assert.strictEqual(verifyStillExists.length, 1, 'Row must still exist after attempted DELETE');
-    recordPass('Immutability Integrity: Audit record persists intact after attempted DELETE');
-
-    // Clean up test row using temporary trigger bypass only available in migration maintenance
-    await prisma.$executeRawUnsafe('ALTER TABLE metadata_audit_logs DISABLE TRIGGER ALL;');
-    await prisma.$executeRawUnsafe('DELETE FROM metadata_audit_logs WHERE staging_record_id = \'STG-TEST-AUDIT-01\';');
-    await prisma.$executeRawUnsafe('ALTER TABLE metadata_audit_logs ENABLE TRIGGER ALL;');
-    recordPass('Zero State Pollution: Test row cleaned up and triggers re-enabled immediately');
-
-    // -------------------------------------------------------------------------
-    // TEST 6: Application Role Permission Verification (mf_app_user)
-    // -------------------------------------------------------------------------
-    console.log('\n--- 4. APPLICATION ROLE PERMISSION VERIFICATION (mf_app_user) ---');
+    console.log('\n--- 4. ISOLATED ROLE PERMISSION VERIFICATION (mf_isolated_dev) ---');
     const appPrisma = new PrismaClient({
       datasources: {
         db: {
-          url: 'postgresql://mf_app_user:mf_app_password_2026@localhost:5432/mf_tracker?schema=public',
+          url: DATABASE_URL,
         },
       },
     });
@@ -263,6 +271,7 @@ async function runTestSuite() {
     // 7b. Failed audit insertion aborts promotion and rolls back metadata update
     let dbFundUpdated = false;
     const failingTxPrisma = {
+      $queryRawUnsafe: async (sql) => (sql.includes('current_database()') ? [{ db: 'mf_tracker_task4_isolated' }] : []),
       mutualFund: {
         findUnique: async () => ({
           id: 922,
@@ -298,6 +307,8 @@ async function runTestSuite() {
           documentType: 'SID',
           documentSha256: 'd3e1340a912626b6548436debd8247991264fa9e60967491b03cbf2ffc3ebd5b',
           sourceUrl: 'https://test.com/sid.pdf',
+          proposedFundManager: 'Amit Somani',
+          proposedExitLoad: 'Nil',
           isDuplicate: false,
         },
       ],

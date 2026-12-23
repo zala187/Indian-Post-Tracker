@@ -3,7 +3,6 @@ import { Routes, Route, Navigate } from 'react-router-dom';
 import { FreshnessProvider } from './context/FreshnessContext';
 import Sidebar from './components/Sidebar';
 import Navbar from './components/Navbar';
-import DemoBanner from './components/DemoBanner';
 import FundExplorer from './pages/FundExplorer';
 import FundDetail from './pages/FundDetail';
 import StockExplorer from './pages/StockExplorer';
@@ -26,9 +25,6 @@ export default function App() {
 
         {/* Main Content Area (offset by sidebar width on desktop) */}
         <div className="flex-1 flex flex-col min-w-0 md:pl-64 lg:pl-72">
-          {/* Top Demo Context Banner */}
-          <DemoBanner />
-
           {/* Global Top Navbar */}
           <Navbar onOpenMobile={() => setMobileSidebarOpen(true)} />
 
@@ -47,20 +43,9 @@ export default function App() {
           </main>
 
           {/* Footer */}
-          <footer className="bg-white border-t border-slate-200/80 py-4 text-center text-xs text-slate-500 font-mono">
-            <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-              <div>
-                India Mutual Fund Portfolio & Reverse Holdings Tracker • mf_tracker_v2
-              </div>
-              <div className="flex items-center space-x-2 text-[11px] text-slate-400">
-                <span>Fastify 5</span>
-                <span>•</span>
-                <span>Prisma ORM</span>
-                <span>•</span>
-                <span>PostgreSQL 18</span>
-                <span>•</span>
-                <span>React 18 + Tailwind</span>
-              </div>
+          <footer className="bg-white border-t border-slate-200/80 py-4 text-center text-xs text-slate-500">
+            <div className="max-w-7xl mx-auto px-4">
+              Indian Mutual Fund Tracker
             </div>
           </footer>
         </div>

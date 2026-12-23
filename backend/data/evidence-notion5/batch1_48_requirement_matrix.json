@@ -1,0 +1,450 @@
+{
+  "generatedAt": "2026-12-20T12:29:09.109Z",
+  "branch": "backup-before-prisma-fix",
+  "totalRequirements": 48,
+  "summaryCounts": {
+    "PASS": 44,
+    "PARTIAL": 2,
+    "PENDING": 1,
+    "UNVERIFIED": 1
+  },
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "title": "1,500+ Mutual Fund Schemes Tracked",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-02",
+      "title": "Multi-Asset Basket (Equities, Debt, Cash & FoF)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-03",
+      "title": "Percentage Share (% of Portfolio) per Holding",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-04",
+      "title": "Search Fund, Filter/Sort by AUM & TER",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-05",
+      "title": "Click Fund to View Metadata & Holdings",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-06",
+      "title": "Click Stock to View Mutual Funds Holding It",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-07",
+      "title": "Monthly Automated Sync via Batch File",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-08",
+      "title": "Node.js Runtime Environment (v20 LTS or Newer)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-09",
+      "title": "PostgreSQL Database Connection (`DATABASE_URL`)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "title": "Screen 1 Top Navigation Bar & Brand Header",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "title": "Monthly Sync Button in Header (CLICK #5)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "title": "Search Bar for Fund Name, AMC, or Code (CLICK #1)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "title": "Fund House (AMC) Dropdown Filter",
+      "status": "PARTIAL",
+      "acceptanceGap": "Isolated DB has 5,977 PORTFOLIO_VERIFIED (441,084 holdings), 292 HISTORICAL_DISCLOSURE_ONLY, 8,161 PORTFOLIO_UNAVAILABLE across 17 investigated blocked AMCs; production mf_tracker remains at 1,798 verified pending authorized promotion.",
+      "evidencePaths": [
+        "backend/data/evidence-notion5/req13_scheme_reconciliation_summary.json",
+        "backend/data/evidence-notion5/task3_updated_coverage_summary.json"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "title": "Category Tabs with Scheme Counters (CLICK #2)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "title": "Min/Max AUM & Expense Ratio Filters (CLICK #3)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "title": "Sortable Columns for AUM & TER (CLICK #4)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "title": "Click Fund Name or \"View Stocks →\" (CLICK #6)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "title": "Screen 1 Pagination Controls",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "title": "\"← Back to All Funds\" Button (CLICK #1)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "title": "Fund Metadata Cards (AUM, TER, NAV, Manager, Benchmark, Exit Load)",
+      "status": "PARTIAL",
+      "acceptanceGap": "Technical implementation & promotion gates verified (36/36 + 7/7 hardening tests PASS); blocked on administrator COMPLIANCE_API_KEY provisioning and human Compliance Officer review of 19 pending records (18 approve-ready + 1 HOLD_SOURCE_CONFLICT STG-152137-7).",
+      "evidencePaths": [
+        "backend/data/evidence-notion5/req20_final_validation_report.md",
+        "backend/data/evidence-notion5/req20_19_pending_reviewer_report.json",
+        "backend/data/evidence-notion5/REQ20_COMPLIANCE_API_KEY_PROVISIONING.md"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "title": "Portfolio Breakdown Summary Line (Sum = 100%)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "title": "Search Stock Inside Fund (CLICK #2)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "title": "Filter Type Tabs: All, Stocks, FoF, Debt & Cash (CLICK #3)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "title": "Click Stock Name to Open Screen 3 (CLICK #4)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-25",
+      "title": "Click Underlying Mutual Fund for FoF (CLICK #5)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "title": "Screen 3 Stock Metadata (ISIN, Ticker, Sector, Market Cap)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-27",
+      "title": "Total Mutual Funds Holding Stock (Count & ₹ Cr)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-28",
+      "title": "Table of All Holding Funds (Market Value, % Weight, Date)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-29",
+      "title": "Click Holding Fund to Navigate to Screen 2",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-30",
+      "title": "Screen 4 Monthly Batch Update Status Page",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-31",
+      "title": "Batch Audit Table Columns",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-32",
+      "title": "\"Retry Failed Funds Now\" Button",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-33",
+      "title": "AMFI `NAVAll.txt` Master Feed Download (Step 1)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-34",
+      "title": "Scrape Public Financial Sites via Playwright/Cheerio (Step 2)",
+      "status": "PENDING",
+      "acceptanceGap": "PDF Step 2 specified Playwright/Cheerio aggregator scraping; replaced architecturally by direct AMC statutory Excel/PDF adapters for SHA-256 provenance. Requires formal sign-off or Playwright implementation.",
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md",
+        "task22_pdf_compliance_audit_report.md"
+      ]
+    },
+    {
+      "id": "REQ-35",
+      "title": "Fallback Excel Portfolio Parser (Step 3)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-36",
+      "title": "Batch File Execution (`run-monthly-sync.bat`) (Step 4)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-37",
+      "title": "Prisma Models: `amcs`, `mutual_funds`, `securities`, `fund_holdings`, `batch_sync_logs` (Prompt 1)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-38",
+      "title": "Idempotent Monthly Sync Deduplication (Prompt 1)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-39",
+      "title": "Realistic Seed Dataset (6 Funds & 30 Stocks) (Prompt 1)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-40",
+      "title": "REST API: `GET /api/funds` (Prompt 2)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-41",
+      "title": "REST API: `GET /api/funds/:id` (Prompt 2)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-42",
+      "title": "REST API: `GET /api/securities/:isin` (Prompt 2)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-43",
+      "title": "REST API: `GET /api/sync-logs` (Prompt 2)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-44",
+      "title": "4 React Screens in `/frontend` (Prompt 3)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-45",
+      "title": "Polite Rate Limiting (2 to 3 Funds/Sec) (Prompt 4)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-46",
+      "title": "Test Mode Flag `--limit=5` (Prompt 4)",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    },
+    {
+      "id": "REQ-47",
+      "title": "Check 1: Website & Clicks Verified in Live Browser",
+      "status": "UNVERIFIED",
+      "acceptanceGap": "Task 28 full 4-screen live browser E2E recorded 20/29 PASS (9 FAIL); Task 29 ISIN disambiguation UI passed 19/19. Full 4-screen live browser E2E retest required.",
+      "evidencePaths": [
+        "task28_live_browser_e2e_report.md",
+        "task29_final_ui_verification.md"
+      ]
+    },
+    {
+      "id": "REQ-48",
+      "title": "Check 2: 5 Real Mutual Funds Test Verified",
+      "status": "PASS",
+      "acceptanceGap": null,
+      "evidencePaths": [
+        "MASTER_PENDING_TASK_CHECKLIST.md"
+      ]
+    }
+  ]
+}

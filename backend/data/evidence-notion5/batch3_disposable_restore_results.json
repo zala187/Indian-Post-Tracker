@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-20T12:35:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "taskStatus": "BLOCKED",
+  "backupArtifact": {
+    "path": "D:\\MFTracker_Backups\\mf_tracker_PG18_2026-12-03.backup",
+    "sizeBytes": 1674479,
+    "sha256": "783fa67cdc523b84de1e24ae2f5c0dcf17860777eabc13b9e772a65bb45b60d1",
+    "tocVerified": true
+  },
+  "preservedDatabases": [
+    "mf_tracker",
+    "mf_tracker_restore_test_20261203",
+    "mf_tracker_task4_isolated"
+  ],
+  "rolePrivilegesOnPort5435": [
+    { "rolname": "mf_isolated_dev", "rolsuper": false, "rolcreatedb": false, "rolcreaterole": false },
+    { "rolname": "mf_app_user", "rolsuper": false, "rolcreatedb": false, "rolcreaterole": false },
+    { "rolname": "mf_readonly", "rolsuper": false, "rolcreatedb": false, "rolcreaterole": false },
+    { "rolname": "postgres", "rolsuper": true, "rolcreatedb": true, "rolcreaterole": true }
+  ],
+  "ownerAuthCheck": {
+    "envVar": "ISOLATED_OWNER_DATABASE_URL",
+    "result": "FAILED (invalid postgres credentials on localhost:5435)"
+  },
+  "blockerReason": "No active role with CREATEDB/superuser privileges is authenticated in this environment; existing mf_tracker_restore_test_20261203 was preserved untouched.",
+  "requiredDbaCommands": [
+    "createdb -h localhost -p 5435 -U postgres mf_tracker_disposable_restore_test",
+    "pg_restore -h localhost -p 5435 -U postgres -d mf_tracker_disposable_restore_test --no-owner --exit-on-error \"D:\\MFTracker_Backups\\mf_tracker_PG18_2026-12-03.backup\"",
+    "dropdb -h localhost -p 5435 -U postgres mf_tracker_disposable_restore_test"
+  ]
+}

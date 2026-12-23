@@ -1,0 +1,301 @@
+{
+  "generatedAt": "2026-12-22T07:01:18.428Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "portfolioMonth": "2026-11-30",
+  "before": {
+    "verifiedSchemes": 6141,
+    "securities": 7239,
+    "holdings": 451523,
+    "syncLogs": 16916
+  },
+  "after": {
+    "verifiedSchemes": 6166,
+    "securities": 7274,
+    "holdings": 453202,
+    "syncLogs": 16941
+  },
+  "delta": {
+    "verifiedSchemes": 25,
+    "securities": 35,
+    "holdings": 1679,
+    "syncLogs": 25
+  },
+  "byAmc": {
+    "taurus-mf": {
+      "imported": 8,
+      "holdings": 341,
+      "other": {}
+    },
+    "jio-blackrock-mf": {
+      "imported": 16,
+      "holdings": 1319,
+      "other": {
+        "UNMATCHED_SCHEME": 1
+      }
+    },
+    "ask-mf": {
+      "imported": 1,
+      "holdings": 19,
+      "other": {}
+    }
+  },
+  "results": [
+    {
+      "amcCode": "taurus-mf",
+      "schemeCode": "118870",
+      "schemeName": "Taurus Large Cap Fund",
+      "importedRows": 44,
+      "sumPct": 100,
+      "sha256": "4cbe3260b029b924b99d90ba339e13e4ad994d2c82385d783eadee1046d34d81",
+      "syncLogId": 16977,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "taurus-mf",
+      "schemeCode": "118881",
+      "schemeName": "Taurus Nifty 50 Index Fund",
+      "importedRows": 51,
+      "sumPct": 100,
+      "sha256": "36884ef5a7bd8e324bbaf0a07036d56deb338fec3633119503f819dea8c45ab2",
+      "syncLogId": 16978,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "taurus-mf",
+      "schemeCode": "118866",
+      "schemeName": "Taurus ELSS Tax Saver Fund",
+      "importedRows": 35,
+      "sumPct": 100,
+      "sha256": "a31bc222586937900052cb799d093b190297c0a88f8103e0318d5360677b6413",
+      "syncLogId": 16979,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "taurus-mf",
+      "schemeCode": "118869",
+      "schemeName": "Taurus Banking & Financial Services Fund",
+      "importedRows": 31,
+      "sumPct": 100,
+      "sha256": "2aca15da16de13fa6e213c1396b7f233f95dd8b25a815fb2a2c9fea87a49d0b9",
+      "syncLogId": 16980,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "taurus-mf",
+      "schemeCode": "118872",
+      "schemeName": "Taurus Mid Cap Fund",
+      "importedRows": 35,
+      "sumPct": 100,
+      "sha256": "2f14812724f4de4fb2d93e9a2de6da043768de02628d95ccf39364dc8cccf187",
+      "syncLogId": 16981,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "taurus-mf",
+      "schemeCode": "118876",
+      "schemeName": "Taurus Ethical Fund",
+      "importedRows": 64,
+      "sumPct": 100,
+      "sha256": "6f4fc87d22b7e3c72164d13980ed9faad802c7aa977b72300055013d0f1ea21c",
+      "syncLogId": 16982,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "taurus-mf",
+      "schemeCode": "118884",
+      "schemeName": "Taurus Flexi Cap Fund",
+      "importedRows": 44,
+      "sumPct": 100,
+      "sha256": "9e0cbd5e46e7e85244cb696eef025cf6f231078e6aa3543727f335dd23d0bcb6",
+      "syncLogId": 16983,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "taurus-mf",
+      "schemeCode": "118879",
+      "schemeName": "Taurus Infrastructure Fund",
+      "importedRows": 37,
+      "sumPct": 100,
+      "sha256": "610e67f027ff2047d307310af69b8522d980542b23feaee68936edf090795f58",
+      "syncLogId": 16984,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "154082",
+      "schemeName": "JioBlackRock Sector Rotation Fund",
+      "importedRows": 282,
+      "sumPct": 99.991,
+      "sha256": "d2d3ebf3d14c8f81dd9a80bdf3acc83deda1ccad4df790fd135f8de41385655e",
+      "syncLogId": 16985,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153651",
+      "schemeName": "JioBlackRock Liquid Fund",
+      "importedRows": 55,
+      "sumPct": 100,
+      "sha256": "64747198ee477817cbdf5e73c00ff3c5ec22908e5dd0486d1ad5fb2b5d016134",
+      "syncLogId": 16986,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153789",
+      "schemeName": "JioBlackRock Nifty Next 50 Index Fund",
+      "importedRows": 52,
+      "sumPct": 100.001,
+      "sha256": "7fc071870bb7c743a3b3800c96d8a8fe9e9937ff6983f842508a987baa2949ca",
+      "syncLogId": 16987,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153859",
+      "schemeName": "JioBlackRock Flexi Cap Fund",
+      "importedRows": 126,
+      "sumPct": 100.002,
+      "sha256": "9923e4ef66154f4bbc60c0776e52620ea4cda2f48f5846b4a21a65fa6ffe1883",
+      "syncLogId": 16988,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "154076",
+      "schemeName": "JioBlackRock Arbitrage Fund",
+      "importedRows": 134,
+      "sumPct": 99.997,
+      "sha256": "db3fc5da70335592bf4d6a0f6afbe0d4b496e01c2bfe6510fe3ebc40ec0d88fa",
+      "syncLogId": 16989,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "154307",
+      "schemeName": "JioBlackRock Large Cap Fund",
+      "importedRows": 77,
+      "sumPct": 99.997,
+      "sha256": "75f2fe900885be13a737a4aa69a5f5805921051c02db33f6069609e24d62ed95",
+      "syncLogId": 16990,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153650",
+      "schemeName": "JioBlackRock Overnight Fund",
+      "importedRows": 5,
+      "sumPct": 100.001,
+      "sha256": "a34900f3b10b8a1d0fc6c4d395356bc5c11a0747982176228b8eb32b54fa23ba",
+      "syncLogId": 16991,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153788",
+      "schemeName": "JioBlackRock Nifty Midcap 150 Index Fund",
+      "importedRows": 151,
+      "sumPct": 99.646,
+      "sha256": "2c74b5fe3ceffa4fa9c66006fcb1395a75c2d87c96e9d73f39245f8666abe4cb",
+      "syncLogId": 16992,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153791",
+      "schemeName": "JioBlackRock Nifty 8-13 yr G-Sec Index Fund",
+      "importedRows": 5,
+      "sumPct": 100,
+      "sha256": "42eaab09dda9e6a0c756b07d45e00dabb7c3bc7042a024ff0dad52eb5eb694b1",
+      "syncLogId": 16993,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "154701",
+      "schemeName": "JioBlackRock Balanced Advantage Fund",
+      "importedRows": 56,
+      "sumPct": 100.002,
+      "sha256": "d8eddeae1ae8562ea5cc72aada7148f10b319b0efd6f2ad44c45f8d30ac93db8",
+      "syncLogId": 16994,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "154081",
+      "schemeName": "JioBlackRock Ultra Short to Short Term Fund",
+      "importedRows": 23,
+      "sumPct": 100.002,
+      "sha256": "59b6f4583997e4c1944dcb9c975cb274172f2149c7d1afedc0324c5219aa9324",
+      "syncLogId": 16995,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "154079",
+      "schemeName": "JioBlackRock Short Term Fund",
+      "importedRows": 11,
+      "sumPct": 100,
+      "sha256": "8133d7fc22b7b3b8558f2baad324df0d4081d769ade788fb5d6e8c5c2466aba3",
+      "syncLogId": 16996,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153787",
+      "schemeName": "JioBlackRock Nifty 50 Index Fund",
+      "importedRows": 52,
+      "sumPct": 100.002,
+      "sha256": "c7a21e6fbf90f6d5aaa5e790e79aeab39a8ced795bc27c4af6886b0132d4915c",
+      "syncLogId": 16997,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153790",
+      "schemeName": "JioBlackRock Nifty Smallcap 250 Index Fund",
+      "importedRows": 253,
+      "sumPct": 99.999,
+      "sha256": "341af8f3ad4b5e36246ad68df8dbd714a84c17e53b57f62bd1a3be36d9766edb",
+      "syncLogId": 16998,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "hint": "JioBlackRock Nifty 50 ETF",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://cdnstorage-ddh3hqhvg3gyedd9.a02.azurefd.net/brcms/jioblackro-mxfszq7q-27e277.xlsx"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "153649",
+      "schemeName": "JioBlackRock Money Market Fund",
+      "importedRows": 33,
+      "sumPct": 100.001,
+      "sha256": "24ab5f85b2c67aa70ed13b62728b36f957eb4958bce85383f1823318076bb072",
+      "syncLogId": 16999,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "schemeCode": "154802",
+      "schemeName": "JioBlackRock Income Plus Arbitrage Omni FOF",
+      "importedRows": 4,
+      "sumPct": 100,
+      "sha256": "91659eed28f05d03ad18acb28660bf6952512bbb73aa8afe053dcd3d18c2a068",
+      "syncLogId": 17000,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "ask-mf",
+      "schemeCode": "154589",
+      "schemeName": "ASK Liquid Fund",
+      "importedRows": 19,
+      "sumPct": 100,
+      "sha256": "05084bd9882f0dfd99c7186a05581adbbafa4f18caa2942b49b702ae263161e6",
+      "syncLogId": 17001,
+      "status": "IMPORTED"
+    }
+  ]
+}

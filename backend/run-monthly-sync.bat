@@ -6,6 +6,8 @@ REM Usage:
 REM   run-monthly-sync.bat                 (Runs default test cohort in safe mode)
 REM   run-monthly-sync.bat --dry-run       (Safe dry-run simulation, 0 DB writes)
 REM   run-monthly-sync.bat --limit=5       (Limits batch to 5 schemes)
+REM   run-monthly-sync.bat --all         (Syncs EVERY scheme that has a configured source)
+REM   run-monthly-sync.bat --all --dry-run (Validates the full run with 0 DB writes - do this first)
 REM   run-monthly-sync.bat --month=2026-10-31 (Targets October 2026 filings)
 REM   run-monthly-sync.bat --retry         (Retries only verified eligible candidates)
 REM   run-monthly-sync.bat --scheme=122639 (Syncs specific AMFI scheme code)
@@ -13,8 +15,6 @@ REM ============================================================================
 
 setlocal
 cd /d "%~dp0"
-for /f "delims=" %%U in ('node --env-file=.env -p process.env.ISOLATED_DATABASE_URL') do set "DATABASE_URL=%%U"
-if not defined DATABASE_URL exit /b 1
 
 if not exist "%~dp0logs" (
     mkdir "%~dp0logs"
@@ -43,5 +43,3 @@ if %SYNC_EXIT_CODE% NEQ 0 if %SYNC_EXIT_CODE% NEQ 2 (
 )
 
 endlocal & exit /b %SYNC_EXIT_CODE%
-
-

@@ -4,8 +4,9 @@ dotenv.config();
 
 import { buildApp } from './app.js';
 import prisma from './prisma.js';
+import { getComplianceConfigStatus } from './utils/rbac.js';
 
-const PORT = parseInt(process.env.PORT || '5000', 10);
+const PORT = parseInt(process.env.PORT || '5001', 10);
 const HOST = process.env.HOST || '127.0.0.1';
 
 async function start() {
@@ -39,6 +40,20 @@ async function start() {
   }
 
   try {
+    const complianceConfig = getComplianceConfigStatus();
+    if (!complianceConfig.configured) {
+      const missing = [];
+      if (!complianceConfig.hasComplianceApiKey && !complianceConfig.hasAdminFallbackKey) {
+        missing.push('COMPLIANCE_API_KEY');
+      }
+      if (!complianceConfig.hasOfficerId) {
+        missing.push('COMPLIANCE_OFFICER_ID');
+      }
+      if (!complianceConfig.hasOfficerName) {
+        missing.push('COMPLIANCE_OFFICER_NAME');
+      }
+      app.log.warn(`Compliance auth configuration incomplete (missing: ${missing.join(', ')}); all /api/admin/metadata/* endpoints will fail closed (SERVER_AUTH_NOT_CONFIGURED).`);
+    }
     const address = await app.listen({ port: PORT, host: HOST });
     app.log.info(`Server successfully listening at ${address}`);
     console.log(`\n============================================================`);

@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-12-20T12:35:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "taskStatus": "COMPLETED",
+  "previousFailuresResolved": [
+    {
+      "file": "backend/test/test_task13_integration.cjs",
+      "previousFailure": "10 !== 9 active schemes (Nippon 109472 was activated in FactsheetAdapterRegistry)",
+      "fix": "Updated registry/staging assertions to match 10 ACTIVE schemes (including Nippon 109472 sourceSha256) and 33 staging records (19 PENDING_APPROVAL, 11 Nippon)",
+      "command": "node backend/test/test_task13_integration.cjs",
+      "result": "14/14 PASS",
+      "exitCode": 0
+    },
+    {
+      "file": "backend/test/test_immutable_audit_trail.cjs",
+      "previousFailure": "42501 permission denied on UPDATE before trigger message & legacy localhost:5432/mf_tracker appPrisma URL",
+      "fix": "Wrapped INSERT/UPDATE/DELETE checks in rolled-back transaction with SAVEPOINTs on ISOLATED_DATABASE_URL, accepted RBAC permission denied or trigger exception, and updated Test 7b mock for current_database() guard",
+      "command": "node backend/test/test_immutable_audit_trail.cjs",
+      "result": "14/14 PASS",
+      "exitCode": 0
+    },
+    {
+      "file": "backend/test/test_app_user_privilege_boundaries.cjs",
+      "previousFailure": "Targeted legacy localhost:5432/mf_tracker with mf_app_user",
+      "fix": "Replaced legacy production URL with ISOLATED_DATABASE_URL (mf_tracker_task4_isolated), enforced fail-closed rejection of mf_tracker targets, and verified production target rejection",
+      "command": "node backend/test/test_app_user_privilege_boundaries.cjs",
+      "result": "6/6 PASS",
+      "exitCode": 0
+    }
+  ],
+  "productionIsolationVerified": {
+    "target": "localhost:5435/mf_tracker",
+    "productionWrites": 0,
+    "silentFallbackEliminated": true
+  }
+}

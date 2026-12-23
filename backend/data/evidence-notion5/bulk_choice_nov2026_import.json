@@ -1,0 +1,52 @@
+{
+  "generatedAt": "2026-12-22T07:02:11.087Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "results": [
+    {
+      "scheme": "Choice Large & Mid Cap Fund",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://doc.choicemf.com/portfolio-reports/1796725688-Choice_Mutual_Fund_Monthly_Portfolio_Report_November_2026_Large_Midcap_Fund.xlsx"
+    },
+    {
+      "amcCode": "choice-mf",
+      "schemeCode": "154301",
+      "schemeName": "Choice Nifty 50 Index Fund",
+      "importedRows": 52,
+      "sumPct": 100,
+      "sha256": "3d693b721f8a3ee131ab6a25e31b39946d03583cc278e8d78175790c806eda47",
+      "syncLogId": 17002,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "choice-mf",
+      "schemeCode": "154304",
+      "schemeName": "Choice Nifty Next 50 Index Fund",
+      "importedRows": 52,
+      "sumPct": 100,
+      "sha256": "75d63b7d60b2571cc3a7b45d7f70d1d9457c4fc2f6c2b60f83de01557718493a",
+      "syncLogId": 17003,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "choice-mf",
+      "schemeCode": "154413",
+      "schemeName": "Choice Overnight Fund",
+      "importedRows": 5,
+      "sumPct": 100,
+      "sha256": "8ef72614c8e30401e56d1bec7f617d0902a6a3a50842a46b22fa5e016a754b67",
+      "syncLogId": 17004,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "choice-mf",
+      "schemeCode": "153933",
+      "schemeName": "Choice Gold ETF",
+      "importedRows": 4,
+      "sumPct": 100,
+      "sha256": "69c3f6017d9d3085f9f576d2f672bebcd8e4db750d79e3670e3b65686cfbe17e",
+      "syncLogId": 17005,
+      "status": "IMPORTED"
+    }
+  ]
+}

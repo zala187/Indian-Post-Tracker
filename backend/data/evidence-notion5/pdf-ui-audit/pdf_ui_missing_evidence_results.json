@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-22T07:35:32.213Z",
+  "database": "mf_tracker_task4_isolated",
+  "screenshots": [
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen2_fund_detail_mobile.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen2_fund_detail_tablet.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen3_stock_crossholding_mobile.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen3_stock_crossholding_tablet.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen4_monthly_sync_mobile.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen4_monthly_sync_tablet.png"
+  ],
+  "tests": {
+    "test12_underlying_mf": {
+      "fofHref": "/funds/US64110L1061",
+      "fofNavResult": {
+        "fofHref": "/funds/US64110L1061",
+        "loadedTextPreview": "Indian MF Tracker\n\nMutual Fund & Holdings Explorer\n\nCORE MODULES\nMutual Funds\n14430\nCross-Holdings\nStocks\nMonthly Sync\nMutual Funds\nScheme #US64110L1061\nMonthly Sync\nBack to Fund Explorer\nMutual Fund ",
+        "hasBackToAllFunds": false,
+        "hasNotFound": true
+      }
+    },
+    "test15_retry_mocked": {
+      "confirmationDialogPresent": false,
+      "disabledWhileInFlight": true,
+      "interceptCountAfterDoubleClick": 2,
+      "duplicateClickPrevented": false,
+      "mockASuccessFeedbackShown": true,
+      "mockBErrorFeedbackShown": true,
+      "buttonReenabledAfterError": true,
+      "totalInterceptedCalls": 3,
+      "productionCalled": false
+    }
+  }
+}

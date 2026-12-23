@@ -392,6 +392,25 @@ export async function getFundById(identifier) {
     };
   });
 
+  // Resolve real internal scheme codes for MUTUAL_FUND_UNIT holdings (no broken ISIN-as-fund-ID links)
+  const fofIsins = [...new Set(
+    formattedHoldings
+      .filter((h) => h.assetType === 'MUTUAL_FUND_UNIT' && h.isin)
+      .map((h) => h.isin)
+  )];
+  if (fofIsins.length > 0) {
+    const linkedFunds = await prisma.mutualFund.findMany({
+      where: { isin: { in: fofIsins } },
+      select: { isin: true, schemeCode: true },
+    });
+    const isinToSchemeCode = new Map(linkedFunds.map((lf) => [lf.isin, lf.schemeCode]));
+    for (const h of formattedHoldings) {
+      if (h.assetType === 'MUTUAL_FUND_UNIT') {
+        h.linkedSchemeCode = isinToSchemeCode.get(h.isin) || null;
+      }
+    }
+  }
+
   // Convert allocation map to sorted array (highest weight first)
   const allocationSummary = Array.from(allocationMap.values())
     .map((item) => ({

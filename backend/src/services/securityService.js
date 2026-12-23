@@ -94,7 +94,7 @@ export async function getSecurityByIsin(isinInput) {
       totalMarketValueInInr,
       totalMarketValueCrores: Number((totalMarketValueInInr / 10000000).toFixed(4)),
       totalQuantity: hasQuantity ? totalQuantity : null,
-      portfolioMonth: holdingFunds.length > 0 ? holdingFunds[0].portfolioMonth : '2026-09-30',
+      portfolioMonth: holdingFunds.length > 0 ? holdingFunds[0].portfolioMonth : null,
     },
     holdingFunds,
   };
@@ -131,36 +131,88 @@ export async function getSecurities({
     ];
   }
 
-  let prismaOrderBy = { fundHoldings: { _count: 'desc' } };
-  if (sortBy === 'name') {
-    prismaOrderBy = { name: sortOrder === 'desc' ? 'desc' : 'asc' };
-  } else if (sortBy === 'isin') {
-    prismaOrderBy = { isin: sortOrder === 'desc' ? 'desc' : 'asc' };
-  } else if (sortBy === 'funds_count') {
-    prismaOrderBy = { fundHoldings: { _count: sortOrder === 'asc' ? 'asc' : 'desc' } };
-  }
+  let total = 0;
+  let rawSecurities = [];
 
-  const [total, rawSecurities] = await Promise.all([
-    prisma.security.count({ where }),
-    prisma.security.findMany({
-      where,
-      include: {
-        _count: {
-          select: { fundHoldings: true },
+  if (sortBy === 'market_value') {
+    const conditions = [];
+    const params = [];
+    if (where.assetType) {
+      params.push(where.assetType);
+      conditions.push(`s.asset_type = $${params.length}::"AssetType"`);
+    }
+    if (search && search.trim()) {
+      params.push(`%${search.trim()}%`);
+      const idx = params.length;
+      conditions.push(
+        `(s.name ILIKE $${idx} OR s.isin ILIKE $${idx} OR COALESCE(s.ticker, '') ILIKE $${idx} OR COALESCE(s.sector, '') ILIKE $${idx})`
+      );
+    }
+    const whereSql = conditions.length > 0 ? `WHERE ${conditions.join(' AND ')}` : '';
+    const orderDir = sortOrder === 'asc' ? 'ASC' : 'DESC';
+
+    const countRows = await prisma.$queryRawUnsafe(
+      `SELECT COUNT(*)::int AS cnt FROM securities s ${whereSql}`,
+      ...params
+    );
+    total = countRows[0]?.cnt || 0;
+
+    const idRows = await prisma.$queryRawUnsafe(
+      `SELECT s.id
+       FROM securities s
+       LEFT JOIN fund_holdings fh ON fh.security_id = s.id
+       ${whereSql}
+       GROUP BY s.id
+       ORDER BY COALESCE(SUM(fh.market_value_in_inr), 0) ${orderDir}, s.id ASC
+       LIMIT $${params.length + 1} OFFSET $${params.length + 2}`,
+      ...params,
+      safeLimit,
+      skip
+    );
+    const orderedIds = idRows.map((r) => r.id);
+    if (orderedIds.length > 0) {
+      const fetched = await prisma.security.findMany({
+        where: { id: { in: orderedIds } },
+        include: {
+          _count: { select: { fundHoldings: true } },
+          fundHoldings: { select: { marketValueInInr: true } },
         },
-        fundHoldings: {
-          select: {
-            marketValueInInr: true,
+      });
+      const orderIndex = new Map(orderedIds.map((id, idx) => [id, idx]));
+      rawSecurities = fetched.sort((a, b) => orderIndex.get(a.id) - orderIndex.get(b.id));
+    }
+  } else {
+    let prismaOrderBy = { fundHoldings: { _count: 'desc' } };
+    if (sortBy === 'name') {
+      prismaOrderBy = { name: sortOrder === 'desc' ? 'desc' : 'asc' };
+    } else if (sortBy === 'isin') {
+      prismaOrderBy = { isin: sortOrder === 'desc' ? 'desc' : 'asc' };
+    } else if (sortBy === 'funds_count') {
+      prismaOrderBy = { fundHoldings: { _count: sortOrder === 'asc' ? 'asc' : 'desc' } };
+    }
+
+    [total, rawSecurities] = await Promise.all([
+      prisma.security.count({ where }),
+      prisma.security.findMany({
+        where,
+        include: {
+          _count: {
+            select: { fundHoldings: true },
+          },
+          fundHoldings: {
+            select: {
+              marketValueInInr: true,
+            },
           },
         },
-      },
-      skip,
-      take: safeLimit,
-      orderBy: prismaOrderBy,
-    }),
-  ]);
+        skip,
+        take: safeLimit,
+        orderBy: prismaOrderBy,
+      }),
+    ]);
+  }
 
-  // Compute aggregated funds count and total market value
+  // Compute aggregated funds count and total market value (preserving SQL ordering)
   const securities = rawSecurities.map((s) => {
     const totalHoldingValue = s.fundHoldings.reduce(
       (sum, h) => sum + (toNumber(h.marketValueInInr) || 0),
@@ -174,23 +226,6 @@ export async function getSecurities({
       totalMarketValueCrores: Number((totalHoldingValue / 10000000).toFixed(4)),
     };
   });
-
-  // Apply sorting if requested
-  if (sortBy === 'funds_count') {
-    securities.sort((a, b) =>
-      sortOrder === 'asc' ? a.fundsCount - b.fundsCount : b.fundsCount - a.fundsCount
-    );
-  } else if (sortBy === 'market_value') {
-    securities.sort((a, b) =>
-      sortOrder === 'asc'
-        ? a.totalMarketValueInInr - b.totalMarketValueInInr
-        : b.totalMarketValueInInr - a.totalMarketValueInInr
-    );
-  } else if (sortBy === 'name') {
-    securities.sort((a, b) =>
-      sortOrder === 'desc' ? b.name.localeCompare(a.name) : a.name.localeCompare(b.name)
-    );
-  }
 
   return {
     securities,

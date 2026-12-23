@@ -1,0 +1,334 @@
+{
+  "generatedAt": "2026-12-21T17:41:24.851Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "before": {
+    "verifiedSchemes": 5992,
+    "securities": 6949,
+    "holdings": 443096,
+    "syncLogs": 16767
+  },
+  "after": {
+    "verifiedSchemes": 6009,
+    "securities": 6978,
+    "holdings": 444977,
+    "syncLogs": 16784
+  },
+  "delta": {
+    "verifiedSchemes": 17,
+    "securities": 29,
+    "holdings": 1881,
+    "syncLogs": 17
+  },
+  "importedCount": 17,
+  "skippedCount": 11,
+  "otherCount": 11,
+  "imported": [
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "152644",
+      "schemeName": "WhiteOak Capital Special Opportunities Fund",
+      "importedRows": 102,
+      "sumPct": 100,
+      "sha256": "c4ccdfb1b8ea1f5a19d238dc2eec7a14e96001d6af9e853636c0b7eed352eb30",
+      "syncLogId": 16828,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "153189",
+      "schemeName": "WhiteOak Capital Quality Equity Fund",
+      "importedRows": 65,
+      "sumPct": 100,
+      "sha256": "421305d77f71ac395a4067788c7ef5642071c9b2f95010d4f2b8f21a39b8650a",
+      "syncLogId": 16829,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "152349",
+      "schemeName": "WhiteOak Capital Pharma and Healthcare Fund",
+      "importedRows": 67,
+      "sumPct": 100,
+      "sha256": "4aec803f944039b751adc24e571155fb804b8100b5efdf3e08e2b1e753a840b2",
+      "syncLogId": 16830,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "152071",
+      "schemeName": "WhiteOak Capital Multi Cap Fund",
+      "importedRows": 209,
+      "sumPct": 100,
+      "sha256": "190e9e1004ff738d60c9919bacd348b12ac1ae9db530b6d53bd85b659f04e882",
+      "syncLogId": 16831,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "151745",
+      "schemeName": "WhiteOak Capital Multi Asset Allocation Fund",
+      "importedRows": 208,
+      "sumPct": 100,
+      "sha256": "8d52b3723520895a4368ddd4f7c789f381e695f0384ff89e19cd36047334b35d",
+      "syncLogId": 16832,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "150584",
+      "schemeName": "WhiteOak Capital Mid Cap Fund",
+      "importedRows": 156,
+      "sumPct": 100,
+      "sha256": "172a7533c1372806c095e3bb3f0c63c3410462fe5ea5348e8d99f823411b6602",
+      "syncLogId": 16833,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "145971",
+      "schemeName": "WhiteOak Capital Liquid Fund",
+      "importedRows": 35,
+      "sumPct": 100,
+      "sha256": "9347c5f154a5c0722170c7ba79b1eb637a0470e83b74bbe995910818455c4f49",
+      "syncLogId": 16834,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "153355",
+      "schemeName": "WhiteOak Capital Equity Savings Fund",
+      "importedRows": 122,
+      "sumPct": 100,
+      "sha256": "bebbc1d37b37892675c27e13f842c9b238a2c32b52e26c2dd7e7ecb8408d758f",
+      "syncLogId": 16835,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "150587",
+      "schemeName": "WhiteOak Capital ELSS Tax Saver Fund",
+      "importedRows": 143,
+      "sumPct": 100,
+      "sha256": "17d84727ffc513f6f30d73c3c31d556db1445063ac6e60a2babbe799d963511f",
+      "syncLogId": 16836,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "154770",
+      "schemeName": "WhiteOak Capital Diversified Equity Small Cap Active FOF",
+      "importedRows": 8,
+      "sumPct": 100,
+      "sha256": "c9748c68836fc82888945f12373ce4cd1b6ebe53b30f6f836cd71c60067a8293",
+      "syncLogId": 16837,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "152915",
+      "schemeName": "WhiteOak Capital Digital Bharat Fund",
+      "importedRows": 42,
+      "sumPct": 100,
+      "sha256": "03a08fd244b0312eab7ecbc9598c7129eb66f7195f2c5c1600ffbeb614064c06",
+      "syncLogId": 16838,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "154161",
+      "schemeName": "WhiteOak Capital Consumption Opportunities Fund",
+      "importedRows": 54,
+      "sumPct": 100,
+      "sha256": "aa29e22f3144382a0ffd13bd08fa4de8d80b6167a2163745d0313b6815de2560",
+      "syncLogId": 16839,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "152321",
+      "schemeName": "WhiteOak Capital Banking & Financial Services Fund",
+      "importedRows": 51,
+      "sumPct": 100,
+      "sha256": "41dd35e38a4241831c68be3fca5a11c7b0645254d7f04b02b7e817066e7d1de6",
+      "syncLogId": 16840,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "152132",
+      "schemeName": "WhiteOak Capital Balanced Hybrid Fund",
+      "importedRows": 143,
+      "sumPct": 100,
+      "sha256": "54a57047a117aebbb80261ca39f605a1ec07d887bcf4e5572b3ddd77560a7175",
+      "syncLogId": 16841,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "151267",
+      "schemeName": "WhiteOak Capital Balanced Advantage Fund",
+      "importedRows": 144,
+      "sumPct": 100,
+      "sha256": "8dd4ebe503bd2bb32643aa32846cb7e7b3e599499cb9612cc5679894f3fe6393",
+      "syncLogId": 16842,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "152849",
+      "schemeName": "WhiteOak Capital Arbitrage Fund",
+      "importedRows": 176,
+      "sumPct": 100,
+      "sha256": "a07f4d0b4bb0cd51a512c1985472fed21e0bc5fb833a618730aaee34359b9659",
+      "syncLogId": 16843,
+      "status": "IMPORTED"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "schemeCode": "154392",
+      "schemeName": "WhiteOak Capital Aggressive Hybrid Fund",
+      "importedRows": 156,
+      "sumPct": 100,
+      "sha256": "bfa4e8c652178f17baac2d47c1cd9cad19ac1b7646c8545d65dc89a3dea5b262",
+      "syncLogId": 16844,
+      "status": "IMPORTED"
+    }
+  ],
+  "skipped": [
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "153362",
+      "schemeName": "Navi Nifty Smallcap250 Momentum Quality 100 Index Fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "154704",
+      "schemeName": "Navi Nifty Reits & Realty Index fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "149447",
+      "schemeName": "Navi Nifty Next 50 Index Fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "154027",
+      "schemeName": "Navi Nifty Midsmallcap 400 Index Fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "150515",
+      "schemeName": "Navi Nifty India Manufacturing Index Fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "152751",
+      "schemeName": "Navi Nifty 500 Multicap 50:25:25 Index Fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "152535",
+      "schemeName": "Navi NiftyIT Index Fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "149804",
+      "schemeName": "Navi Nifty Bank Index Fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "151471",
+      "schemeName": "NAVI ELSS TAX SAVER NIFTY50 INDEX FUND",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "152062",
+      "schemeName": "NAVI BSE SENSEX INDEX FUND",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    },
+    {
+      "amcCode": "navi-mf",
+      "schemeCode": "143163",
+      "schemeName": "Navi Aggressive Hybrid Fund",
+      "status": "SKIPPED_ALREADY_EXISTS"
+    }
+  ],
+  "other": [
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "hint": "Ultra Short Duration Fund Nov 2026",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://content.whiteoakamc.com/WOC_Ultra_Short_Duration_Fund_Nov_2026_aaf614938a.xlsx"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "hint": "Largecap Fund Nov 2026",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://content.whiteoakamc.com/WOC_Largecap_Fund_Nov_2026_faaf782ff3.xlsx"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "hint": "Large and Midcap Fund Nov 2026",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://content.whiteoakamc.com/WOC_Large_and_Midcap_Fund_Nov_2026_9fdaa72831.xlsx"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "hint": "Flexicap Fund Nov 2026",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://content.whiteoakamc.com/WOC_Flexicap_Fund_Nov_2026_cd6b722c5c.xlsx"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "hint": "ESG BIC Fund Nov 2026",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://content.whiteoakamc.com/WOC_ESG_BIC_Fund_Nov_2026_58fae394a5.xlsx"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "hint": "Dividend Yeild Fund Nov 2026",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://content.whiteoakamc.com/WOC_Dividend_Yeild_Fund_Nov_2026_5259e87aa8.xlsx"
+    },
+    {
+      "amcCode": "navi-mf",
+      "hint": "Total Stock Market",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://public-assets.prod.navi-tech.in/navi-website-assests/documents/Navi_Total_Stock_Market_US_Specific_Equity_Passive_FoF_1st_30th_November_2026_20261210165316.xlsx"
+    },
+    {
+      "amcCode": "navi-mf",
+      "hint": "Midcap 150 Index",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://public-assets.prod.navi-tech.in/navi-website-assests/documents/Navi_Nifty_Midcap_150_Index_fund_1st_30th_November_2026_20261210165315.xlsx"
+    },
+    {
+      "amcCode": "navi-mf",
+      "hint": "Nasdaq100",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://public-assets.prod.navi-tech.in/navi-website-assests/documents/Navi_Nasdaq100_US_Specific_Equity_Passive_FOF_1st_30th_November_2026_20261210165312.xlsx"
+    },
+    {
+      "amcCode": "navi-mf",
+      "hint": "Multi Asset Omni",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://public-assets.prod.navi-tech.in/navi-website-assests/documents/Navi_Multi_Asset_Omni_Fund_of_Fund_1st_30th_November_2026_20261210165311.xlsx"
+    },
+    {
+      "amcCode": "navi-mf",
+      "hint": "Liquid",
+      "status": "UNMATCHED_SCHEME",
+      "url": "https://public-assets.prod.navi-tech.in/navi-website-assests/documents/Navi_Liquid_Fund_1st_30th_November_2026_20261210165311.xlsx"
+    }
+  ]
+}

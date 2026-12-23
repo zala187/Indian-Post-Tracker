@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-12-20T12:29:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "overallStatus": "PARTIAL",
+  "suitesExecuted": [
+    {
+      "command": "node backend/test/test_health_routes.mjs",
+      "passed": 3,
+      "failed": 0,
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "node backend/test/test_security_market_value_sort.mjs",
+      "passed": 2,
+      "failed": 0,
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "node backend/test/test_durable_wal_recovery.mjs",
+      "passed": 9,
+      "failed": 0,
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "npm.cmd --prefix frontend run build",
+      "modulesTransformed": 1594,
+      "buildTime": "15.64s",
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "node backend/test/test_admin_metadata_routes_unit.cjs",
+      "passed": 17,
+      "failed": 0,
+      "exitCode": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "node backend/test/test_admin_metadata_endpoints.mjs",
+      "passed": 15,
+      "failed": 0,
+      "exitCode": 0,
+      "status": "PASS",
+      "note": "Fixed to target ISOLATED_DATABASE_URL (mf_tracker_task4_isolated) instead of production mf_tracker and assert 19 pending records"
+    },
+    {
+      "command": "node backend/test/test_foreign_key_behavior.cjs",
+      "exitCode": 0,
+      "status": "PASS",
+      "note": "Fixed to target ISOLATED_DATABASE_URL (mf_tracker_task4_isolated); transaction rolled back cleanly"
+    },
+    {
+      "command": "node backend/test/test_req20_promotion_gate_hardening.mjs",
+      "passed": 7,
+      "failed": 0,
+      "exitCode": 0,
+      "status": "PASS",
+      "note": "Includes PRODUCTION_WRITE_BLOCKED verification"
+    },
+    {
+      "command": "node backend/test/test_all_factsheet_suites.cjs",
+      "passed": 103,
+      "failed": 14,
+      "exitCode": 1,
+      "status": "PARTIAL_FAIL",
+      "failureDetail": "All 9 individual AMC adapter suites passed (103/103); test_task13_integration.cjs failed on stale assertion (expected 9 ACTIVE schemes in FactsheetAdapterRegistry, actual 10 after Nippon 109472 activation)"
+    },
+    {
+      "command": "node backend/test/test_immutable_audit_trail.cjs",
+      "passed": 3,
+      "failed": 1,
+      "exitCode": 1,
+      "status": "PARTIAL_FAIL",
+      "note": "Fixed to target ISOLATED_DATABASE_URL; step 4 UPDATE test hit PostgreSQL 42501 permission denied for mf_isolated_dev before trigger fired (stronger least-privilege RBAC)"
+    },
+    {
+      "command": "node backend/test/test_app_user_privilege_boundaries.cjs",
+      "exitCode": 1,
+      "status": "BLOCKED",
+      "failureDetail": "Targets hardcoded legacy localhost:5432/mf_tracker with mf_app_user"
+    }
+  ]
+}

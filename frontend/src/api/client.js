@@ -108,6 +108,14 @@ export const api = {
       headers,
     }),
 
+  // POST /api/admin/metadata/reject/:id
+  rejectMetadata: (id, data = {}, headers = {}) =>
+    fetchJson(`/admin/metadata/reject/${encodeURIComponent(id)}`, {
+      method: 'POST',
+      body: JSON.stringify(data),
+      headers,
+    }),
+
   // POST /api/admin/metadata/promote/:id
   promoteMetadata: (id, data = {}, headers = {}) =>
     fetchJson(`/admin/metadata/promote/${encodeURIComponent(id)}`, {

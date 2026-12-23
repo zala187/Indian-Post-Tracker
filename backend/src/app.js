@@ -15,18 +15,31 @@ export async function buildApp(opts = {}) {
     ...opts,
   });
 
-  // Enable Cross-Origin Resource Sharing (CORS) for future React frontend
+  // Enable Cross-Origin Resource Sharing (CORS) restricted to localhost and configured allowlist
+  const allowedOrigins = (process.env.CORS_ALLOWED_ORIGINS || '')
+    .split(',')
+    .map((o) => o.trim())
+    .filter(Boolean);
+
   await app.register(cors, {
     origin: (origin, cb) => {
-      // Allow localhost dev servers (Vite, CRA) or requests without origin (curl, server-to-server)
-      if (!origin || /^http:\/\/localhost(:\d+)?$/.test(origin) || /^http:\/\/127\.0\.0\.1(:\d+)?$/.test(origin)) {
+      // Allow requests without Origin header (curl, server-to-server, same-origin)
+      if (!origin) {
         cb(null, true);
         return;
       }
-      cb(null, true); // Permissive in development
+      if (
+        /^http:\/\/localhost(:\d+)?$/.test(origin) ||
+        /^http:\/\/127\.0\.0\.1(:\d+)?$/.test(origin) ||
+        allowedOrigins.includes(origin)
+      ) {
+        cb(null, true);
+        return;
+      }
+      cb(null, false);
     },
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-    allowedHeaders: ['Content-Type', 'Authorization', 'Accept', 'X-Requested-With'],
+    allowedHeaders: ['Content-Type', 'Authorization', 'Accept', 'X-Requested-With', 'X-Compliance-Token'],
     credentials: true,
   });
 

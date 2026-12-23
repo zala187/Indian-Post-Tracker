@@ -5,7 +5,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-export const STAGING_DIR = path.resolve(process.cwd(), 'data/staging');
+export const STAGING_DIR = path.resolve(__dirname, '../../../data/staging');
 export const STAGING_FILE = path.join(STAGING_DIR, 'metadata_staging_records.json');
 const LOCK_FILE = `${STAGING_FILE}.lock`;
 
@@ -262,8 +262,8 @@ export class MetadataStagingService {
         throw new Error(`Staging record ${id} not found.`);
       }
 
-      if (!['APPROVED', 'REJECTED', 'QUARANTINED'].includes(decision)) {
-        throw new Error(`Invalid decision: ${decision}. Must be APPROVED, REJECTED, or QUARANTINED.`);
+      if (!['APPROVED', 'REJECTED', 'HOLD', 'QUARANTINED'].includes(decision)) {
+        throw new Error(`Invalid decision: ${decision}. Must be APPROVED, REJECTED, HOLD, or QUARANTINED.`);
       }
 
       record.reviewStatus = decision;

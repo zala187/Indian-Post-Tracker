@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-12-20T13:53:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "historicalLedger": {
+    "source": "backend/data/backups/req20_final_impl_20261209/",
+    "primaryStagingCount": 38,
+    "nipponExpansionCount": 555,
+    "total": 593,
+    "statuses": {
+      "PENDING_APPROVAL": 579,
+      "APPROVED": 1,
+      "REJECTED": 4,
+      "QUARANTINED_DUPLICATE": 9
+    }
+  },
+  "currentBranchLedger": {
+    "source": "backend/data/staging/metadata_staging_records.json + backups/req20_final_impl_20261209/nippon_sid_expansion_staging_batch.json",
+    "primaryStagingCount": 33,
+    "nipponExpansionCount": 555,
+    "total": 588,
+    "statuses": {
+      "PENDING_APPROVAL": 574,
+      "APPROVED": 1,
+      "REJECTED": 4,
+      "QUARANTINED_DUPLICATE": 9
+    }
+  },
+  "netDelta": -5,
+  "identicalBaseRecords": 22,
+  "onlyInHistorical38BackupCount": 16,
+  "onlyInHistorical38Backup": [
+    { "id": "STG-122639-23", "schemeCode": "122639", "amcCode": "ppfas-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-147481-24", "schemeCode": "147481", "amcCode": "ppfas-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-143269-25", "schemeCode": "143269", "amcCode": "ppfas-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-148958-26", "schemeCode": "148958", "amcCode": "ppfas-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118989-27", "schemeCode": "118989", "amcCode": "hdfc-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-119018-28", "schemeCode": "119018", "amcCode": "hdfc-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-119727-29", "schemeCode": "119727", "amcCode": "sbi-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-119598-30", "schemeCode": "119598", "amcCode": "sbi-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-119721-31", "schemeCode": "119721", "amcCode": "sbi-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118668-32", "schemeCode": "118668", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL", "note": "Re-staged in current as STG-118668-33" },
+    { "id": "STG-118632-33", "schemeCode": "118632", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL", "note": "Re-staged in current as STG-118632-31" },
+    { "id": "STG-118759-34", "schemeCode": "118759", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL", "note": "Re-staged in current as STG-118759-28" },
+    { "id": "STG-118778-35", "schemeCode": "118778", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-141810-36", "schemeCode": "141810", "amcCode": "groww-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-116547-37", "schemeCode": "116547", "amcCode": "groww-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-145552-38", "schemeCode": "145552", "amcCode": "motilal-oswal-mf", "reviewStatus": "PENDING_APPROVAL" }
+  ],
+  "onlyInCurrent33StagingCount": 11,
+  "onlyInCurrent33Staging": [
+    { "id": "STG-109472-23", "schemeCode": "109472", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118741-24", "schemeCode": "118741", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-148721-25", "schemeCode": "148721", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118736-26", "schemeCode": "118736", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118769-27", "schemeCode": "118769", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118759-28", "schemeCode": "118759", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118784-29", "schemeCode": "118784", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118650-30", "schemeCode": "118650", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118632-31", "schemeCode": "118632", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118585-32", "schemeCode": "118585", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" },
+    { "id": "STG-118668-33", "schemeCode": "118668", "amcCode": "nippon-mf", "reviewStatus": "PENDING_APPROVAL" }
+  ],
+  "reconciliationFormula": "38 (historical primary) - 16 (PPFAS/HDFC/SBI/Groww/Motilal/Nippon-118778) + 11 (current Nippon SID batch) = 33; 33 + 555 = 588 vs 38 + 555 = 593 (net delta = -5)."
+}

@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-20T12:46:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "productionAndProtectedDatabasesUntouched": {
+    "mf_tracker": { "writes": 0, "status": "UNTOUCHED" },
+    "mf_tracker_restore_test_20261203": { "writes": 0, "status": "UNTOUCHED" },
+    "mf_tracker_task4_isolated": { "writes": 0, "status": "READ_ONLY_VERIFIED" }
+  },
+  "tasks": [
+    {
+      "taskNumber": "Task 2",
+      "title": "Durable WAL Recovery & Idempotent Ledger (evidence-notion5)",
+      "previousStatus": "COMPLETED (9/9 PASS)",
+      "workCompleted": "Inspected backend/src/services/promotion/durableWalLedger.js and re-verified all 9/9 durable WAL recovery, fsync, trailing-line tolerance, mid-file corruption detection, conditional precondition abort, and idempotent replay tests.",
+      "filesChanged": [],
+      "testsExecuted": [
+        {
+          "command": "node backend/test/test_durable_wal_recovery.mjs",
+          "result": "9 passed, 0 failed",
+          "exitCode": 0
+        }
+      ],
+      "remainingPendingWork": "None.",
+      "externalBlockers": "None.",
+      "finalStatus": "COMPLETED"
+    },
+    {
+      "taskNumber": "Task 4",
+      "title": "REQ-13 Isolated-to-Production Scheme Reconciliation & Proposed Audit Ledger (evidence-notion5)",
+      "previousStatus": "PARTIAL (Reconciliation & dry-run audit ledger prepared; live production promotion unexecuted)",
+      "workCompleted": "Validated all 6,187 JSONL entries in task4_reconciliation_proposed_audit_ledger.jsonl (4,495 PROMOTE_STATUS, 1,376 UPGRADE_MONTH, 316 PRESERVE_DOWNGRADE_BLOCKED), confirmed 100% match with req13_scheme_reconciliation_candidates.csv (6,187 rows) and live mf_tracker_task4_isolated counts (5,977 PORTFOLIO_VERIFIED + 292 HISTORICAL_DISCLOSURE_ONLY + 8,161 PORTFOLIO_UNAVAILABLE = 14,430; 441,084 holdings).",
+      "filesChanged": [],
+      "testsExecuted": [
+        {
+          "command": "JSONL integrity check on backend/data/evidence-notion5/task4_reconciliation_proposed_audit_ledger.jsonl",
+          "result": "6,187 valid unique-scheme lines matching CSV and summary JSON",
+          "exitCode": 0
+        },
+        {
+          "command": "Live isolated DB status breakdown check on mf_tracker_task4_isolated",
+          "result": "5,977 + 292 + 8,161 = 14,430 schemes; 441,084 holdings",
+          "exitCode": 0
+        }
+      ],
+      "remainingPendingWork": "Authorized production promotion of the 6,187 reconciled candidates into mf_tracker (explicitly prohibited in this batch).",
+      "externalBlockers": "Authorized production promotion approval & PostgreSQL production write authorization.",
+      "finalStatus": "PARTIAL"
+    },
+    {
+      "taskNumber": "Task 5",
+      "title": "Disposable PostgreSQL Backup Restore (Ambiguity noted: no task5_* file in evidence-notion5; mapped to Phase 4 disposable restore)",
+      "previousStatus": "BLOCKED",
+      "workCompleted": "Confirmed backup D:\\MFTracker_Backups\\mf_tracker_PG18_2026-12-03.backup (1,674,479 bytes, SHA-256 783fa67cdc523b84de1e24ae2f5c0dcf17860777eabc13b9e772a65bb45b60d1), verified only postgres has CREATEDB on localhost:5435, confirmed ISOLATED_OWNER_DATABASE_URL auth fails, and preserved mf_tracker_restore_test_20261203 untouched.",
+      "filesChanged": [],
+      "testsExecuted": [
+        {
+          "command": "Role/privilege & owner auth check on localhost:5435",
+          "result": "mf_isolated_dev rolcreatedb=false; only postgres has rolcreatedb=true; owner auth failed",
+          "exitCode": 0
+        }
+      ],
+      "remainingPendingWork": "Create disposable DB mf_tracker_disposable_restore_20261220, run pg_restore, and validate schema/tables/indexes/constraints/_prisma_migrations/row counts.",
+      "externalBlockers": "Authorized PostgreSQL postgres / CREATEDB credentials on localhost:5435.",
+      "finalStatus": "BLOCKED"
+    }
+  ],
+  "totals": {
+    "completed": 1,
+    "partial": 1,
+    "blocked": 1,
+    "stillPendingOrBlocked": 2
+  }
+}

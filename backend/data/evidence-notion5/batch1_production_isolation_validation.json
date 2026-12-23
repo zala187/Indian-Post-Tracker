@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-20T12:29:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "productionDatabase": {
+    "target": "localhost:5435/mf_tracker",
+    "verifiedVia": "PROD_READONLY_DATABASE_URL (user=mf_readonly)",
+    "counts": {
+      "funds": 14430,
+      "syncLogs": 2246,
+      "metadataAuditLogs": 0
+    },
+    "productionWrites": 0,
+    "status": "READ_ONLY_UNTOUCHED"
+  },
+  "isolatedDatabase": {
+    "target": "localhost:5435/mf_tracker_task4_isolated",
+    "envVar": "ISOLATED_DATABASE_URL (user=mf_isolated_dev)",
+    "writeTestsVerified": [
+      "backend/test/test_admin_metadata_endpoints.mjs (15/15 PASS)",
+      "backend/test/test_foreign_key_behavior.cjs (exit 0)"
+    ]
+  },
+  "safeguardsImplemented": [
+    {
+      "file": "backend/src/services/staging/metadataPromotionService.js",
+      "fix": "Added live database target guard in promoteRecord(): blocks non-dryRun writes to production mf_tracker unless ALLOW_PRODUCTION_PROMOTION === 'true' (throws PRODUCTION_WRITE_BLOCKED)."
+    },
+    {
+      "file": "backend/test/test_admin_metadata_endpoints.mjs",
+      "fix": "Removed fallback to localhost:5432/mf_tracker; enforces ISOLATED_DATABASE_URL and fails closed if target matches mf_tracker."
+    },
+    {
+      "file": "backend/test/test_immutable_audit_trail.cjs",
+      "fix": "Removed fallback to localhost:5432/mf_tracker; enforces ISOLATED_DATABASE_URL and fails closed if target matches mf_tracker."
+    },
+    {
+      "file": "backend/test/test_foreign_key_behavior.cjs",
+      "fix": "Explicitly binds PrismaClient to ISOLATED_DATABASE_URL and fails closed if target matches mf_tracker."
+    }
+  ],
+  "remainingOperationalRisk": "backend/.env DATABASE_URL still points to localhost:5435/mf_tracker (user=postgres, auth currently failing); any script importing backend/src/prisma.js without overriding DATABASE_URL relies on invalid postgres credentials + the new MetadataPromotionService PRODUCTION_WRITE_BLOCKED guard.",
+  "status": "COMPLETED"
+}

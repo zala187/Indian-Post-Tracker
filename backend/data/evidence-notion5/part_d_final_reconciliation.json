@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-20T19:18:10+05:30",
+  "branch": "backup-before-prisma-fix",
+  "productionWrites": 0,
+  "technicallyFixableOutstandingItems": 0,
+  "counts": {
+    "total": 8,
+    "COMPLETE": 3,
+    "PARTIAL": 4,
+    "IN_PROGRESS": 0,
+    "BLOCKED": 1
+  },
+  "tasks": [
+    {
+      "task": "Task 1 — REQ-20: Compliance Decisions and Promotion Gate",
+      "previousStatus": "PARTIAL",
+      "technicalFixes": "19/19 pending records verified with SHA-256 + URL provenance; fail-closed RBAC & conflict/mismatch approve guards active (17/17 + 5/5 PASS).",
+      "externalDependency": "Admin provisioning of COMPLIANCE_API_KEY/COMPLIANCE_OFFICER_ID/COMPLIANCE_OFFICER_NAME + authorized COMPLIANCE_OFFICER decisions.",
+      "finalStatus": "PARTIAL"
+    },
+    {
+      "task": "Task 2 — Durable Audit Ledger, WAL and Recovery Safety",
+      "previousStatus": "COMPLETED",
+      "technicalFixes": "Preserved untouched (9/9 PASS incl. fsyncSync error propagation, truncated line, mid-file corruption, idempotent replay, conditional-write aborts).",
+      "externalDependency": "None.",
+      "finalStatus": "COMPLETE"
+    },
+    {
+      "task": "Task 3 — Portfolio Disclosure Coverage and Source Exceptions (REQ-13)",
+      "previousStatus": "PARTIAL",
+      "technicalFixes": "94/94 local files audited; 17 zero-verified AMCs & 8 alternate routes probed; Nippon 109472 + 10 Equity/Index/Hybrid SIDs staged; dsp_mar_2026.zip verified.",
+      "externalDependency": "External official AMC disclosures for 8,161 PORTFOLIO_UNAVAILABLE schemes (SPA/WAF/404/network-gated portals, Radware on kotak-mf, unpublished NFOs).",
+      "finalStatus": "PARTIAL"
+    },
+    {
+      "task": "Task 4 — PostgreSQL Migration Readiness (20261206120000) & REQ-13 Reconciliation",
+      "previousStatus": "PARTIAL",
+      "technicalFixes": "Applied & verified in mf_tracker_task4_isolated; dry-run 14,430 schemes / 6,187 candidates / 0 prod writes; DBA script batch2_dba_execution.ps1 (PARSE_ERRORS=0).",
+      "externalDependency": "Valid postgres owner credentials on localhost:5435 + explicit production migration authorization.",
+      "finalStatus": "PARTIAL"
+    },
+    {
+      "task": "Task 5 — Disposable Backup Restore Test",
+      "previousStatus": "BLOCKED",
+      "technicalFixes": "Backup SHA-256 & pg_restore --list (97 TOC entries, exit 0) verified; retained mf_tracker_restore_test_20261203 untouched; DBA & validation scripts ready (PARSE_ERRORS=0).",
+      "externalDependency": "postgres owner credentials / CREATEDB privilege to create a new disposable restore DB.",
+      "finalStatus": "BLOCKED"
+    },
+    {
+      "task": "Task 6 — REQ-20: Human Compliance Review Preparation",
+      "previousStatus": "PARTIAL",
+      "technicalFixes": "19-record reviewer package (18 approve-ready, 1 HOLD_SOURCE_CONFLICT STG-152137-7) + batch2_admin_provisioning_guide.md ready; 0 auto-approvals.",
+      "externalDependency": "Admin runtime secret provisioning + authorized COMPLIANCE_OFFICER adjudication.",
+      "finalStatus": "PARTIAL"
+    },
+    {
+      "task": "Task 7 — REQ-20: Factsheet Adapter Implementation Plan (10-Scheme Cohort)",
+      "previousStatus": "COMPLETED",
+      "technicalFixes": "Preserved untouched: 10/10 pilot AMC adapters ACTIVE (incl. Nippon 109472); master runner 117/117 PASS (exit 0).",
+      "externalDependency": "None.",
+      "finalStatus": "COMPLETE"
+    },
+    {
+      "task": "Task 8 — Tata Factsheet Adapter Pilot (119421)",
+      "previousStatus": "COMPLETED",
+      "technicalFixes": "Preserved untouched: 8/8 PASS (exit 0) via test_all_factsheet_suites.cjs.",
+      "externalDependency": "None.",
+      "finalStatus": "COMPLETE"
+    }
+  ]
+}

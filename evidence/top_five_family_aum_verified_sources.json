@@ -1,0 +1,148 @@
+{
+  "currentPeriodRanking": [
+    {
+      "rank": 1,
+      "familyName": "Parag Parikh Flexi Cap Fund",
+      "amcName": "PPFAS Asset Management Pvt. Ltd.",
+      "classification": "CURRENT_PERIOD_VERIFIED",
+      "reportingDate": "2026-09-30",
+      "familyAumCrores": 145070.4975,
+      "familyAumFormatted": "₹1,45,070.50 Cr",
+      "officialDisclosureSource": {
+        "workbookFile": "PPFCF_PPFAS_Monthly_Portfolio_Report_September_30_2026.xlsx",
+        "sheetName": "PPFCF",
+        "rowNumber": 137,
+        "cellCoordinate": "F137",
+        "cellLabel": "GRAND TOTAL",
+        "reportedRawLakhs": 14507049.75,
+        "reportedFormattedLakhs": "14,507,049.75",
+        "unit": "Rs. in Lakhs",
+        "calculation": "14,507,049.75 Lakhs / 100 = 145,070.4975 Crores"
+      }
+    },
+    {
+      "rank": 2,
+      "familyName": "HDFC Mid Cap Fund",
+      "amcName": "HDFC Asset Management Company Limited",
+      "classification": "CURRENT_PERIOD_VERIFIED",
+      "reportingDate": "2026-09-30",
+      "familyAumCrores": 101856.0604,
+      "familyAumFormatted": "₹1,01,856.06 Cr",
+      "officialDisclosureSource": {
+        "workbookFile": "Monthly_HDFC_Mid_Cap_Fund_30_September_2026.xlsx",
+        "sheetName": "MIDCAP",
+        "rowNumber": 101,
+        "cellCoordinate": "G101",
+        "cellLabel": "Grand Total",
+        "reportedRawLakhs": 10185606.04,
+        "reportedFormattedLakhs": "10,185,606.04",
+        "unit": "Rs. in Lakhs",
+        "calculation": "10,185,606.04 Lakhs / 100 = 101,856.0604 Crores"
+      }
+    },
+    {
+      "rank": 3,
+      "familyName": "Nippon India Small Cap Fund",
+      "amcName": "Nippon Life India Asset Management Limited",
+      "classification": "CURRENT_PERIOD_VERIFIED",
+      "reportingDate": "2026-09-30",
+      "familyAumCrores": 80905.5508,
+      "familyAumFormatted": "₹80,905.55 Cr",
+      "officialDisclosureSource": {
+        "workbookFile": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "sheetName": "SC",
+        "rowNumber": 275,
+        "cellCoordinate": "F275",
+        "cellLabel": "GRAND TOTAL",
+        "reportedRawLakhs": 8090555.08,
+        "reportedFormattedLakhs": "8,090,555.08",
+        "unit": "Rs. in Lakhs",
+        "calculation": "8,090,555.08 Lakhs / 100 = 80,905.5508 Crores"
+      }
+    },
+    {
+      "rank": 4,
+      "familyName": "Nippon India ETF Nifty 50 BeES",
+      "amcName": "Nippon Life India Asset Management Limited",
+      "classification": "CURRENT_PERIOD_VERIFIED",
+      "reportingDate": "2026-09-30",
+      "familyAumCrores": 65178.8526,
+      "familyAumFormatted": "₹65,178.85 Cr",
+      "officialDisclosureSource": {
+        "workbookFile": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "sheetName": "NB",
+        "rowNumber": 69,
+        "cellCoordinate": "F69",
+        "cellLabel": "GRAND TOTAL",
+        "reportedRawLakhs": 6517885.26,
+        "reportedFormattedLakhs": "6,517,885.26",
+        "unit": "Rs. in Lakhs",
+        "calculation": "6,517,885.26 Lakhs / 100 = 65,178.8526 Crores"
+      }
+    },
+    {
+      "rank": 5,
+      "familyName": "Nippon India ETF Gold BeES",
+      "amcName": "Nippon Life India Asset Management Limited",
+      "classification": "CURRENT_PERIOD_VERIFIED",
+      "reportingDate": "2026-09-30",
+      "familyAumCrores": 56981.5825,
+      "familyAumFormatted": "₹56,981.58 Cr",
+      "officialDisclosureSource": {
+        "workbookFile": "NIMF-MONTHLY-PORTFOLIO-30-Sep-26.xls",
+        "sheetName": "GB",
+        "rowNumber": 16,
+        "cellCoordinate": "F16",
+        "cellLabel": "GRAND TOTAL",
+        "reportedRawLakhs": 5698158.25,
+        "reportedFormattedLakhs": "5,698,158.25",
+        "unit": "Rs. in Lakhs",
+        "calculation": "5,698,158.25 Lakhs / 100 = 56,981.5825 Crores"
+      }
+    }
+  ],
+  "historicalDisclosuresExcludedFromCurrentRanking": [
+    {
+      "rank": "H1",
+      "familyName": "SBI Nifty 50 ETF",
+      "amcName": "SBI Funds Management Limited",
+      "classification": "HISTORICAL_DISCLOSURE_ONLY",
+      "reportingDate": "2024-09-30",
+      "familyAumCrores": 212885.8,
+      "familyAumFormatted": "₹2,12,885.80 Cr",
+      "exclusionReason": "Filing dated 2024-09-30. Excluded from current 2026 ranking per acceptance criteria.",
+      "officialDisclosureSource": {
+        "workbookFile": "6_sbi_all_schemes_2024_09.xlsx",
+        "sheetName": "SETFNIF50",
+        "rowNumber": 110,
+        "cellCoordinate": "G110",
+        "cellLabel": "GRAND TOTAL (AUM)",
+        "reportedRawLakhs": 21288575.73,
+        "reportedFormattedLakhs": "21,288,575.73",
+        "unit": "Rs. in Lakhs",
+        "calculation": "21,288,575.73 Lakhs / 100 = 212,885.7573 Crores (Seeded in DB as ₹2,12,885.80 Cr)"
+      }
+    },
+    {
+      "rank": "H2",
+      "familyName": "SBI BSE SENSEX ETF",
+      "amcName": "SBI Funds Management Limited",
+      "classification": "HISTORICAL_DISCLOSURE_ONLY",
+      "reportingDate": "2024-09-30",
+      "familyAumCrores": 128670,
+      "familyAumFormatted": "₹1,28,670.00 Cr",
+      "exclusionReason": "Filing dated 2024-09-30. Excluded from current 2026 ranking per acceptance criteria.",
+      "officialDisclosureSource": {
+        "workbookFile": "6_sbi_all_schemes_2024_09.xlsx",
+        "sheetName": "SBISENSEX",
+        "rowNumber": 90,
+        "cellCoordinate": "G90",
+        "cellLabel": "GRAND TOTAL (AUM)",
+        "reportedRawLakhs": 12866997.43,
+        "reportedFormattedLakhs": "12,866,997.43",
+        "unit": "Rs. in Lakhs",
+        "calculation": "12,866,997.43 Lakhs / 100 = 128,669.9743 Crores (Seeded in DB as ₹1,28,670.00 Cr)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-22T07:49:35.000Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "productionRetryCalls": 0,
+  "consoleErrors": 0,
+  "unexpectedFailedRequests": 0,
+  "expectedMockedFailedRequests": [
+    {
+      "url": "http://127.0.0.1:5173/api/sync-logs/retry",
+      "status": 500,
+      "classification": "EXPECTED_MOCK_TEST_15_ERROR_FEEDBACK"
+    }
+  ],
+  "tests": [
+    { "id": 1, "name": "Search for a fund", "status": "PASS", "evidence": "Parag Parikh Flexi Cap rendered in table" },
+    { "id": 2, "name": "Filter by category", "status": "PASS", "evidence": "?tab=equity&amc=ppfas-mf filtered table rendered" },
+    { "id": 3, "name": "Filter by AMC", "status": "PASS", "evidence": "Combined with Test 2 (?tab=equity&amc=ppfas-mf)" },
+    { "id": 4, "name": "Apply min/max AUM filters", "status": "PASS", "evidence": "25 rows returned (min_aum=1000&max_aum=200000)" },
+    { "id": 5, "name": "Apply min/max Expense Ratio filters", "status": "PASS", "evidence": "Combined with Test 4 (min_expense_ratio=0.1&max_expense_ratio=2.5)" },
+    { "id": 6, "name": "Sort AUM asc & desc", "status": "PASS", "evidence": "aumAscIndicator=true (?sort_by=aum&sort_order=asc)" },
+    { "id": 7, "name": "Sort Expense Ratio asc & desc", "status": "PASS", "evidence": "terClickUpdatedUrl=true (sort_by=expense_ratio)" },
+    { "id": 8, "name": "Open a fund & verify details", "status": "PASS", "evidence": "/funds/122639 rendered Back to All Funds + 4 filter tabs" },
+    { "id": 9, "name": "Search holdings", "status": "PASS", "evidence": "totalRowsBefore=104, matchRows=3 (HDFC Bank), emptyStateShown=true, restoredRows=104" },
+    { "id": 10, "name": "Test all 4 holding filters", "status": "PASS", "evidence": "All Holdings, Stocks, Underlying Mutual Funds, Debt & Cash switched cleanly" },
+    { "id": 11, "name": "Open a stock & verify cross-holdings", "status": "PASS", "evidence": "/securities/INE040A01034?from_fund=122639 rendered cross-holdings" },
+    { "id": 12, "name": "Open underlying mutual fund -> its Screen 2", "status": "PASS", "evidence": "US64110L1061 shows 'No internal scheme' (no broken link); INF879O01068 opens /funds/143269 (Parag Parikh Liquid Fund)" },
+    { "id": 13, "name": "Return to previous page with context preserved", "status": "PASS", "evidence": "Reloaded /securities/INE040A01034?from_fund=122639 -> Back to Fund -> /funds/122639" },
+    { "id": 14, "name": "Open Monthly Sync Status", "status": "PASS", "evidence": "Back to Website Home, Monthly Batch Update Logs, Retry Failed Funds Now present; dynamic stats" },
+    { "id": 15, "name": "Test Retry Failed Funds Now safely (mocked)", "status": "PASS", "evidence": "confirmAppeared=true, afterCancelCount=0, countAfterDoubleClick=1, duplicateClickPrevented=true, successFeedbackShown=true, errorFeedbackShown=true, btnReenabledAfterError=true, productionCalled=false" }
+  ],
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "blocked": 0
+  }
+}

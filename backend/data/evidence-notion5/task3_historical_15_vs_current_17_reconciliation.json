@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-20T14:12:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "historicalBaseline": {
+    "reportedCount": 15,
+    "sourceReference": "backend/data/evidence-notion5/task3_remaining_exceptions.json (historical prose summary)",
+    "machineReadableIdentityListAvailable": false,
+    "historicalAmcCodes": null
+  },
+  "currentProbe": {
+    "source": "backend/data/evidence-notion5/task3_external_amc_source_matrix.json",
+    "derivedFrom": "backend/data/evidence-notion5/req13_amc_exception_report.json (amcExceptions where verified === 0)",
+    "uniqueAmcCount": 17,
+    "categoryBreakdown": {
+      "NETWORK_ERROR": 3,
+      "HTTP_404_NOT_FOUND": 6,
+      "WAF_OR_BOT_CHALLENGE": 5,
+      "SPA_OR_DYNAMIC_NO_STATIC_XLSX_LINKS": 3
+    },
+    "totalUnavailableSchemesAcross17Amcs": 4884,
+    "currentAmcEntries": [
+      { "amcCode": "icici-prudential-mf", "unavailableSchemes": 2511, "classification": "NETWORK_ERROR" },
+      { "amcCode": "kotak-mf", "unavailableSchemes": 943, "classification": "HTTP_404_NOT_FOUND" },
+      { "amcCode": "bandhan-mf", "unavailableSchemes": 435, "classification": "WAF_OR_BOT_CHALLENGE" },
+      { "amcCode": "edelweiss-mf", "unavailableSchemes": 312, "classification": "WAF_OR_BOT_CHALLENGE" },
+      { "amcCode": "bank-of-india-mf", "unavailableSchemes": 144, "classification": "SPA_OR_DYNAMIC_NO_STATIC_XLSX_LINKS" },
+      { "amcCode": "mahindra-manulife-mf", "unavailableSchemes": 122, "classification": "SPA_OR_DYNAMIC_NO_STATIC_XLSX_LINKS" },
+      { "amcCode": "iti-mf", "unavailableSchemes": 114, "classification": "WAF_OR_BOT_CHALLENGE" },
+      { "amcCode": "whiteoak-capital-mf", "unavailableSchemes": 80, "classification": "NETWORK_ERROR" },
+      { "amcCode": "navi-mf", "unavailableSchemes": 76, "classification": "HTTP_404_NOT_FOUND" },
+      { "amcCode": "trust-mf", "unavailableSchemes": 48, "classification": "SPA_OR_DYNAMIC_NO_STATIC_XLSX_LINKS" },
+      { "amcCode": "taurus-mf", "unavailableSchemes": 36, "classification": "WAF_OR_BOT_CHALLENGE" },
+      { "amcCode": "jio-blackrock-mf", "unavailableSchemes": 35, "classification": "HTTP_404_NOT_FOUND" },
+      { "amcCode": "il-fs-mf", "unavailableSchemes": 12, "classification": "HTTP_404_NOT_FOUND" },
+      { "amcCode": "alphagrep-mf", "unavailableSchemes": 12, "classification": "HTTP_404_NOT_FOUND" },
+      { "amcCode": "choice-mf", "unavailableSchemes": 10, "classification": "HTTP_404_NOT_FOUND" },
+      { "amcCode": "ask-mf", "unavailableSchemes": 8, "classification": "WAF_OR_BOT_CHALLENGE" },
+      { "amcCode": "lakshya-mf", "unavailableSchemes": 2, "classification": "NETWORK_ERROR" }
+    ]
+  },
+  "comparison": {
+    "status": "UNRESOLVED",
+    "historicalOnlyAmcCodes": "UNRESOLVED (historical 15-AMC identity list unavailable in repository evidence)",
+    "currentOnlyAmcCodes": "UNRESOLVED (cannot identify exact 2 additional AMCs without historical 15-AMC list)",
+    "sharedAmcCodes": "UNRESOLVED",
+    "reason": "Current 17-AMC list is 100% verified from req13_amc_exception_report.json (verified === 0) and task3_external_amc_source_matrix.json (17 unique amcCodes). Historical '15' exists only as prose in task3_remaining_exceptions.json with no machine-readable AMC code list."
+  }
+}

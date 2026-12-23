@@ -1,0 +1,365 @@
+{
+  "generatedAt": "2026-12-20T11:59:25.645Z",
+  "totalAmcs": 56,
+  "amcsWithZeroVerified": 17,
+  "reconciledTotals": {
+    "totalSchemes": 14430,
+    "verified": 5977,
+    "historicalOnly": 292,
+    "unavailable": 8161
+  },
+  "exceptionAmcCount": 39,
+  "amcExceptions": [
+    {
+      "amcCode": "icici-prudential-mf",
+      "totalSchemes": 2511,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 2511,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "nippon-mf",
+      "totalSchemes": 1870,
+      "verified": 593,
+      "historicalOnly": 0,
+      "unavailable": 1277,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "uti-mf",
+      "totalSchemes": 1373,
+      "verified": 397,
+      "historicalOnly": 0,
+      "unavailable": 976,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "kotak-mf",
+      "totalSchemes": 943,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 943,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "bandhan-mf",
+      "totalSchemes": 435,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 435,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "edelweiss-mf",
+      "totalSchemes": 312,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 312,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "hdfc-mf",
+      "totalSchemes": 579,
+      "verified": 359,
+      "historicalOnly": 0,
+      "unavailable": 220,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "motilal-oswal-mf",
+      "totalSchemes": 220,
+      "verified": 2,
+      "historicalOnly": 0,
+      "unavailable": 218,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "sbi-mf",
+      "totalSchemes": 494,
+      "verified": 3,
+      "historicalOnly": 274,
+      "unavailable": 217,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "bank-of-india-mf",
+      "totalSchemes": 144,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 144,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "franklin-templeton-mf",
+      "totalSchemes": 321,
+      "verified": 197,
+      "historicalOnly": 0,
+      "unavailable": 124,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "mahindra-manulife-mf",
+      "totalSchemes": 122,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 122,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "iti-mf",
+      "totalSchemes": 114,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 114,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "totalSchemes": 80,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 80,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "navi-mf",
+      "totalSchemes": 76,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 76,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "hsbc-mf",
+      "totalSchemes": 282,
+      "verified": 232,
+      "historicalOnly": 0,
+      "unavailable": 50,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "trust-mf",
+      "totalSchemes": 48,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 48,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "tata-mf",
+      "totalSchemes": 407,
+      "verified": 353,
+      "historicalOnly": 18,
+      "unavailable": 36,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "taurus-mf",
+      "totalSchemes": 36,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 36,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "jio-blackrock-mf",
+      "totalSchemes": 35,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 35,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "groww-mf",
+      "totalSchemes": 217,
+      "verified": 187,
+      "historicalOnly": 0,
+      "unavailable": 30,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "jm-financial-mf",
+      "totalSchemes": 178,
+      "verified": 155,
+      "historicalOnly": 0,
+      "unavailable": 23,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "aditya-birla-sun-life-mf",
+      "totalSchemes": 421,
+      "verified": 404,
+      "historicalOnly": 0,
+      "unavailable": 17,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "dsp-mf",
+      "totalSchemes": 361,
+      "verified": 345,
+      "historicalOnly": 0,
+      "unavailable": 16,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "sundaram-mf",
+      "totalSchemes": 277,
+      "verified": 263,
+      "historicalOnly": 0,
+      "unavailable": 14,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "quant-mf",
+      "totalSchemes": 145,
+      "verified": 133,
+      "historicalOnly": 0,
+      "unavailable": 12,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "il-fs-mf",
+      "totalSchemes": 12,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 12,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "alphagrep-mf",
+      "totalSchemes": 12,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 12,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "choice-mf",
+      "totalSchemes": 10,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 10,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "mirae-mf",
+      "totalSchemes": 284,
+      "verified": 275,
+      "historicalOnly": 0,
+      "unavailable": 9,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "ask-mf",
+      "totalSchemes": 8,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 8,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    },
+    {
+      "amcCode": "axis-mf",
+      "totalSchemes": 397,
+      "verified": 392,
+      "historicalOnly": 0,
+      "unavailable": 5,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "baroda-bnp-paribas-mf",
+      "totalSchemes": 255,
+      "verified": 251,
+      "historicalOnly": 0,
+      "unavailable": 4,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "pgim-india-mf",
+      "totalSchemes": 199,
+      "verified": 195,
+      "historicalOnly": 0,
+      "unavailable": 4,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "union-mf",
+      "totalSchemes": 151,
+      "verified": 148,
+      "historicalOnly": 0,
+      "unavailable": 3,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "zerodha-case-mf",
+      "totalSchemes": 25,
+      "verified": 23,
+      "historicalOnly": 0,
+      "unavailable": 2,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "angel-one-mf",
+      "totalSchemes": 16,
+      "verified": 14,
+      "historicalOnly": 0,
+      "unavailable": 2,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "unifi-mf",
+      "totalSchemes": 6,
+      "verified": 4,
+      "historicalOnly": 0,
+      "unavailable": 2,
+      "exceptionCategory": "PARTIAL_UNAVAILABLE_OR_HISTORICAL",
+      "nextAction": "Review unavailable/historical schemes pending AMC publication"
+    },
+    {
+      "amcCode": "lakshya-mf",
+      "totalSchemes": 2,
+      "verified": 0,
+      "historicalOnly": 0,
+      "unavailable": 2,
+      "exceptionCategory": "NO_VERIFIED_PORTFOLIO_DISCLOSURE",
+      "nextAction": "Acquire official AMC statutory portfolio disclosure workbook"
+    }
+  ]
+}

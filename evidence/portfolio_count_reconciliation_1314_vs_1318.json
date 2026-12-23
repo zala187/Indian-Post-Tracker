@@ -1,0 +1,199 @@
+{
+  "reconciliationAuditDate": "2026-11-26",
+  "title": "Complete Three-Way Scheme Count Reconciliation: 1,314 (Isolated) vs 1,318 (Earlier Isolated Snapshot) vs 1,798 (Production)",
+  "countSummary": {
+    "isolatedCurrentVerified": 1314,
+    "earlierIsolatedSnapshotVerified": 1318,
+    "productionCurrentVerified": 1798,
+    "isolatedVsEarlierDiff": 4,
+    "isolatedVsProductionDiff": 484
+  },
+  "comparabilityStatement": "1,314 (mf_tracker_task4_isolated) and 1,318 (earlier mf_tracker_task4_isolated snapshot in test-reporting-month.js) are comparable (diff = 4 HDFC schemes: 130496-130499). However, 1,314 and 1,798 (mf_tracker production) are NOT directly comparable as current 2026 verified counts because Production never applied HISTORICAL_DISCLOSURE_ONLY status segregation to 490 historical schemes.",
+  "exactEquations": {
+    "isolatedCurrentVsEarlierSnapshot": "1,314 (Current Isolated PORTFOLIO_VERIFIED) + 4 (HDFC 130496-130499) = 1,318 (Earlier Isolated Snapshot in test-reporting-month.js)",
+    "isolatedVsProductionVerified": "1,314 (Isolated PORTFOLIO_VERIFIED) + 490 (Historical-only in ISO, Verified 2026-09-30 in PROD) + 4 (HDFC 130496-130499) - 10 (Newly verified in ISO only) = 1,798 (Production PORTFOLIO_VERIFIED)",
+    "netDifferenceIsoVsProd": "+490 + 4 - 10 = +484 schemes",
+    "comparabilityConclusion": "1,314 (Isolated) and 1,798 (Production) are NOT directly comparable as current 2026 verified counts because Production mf_tracker never segregated the 490 historical 2024-09-30 schemes into HISTORICAL_DISCLOSURE_ONLY (they remain PORTFOLIO_VERIFIED with portfolio_month 2026-09-30 in Production)."
+  },
+  "crossTabulation14430": {
+    "ISO:PORTFOLIO_UNAVAILABLE | PROD:PORTFOLIO_UNAVAILABLE": 12621,
+    "ISO:PORTFOLIO_VERIFIED | PROD:PORTFOLIO_VERIFIED": 1304,
+    "ISO:HISTORICAL_DISCLOSURE_ONLY | PROD:PORTFOLIO_VERIFIED": 490,
+    "ISO:HISTORICAL_DISCLOSURE_ONLY | PROD:PORTFOLIO_UNAVAILABLE": 1,
+    "ISO:PORTFOLIO_UNAVAILABLE | PROD:PORTFOLIO_VERIFIED": 4,
+    "ISO:PORTFOLIO_VERIFIED | PROD:PORTFOLIO_UNAVAILABLE": 10
+  },
+  "fourHdfcSchemes": [
+    {
+      "scheme_code": "130496",
+      "scheme_name": "HDFC Large & Mid Cap Fund",
+      "plan_type": "Regular",
+      "option_type": "Growth",
+      "iso_status": "PORTFOLIO_UNAVAILABLE",
+      "iso_months": [],
+      "iso_holdings": 0,
+      "prod_status": "PORTFOLIO_VERIFIED",
+      "prod_months": [
+        "2026-09-30"
+      ],
+      "prod_holdings": 81
+    },
+    {
+      "scheme_code": "130497",
+      "scheme_name": "HDFC Large & Mid Cap Fund",
+      "plan_type": "Regular",
+      "option_type": "IDCW",
+      "iso_status": "PORTFOLIO_UNAVAILABLE",
+      "iso_months": [],
+      "iso_holdings": 0,
+      "prod_status": "PORTFOLIO_VERIFIED",
+      "prod_months": [
+        "2026-09-30"
+      ],
+      "prod_holdings": 81
+    },
+    {
+      "scheme_code": "130498",
+      "scheme_name": "HDFC Large & Mid Cap Fund",
+      "plan_type": "Direct",
+      "option_type": "Growth",
+      "iso_status": "PORTFOLIO_UNAVAILABLE",
+      "iso_months": [],
+      "iso_holdings": 0,
+      "prod_status": "PORTFOLIO_VERIFIED",
+      "prod_months": [
+        "2026-09-30"
+      ],
+      "prod_holdings": 81
+    },
+    {
+      "scheme_code": "130499",
+      "scheme_name": "HDFC Large & Mid Cap Fund",
+      "plan_type": "Direct",
+      "option_type": "IDCW",
+      "iso_status": "PORTFOLIO_UNAVAILABLE",
+      "iso_months": [],
+      "iso_holdings": 0,
+      "prod_status": "PORTFOLIO_VERIFIED",
+      "prod_months": [
+        "2026-09-30"
+      ],
+      "prod_holdings": 81
+    }
+  ],
+  "tenIsoOnlySchemes": [
+    {
+      "scheme_code": "149355",
+      "scheme_name": "Tata Corporate Bond Fund",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2024-09-30",
+        "2026-10-31"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "149361",
+      "scheme_name": "Tata Corporate Bond Fund",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-10-31"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "152156",
+      "scheme_name": "Zerodha CASE Nifty LargeMidcap 250 Index Fund",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-10-31"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "152157",
+      "scheme_name": "Zerodha CASE ELSS Tax Saver Nifty LargeMidcap 250 Index Fund",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-10-31"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "153171",
+      "scheme_name": "Baroda BNP Paribas Children's Fund",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-09-30"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "153536",
+      "scheme_name": "Baroda BNP Paribas Income Plus Arbitrage Active Fund of Funds",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-09-30"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "153552",
+      "scheme_name": "Baroda BNP Paribas Multi Asset Active Fund of Funds",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-09-30"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "153821",
+      "scheme_name": "Groww Multi Asset Allocation Fund",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-09-30"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "153905",
+      "scheme_name": "Zerodha CASE Nifty 50 ETF",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-10-31"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    },
+    {
+      "scheme_code": "154320",
+      "scheme_name": "Groww Arbitrage Fund",
+      "iso_status": "PORTFOLIO_VERIFIED",
+      "iso_months": [
+        "2026-09-30"
+      ],
+      "prod_status": "PORTFOLIO_UNAVAILABLE",
+      "prod_months": []
+    }
+  ],
+  "oneHistoricalIsoUnavailableProdScheme": {
+    "scheme_code": "119834",
+    "scheme_name": "SBI FOCUSED FUND",
+    "plan_type": "Direct",
+    "option_type": "IDCW",
+    "iso_status": "HISTORICAL_DISCLOSURE_ONLY",
+    "iso_month": "2024-09-30",
+    "iso_holdings": 31,
+    "prod_status": "PORTFOLIO_UNAVAILABLE",
+    "prod_holdings": 0
+  },
+  "fullSchemeListsFile": "evidence/scheme_reconciliation_1314_vs_1318_vs_1798.json"
+}

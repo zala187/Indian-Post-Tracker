@@ -1,0 +1,68 @@
+{
+  "generatedAt": "2026-12-20T17:08:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "pilotBlockers": [
+    {
+      "amcCode": "kotak-mf",
+      "url": "https://www.kotakmf.com/Information/statutory-disclosure",
+      "previousClassification": "NO_WORKBOOK_LINK_FOUND",
+      "verifiedClassification": "BLOCKED_WAF_OR_FORBIDDEN",
+      "httpStatus": 200,
+      "title": "Statutory Disclosure",
+      "isWafChallenge": true,
+      "reason": "Live axios pilot run triggered WAF_CHALLENGE_DETECTED (0 static .xls/.xlsx/.zip links in initial HTML; dynamically rendered/protected).",
+      "manualHandoff": "Download latest monthly portfolio .xlsx/.xls from Kotak statutory disclosures page in a browser and place in backend/data/verified-disclosures/."
+    },
+    {
+      "amcCode": "whiteoak-capital-mf",
+      "url": "https://mf.whiteoakamc.com/regulatory-disclosures/scheme-portfolios",
+      "previousClassification": "BLOCKED_WAF_OR_FORBIDDEN (false positive on cdnjs.cloudflare.com script URL)",
+      "verifiedClassification": "NO_WORKBOOK_LINK_FOUND",
+      "httpStatus": 200,
+      "title": "Mutual Fund Scheme Portfolios | WhiteOak Capital",
+      "isWafChallenge": false,
+      "fixApplied": "Tightened isWafChallengeResponse() in genericDisclosureDownloader.js to match actual challenge titles/markers instead of bare 'cloudflare' substring.",
+      "reason": "Dynamically rendered Next.js/SPA page; 0 static .xls/.xlsx links in initial HTML.",
+      "manualHandoff": "Download latest monthly portfolio .xlsx/.xls from WhiteOak scheme portfolios page in a browser and place in backend/data/verified-disclosures/."
+    },
+    {
+      "amcCode": "navi-mf",
+      "url": "https://navi.com/mutual-fund/downloads/portfolio",
+      "previousClassification": "BLOCKED_WAF_OR_FORBIDDEN (false positive on cloudflare-static/email-decode.min.js)",
+      "verifiedClassification": "NO_WORKBOOK_LINK_FOUND",
+      "httpStatus": 200,
+      "title": "Portfolio - Navi",
+      "isWafChallenge": false,
+      "fixApplied": "Tightened isWafChallengeResponse() in genericDisclosureDownloader.js to match actual challenge titles/markers instead of bare 'cloudflare' substring.",
+      "reason": "Dynamically rendered WordPress/SPA page; 0 static .xls/.xlsx links in initial HTML.",
+      "manualHandoff": "Download latest monthly portfolio .xlsx/.xls from Navi portfolio downloads page in a browser and place in backend/data/verified-disclosures/."
+    }
+  ],
+  "additionalTask3Blockers": [
+    {
+      "blocker": "48 unpublished NFOs",
+      "status": "EXTERNAL_DEPENDENCY",
+      "autoIngested": false,
+      "nextAction": "Retain NOT_YET_PUBLISHED until official AMC first monthly portfolio disclosure is published."
+    },
+    {
+      "blocker": "8 Quant quarantined workbooks",
+      "status": "QUARANTINED_SOURCE_DEFECT",
+      "autoIngested": false,
+      "nextAction": "Preserve quarantine pending revised/corrected official Quant workbooks resolving duplicate TREPS/NCA rows."
+    },
+    {
+      "blocker": "22 Groww INE12F80PREF sheets",
+      "status": "QUARANTINED_SOURCE_DEFECT",
+      "autoIngested": false,
+      "nextAction": "Retain excluded/quarantined until official corrected sheets or ISIN mapping evidence is published."
+    },
+    {
+      "blocker": "ICICI scheme 120377 missing September 2026 workbook",
+      "status": "EXTERNAL_SOURCE_MISSING",
+      "autoIngested": false,
+      "nextAction": "Preserve existing historical holdings; ingest only if authentic September 2026 official ICICI workbook is recovered and SHA-256 verified."
+    }
+  ],
+  "databaseWrites": 0
+}

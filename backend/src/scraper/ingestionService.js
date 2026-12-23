@@ -1,6 +1,9 @@
 // Database Ingestion Service: Atomic snapshot upsert and sync logging
 import prisma from '../prisma.js';
 
+// Unresolved non-ISO placeholders quarantined by Task 3 (never auto-imported into fund_holdings)
+export const QUARANTINED_ISIN_PLACEHOLDERS = new Set(['INEA102873IR', 'INE12F80PREF']);
+
 /**
  * Upserts a verified monthly holdings snapshot for a mutual fund into mf_tracker_v2.
  * Executes atomically inside a Prisma transaction.
@@ -77,9 +80,15 @@ export async function ingestFundHoldingsSnapshot({
       });
     }
 
+    // Exclude Task 3 quarantined placeholders from holding ingestion
+    const eligibleHoldings = holdings.filter((h) => {
+      const code = String(h?.isin || '').trim().toUpperCase();
+      return code && !QUARANTINED_ISIN_PLACEHOLDERS.has(code);
+    });
+
     // 3. Upsert all securities in bulk/iterative mode
     const securityMap = new Map();
-    for (const h of holdings) {
+    for (const h of eligibleHoldings) {
       if (!securityMap.has(h.isin)) {
         const sec = await tx.security.upsert({
           where: { isin: h.isin },
@@ -112,7 +121,7 @@ export async function ingestFundHoldingsSnapshot({
 
     // 5. Aggregate holdings by securityId to ensure uniqueness per (fundId, securityId, portfolioMonth)
     const aggregatedMap = new Map();
-    for (const h of holdings) {
+    for (const h of eligibleHoldings) {
       const sec = securityMap.get(h.isin);
       if (!sec) continue;
 

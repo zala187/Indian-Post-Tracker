@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-20T17:11:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "databaseWrites": 0,
+  "verifiedWorkbooksModified": 0,
+  "blockers": {
+    "kotak_whiteoak_navi": [
+      {
+        "amcCode": "kotak-mf",
+        "url": "https://www.kotakmf.com/Information/statutory-disclosure",
+        "expectedFormat": "xlsx / xls",
+        "status": "MANUAL_DOWNLOAD_REQUIRED",
+        "reason": "Dynamically rendered/protected page returned WAF_CHALLENGE_DETECTED in axios pilot and 0 static .xls/.xlsx links."
+      },
+      {
+        "amcCode": "whiteoak-capital-mf",
+        "url": "https://mf.whiteoakamc.com/regulatory-disclosures/scheme-portfolios",
+        "expectedFormat": "xlsx / xls",
+        "status": "MANUAL_DOWNLOAD_REQUIRED",
+        "reason": "Next.js/SPA page (HTTP 200) with 0 static .xls/.xlsx links in initial HTML."
+      },
+      {
+        "amcCode": "navi-mf",
+        "url": "https://navi.com/mutual-fund/downloads/portfolio",
+        "expectedFormat": "xlsx / xls",
+        "status": "MANUAL_DOWNLOAD_REQUIRED",
+        "reason": "WordPress/SPA page (HTTP 200) with 0 static .xls/.xlsx links in initial HTML."
+      }
+    ],
+    "quant_8_quarantined_workbooks": {
+      "schemeCodes": ["153426", "153427", "153428", "153429", "153705", "153706", "153707", "153708"],
+      "localQuarantineFilesFoundOnBranch": 0,
+      "status": "UNRESOLVED_EXTERNAL_SOURCE",
+      "requiredAction": "Obtain revised official Quant workbooks resolving duplicate TREPS/NCA rows and validate in isolated temp dir before ingestion."
+    },
+    "groww_22_ine12f80pref_sheets": {
+      "inspectedLocalFile": "backend/data/verified-disclosures/78_groww_monthly_portfolio_2024_09.xlsx",
+      "sha256": "1dc551d757df0b8d13e84e5d4e473312ef349635d1aae3a8d7e400191a4fb505",
+      "totalSheets": 63,
+      "ine12f80prefRowsFoundInLocalFile": 0,
+      "status": "UNRESOLVED_EXTERNAL_EVIDENCE",
+      "requiredAction": "Provide the specific Groww workbook containing INE12F80PREF sheets and official ISIN mapping evidence before modifying any rows."
+    },
+    "icici_120377_sep2026": {
+      "inspectedLocalFile": "ICICI Prudential Balanced Advantage Fund.xlsx (also scratch/, task24c1c_final_evidence/, task24c1e_final_handover/)",
+      "sha256": "79b93a165bc43fae5992ea7e3147c86d99b2f81d30d073f365ef97c5711825ce",
+      "actualStatementDate": "Portfolio as on Sep 30,2026",
+      "sep2026WorkbookPresentLocally": true,
+      "officialPortalUrl": "https://www.icicipruamc.com/downloads/portfolio-disclosures",
+      "status": "RECOVERED_LOCALLY_PENDING_INGESTION_REVIEW",
+      "requiredAction": "4 byte-identical copies of the authentic Sep 30, 2026 workbook (216,671 bytes, sheets: BAF [366 rows], Derivative [100 rows]) were recovered outside backend/data/verified-disclosures/."
+    },
+    "unpublished_48_nfos": {
+      "localNfoWorkbookPresent": false,
+      "status": "NOT_YET_PUBLISHED",
+      "requiredAction": "Retain NOT_YET_PUBLISHED until official AMC first monthly portfolio disclosure is published and retrieved."
+    }
+  }
+}

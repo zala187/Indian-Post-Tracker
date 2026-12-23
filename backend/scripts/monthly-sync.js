@@ -1,27 +1,37 @@
 // Monthly Portfolio Sync Orchestrator
 // Usage: node scripts/monthly-sync.js [--dry-run] [--limit=5] [--month=2026-10-31] [--retry] [--scheme=122639] [--schemes=122639,118668,...] [--all]
-import dotenv from 'dotenv';
-dotenv.config();
-
+//   --all   Syncs EVERY scheme that has a configured disclosure source (static registry + DB schemes
+//           not marked PORTFOLIO_UNAVAILABLE). Without --limit there is no cap; --all --limit=N caps it.
+//   Default (no flags) is the 5-scheme safety cohort.
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
 import { fileURLToPath } from 'url';
-
-import prisma from '../src/prisma.js';
-import { getAmfiMasterMap } from '../src/scraper/amfiFeed.js';
-import { resolveSchemeSource, resolveSchemeSourceAsync } from '../src/scraper/sourceRegistry.js';
-import { parseDisclosureWorkbook } from '../src/scraper/excelParser.js';
-import { ingestFundHoldingsSnapshot, logSyncFailure } from '../src/scraper/ingestionService.js';
-import {
-  ELIGIBLE_RETRY_CANDIDATES,
-  INELIGIBLE_FAILED_CANDIDATES,
-  ALL_FAILED_CANDIDATES,
-} from '../src/services/retryIngestionService.js';
+import dotenv from 'dotenv';
+import { assertTestDatabase } from '../src/utils/testDatabaseGuard.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const backendDir = path.resolve(__dirname, '..');
+
+dotenv.config({ path: path.resolve(backendDir, '.env') });
+
+// Mandatory fail-closed isolated database guard (cannot be bypassed via CLI flags or env fallbacks)
+const verifiedTarget = assertTestDatabase(process.env.APP_DATABASE_URL, 'monthly-sync.js');
+process.env.APP_DATABASE_URL = verifiedTarget.rawUrl;
+
+const { default: prisma } = await import('../src/prisma.js');
+const { getAmfiMasterMap } = await import('../src/scraper/amfiFeed.js');
+const { resolveSchemeSource, resolveSchemeSourceAsync, VERIFIED_SOURCES } = await import('../src/scraper/sourceRegistry.js');
+const { selectAllTargetCodes } = await import('./lib/select-all-targets.js');
+const { parseDisclosureWorkbook } = await import('../src/scraper/excelParser.js');
+const { ingestFundHoldingsSnapshot, logSyncFailure } = await import('../src/scraper/ingestionService.js');
+const {
+  ELIGIBLE_RETRY_CANDIDATES,
+  INELIGIBLE_FAILED_CANDIDATES,
+  ALL_FAILED_CANDIDATES,
+} = await import('../src/services/retryIngestionService.js');
+
 const logsDir = path.resolve(backendDir, 'logs');
 const lockFilePath = path.resolve(backendDir, 'monthly-sync.lock');
 
@@ -108,6 +118,7 @@ function parseArgs() {
   const options = {
     dryRun: false,
     limit: 5, // Default safety limit
+    limitExplicit: false,
     retryOnly: false,
     schemeCode: null,
     schemeCodes: null,
@@ -122,10 +133,12 @@ function parseArgs() {
       options.retryOnly = true;
     } else if (arg === '--all') {
       options.all = true;
-      options.limit = 10000;
     } else if (arg.startsWith('--limit=')) {
       const val = parseInt(arg.split('=')[1], 10);
-      if (!isNaN(val) && val > 0) options.limit = val;
+      if (!isNaN(val) && val > 0) {
+        options.limit = val;
+        options.limitExplicit = true;
+      }
     } else if (arg.startsWith('--scheme=')) {
       options.schemeCode = arg.split('=')[1].trim();
     } else if (arg.startsWith('--schemes=')) {
@@ -133,6 +146,11 @@ function parseArgs() {
     } else if (arg.startsWith('--month=')) {
       options.portfolioMonth = arg.split('=')[1].trim();
     }
+  }
+
+  // --all removes the default 5-scheme safety cap unless the operator passed an explicit --limit
+  if (options.all && !options.limitExplicit) {
+    options.limit = Number.POSITIVE_INFINITY;
   }
 
   return options;
@@ -190,9 +208,9 @@ async function runMonthlySync() {
     log('   INDIAN MUTUAL FUND TRACKER: MONTHLY PORTFOLIO & NAV SYNC          ');
     log(`   Execution Mode:    ${options.dryRun ? 'DRY-RUN / TEST (READ-ONLY)' : 'LIVE IMPORT / PRODUCTION'}`);
     log(`   Portfolio Month:   ${options.portfolioMonth || 'Auto-Detect (Sep/Oct 2026)'}`);
-    log(`   Batch Limit:       ${options.limit}`);
+    log(`   Batch Limit:       ${Number.isFinite(options.limit) ? options.limit : 'None (--all)'}`);
     log(`   Retry Filter:      ${options.retryOnly ? 'STRICTLY ELIGIBLE CANDIDATES ONLY' : 'Standard Ingestion'}`);
-    log(`   Target Scheme(s):  ${options.schemeCode || (options.schemeCodes ? options.schemeCodes.join(', ') : 'Default Cohort')}`);
+    log(`   Target Scheme(s):  ${options.schemeCode || (options.schemeCodes ? options.schemeCodes.join(', ') : (options.all ? 'ALL schemes with a configured source' : 'Default Cohort'))}`);
     log(`   Timestamp (UTC):   ${new Date().toISOString()}`);
     log(`   Log Destination:   ${sessionLogFile}`);
     log('======================================================================\n');
@@ -245,13 +263,29 @@ async function runMonthlySync() {
           reason: inel.rejectionReason,
         });
       }
+    } else if (options.all) {
+      log('\n[Step 2/3] Building full target list (--all): static registry + database schemes with a source...');
+      const selection = await selectAllTargetCodes({
+        prisma,
+        verifiedSources: VERIFIED_SOURCES,
+        amfiMap,
+        limit: options.limit,
+      });
+      targetCodes = selection.codes;
+      const st = selection.stats;
+      log(`  ✓ Static registry schemes:        ${st.registryCount}`);
+      log(`  ✓ Database schemes with source:   ${st.dbCount}`);
+      log(`  ✓ Unique schemes queued:          ${st.selectedCount} (of ${st.uniqueCount} with a source)`);
+      if (st.amfiMasterCount > 0) {
+        log(`  ℹ AMFI master lists ${st.amfiMasterCount} schemes; ~${st.amfiWithoutSourceCount} have no disclosure source and are skipped (not logged as failures).`);
+      }
     } else if (options.portfolioMonth === '2026-10-31') {
       targetCodes = DEFAULT_OCT_COHORT.slice(0, options.limit);
     } else {
       targetCodes = DEFAULT_SEP_COHORT.slice(0, options.limit);
     }
 
-    log(`\n[Step 2/3] Processing ${targetCodes.length} target schemes (Safety Limit Applied)...`);
+    log(`\n[Step 2/3] Processing ${targetCodes.length} target schemes${options.all && !options.limitExplicit ? ' (--all: no cap)' : ' (Safety Limit Applied)'}...`);
 
     const results = {
       attempted: targetCodes.length,
@@ -379,7 +413,35 @@ async function runMonthlySync() {
             source: config.fileName,
           });
         } else {
-          // LIVE PRODUCTION INGESTION (Requires explicit non-dry-run invocation)
+          // Guard: never downgrade a newer snapshot or needlessly re-ingest an identical/older month
+          const existingFund = await prisma.mutualFund.findUnique({
+            where: { schemeCode: code },
+            select: { id: true, schemeName: true },
+          });
+          if (existingFund) {
+            const latestHolding = await prisma.fundHolding.findFirst({
+              where: { mutualFundId: existingFund.id },
+              orderBy: { portfolioMonth: 'desc' },
+              select: { portfolioMonth: true },
+            });
+            if (latestHolding) {
+              const latestIso = latestHolding.portfolioMonth.toISOString().slice(0, 10);
+              if (disclosedMonth <= latestIso) {
+                log(`  ↷ SKIPPED (Up-To-Date / No-Downgrade): Scheme ${code} already has ${latestIso} >= ${disclosedMonth}.`);
+                results.details.push({
+                  schemeCode: code,
+                  name: existingFund.schemeName,
+                  status: 'SKIPPED_UP_TO_DATE',
+                  holdingsCount: 0,
+                  portfolioMonth: latestIso,
+                  source: config.fileName,
+                });
+                continue;
+              }
+            }
+          }
+
+          // LIVE ISOLATED INGESTION (Guarded by assertTestDatabase)
           const ingestionRes = await ingestFundHoldingsSnapshot({
             schemeCode: code,
             amcCode: config.amcCode,
@@ -405,7 +467,7 @@ async function runMonthlySync() {
             executionTimeMs: Date.now() - parseStartTime,
           });
 
-          log(`  ✓ DB Committed: ${ingestionRes.holdingsCount} holdings committed into mf_tracker.`);
+          log(`  ✓ DB Committed: ${ingestionRes.holdingsCount} holdings committed into ${verifiedTarget.databaseName}.`);
           results.success++;
           results.totalHoldingsProcessed += ingestionRes.holdingsCount;
           results.details.push({
@@ -480,8 +542,9 @@ async function runMonthlySync() {
       prisma.mutualFund.count({ where: { portfolioStatus: 'PORTFOLIO_VERIFIED' } }),
     ]);
 
+    const activeDbName = (process.env.APP_DATABASE_URL || '').split('/').pop()?.split('?')[0] || 'mf_tracker_task4_isolated';
     log('\n----------------------------------------------------------------------');
-    log('CURRENT DATABASE INVENTORY (mf_tracker):');
+    log(`CURRENT DATABASE INVENTORY (${activeDbName}):`);
     log(`  - Registered AMCs:        ${totalAmcs}`);
     log(`  - Total Master Schemes:   ${totalFunds}`);
     log(`  - Verified Funds:         ${verifiedFunds}`);

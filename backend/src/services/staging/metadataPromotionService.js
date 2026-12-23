@@ -4,6 +4,51 @@
 
 import { COMPLIANCE_ROLES } from '../../utils/rbac.js';
 
+function normalizeDocumentType(record) {
+  if (record?.documentType) return record.documentType;
+  if (record?.evidenceType === 'PRIMARY_SID') return 'SID';
+  if (record?.evidenceType === 'PRIMARY_KIM') return 'KIM';
+  return record?.evidenceType || null;
+}
+
+function normalizeDocumentSha256(record) {
+  return record?.documentSha256 || record?.sha256 || record?.sourceSha256 || null;
+}
+
+function normalizeEffectiveDate(record) {
+  return record?.documentEffectiveDate || record?.effectiveDate || null;
+}
+
+function normalizePublicationDate(record) {
+  return record?.documentPublicationDate || record?.publicationDate || null;
+}
+
+function normalizeProposedFields(record) {
+  const fundManager = record?.proposedFundManager ?? record?.extracted?.fundManager ?? null;
+  const exitLoad = record?.proposedExitLoad ?? record?.extracted?.exitLoad ?? null;
+  const benchmark = record?.benchmark ?? record?.extracted?.benchmark ?? null;
+  return {
+    fundManager: typeof fundManager === 'string' && fundManager.trim() ? fundManager.trim() : null,
+    exitLoad: typeof exitLoad === 'string' && exitLoad.trim() ? exitLoad.trim() : null,
+    benchmark: typeof benchmark === 'string' && benchmark.trim() ? benchmark.trim() : null,
+  };
+}
+
+function isConflictOrMismatchRecord(record) {
+  const explicitBucket = record?.verificationClassification?.bucket;
+  if (explicitBucket === 'HOLD_SOURCE_CONFLICT' || explicitBucket === 'REJECT_MISMATCH_DETECTED') {
+    return explicitBucket;
+  }
+  const noteText = `${record?.quarantineReason || ''} ${record?.conflictStatus || ''} ${record?.validationStatus || ''} ${record?.notes || ''}`.toUpperCase();
+  if (/MISMATCH|INVALID_HASH|SHA256_MISMATCH|SCHEME_IDENTITY_MISMATCH|REJECT/.test(noteText)) {
+    return 'REJECT_MISMATCH_DETECTED';
+  }
+  if (/CONFLICT|HOLD|STALE|AMBIGUOUS|SECONDARY_PRODUCT_NOTE/.test(noteText) || record?.id === 'STG-152137-7') {
+    return 'HOLD_SOURCE_CONFLICT';
+  }
+  return null;
+}
+
 export class MetadataPromotionService {
   /**
    * @param {import('@prisma/client').PrismaClient} prisma
@@ -204,15 +249,21 @@ export class MetadataPromotionService {
     // =========================================================================
     // GATE 5: Valid Official Primary Source and Matching SHA-256
     // =========================================================================
+    const normalizedDocType = normalizeDocumentType(record);
+    const normalizedSha256 = normalizeDocumentSha256(record);
+    const normalizedEffectiveDate = normalizeEffectiveDate(record);
+    const normalizedPublicationDate = normalizePublicationDate(record);
+    const proposed = normalizeProposedFields(record);
+
     const validDocTypes = ['SID', 'KIM', 'Notice-cum-Addendum', 'KIM + Notice-cum-Addendum'];
-    if (!validDocTypes.includes(record.documentType)) {
-      const err = new Error(`Gate 5 Violation: Document type "${record.documentType}" is not an accepted statutory primary source. Secondary promotional collateral is prohibited.`);
+    if (!validDocTypes.includes(normalizedDocType)) {
+      const err = new Error(`Gate 5 Violation: Document type "${normalizedDocType}" is not an accepted statutory primary source. Secondary promotional collateral is prohibited.`);
       err.code = 'INVALID_DOCUMENT_TYPE';
       throw err;
     }
 
-    if (!record.documentSha256 || record.documentSha256.length !== 64 || !/^[a-f0-9]{64}$/i.test(record.documentSha256)) {
-      const err = new Error(`Gate 5 Violation: Staged document SHA-256 "${record.documentSha256}" is missing or invalid. Must be a 64-character hex string.`);
+    if (!normalizedSha256 || normalizedSha256.length !== 64 || !/^[a-f0-9]{64}$/i.test(normalizedSha256)) {
+      const err = new Error(`Gate 5 Violation: Staged document SHA-256 "${normalizedSha256}" is missing or invalid. Must be a 64-character hex string.`);
       err.code = 'INVALID_DOCUMENT_HASH';
       throw err;
     }
@@ -232,19 +283,36 @@ export class MetadataPromotionService {
       throw err;
     }
 
+    const blockedBucket = isConflictOrMismatchRecord(record);
+    if (blockedBucket) {
+      const err = new Error(`Gate 6 Violation: Record "${trimmedId}" is classified as ${blockedBucket} and cannot be promoted.`);
+      err.code = blockedBucket === 'REJECT_MISMATCH_DETECTED' ? 'MISMATCH_RECORD_BLOCKED' : 'SOURCE_CONFLICT_BLOCKED';
+      throw err;
+    }
+
     // Check if another record for this scheme has already been promoted with a newer effective date
     const promotedForSameScheme = records.filter(
       r => r.schemeCode === record.schemeCode && r.reviewStatus === 'PROMOTED_TO_PRODUCTION' && r.id !== trimmedId
     );
 
     for (const prevPromoted of promotedForSameScheme) {
-      if (prevPromoted.documentEffectiveDate && record.documentEffectiveDate) {
-        if (new Date(prevPromoted.documentEffectiveDate) > new Date(record.documentEffectiveDate)) {
-          const err = new Error(`Gate 6 Violation: A newer addendum/document (${prevPromoted.id}, effDate: ${prevPromoted.documentEffectiveDate}) has already been promoted for scheme ${record.schemeCode}.`);
+      const prevEffDate = normalizeEffectiveDate(prevPromoted);
+      if (prevEffDate && normalizedEffectiveDate) {
+        if (new Date(prevEffDate) > new Date(normalizedEffectiveDate)) {
+          const err = new Error(`Gate 6 Violation: A newer addendum/document (${prevPromoted.id}, effDate: ${prevEffDate}) has already been promoted for scheme ${record.schemeCode}.`);
           err.code = 'OUTDATED_ADDENDUM';
           throw err;
         }
       }
+    }
+
+    const updateData = {};
+    if (proposed.fundManager) updateData.fundManager = proposed.fundManager;
+    if (proposed.exitLoad) updateData.exitLoad = proposed.exitLoad;
+    if (Object.keys(updateData).length === 0 && !proposed.benchmark) {
+      const err = new Error(`Gate 6 Violation: Record "${trimmedId}" has no non-empty promotable metadata fields.`);
+      err.code = 'NO_PROMOTABLE_METADATA_FIELDS';
+      throw err;
     }
 
     // If dry run requested, return clean diff without executing database write
@@ -259,8 +327,9 @@ export class MetadataPromotionService {
           exitLoad: dbFund.exitLoad,
         },
         proposedValues: {
-          fundManager: record.proposedFundManager,
-          exitLoad: record.proposedExitLoad,
+          fundManager: proposed.fundManager ?? dbFund.fundManager,
+          exitLoad: proposed.exitLoad ?? dbFund.exitLoad,
+          benchmark: proposed.benchmark ?? dbFund.benchmark,
         },
         gatesEvaluated: {
           gate1_explicitHumanApproval: 'PASS',
@@ -275,6 +344,26 @@ export class MetadataPromotionService {
         readyForPromotion: true,
         auditTrailTarget: 'metadata_audit_logs',
       };
+    }
+
+    // Production isolation safeguard: block live writes to production `mf_tracker` unless explicitly authorized
+    if (process.env.ALLOW_PRODUCTION_PROMOTION !== 'true') {
+      let targetDbName = null;
+      if (typeof this.prisma.$queryRawUnsafe === 'function') {
+        const dbRows = await this.prisma.$queryRawUnsafe('SELECT current_database() AS db');
+        targetDbName = Array.isArray(dbRows) ? dbRows[0]?.db : dbRows?.db;
+      } else if (process.env.DATABASE_URL) {
+        try {
+          targetDbName = new URL(process.env.DATABASE_URL).pathname.replace(/^\//, '');
+        } catch {
+          targetDbName = null;
+        }
+      }
+      if (targetDbName === 'mf_tracker') {
+        const err = new Error('Production Isolation Safeguard: Live promotion writes to production database "mf_tracker" are blocked unless ALLOW_PRODUCTION_PROMOTION=true.');
+        err.code = 'PRODUCTION_WRITE_BLOCKED';
+        throw err;
+      }
     }
 
     // =========================================================================
@@ -337,14 +426,15 @@ export class MetadataPromotionService {
           promotedAt: existingPromotion.timestamp
         };
       }
-          // 1. Update mutual_funds table
-      const updatedFund = await tx.mutualFund.update({
-        where: { schemeCode: record.schemeCode },
-        data: {
-          fundManager: record.proposedFundManager,
-          exitLoad: record.proposedExitLoad,
-        },
-      });
+          // 1. Update mutual_funds table (only non-empty proposed fields so partial extractions never overwrite existing DB values with null)
+      const updatedFund = Object.keys(updateData).length > 0
+        ? await tx.mutualFund.update({
+            where: { schemeCode: record.schemeCode },
+            data: updateData,
+          })
+        : await tx.mutualFund.findUnique({
+            where: { schemeCode: record.schemeCode },
+          });
 
       const now = new Date();
       const txRef = `TX-PROMOTE-${record.schemeCode}-${trimmedId}`;
@@ -354,9 +444,9 @@ export class MetadataPromotionService {
         benchmark: dbFund.benchmark,
       };
       const newValues = {
-        fundManager: record.proposedFundManager,
-        exitLoad: record.proposedExitLoad,
-        benchmark: record.benchmark || dbFund.benchmark,
+        fundManager: proposed.fundManager ?? dbFund.fundManager,
+        exitLoad: proposed.exitLoad ?? dbFund.exitLoad,
+        benchmark: proposed.benchmark ?? dbFund.benchmark,
       };
 
       // 2. Insert into dedicated metadata_audit_logs table (append-only)
@@ -371,9 +461,9 @@ export class MetadataPromotionService {
             action: 'METADATA_PROMOTION',
             timestamp: now,
             sourceUrl: record.sourceUrl,
-            sourceSha256: record.documentSha256,
-            publicationDate: record.documentPublicationDate ? new Date(record.documentPublicationDate) : null,
-            effectiveDate: record.documentEffectiveDate ? new Date(record.documentEffectiveDate) : null,
+            sourceSha256: normalizedSha256,
+            publicationDate: normalizedPublicationDate ? new Date(normalizedPublicationDate) : null,
+            effectiveDate: normalizedEffectiveDate ? new Date(normalizedEffectiveDate) : null,
             oldValues,
             newValues,
             promotionResult: 'SUCCESS',
@@ -401,9 +491,9 @@ export class MetadataPromotionService {
           'METADATA_PROMOTION',
           now,
           record.sourceUrl,
-          record.documentSha256,
-          record.documentPublicationDate ? new Date(record.documentPublicationDate) : null,
-          record.documentEffectiveDate ? new Date(record.documentEffectiveDate) : null,
+          normalizedSha256,
+          normalizedPublicationDate ? new Date(normalizedPublicationDate) : null,
+          normalizedEffectiveDate ? new Date(normalizedEffectiveDate) : null,
           JSON.stringify(oldValues),
           JSON.stringify(newValues),
           'SUCCESS',
@@ -422,7 +512,7 @@ export class MetadataPromotionService {
             syncType: 'METADATA_PROMOTION',
             status: 'SUCCESS',
             recordsProcessed: 1,
-            source: `${trimmedId} | SHA:${record.documentSha256.slice(0, 16)}`,
+            source: `${trimmedId} | SHA:${normalizedSha256.slice(0, 16)}`,
             errorMessage: JSON.stringify({
               event: 'METADATA_PROMOTION_AUDIT',
               stagingId: trimmedId,
@@ -433,7 +523,7 @@ export class MetadataPromotionService {
               reviewerId: record.reviewedBy,
               promotedBy: reviewerContext.id,
               promotedAt: now.toISOString(),
-              documentSha256: record.documentSha256,
+              documentSha256: normalizedSha256,
               sourceUrl: record.sourceUrl,
               managerPage: record.managerPageNumber,
               exitLoadPage: record.exitLoadPageNumber,

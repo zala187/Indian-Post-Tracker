@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-12-20T12:04:33.533Z",
+  "portfolioUnavailableSchemes": 8161,
+  "historicalDisclosureOnlySchemes": 292,
+  "unprocessedOrQuarantinedLocalWorkbooks": 5,
+  "reasonSummary": "Remaining 8,161 PORTFOLIO_UNAVAILABLE schemes are blocked on external AMC statutory portfolio disclosures (15 inaccessible AMC portals, 48 unpublished NFOs, 8 Quant quarantined workbooks, 22 Groww INE12F80PREF sheets, ICICI 120377 missing Sep 2026 workbook).",
+  "nextAction": "Acquire genuine published official AMC Excel/PDF disclosures when available; keep quarantined/unsupported schemes explicitly unavailable."
+}

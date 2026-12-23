@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-12-20T12:09:18.831Z",
+  "amcsInvestigated": 8,
+  "results": [
+    {
+      "amcCode": "amfi-portal",
+      "url": "https://www.amfiindia.com/online-center/portfolio-disclosure",
+      "finalUrl": "https://www.amfiindia.com/online-center/portfolio-disclosure",
+      "httpStatus": 200,
+      "bodyLength": 263978,
+      "docLinksCount": 0,
+      "sampleDocLinks": [],
+      "apiHintsCount": 10,
+      "classification": "SPA_OR_DYNAMIC_NO_STATIC_FILES"
+    },
+    {
+      "amcCode": "iti-mf",
+      "url": "https://www.itiamc.com/statutory-disclosure",
+      "finalUrl": "https://www.itiamc.com/statutory-disclosure",
+      "httpStatus": 200,
+      "bodyLength": 270063,
+      "docLinksCount": 0,
+      "sampleDocLinks": [],
+      "apiHintsCount": 1,
+      "classification": "WAF_OR_BOT_CHALLENGE"
+    },
+    {
+      "amcCode": "dsp-mf",
+      "url": "https://www.dspim.com/mandatory-disclosures/portfolio-disclosures",
+      "finalUrl": "https://www.dspim.com/mandatory-disclosures/portfolio-disclosures",
+      "httpStatus": 200,
+      "bodyLength": 410103,
+      "docLinksCount": 54,
+      "sampleDocLinks": [
+        "/b1bcdfd489-1775749401/monthend-portfolio-31march2026.zip",
+        "/1c747fb85f-1773156944/monthend-portfolio-february-28-2026.zip",
+        "/fd9bf9ce01-1770662546/monthend-portfolio-january-31-2026.zip",
+        "/b3e426eed3-1768654090/monthend-portfolio-december-31-2025.zip",
+        "/0e5f7b1d70-1765381448/monthend-portfolio-november-2025.zip",
+        "/d155b953f0-1765445657/monthend-portfolio-october-2025.zip",
+        "/b68e3ec871-1757771557/monthend-portfolio-july-2025.zip",
+        "/8f0e90fd0c-1757771557/monthend-portfolio-june-2025.zip"
+      ],
+      "apiHintsCount": 2,
+      "classification": "WAF_OR_BOT_CHALLENGE"
+    },
+    {
+      "amcCode": "shriram-mf",
+      "url": "https://www.shriramamc.in/investor-statutory-disclosures",
+      "finalUrl": "https://www.shriramamc.in/investor-statutory-disclosures",
+      "httpStatus": 200,
+      "bodyLength": 1366521,
+      "docLinksCount": 140,
+      "sampleDocLinks": [
+        "/Tracking-Difference-(TD)-and-Debt-Index-Replication-Factor-(DIRF)/DIRF-15-Dec-2026-090814-18-12-2026.xlsx",
+        "/Portfolio-Overlap-31-Aug-2026-AOD-All.xlsx",
+        "/Portfolio-Overlap-31-Oct-2026-AOD-All.xlsx",
+        "/Portfolio-Overlap-30-Nov-2026-AOD-All.xlsx",
+        "/2026-2027/27th-July-2026.xls",
+        "/2026-2027/28th-July-2026.xls",
+        "/2026-2027/29th-July-2026.xls",
+        "/2026-2027/30th-July-2026.xls"
+      ],
+      "apiHintsCount": 0,
+      "classification": "DIRECT_ARCHIVE_LINKS_FOUND"
+    },
+    {
+      "amcCode": "groww-mf",
+      "url": "https://www.growwmf.in/statutory-disclosure/portfolio",
+      "finalUrl": "https://www.growwmf.in/statutory-disclosure/portfolio",
+      "httpStatus": 200,
+      "bodyLength": 482797,
+      "docLinksCount": 280,
+      "sampleDocLinks": [
+        "/Portfolio/2026%20-2027/Monthly%20Portfolio-%20Oct%2031%202026.xlsx",
+        "/Portfolio/2026%20-2027/Monthly%20Portfolio-%20Nov%2030%202026.xlsx",
+        "/Portfolio/2026%20-2027/Monthly%20Portfolio-%20May%2031,%202026.xlsx",
+        "/Portfolio/2026%20-2027/Monthly%20Portfolio-%20June%2030,%202026.xlsx",
+        "/Portfolio/2026%20-2027/Monthly%20Portfolio-%20July%2031%202026.xlsx",
+        "/Portfolio/2026%20-2027/Monthly%20Portfolio-%20Aug%2031%202026.xlsx",
+        "/Portfolio/2026%20-2027/Monthly%20Portfolio-%20Apr%2030,%202026.xlsx",
+        "/Portfolio/2026%20-2027/Fortnightly%20Portfolio-%20Jun%2030,%202026.xlsx"
+      ],
+      "apiHintsCount": 5,
+      "classification": "WAF_OR_BOT_CHALLENGE"
+    },
+    {
+      "amcCode": "kotak-mf",
+      "url": "https://www.kotakmf.com/Information/forms-and-downloads",
+      "finalUrl": "https://validate.perfdrive.com/?ssa=2685e2cf-fa5f-4dc2-8a68-e91e1f06d5d2&ssb=09320220990&ssc=https%3A%2F%2Fwww.kotakmf.com%2FInformation%2Fforms-and-downloads&ssi=3e735aa0-cslf-4b89-be3b-4447e4ae5996&ssk=botmanager_support@radware.com&ssm=94188460735510707106818532485610&ssn=2b5997711d9f8047b696eae6dd1f89f5a97cd8383211-933d-4143-8f320a&sso=9636c4e3-fad1b0f94a8b2fe206913f171ffcf9d54759bd9e9742a25b&ssp=35342695081797711136179770392688422&ssq=37115086855686461199268556214568950594135&ssr=MTUyLjU4LjM0LjIy&sst=Mozilla/5.0%20(compatible;%20MFTrackerAudit/1.0)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBkODM4MzIxMS05MzNkLTQxNDMtODRlMy1mYWQxYjBmOTRhOGIxLTE3OTc3Njg1NTYyMzcwLTAwNmM3NDU5NzdhYjQ4MjBkZDcxMCIsInJkIjoia290YWttZi5jb20iLCJ1em14IjoiN2ZjMDAwMWNhMWNjMjgtMDdmMi00MjAyLWFkZGQtYTRlYTBkMzM1YjI0MS0xNzk3NzY4NTU2MjM2MC0wMTJlYjU1NmQ5YWNmOTk3YmJhMTAifQ==",
+      "httpStatus": 200,
+      "bodyLength": 15067,
+      "docLinksCount": 0,
+      "sampleDocLinks": [],
+      "apiHintsCount": 1,
+      "classification": "WAF_OR_BOT_CHALLENGE"
+    },
+    {
+      "amcCode": "icici-prudential-mf",
+      "url": "https://www.icicipruamc.com/news-and-updates/all-news",
+      "finalUrl": "https://www.icicipruamc.com/news-and-updates/all-news",
+      "httpStatus": 404,
+      "bodyLength": 29472,
+      "docLinksCount": 0,
+      "sampleDocLinks": [],
+      "apiHintsCount": 3,
+      "classification": "HTTP_404_NOT_FOUND"
+    },
+    {
+      "amcCode": "navi-mf",
+      "url": "https://navi.com/mutual-fund/downloads",
+      "finalUrl": "https://navi.com/mutual-fund/downloads/statutory-disclosure/",
+      "httpStatus": 200,
+      "bodyLength": 187269,
+      "docLinksCount": 3,
+      "sampleDocLinks": [
+        "/Navi_mutual_fund_Proxy_Voting_Report_Q2_FY27_20261001191103.xlsx",
+        "/Navi_mutual_fund_Proxy_Voting_Report_Q1_FY27_20260703165008.xlsx",
+        "/OPOA_20261207184941.xlsx"
+      ],
+      "apiHintsCount": 1,
+      "classification": "DIRECT_ARCHIVE_LINKS_FOUND"
+    }
+  ]
+}

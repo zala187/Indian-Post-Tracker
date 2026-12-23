@@ -1,0 +1,136 @@
+{
+  "generatedAt": "2026-12-21T18:06:37.737Z",
+  "database": "mf_tracker_task4_isolated",
+  "productionWrites": 0,
+  "quant8Quarantined": {
+    "expectedCount": 8,
+    "foundCount": 8,
+    "schemesWithZeroHoldings": 8,
+    "reason": "Quarantined duplicate TREPS/NCA rows and derivative/exposure reconciliation pending corrected official Quant AMC workbooks.",
+    "records": [
+      {
+        "schemeCode": "153426",
+        "schemeName": "quant Arbitrage Fund",
+        "category": "Hybrid Scheme - Arbitrage Fund",
+        "planType": "Direct",
+        "optionType": "Growth",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+        "amfiStatus": "AMFI_MASTER_VERIFIED",
+        "holdingsCount": 0,
+        "navDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "schemeCode": "153427",
+        "schemeName": "quant Arbitrage Fund",
+        "category": "Hybrid Scheme - Arbitrage Fund",
+        "planType": "Direct",
+        "optionType": "IDCW",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+        "amfiStatus": "AMFI_MASTER_VERIFIED",
+        "holdingsCount": 0,
+        "navDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "schemeCode": "153428",
+        "schemeName": "quant Arbitrage Fund",
+        "category": "Hybrid Scheme - Arbitrage Fund",
+        "planType": "Regular",
+        "optionType": "Growth",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+        "amfiStatus": "AMFI_MASTER_VERIFIED",
+        "holdingsCount": 0,
+        "navDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "schemeCode": "153429",
+        "schemeName": "quant Arbitrage Fund",
+        "category": "Hybrid Scheme - Arbitrage Fund",
+        "planType": "Regular",
+        "optionType": "IDCW",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+        "amfiStatus": "AMFI_MASTER_VERIFIED",
+        "holdingsCount": 0,
+        "navDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "schemeCode": "153705",
+        "schemeName": "quant Equity Savings Fund",
+        "category": "Hybrid Scheme - Equity Savings",
+        "planType": "Direct",
+        "optionType": "Growth",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+        "amfiStatus": "AMFI_MASTER_VERIFIED",
+        "holdingsCount": 0,
+        "navDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "schemeCode": "153706",
+        "schemeName": "quant Equity Savings Fund",
+        "category": "Hybrid Scheme - Equity Savings",
+        "planType": "Direct",
+        "optionType": "IDCW",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+        "amfiStatus": "AMFI_MASTER_VERIFIED",
+        "holdingsCount": 0,
+        "navDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "schemeCode": "153707",
+        "schemeName": "quant Equity Savings Fund",
+        "category": "Hybrid Scheme - Equity Savings",
+        "planType": "Regular",
+        "optionType": "Growth",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+        "amfiStatus": "AMFI_MASTER_VERIFIED",
+        "holdingsCount": 0,
+        "navDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "schemeCode": "153708",
+        "schemeName": "quant Equity Savings Fund",
+        "category": "Hybrid Scheme - Equity Savings",
+        "planType": "Regular",
+        "optionType": "IDCW",
+        "portfolioStatus": "PORTFOLIO_UNAVAILABLE",
+        "amfiStatus": "AMFI_MASTER_VERIFIED",
+        "holdingsCount": 0,
+        "navDate": "2026-12-04T00:00:00.000Z"
+      }
+    ],
+    "evidenceSource": "backend/data/evidence-notion5/task3_db_nyp_and_quant_snapshot.json",
+    "priorSnapshotCount": 8
+  },
+  "groww22AffectedSheets": {
+    "amcCode": "groww-mf",
+    "dbTotalSchemes": 217,
+    "dbVerifiedSchemes": 187,
+    "dbUnavailableSchemes": 30,
+    "quarantinedPlaceholderINE12F80PREF": {
+      "isin": "INE12F80PREF",
+      "name": "OnEMI Technology Solutions Limited",
+      "assetType": "EQUITY",
+      "activeHoldingsCount": 0,
+      "status": "QUARANTINED_RUNTIME_GUARD"
+    },
+    "quarantinedPlaceholderINEA102873IR": {
+      "isin": "INEA102873IR",
+      "name": "Inox Renewable Solutions Ltd. A**",
+      "assetType": "EQUITY",
+      "activeHoldingsCount": 0,
+      "status": "QUARANTINED_RUNTIME_GUARD"
+    },
+    "note": "Downloaded verified official XLSX files; ingestion into isolated DB held pending Task 24C INE12F80PREF instrument-identity validation.",
+    "evidenceSource": "backend/data/evidence-notion5/task3_groww_actual_ingestion.json"
+  },
+  "nfo48Reconciliation": {
+    "portfolioStatusDistribution": {
+      "HISTORICAL_DISCLOSURE_ONLY": 292,
+      "PORTFOLIO_VERIFIED": 6141,
+      "PORTFOLIO_UNAVAILABLE": 7997
+    },
+    "dbExplicitNfoOrNypCount": 0,
+    "dbExplicitNfoOrNypByAmc": {},
+    "historicalUnpublishedNfoCount": 48,
+    "historicalEvidenceNote": "Historical Task 24C/REQ-13 baseline tracked 48 unpublished NFOs (including 11 with unknown launch dates); no NFO holdings are fabricated prior to official AMC first monthly portfolio publication."
+  }
+}

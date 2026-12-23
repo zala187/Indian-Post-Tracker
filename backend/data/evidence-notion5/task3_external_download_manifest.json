@@ -1,0 +1,6 @@
+{
+  "generatedAt": "2026-12-20T12:07:29.878Z",
+  "directSpreadsheetAmcsFound": 0,
+  "downloads": [],
+  "note": "Zero zero-verified AMC portals exposed direct static .xlsx/.xls download links via respectful non-bypass HTTP fetch (all were SPA/WAF/404/network-gated)."
+}

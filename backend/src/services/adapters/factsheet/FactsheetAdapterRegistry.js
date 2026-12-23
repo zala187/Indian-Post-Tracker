@@ -14,6 +14,7 @@ import { SamcoFactsheetAdapter, SAMCO_DEFAULT_KIM_PATH, SAMCO_EXPECTED_SHA256 } 
 import { ZerodhaFactsheetAdapter, ZERODHA_DEFAULT_SID_PATH, ZERODHA_EXPECTED_SHA256 } from './ZerodhaFactsheetAdapter.js';
 import { CapitalmindFactsheetAdapter, CAPITALMIND_DEFAULT_SID_PATH, CAPITALMIND_EXPECTED_SHA256 } from './CapitalmindFactsheetAdapter.js';
 import { MonarchFactsheetAdapter, MONARCH_DEFAULT_SID_PATH, MONARCH_EXPECTED_SHA256 } from './MonarchFactsheetAdapter.js';
+import { NipponFactsheetAdapter, NIPPON_DEFAULT_SID_PATH, NIPPON_EXPECTED_SHA256 } from './NipponFactsheetAdapter.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -123,12 +124,11 @@ export const PILOT_SCHEME_DEFINITIONS = [
     amcCode: 'nippon-mf',
     amcName: 'Nippon Life India Asset Management Limited',
     schemeName: 'Nippon India Corporate Bond Fund',
-    adapterClass: null,
-    status: 'PENDING_SID_VERIFICATION',
-    evidenceType: 'SECONDARY_PRODUCT_NOTE_ONLY',
-    defaultSourcePath: path.resolve(process.cwd(), 'backend/data/evidence-task6/nippon_corp_bond_product_note.pdf'),
-    expectedSha256: '7108ff133a8b9fe113df2950a9b4250b161751e4db07ed5b13b6fed66dcf488b',
-    blockerReason: 'Primary statutory Scheme Information Document (SID) cross-reference pending. Secondary Product Note retained in isolated evidence. Adapter execution blocked until statutory SID is verified.'
+    adapterClass: NipponFactsheetAdapter,
+    status: 'ACTIVE',
+    evidenceType: 'PRIMARY_SID',
+    defaultSourcePath: NIPPON_DEFAULT_SID_PATH,
+    expectedSha256: NIPPON_EXPECTED_SHA256
   }
 ];
 

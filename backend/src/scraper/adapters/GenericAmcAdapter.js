@@ -1,5 +1,6 @@
 // Generic AMC Adapter for Registered Indian Asset Management Companies
 import { BaseAmcAdapter } from './BaseAmcAdapter.js';
+import { downloadAmcDisclosure } from '../genericDisclosureDownloader.js';
 
 export class GenericAmcAdapter extends BaseAmcAdapter {
   constructor(amcMeta = {}) {
@@ -13,6 +14,38 @@ export class GenericAmcAdapter extends BaseAmcAdapter {
       primaryFileName: amcMeta.fileName || null,
       defaultReportingDate: '2026-09-30',
     });
+  }
+
+  /**
+   * Explicit download/refresh operation for ACTIVE_DISCLOSURE generic AMC sources.
+   * Never called automatically during resolveScheme().
+   */
+  async downloadDisclosure(options = {}) {
+    const result = await downloadAmcDisclosure(
+      {
+        code: this.amcCode,
+        name: this.amcName,
+        portalUrl: this.portalUrl,
+        disclosureUrl: this.disclosureUrl,
+        format: this.format,
+        status: this.status,
+        fileName: this.primaryFileName,
+      },
+      {
+        disclosuresDir: options.disclosuresDir || this.getDisclosuresDir(),
+        ...options,
+      }
+    );
+
+    if (
+      (result.status === 'DOWNLOADED_AND_VALIDATED' || result.status === 'SKIPPED_EXISTING_FILE') &&
+      result.fileName &&
+      !this.primaryFileName
+    ) {
+      this.primaryFileName = result.fileName;
+    }
+
+    return result;
   }
 
   async resolveScheme(schemeCode, prisma) {

@@ -1,0 +1,59 @@
+﻿PASS: 1. Approve-ready primary record classifies as VERIFIED_AWAITING_HUMAN_APPROVAL
+PASS: 2. Helios STG-152137-7 and conflict/stale records classify as HOLD_SOURCE_CONFLICT
+PASS: 3. Mismatch records classify as REJECT_MISMATCH_DETECTED
+PASS: 4. Explicit verificationClassification.bucket is preserved
+PASS: 5. POST /approve blocks accidental approval of HOLD_SOURCE_CONFLICT record STG-152137-7
+
+Summary: 5 passed, 0 failed
+PASS: 1. Official-source URL validation allows HTTPS AMC/SEBI and blocks untrusted/HTTP
+PASS: 2. Rejects non-statutory product note for scheme 109472
+PASS: 3. Rejects invalid PDF header and SHA-256 mismatch
+PASS: 4. Rejects scheme identity mismatch
+PASS: 5. Valid primary SID stages as PENDING_APPROVAL with SHA-256 provenance and never auto-approves
+PASS: 8. Stale document exceeding maxAgeDays is quarantined
+
+Summary: 6 passed, 0 failed
+PASS: 1. CORS allows localhost and rejects arbitrary untrusted origin
+PASS: 2. RBAC parses Bearer case-insensitively and fails closed on bad token
+PASS: 3. GET /api/funds returns 400 on duplicate array sort_by and invalid portfolio_status
+PASS: 4. GET /api/securities rejects invalid query params with 400
+PASS: 5. GET /api/sync-logs rejects invalid status enum and page parameter
+PASS: 6. POST /api/admin/metadata/reject/:id enforces auth, ID format, and mandatory reason
+PASS: 7. RBAC fails closed when no server secret is configured
+
+Summary: 7 passed, 0 failed
+================================================================
+ TASK 17: SECURE METADATA APPROVAL & PROMOTION TEST SUITE       
+ Enforcing 7 Statutory Safety Gates & Server-Side RBAC          
+================================================================
+
+
+--- 1. SERVER-SIDE RBAC & FAIL-CLOSED AUTHENTICATION TESTS ---
+✓ PASS [1]: RBAC: Fails closed when no server key is configured in environment
+✓ PASS [2]: RBAC: Rejects anonymous request missing Authorization header
+✓ PASS [3]: RBAC: Rejects invalid or forged token via constant-time comparison
+✓ PASS [4]: RBAC: Successfully verifies authentic compliance officer credentials
+
+--- 2. PROMOTION SERVICE STATUTORY 7-GATE SAFETY TESTS ---
+✓ PASS [5]: Gate 3: Rejects invalid, bulk, array or wildcard staging ID
+✓ PASS [6]: Gate 2: Rejects anonymous or unverified reviewer context
+✓ PASS [7]: Gate 1: Rejects promotion when staging status is PENDING_APPROVAL
+✓ PASS [8]: Gate 4: Rejects scheme when portfolioStatus is PORTFOLIO_UNAVAILABLE
+✓ PASS [9]: Gate 5: Rejects secondary promotional collateral (e.g. Product Note)
+✓ PASS [10]: Gate 6: Rejects quarantined duplicate records
+✓ PASS [11]: Gate 7: Dry-Run evaluates all gates without executing DB writes
+✓ PASS [12]: Gate 7: Transaction Rollback on failure preserves state
+
+================================================================
+ ALL 12 OF 12 TESTS PASSED CLEANLY!
+ All 7 Statutory Safety Gates & Server-Side RBAC Fully Enforced
+ Zero Production Mutations | Isolated Staging Preserved
+================================================================
+PASS: 1. getComplianceConfigStatus reports unconfigured safely without exposing secrets
+PASS: 2. Signed review token rejects expired and replayed tokens while accepting fresh single-use token
+PASS: 3. Promotion gate blocks HOLD_SOURCE_CONFLICT and REJECT_MISMATCH_DETECTED even if status is APPROVED
+PASS: 4. Promotion gate normalizes PRIMARY_SID/sourceSha256/extracted and preserves non-null DB fields
+PASS: 5. Duplicate/conflicting decisions are rejected safely on /approve and /reject
+PASS: 6. All 19 pending records in staging have canonical evidence and 18/1 split
+
+Summary: 6 passed, 0 failed

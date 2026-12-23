@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-20T12:26:25.000Z",
+  "backupFile": "D:\\MFTracker_Backups\\mf_tracker_PG18_2026-12-03.backup",
+  "backupBytes": 1674479,
+  "backupSha256": "783fa67cdc523b84de1e24ae2f5c0dcf17860777eabc13b9e772a65bb45b60d1",
+  "backupExists": true,
+  "archiveIntegrityVerified": true,
+  "archiveFormat": "PostgreSQL 18.6 custom gzip (97 TOC entries)",
+  "retainedRestoreDb": {
+    "name": "mf_tracker_restore_test_20261203",
+    "owner": "postgres",
+    "size": "31 MB",
+    "preservedUntouched": true
+  },
+  "newDisposableRestoreAttempt": {
+    "status": "BLOCKED",
+    "reason": "mf_isolated_dev lacks CREATEDB/SUPERUSER privileges (rolcreatedb=false, rolsuper=false) and ISOLATED_OWNER_DATABASE_URL failed authentication on localhost:5435; password resets prohibited."
+  },
+  "productionWritesExecuted": 0
+}

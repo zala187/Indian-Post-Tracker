@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-20T12:11:34.390Z",
+  "amcCode": "dsp-mf",
+  "stats": {
+    "total": 361,
+    "verified": 345,
+    "unavailable": 16
+  },
+  "downloads": [
+    {
+      "url": "https://www.dspim.com/media/pages/mandatory-disclosures/portfolio-disclosures/b1bcdfd489-1775749401/monthend-portfolio-31march2026.zip",
+      "filePath": "backend/data/evidence-notion5/downloads/dsp_mar_2026.zip",
+      "httpStatus": 200,
+      "bytes": 983636,
+      "magic": "504b0304",
+      "sha256": "454b502f4419cb49aa41c91e7238eaeacf3f5c2656a6d40150a614e728e57a50",
+      "reportingMonth": "2026-03-31",
+      "status": "DOWNLOADED_HISTORICAL_ARCHIVE_NOT_PROMOTED_OVER_SEP_OCT_2026"
+    }
+  ],
+  "isolatedWrites": 0,
+  "productionWrites": 0
+}

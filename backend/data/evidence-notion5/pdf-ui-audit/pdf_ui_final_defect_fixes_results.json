@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-12-22T07:46:34.981Z",
+  "database": "mf_tracker_task4_isolated",
+  "tests": {
+    "test9_holdings_search": {
+      "totalRowsBefore": 104,
+      "matchRows": 3,
+      "matchedHdfcBank": true,
+      "emptyStateShown": true,
+      "restoredRows": 104,
+      "restoredEqualsInitial": true,
+      "pass": true
+    },
+    "test12_underlying_mf": {
+      "brokenNetflixLink": false,
+      "netflixNoSchemeBadge": true,
+      "liquidFundHref": "/funds/143269",
+      "liquidLoaded": {
+        "resolvedRoute": "/funds/143269",
+        "hasLiquidFundName": true,
+        "hasBackToAllFunds": true,
+        "hasNotFound": false
+      },
+      "pass": true
+    },
+    "test15_retry_mocked": {
+      "confirmAppeared": true,
+      "afterCancelCount": 0,
+      "countAfterDoubleClick": 1,
+      "duplicateClickPrevented": true,
+      "successFeedbackShown": true,
+      "errorFeedbackShown": true,
+      "btnReenabledAfterError": true,
+      "totalInterceptedCalls": 2,
+      "productionCalled": false,
+      "pass": true
+    }
+  },
+  "screenshots": [
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen2_fund_detail_mobile.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen2_fund_detail_tablet.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen3_stock_crossholding_mobile.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen3_stock_crossholding_tablet.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen4_monthly_sync_mobile.png",
+    "c:\\Users\\zalam\\OneDrive\\Documents\\Anti\\Indian-Post-Tracker\\backend\\data\\evidence-notion5\\pdf-ui-audit\\screen4_monthly_sync_tablet.png"
+  ],
+  "consoleErrors": [],
+  "failedRequests": [
+    {
+      "url": "http://127.0.0.1:5173/api/sync-logs/retry",
+      "status": 500
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-20T13:50:00.000Z",
+  "branch": "backup-before-prisma-fix",
+  "task": "Task 5 — PostgreSQL Backup Restore Verification",
+  "finalStatus": "IN PROGRESS",
+  "blockerType": "EXTERNAL_DBA_AUTHORIZATION",
+  "backup": {
+    "path": "D:\\MFTracker_Backups\\mf_tracker_PG18_2026-12-03.backup",
+    "sizeBytes": 1674479,
+    "sha256": "783fa67cdc523b84de1e24ae2f5c0dcf17860777eabc13b9e772a65bb45b60d1",
+    "singleAssetTypeEntryInToc": true
+  },
+  "template1Clean": true,
+  "protectedDatabasesUntouched": [
+    "mf_tracker",
+    "mf_tracker_restore_test_20261203",
+    "mf_tracker_disposable_restore_20261220",
+    "mf_tracker_restore_proof_20261220",
+    "mf_tracker_restore_final_20261220"
+  ],
+  "authorizationStatus": {
+    "postgresCreatedb": true,
+    "mfIsolatedDevCreatedb": false,
+    "isolatedOwnerAuthResult": "FAILED (invalid postgres credentials on localhost:5435)"
+  },
+  "dbaScriptPath": "backend/data/evidence-notion5/run_task5_fresh_restore.ps1",
+  "freshRestoreExecuted": false,
+  "freshRestoreExitCode": null
+}

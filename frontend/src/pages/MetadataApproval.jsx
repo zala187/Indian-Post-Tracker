@@ -20,27 +20,54 @@ import { TableSkeleton, CardSkeleton } from '../components/LoadingSkeleton';
 import ErrorMessage from '../components/ErrorMessage';
 
 export default function MetadataApproval() {
-  const [token, setToken] = useState(() => localStorage.getItem('compliance_auth_token') || '');
-  const [savedToken, setSavedToken] = useState(() => localStorage.getItem('compliance_auth_token') || '');
+  const [token, setToken] = useState(() => {
+    localStorage.removeItem('compliance_auth_token');
+    return sessionStorage.getItem('compliance_auth_token') || '';
+  });
+  const [savedToken, setSavedToken] = useState(() => sessionStorage.getItem('compliance_auth_token') || '');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [pendingRecords, setPendingRecords] = useState([]);
   const [selectedRecord, setSelectedRecord] = useState(null);
   const [detailLoading, setDetailLoading] = useState(false);
   const [activeTab, setActiveTab] = useState('list'); // 'list' | 'detail'
+  const [queueFilter, setQueueFilter] = useState('ALL'); // 'ALL' | 'VERIFIED_AWAITING_HUMAN_APPROVAL' | 'HOLD_SOURCE_CONFLICT' | 'REJECT_MISMATCH_DETECTED'
   const [reviewNotes, setReviewNotes] = useState('');
   const [actionSuccess, setActionSuccess] = useState(null);
   const [actionError, setActionError] = useState(null);
   const [executingAction, setExecutingAction] = useState(false);
   const [dryRunResult, setDryRunResult] = useState(null);
 
+  const getBucket = (r) => r?.verificationClassification?.bucket || 'VERIFIED_AWAITING_HUMAN_APPROVAL';
+  const bucketCounts = {
+    ALL: pendingRecords.length,
+    VERIFIED_AWAITING_HUMAN_APPROVAL: pendingRecords.filter((r) => getBucket(r) === 'VERIFIED_AWAITING_HUMAN_APPROVAL').length,
+    HOLD_SOURCE_CONFLICT: pendingRecords.filter((r) => getBucket(r) === 'HOLD_SOURCE_CONFLICT').length,
+    REJECT_MISMATCH_DETECTED: pendingRecords.filter((r) => getBucket(r) === 'REJECT_MISMATCH_DETECTED').length,
+  };
+  const filteredPendingRecords = queueFilter === 'ALL'
+    ? pendingRecords
+    : pendingRecords.filter((r) => getBucket(r) === queueFilter);
+
   const authHeaders = savedToken ? { Authorization: `Bearer ${savedToken}` } : {};
 
   const handleSaveToken = (e) => {
     e.preventDefault();
-    localStorage.setItem('compliance_auth_token', token);
-    setSavedToken(token);
-    setActionSuccess('Compliance credentials configured.');
+    const trimmed = token.trim();
+    localStorage.removeItem('compliance_auth_token');
+    if (!trimmed) {
+      sessionStorage.removeItem('compliance_auth_token');
+      setSavedToken('');
+      setPendingRecords([]);
+      setSelectedRecord(null);
+      setActiveTab('list');
+      setActionSuccess('Compliance credentials cleared.');
+      setTimeout(() => setActionSuccess(null), 3000);
+      return;
+    }
+    sessionStorage.setItem('compliance_auth_token', trimmed);
+    setSavedToken(trimmed);
+    setActionSuccess('Compliance credentials configured for this session.');
     setTimeout(() => setActionSuccess(null), 3000);
   };
 
@@ -101,6 +128,32 @@ export default function MetadataApproval() {
       fetchPending();
     } catch (err) {
       setActionError(err.message || 'Approval failed.');
+    } finally {
+      setExecutingAction(false);
+    }
+  };
+
+  const handleReject = async () => {
+    if (!selectedRecord?.record?.id) return;
+    const reason = reviewNotes.trim();
+    if (!reason) {
+      setActionError('Please enter a rejection reason in Review Notes before rejecting.');
+      return;
+    }
+    setExecutingAction(true);
+    setActionError(null);
+    setActionSuccess(null);
+    try {
+      await api.rejectMetadata(
+        selectedRecord.record.id,
+        { reason },
+        authHeaders
+      );
+      setActionSuccess(`Record ${selectedRecord.record.id} REJECTED by compliance reviewer.`);
+      handleSelectRecord(selectedRecord.record.id);
+      fetchPending();
+    } catch (err) {
+      setActionError(err.message || 'Rejection failed.');
     } finally {
       setExecutingAction(false);
     }
@@ -249,6 +302,28 @@ export default function MetadataApproval() {
             </button>
           </div>
 
+          <div className="flex flex-wrap gap-2">
+            {[
+              { id: 'ALL', label: `All Pending (${bucketCounts.ALL})` },
+              { id: 'VERIFIED_AWAITING_HUMAN_APPROVAL', label: `Approve-Ready (${bucketCounts.VERIFIED_AWAITING_HUMAN_APPROVAL})` },
+              { id: 'HOLD_SOURCE_CONFLICT', label: `HOLD Source Conflict (${bucketCounts.HOLD_SOURCE_CONFLICT})` },
+              { id: 'REJECT_MISMATCH_DETECTED', label: `Reject Mismatch (${bucketCounts.REJECT_MISMATCH_DETECTED})` },
+            ].map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setQueueFilter(tab.id)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition ${
+                  queueFilter === tab.id
+                    ? 'bg-indigo-600 text-white border-indigo-600'
+                    : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+
           {loading ? (
             <TableSkeleton rows={4} cols={5} />
           ) : error ? (
@@ -256,12 +331,12 @@ export default function MetadataApproval() {
               message={error.message || 'Failed to load pending records'}
               onRetry={fetchPending}
             />
-          ) : pendingRecords.length === 0 ? (
+          ) : filteredPendingRecords.length === 0 ? (
             <div className="p-8 text-center bg-white border border-slate-200 rounded-2xl">
               <CheckCircle className="w-10 h-10 text-emerald-500 mx-auto mb-2" />
               <p className="text-sm font-semibold text-slate-900">Queue is Clear</p>
               <p className="text-xs text-slate-500 mt-1">
-                No staging records currently in PENDING_APPROVAL status.
+                No staging records match the selected classification filter.
               </p>
             </div>
           ) : (
@@ -279,7 +354,7 @@ export default function MetadataApproval() {
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">
-                  {pendingRecords.map((r) => (
+                  {filteredPendingRecords.map((r) => (
                     <tr key={r.id} className="hover:bg-slate-50/70 transition">
                       <td className="py-3 px-4 font-mono font-bold text-indigo-700">
                         {r.id}
@@ -495,10 +570,25 @@ export default function MetadataApproval() {
                     {/* Action 1: Approve */}
                     <button
                       onClick={handleApprove}
-                      disabled={executingAction || selectedRecord.record.reviewStatus === 'APPROVED' || selectedRecord.record.reviewStatus === 'PROMOTED_TO_PRODUCTION'}
+                      disabled={
+                        executingAction ||
+                        selectedRecord.record.reviewStatus === 'APPROVED' ||
+                        selectedRecord.record.reviewStatus === 'PROMOTED_TO_PRODUCTION' ||
+                        selectedRecord.record.verificationClassification?.bucket === 'HOLD_SOURCE_CONFLICT' ||
+                        selectedRecord.record.verificationClassification?.bucket === 'REJECT_MISMATCH_DETECTED'
+                      }
                       className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-semibold text-xs rounded-xl shadow-sm transition"
                     >
                       {selectedRecord.record.reviewStatus === 'APPROVED' ? 'Approved ✓' : 'Approve Record'}
+                    </button>
+
+                    {/* Action 1b: Reject */}
+                    <button
+                      onClick={handleReject}
+                      disabled={executingAction || selectedRecord.record.reviewStatus === 'REJECTED' || selectedRecord.record.reviewStatus === 'PROMOTED_TO_PRODUCTION'}
+                      className="px-4 py-2 bg-rose-600 hover:bg-rose-700 disabled:opacity-50 text-white font-semibold text-xs rounded-xl shadow-sm transition"
+                    >
+                      {selectedRecord.record.reviewStatus === 'REJECTED' ? 'Rejected' : 'Reject Record'}
                     </button>
 
                     {/* Action 2: Dry Run */}
