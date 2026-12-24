@@ -95,34 +95,39 @@ export default function FundExplorer() {
   // Raw data from API
   const [allFetchedFunds, setAllFetchedFunds] = useState([]);
   const [amcList, setAmcList] = useState([]);
-  const [categoryCounts, setCategoryCounts] = useState({
-    all: 14430,
-    equity: 2861,
-    debt: 3441,
-    hybrid: 1049,
-    fof: 779,
-  });
+  const [categoryCounts, setCategoryCounts] = useState({});
+  const [metadataError, setMetadataError] = useState(null);
   const [pagination, setPagination] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  // Load dynamic AMC list
-  useEffect(() => {
-    api.getAmcs().then((res) => {
-      if (res?.data) {
-        setAmcList(res.data);
-      }
-    }).catch(() => {});
+  // Load dynamic AMC list and category counts (surface errors cleanly instead of swallowing)
+  const loadFilterMetadata = useCallback(async () => {
+    setMetadataError(null);
+    const errors = [];
+    const [amcsResult, catsResult] = await Promise.allSettled([
+      api.getAmcs(),
+      api.getCategories(),
+    ]);
+    if (amcsResult.status === 'fulfilled' && amcsResult.value?.data) {
+      setAmcList(amcsResult.value.data);
+    } else {
+      errors.push('AMC list');
+    }
+    if (catsResult.status === 'fulfilled' && catsResult.value?.data) {
+      setCategoryCounts(catsResult.value.data);
+    } else {
+      setCategoryCounts({});
+      errors.push('category counts');
+    }
+    if (errors.length > 0) {
+      setMetadataError(`Failed to load ${errors.join(' and ')}.`);
+    }
   }, []);
 
-  // Load dynamic category counts
   useEffect(() => {
-    api.getCategories().then((res) => {
-      if (res?.data) {
-        setCategoryCounts(res.data);
-      }
-    }).catch(() => {});
-  }, []);
+    loadFilterMetadata();
+  }, [loadFilterMetadata]);
 
   // Active filters count badge
   const activeFiltersCount = useMemo(() => {
@@ -245,11 +250,13 @@ export default function FundExplorer() {
   }, [pagination, viewedAumSum]);
 
   const avgExpenseRatio = useMemo(() => {
-    const valid = displayedFunds.filter((f) => f.expenseRatio !== null && !isNaN(f.expenseRatio));
-    if (valid.length === 0) return null;
-    const sum = valid.reduce((acc, f) => acc + Number(f.expenseRatio), 0);
-    return (sum / valid.length).toFixed(2);
-  }, [displayedFunds]);
+    if (pagination && pagination.avgExpenseRatio !== undefined) {
+      return pagination.avgExpenseRatio !== null && !isNaN(pagination.avgExpenseRatio)
+        ? Number(pagination.avgExpenseRatio).toFixed(2)
+        : null;
+    }
+    return null;
+  }, [pagination]);
 
   // Detect if current search query matches an official AMFI duplicate ISIN
   const activeDuplicateSearch = useMemo(() => {
@@ -358,7 +365,7 @@ export default function FundExplorer() {
             </span>
           </div>
           <p className="text-[11px] text-slate-400 mt-1.5 font-medium">
-            {avgExpenseRatio !== null ? 'Disclosed direct TER average' : 'TER pending disclosure'}
+            {avgExpenseRatio !== null ? 'Filtered schemes average TER' : 'TER pending disclosure'}
           </p>
         </div>
 
@@ -507,7 +514,7 @@ export default function FundExplorer() {
                 onChange={(e) => updateQuery({ amc: e.target.value, page: 1 })}
                 className="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-xs text-slate-700 focus:outline-none focus:border-blue-500 shadow-xs"
               >
-                <option value="">All AMCs ({amcList.length || 56})</option>
+                <option value="">All AMCs{amcList.length > 0 ? ` (${amcList.length})` : ''}</option>
                 {amcList.map((amc) => (
                   <option key={amc.code || amc.id} value={amc.code}>
                     {amc.name} ({amc.schemeCount})
@@ -617,7 +624,14 @@ export default function FundExplorer() {
         )}
       </div>
 
-      {/* 5. Error state */}
+      {/* 5. Error states */}
+      {metadataError && (
+        <ErrorMessage
+          title="Filter metadata unavailable"
+          message={metadataError}
+          onRetry={loadFilterMetadata}
+        />
+      )}
       {error && <ErrorMessage title="Failed to load funds" message={error} onRetry={loadFunds} />}
 
       {/* AMFI Duplicate ISIN Search Disambiguation Banner */}

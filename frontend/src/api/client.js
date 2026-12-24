@@ -1,5 +1,5 @@
 // API Client for India Mutual Fund Portfolio Tracker Backend
-const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+const API_BASE_URL = (import.meta.env && import.meta.env.VITE_API_URL) || '/api';
 
 /**
  * Helper to build query parameter strings safely.
@@ -31,7 +31,17 @@ async function fetchJson(endpoint, options = {}) {
       headers,
     });
 
-    const data = await res.json().catch(() => null);
+    const rawText = await res.text();
+    let data = null;
+    let isValidJson = false;
+    if (rawText) {
+      try {
+        data = JSON.parse(rawText);
+        isValidJson = true;
+      } catch {
+        isValidJson = false;
+      }
+    }
 
     if (!res.ok) {
       const errorMessage =
@@ -43,6 +53,15 @@ async function fetchJson(endpoint, options = {}) {
       error.code = data?.error?.code || 'API_ERROR';
       error.data = data;
       throw error;
+    }
+
+    if (!isValidJson || data === null) {
+      const parseError = new Error(
+        `API returned an unexpected non-JSON response for ${endpoint}. Please verify API routing.`
+      );
+      parseError.statusCode = res.status;
+      parseError.code = 'INVALID_JSON_RESPONSE';
+      throw parseError;
     }
 
     return data;

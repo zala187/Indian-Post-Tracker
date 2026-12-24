@@ -20,12 +20,10 @@ const ASSET_TYPE_LABELS = {
 };
 
 /**
- * Safely resolves fund IDs ordered by true scheme-family AUM.
- * Evaluates the shared umbrella scheme corpus across all companion plans
- * so that plans without independently reported AUM are correctly sorted
- * alongside their primary family scheme.
+ * Builds shared SQL filter conditions matching Prisma `listFunds` semantics.
+ * AUM filters evaluate the effective displayed corpus: COALESCE(fam.family_aum, m.aum_crores).
  */
-async function getFamilyAumOrderedIds(query, sortOrder, skip, limit) {
+function buildSqlFilterConditions(query) {
   const conditions = [];
 
   if (query.search && query.search.trim()) {
@@ -35,7 +33,7 @@ async function getFamilyAumOrderedIds(query, sortOrder, skip, limit) {
 
   if (query.amc && query.amc.trim()) {
     const amc = query.amc.trim();
-    conditions.push(Prisma.sql`(a.code ILIKE ${amc} OR a.name ILIKE ${'%' + amc + '%'})`);
+    conditions.push(Prisma.sql`(LOWER(a.code) = LOWER(${amc}) OR a.name ILIKE ${'%' + amc + '%'})`);
   }
 
   if (query.category && query.category.trim()) {
@@ -67,29 +65,105 @@ async function getFamilyAumOrderedIds(query, sortOrder, skip, limit) {
     conditions.push(Prisma.sql`m.expense_ratio <= ${Number(query.max_expense_ratio)}`);
   }
 
-  const whereClause = conditions.length > 0
-    ? Prisma.sql`WHERE ${Prisma.join(conditions, ' AND ')}`
-    : Prisma.empty;
+  const hasConditions = conditions.length > 0;
+  return {
+    hasConditions,
+    whereClause: hasConditions
+      ? Prisma.sql`WHERE ${Prisma.join(conditions, ' AND ')}`
+      : Prisma.empty,
+  };
+}
 
-  const orderClause = sortOrder === 'asc' ? Prisma.sql`ASC NULLS LAST` : Prisma.sql`DESC NULLS LAST`;
+/**
+ * Safely resolves fund IDs, total count, and avg TER using the shared family-AUM CTE.
+ * Ensures sorting, effective-AUM filtering, count, and pagination use identical predicates.
+ */
+async function queryFundsWithFamilyCte(query, sortByParam, sortOrder, skip, limit) {
+  const { hasConditions, whereClause } = buildSqlFilterConditions(query);
+  const dir = sortOrder === 'asc' ? Prisma.sql`ASC` : Prisma.sql`DESC`;
+  const dirNullsLast = sortOrder === 'asc' ? Prisma.sql`ASC NULLS LAST` : Prisma.sql`DESC NULLS LAST`;
 
-  const rows = await prisma.$queryRaw`
+  let primaryOrder;
+  switch (sortByParam) {
+    case 'family_aum':
+      primaryOrder = Prisma.sql`COALESCE(fam.family_aum, m.aum_crores) ${dirNullsLast}`;
+      break;
+    case 'aum':
+      primaryOrder = Prisma.sql`m.aum_crores ${dirNullsLast}`;
+      break;
+    case 'expense_ratio':
+      primaryOrder = Prisma.sql`m.expense_ratio ${dirNullsLast}`;
+      break;
+    case 'nav':
+      primaryOrder = Prisma.sql`m.latest_nav ${dirNullsLast}`;
+      break;
+    case 'name':
+      primaryOrder = Prisma.sql`m.scheme_name ${dir}`;
+      break;
+    case 'code':
+      primaryOrder = Prisma.sql`m.scheme_code ${dir}`;
+      break;
+    default:
+      primaryOrder = Prisma.sql`m.aum_crores ${dirNullsLast}`;
+  }
+
+  const secondaryParts = [];
+  if (sortByParam !== 'name') secondaryParts.push(Prisma.sql`m.scheme_name ASC`);
+  if (sortByParam !== 'code') secondaryParts.push(Prisma.sql`m.scheme_code ASC`);
+  secondaryParts.push(Prisma.sql`m.id ASC`);
+  const orderByClause = Prisma.sql`${primaryOrder}, ${Prisma.join(secondaryParts, ', ')}`;
+
+  const famCte = Prisma.sql`
     WITH fam AS (
       SELECT amc_id, scheme_name, MAX(aum_crores) AS family_aum
       FROM mutual_funds
       WHERE portfolio_status = 'PORTFOLIO_VERIFIED'
       GROUP BY amc_id, scheme_name
     )
-    SELECT m.id
-    FROM mutual_funds m
-    LEFT JOIN amcs a ON a.id = m.amc_id
-    LEFT JOIN fam ON fam.amc_id = m.amc_id AND fam.scheme_name = m.scheme_name AND m.portfolio_status = 'PORTFOLIO_VERIFIED'
-    ${whereClause}
-    ORDER BY COALESCE(fam.family_aum, m.aum_crores) ${orderClause}, m.scheme_name ASC, m.id ASC
-    LIMIT ${limit} OFFSET ${skip};
   `;
 
-  return rows.map((r) => r.id);
+  const [idRows, aggRows, famRows] = await Promise.all([
+    prisma.$queryRaw`
+      ${famCte}
+      SELECT m.id
+      FROM mutual_funds m
+      LEFT JOIN amcs a ON a.id = m.amc_id
+      LEFT JOIN fam ON fam.amc_id = m.amc_id AND fam.scheme_name = m.scheme_name AND m.portfolio_status = 'PORTFOLIO_VERIFIED'
+      ${whereClause}
+      ORDER BY ${orderByClause}
+      LIMIT ${limit} OFFSET ${skip};
+    `,
+    prisma.$queryRaw`
+      ${famCte}
+      SELECT COUNT(*)::int AS total, AVG(m.expense_ratio) AS avg_ter
+      FROM mutual_funds m
+      LEFT JOIN amcs a ON a.id = m.amc_id
+      LEFT JOIN fam ON fam.amc_id = m.amc_id AND fam.scheme_name = m.scheme_name AND m.portfolio_status = 'PORTFOLIO_VERIFIED'
+      ${whereClause};
+    `,
+    prisma.$queryRaw`
+      ${famCte}
+      SELECT DISTINCT m.amc_id, m.scheme_name, COALESCE(fam.family_aum, 0) AS family_aum
+      FROM mutual_funds m
+      LEFT JOIN amcs a ON a.id = m.amc_id
+      LEFT JOIN fam ON fam.amc_id = m.amc_id AND fam.scheme_name = m.scheme_name AND m.portfolio_status = 'PORTFOLIO_VERIFIED'
+      ${whereClause}
+      ${hasConditions ? Prisma.sql`AND m.portfolio_status = 'PORTFOLIO_VERIFIED'` : Prisma.sql`WHERE m.portfolio_status = 'PORTFOLIO_VERIFIED'`};
+    `,
+  ]);
+
+  const orderedIds = idRows.map((r) => r.id);
+  const total = Number(aggRows[0]?.total || 0);
+  const rawAvgTer = aggRows[0]?.avg_ter;
+  const avgExpenseRatio = rawAvgTer !== null && rawAvgTer !== undefined && !isNaN(Number(rawAvgTer))
+    ? Math.round(Number(rawAvgTer) * 100) / 100
+    : null;
+  const totalVerifiedFamilies = famRows.length;
+  const totalFilteredFamilyAumCrores = Math.round(
+    famRows.reduce((acc, g) => acc + Number(g.family_aum || 0), 0) * 10000
+  ) / 10000;
+
+  return { orderedIds, total, avgExpenseRatio, totalVerifiedFamilies, totalFilteredFamilyAumCrores };
 }
 
 export async function listFunds(query = {}) {
@@ -194,66 +268,99 @@ export async function listFunds(query = {}) {
     ...secondarySort,
   ];
 
-  // Filtered verified groups promise: If filtering for unverified status, verified groups is empty
-  const filteredVerifiedGroupsPromise =
-    where.portfolioStatus && where.portfolioStatus !== 'PORTFOLIO_VERIFIED'
-      ? Promise.resolve([])
-      : prisma.mutualFund.groupBy({
-          by: ['amcId', 'schemeName'],
-          where: {
-            ...where,
-            portfolioStatus: 'PORTFOLIO_VERIFIED',
-          },
-        });
+  const useFamilyCte =
+    sortByParam === 'family_aum' ||
+    query.min_aum !== undefined ||
+    query.max_aum !== undefined;
 
-  let recordsPromise;
-  if (sortByParam === 'family_aum') {
-    recordsPromise = (async () => {
-      const orderedIds = await getFamilyAumOrderedIds(query, sortOrder, skip, limit);
-      if (orderedIds.length === 0) return [];
+  let total;
+  let records;
+  let totalFilteredFamilyAumCrores;
+  let totalVerifiedFamilies;
+  let avgExpenseRatio;
+  let familyAumMap;
+
+  if (useFamilyCte) {
+    const [cteRes, allVerifiedGroups] = await Promise.all([
+      queryFundsWithFamilyCte(query, sortByParam, sortOrder, skip, limit),
+      prisma.mutualFund.groupBy({
+        by: ['amcId', 'schemeName'],
+        where: { portfolioStatus: 'PORTFOLIO_VERIFIED' },
+        _max: { aumCrores: true },
+      }),
+    ]);
+
+    total = cteRes.total;
+    totalFilteredFamilyAumCrores = cteRes.totalFilteredFamilyAumCrores;
+    totalVerifiedFamilies = cteRes.totalVerifiedFamilies;
+    avgExpenseRatio = cteRes.avgExpenseRatio;
+    familyAumMap = new Map(
+      allVerifiedGroups.map((g) => [`${g.amcId}:::${g.schemeName}`, Number(g._max.aumCrores || 0)])
+    );
+
+    if (cteRes.orderedIds.length === 0) {
+      records = [];
+    } else {
+      const orderPos = new Map(cteRes.orderedIds.map((id, idx) => [id, idx]));
       const fetched = await prisma.mutualFund.findMany({
-        where: { id: { in: orderedIds } },
+        where: { id: { in: cteRes.orderedIds } },
         include: { amc: true },
       });
-      return fetched.sort((a, b) => orderedIds.indexOf(a.id) - orderedIds.indexOf(b.id));
-    })();
+      records = fetched.sort((a, b) => (orderPos.get(a.id) ?? 0) - (orderPos.get(b.id) ?? 0));
+    }
   } else {
-    recordsPromise = prisma.mutualFund.findMany({
-      where,
-      include: {
-        amc: true,
-      },
-      orderBy,
-      skip,
-      take: limit,
-    });
+    // Filtered verified groups promise: If filtering for unverified status, verified groups is empty
+    const filteredVerifiedGroupsPromise =
+      where.portfolioStatus && where.portfolioStatus !== 'PORTFOLIO_VERIFIED'
+        ? Promise.resolve([])
+        : prisma.mutualFund.groupBy({
+            by: ['amcId', 'schemeName'],
+            where: {
+              ...where,
+              portfolioStatus: 'PORTFOLIO_VERIFIED',
+            },
+          });
+
+    const [t, r, allVerifiedGroups, filteredVerifiedGroups, terAgg] = await Promise.all([
+      prisma.mutualFund.count({ where }),
+      prisma.mutualFund.findMany({
+        where,
+        include: { amc: true },
+        orderBy,
+        skip,
+        take: limit,
+      }),
+      prisma.mutualFund.groupBy({
+        by: ['amcId', 'schemeName'],
+        where: { portfolioStatus: 'PORTFOLIO_VERIFIED' },
+        _max: { aumCrores: true },
+      }),
+      filteredVerifiedGroupsPromise,
+      prisma.mutualFund.aggregate({
+        where,
+        _avg: { expenseRatio: true },
+      }),
+    ]);
+
+    total = t;
+    records = r;
+    familyAumMap = new Map(
+      allVerifiedGroups.map((g) => [`${g.amcId}:::${g.schemeName}`, Number(g._max.aumCrores || 0)])
+    );
+    totalFilteredFamilyAumCrores = Math.round(
+      filteredVerifiedGroups.reduce((acc, g) => {
+        const famAum = familyAumMap.get(`${g.amcId}:::${g.schemeName}`) || 0;
+        return acc + famAum;
+      }, 0) * 10000
+    ) / 10000;
+    totalVerifiedFamilies = filteredVerifiedGroups.length;
+    const rawAvgTer = terAgg?._avg?.expenseRatio;
+    avgExpenseRatio = rawAvgTer !== null && rawAvgTer !== undefined && !isNaN(Number(rawAvgTer))
+      ? Math.round(Number(rawAvgTer) * 100) / 100
+      : null;
   }
 
-  // Execute queries in parallel
-  const [total, records, allVerifiedGroups, filteredVerifiedGroups] = await Promise.all([
-    prisma.mutualFund.count({ where }),
-    recordsPromise,
-    prisma.mutualFund.groupBy({
-      by: ['amcId', 'schemeName'],
-      where: { portfolioStatus: 'PORTFOLIO_VERIFIED' },
-      _max: { aumCrores: true },
-    }),
-    filteredVerifiedGroupsPromise,
-  ]);
-
   const familyKey = (amcId, schemeName) => `${amcId}:::${schemeName}`;
-  const familyAumMap = new Map(
-    allVerifiedGroups.map((g) => [familyKey(g.amcId, g.schemeName), Number(g._max.aumCrores || 0)])
-  );
-
-  const totalFilteredFamilyAumCrores = Math.round(
-    filteredVerifiedGroups.reduce((acc, g) => {
-      const famAum = familyAumMap.get(familyKey(g.amcId, g.schemeName)) || 0;
-      return acc + famAum;
-    }, 0) * 10000
-  ) / 10000;
-  const totalVerifiedFamilies = filteredVerifiedGroups.length;
-
   const totalPages = Math.ceil(total / limit) || 1;
 
   const funds = records.map((fund) => {
@@ -283,11 +390,13 @@ export async function listFunds(query = {}) {
       hasNext: page < totalPages,
       totalFamilyAumCrores: totalFilteredFamilyAumCrores,
       totalVerifiedFamilies,
+      avgExpenseRatio,
     },
     summary: {
       totalFunds: total,
       totalFamilyAumCrores: totalFilteredFamilyAumCrores,
       totalVerifiedFamilies,
+      avgExpenseRatio,
     },
   };
 }

@@ -1,5 +1,7 @@
+
 import React, { useState } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { FreshnessProvider } from './context/FreshnessContext';
 import Sidebar from './components/Sidebar';
 import Navbar from './components/Navbar';
@@ -17,18 +19,14 @@ export default function App() {
   return (
     <FreshnessProvider>
       <div className="min-h-screen bg-[#f8fafc] text-slate-900 flex">
-        {/* Dark Navy Sidebar */}
         <Sidebar
           mobileOpen={mobileSidebarOpen}
           onCloseMobile={() => setMobileSidebarOpen(false)}
         />
 
-        {/* Main Content Area (offset by sidebar width on desktop) */}
         <div className="flex-1 flex flex-col min-w-0 md:pl-64 lg:pl-72">
-          {/* Global Top Navbar */}
           <Navbar onOpenMobile={() => setMobileSidebarOpen(true)} />
 
-          {/* Page Routes */}
           <main className="flex-1">
             <Routes>
               <Route path="/" element={<Navigate to="/funds" replace />} />
@@ -42,7 +40,6 @@ export default function App() {
             </Routes>
           </main>
 
-          {/* Footer */}
           <footer className="bg-white border-t border-slate-200/80 py-4 text-center text-xs text-slate-500">
             <div className="max-w-7xl mx-auto px-4">
               Indian Mutual Fund Tracker
@@ -50,6 +47,8 @@ export default function App() {
           </footer>
         </div>
       </div>
+
+      <Analytics />
     </FreshnessProvider>
   );
 }
